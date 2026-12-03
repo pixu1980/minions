@@ -96,6 +96,6 @@ Other developers wait too. Epic says that once it has "battletested" EAC Linux v
 
 ## If you stream or make clips
 
-Much of the work around the game is then drafting: titles, posting plans, a schedule. [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Our view: give the agents your stream notes, let them draft titles and a posting plan, then approve and post yourself. The [creator kit](/blog/gta-6-content-creator/) and [streaming setup](/blog/gta-6-streaming-setup/) show that for GTA 6, and the [install guide](/blog/how-to-install-and-use-munder-difflin/) gets you started.
+Much of the work around the game is then drafting: titles, posting plans, a schedule. [Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Our view: give the agents your stream notes, let them draft titles and a posting plan, then approve and post yourself. The [creator kit](/blog/gta-6-content-creator/) and [streaming setup](/blog/gta-6-streaming-setup/) show that for GTA 6, and the [install guide](/blog/how-to-install-and-use-munder-difflin/) gets you started.
 
 <link rel="stylesheet" href="/blog/assets/media/fortnite-on-linux/motion.css"><script defer src="/blog/assets/media/fortnite-on-linux/motion.js"></script>

@@ -25,7 +25,7 @@ faq:
 
 A GTA 6 tracker is a small script plus two AI agents that check six public pages every morning, compare them with yesterday and send you one short brief on news, servers and sales. Checked 19 Nov 2026.
 
-Grand Theft Auto VI arrives today on PlayStation 5 and Xbox Series X|S, per [Rockstar's Newswire](https://www.rockstargames.com/newswire/article/517572321a549a/watch-the-grand-theft-auto-vi-launch-trailer). You can build the tracker with cron and a Slack webhook, or use [Minions](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Other launch angles: [making money with GTA 6](/blog/make-money-with-gta-6/).
+Grand Theft Auto VI arrives today on PlayStation 5 and Xbox Series X|S, per [Rockstar's Newswire](https://www.rockstargames.com/newswire/article/517572321a549a/watch-the-grand-theft-auto-vi-launch-trailer). You can build the tracker with cron and a Slack webhook, or use [Minions](https://github.com/pixu1980/minions/releases/latest), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Other launch angles: [making money with GTA 6](/blog/make-money-with-gta-6/).
 
 ## Which sources should a GTA 6 tracker watch?
 
@@ -112,7 +112,7 @@ Headlines only, never story content, so it cannot spoil anything. Our view: a br
 
 ## How does a scheduled mission run it in Minions?
 
-A scheduled mission starts the tracker every morning, and Slack or a webhook delivers the brief. Minions' [README](https://github.com/HarnessMD/munder-difflin), read 19 Nov 2026, lists "Kanban tasks with dependencies, scheduled missions + heartbeat, live fleet monitoring, memory search, activity log, and a CI watcher", and: "Slack & webhooks: message a channel or POST a webhook; Michael can spawn an ephemeral worker, reply in-thread, and tear it down."
+A scheduled mission starts the tracker every morning, and Slack or a webhook delivers the brief. Minions' [README](https://github.com/pixu1980/minions), read 19 Nov 2026, lists "Kanban tasks with dependencies, scheduled missions + heartbeat, live fleet monitoring, memory search, activity log, and a CI watcher", and: "Slack & webhooks: message a channel or POST a webhook; Michael can spawn an ephemeral worker, reply in-thread, and tear it down."
 
 1. **Fetcher**, a Claude Code or Codex agent, starts your script at 07:00. The script, not the agent, reads the Rockstar and Take-Two pages and writes their lines of the diff.
 2. **Writer** waits on that task, adds the Xbox and Steam lines, and sends the brief to your channel or webhook.

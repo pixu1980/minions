@@ -9,7 +9,7 @@ type: Non-technical
 primaryKeyword: "meta muse vs grok bot"
 secondaryKeywords: ["grok bot vs meta muse", "muse vs grok bot", "meta muse or grok bot", "grok bot vs muse pricing", "meta muse grok bot comparison"]
 tags: ["Comparisons", "AI Agents", "Security", "Local-First"]
-ogImage: "https://munderdiffl.in/blog/assets/media/meta-muse-vs-grok-bot/lead-still.png"
+ogImage: "/blog/assets/media/meta-muse-vs-grok-bot/lead-still.png"
 author:
   name: Chaitanya Giri
   initials: CG
@@ -29,7 +29,7 @@ thumb: "/blog/assets/media/meta-muse-vs-grok-bot/lead-still.png"
 
 Meta launched Muse on 8 September 2026. SpaceXAI put Grok Bot into beta on 11 August. Within one month, two of the biggest AI labs shipped the same idea: an AI agent that gets a computer of its own in the cloud, signs into your accounts and keeps working after you close the app. A Yahoo Tech piece put it well: [same blueprint, different locks](https://tech.yahoo.com/ai/meta-ai/articles/same-blueprint-different-locks-grokbot-165751086.html).
 
-You can also skip the rented computer. [Minions](https://harnessmd.com/download) runs a whole office of agents on your own machine with the AI engines you already pay for. It is free and open source. It is built for work, not errands, and we cover where it fits below.
+You can also skip the rented computer. [Minions](https://github.com/pixu1980/minions/releases/latest) runs a whole office of agents on your own machine with the AI engines you already pay for. It is free and open source. It is built for work, not errands, and we cover where it fits below.
 
 <figure class="lead-loop"><video autoplay muted loop playsinline preload="metadata" width="1360" height="764" poster="/blog/assets/media/meta-muse-vs-grok-bot/lead-still.png" aria-label="A looping animation. Meta Muse gives each person a separate cloud computer and a guard called Sentinel approves outgoing requests. Grok Bot puts three Bots on one shared computer and a single login token hops between them. It ends on real footage of Minions running agents on your own computer."><source src="/blog/assets/media/meta-muse-vs-grok-bot/lead.mp4" type="video/mp4"><img src="/blog/assets/media/meta-muse-vs-grok-bot/lead.gif" width="1360" height="764" alt="A looping animation. Meta Muse gives each person a separate cloud computer and a guard called Sentinel approves outgoing requests. Grok Bot puts three Bots on one shared computer and a single login token hops between them. It ends on real footage of Minions running agents on your own computer."></video><figcaption>Muse gives every person a separate computer with a guard at the door. Grok Bot gives all your Bots one shared computer. Minions uses the computer you already own.</figcaption></figure>
 <style>.lead-loop{margin:1.4rem 0 .6rem;border:1px solid #D9CFE0;border-radius:16px;overflow:hidden;background:#FFF8E7}.lead-loop video,.lead-loop img{display:block;width:100%;height:auto;margin:0}.lead-loop figcaption{font:500 13px/1.5 "Space Grotesk",system-ui,sans-serif;color:#6B5878;padding:10px 16px 14px;margin:0;border-top:1px solid #D9CFE0;background:#FCFAF0}</style>
@@ -96,6 +96,6 @@ The app is free and open source under the MIT licence. You pay only for the engi
 
 - **Pick Meta Muse** if you live in the US and want help with personal errands, bookings and shopping, and you like strict approvals on every payment.
 - **Pick Grok Bot** if you want hosted work agents with almost no setup, you already pay for Cursor or SuperGrok, and your data can live on US cloud computers.
-- **Pick Minions** if your agents do engineering or other work on files, you want to choose the model, and you want the memory and logins to stay on your own machine. [Download it free](https://harnessmd.com/download).
+- **Pick Minions** if your agents do engineering or other work on files, you want to choose the model, and you want the memory and logins to stay on your own machine. [Download it free](https://github.com/pixu1980/minions/releases/latest).
 
 If Grok Bot is close but not quite right, our list of [Grok Bot alternatives](/blog/grok-bot-alternatives/) groups six other options by what you want.

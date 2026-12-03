@@ -106,6 +106,6 @@ Saves are the smaller worry. Xbox saved data "syncs online when you sign in"; Pl
 
 Pick an edition or set your work moving. Compare [GTA 6 editions and prices](/blog/gta-6-editions-price/), or read [GTA 6 day off work](/blog/gta-6-day-off-work/) if you are taking the day.
 
-At 25 Mbps the download is most of a day. Our founder wrote up [AI agents that work while he plays GTA 6](/blog/gta-6-for-ai-agents/), using [Minions](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More teams: [every agent on our floor](/blog/ai-agent-use-cases-our-office/).
+At 25 Mbps the download is most of a day. Our founder wrote up [AI agents that work while he plays GTA 6](/blog/gta-6-for-ai-agents/), using [Minions](https://github.com/pixu1980/minions/releases/latest), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More teams: [every agent on our floor](/blog/ai-agent-use-cases-our-office/).
 
 <link rel="stylesheet" href="/blog/assets/media/gta-6-download-size/motion.css"><script defer src="/blog/assets/media/gta-6-download-size/motion.js"></script>

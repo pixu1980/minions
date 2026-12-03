@@ -24,7 +24,7 @@ faq:
 
 Pick Cursor if you want an AI editor where you steer agents across models from several labs, and pick Claude Code if you want Anthropic's terminal agent to take whole tasks on the Claude plan you already pay for.
 
-There is a third answer: run both. [Minions](https://harnessmd.com/download), free and open source, runs a Claude Code agent and a Cursor Agent side by side in one desktop app, each in its own terminal on your machine. More on that below. If you already pay for Max, our [Claude Code Max plan tips](/blog/claude-code-max-plan-tips/) cover how the limits behave.
+There is a third answer: run both. [Minions](https://github.com/pixu1980/minions/releases/latest), free and open source, runs a Claude Code agent and a Cursor Agent side by side in one desktop app, each in its own terminal on your machine. More on that below. If you already pay for Max, our [Claude Code Max plan tips](/blog/claude-code-max-plan-tips/) cover how the limits behave.
 
 ## Claude Code vs Cursor at a glance
 

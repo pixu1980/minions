@@ -26,7 +26,7 @@ Our view: Sintra is the closest Marblism alternative, because it also sells a te
 
 If you are weighing Sintra itself, our [Sintra alternatives](/blog/sintra-alternatives/) page compares five tools like it, with prices checked 14 Nov 2026.
 
-We make [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The wider field is in our pinned [Herdr alternatives](/blog/herdr-alternatives/) guide and the [Comparisons hub](/blog/topics/comparisons/).
+We make [Minions](https://github.com/pixu1980/minions/releases/latest), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The wider field is in our pinned [Herdr alternatives](/blog/herdr-alternatives/) guide and the [Comparisons hub](/blog/topics/comparisons/).
 
 ## What is Marblism?
 
@@ -66,7 +66,7 @@ Sintra sells 12 named AI employees, the nearest match to Marblism's model. Its [
 
 ## 2. Minions: free, open source, your own computer
 
-Minions is ours. Its [README](https://github.com/HarnessMD/munder-difflin), read 12 Nov 2026, says "Import a ready made role from the Agent Gallery if you would rather not start from scratch." and offers "Download 0.5.6 for macOS, Windows or Linux". Work arrives from Slack or a webhook, and agents gain tools through MCP servers, skills and plugins. Agents run on your computer, or in its Cloud Office, always on, with your computer off; a mobile app is coming soon. Our view: it suits research, writing, ops and code. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+Minions is ours. Its [README](https://github.com/pixu1980/minions), read 12 Nov 2026, says "Import a ready made role from the Agent Gallery if you would rather not start from scratch." and offers "Download 0.5.6 for macOS, Windows or Linux". Work arrives from Slack or a webhook, and agents gain tools through MCP servers, skills and plugins. Agents run on your computer, or in its Cloud Office, always on, with your computer off; a mobile app is coming soon. Our view: it suits research, writing, ops and code. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Lindy: one assistant that also takes calls
 

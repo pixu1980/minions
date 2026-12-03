@@ -68,7 +68,7 @@ Ask that instead of "do I trust this agent?" Shrink the reach in advance. Three 
 - **One committer.** Let exactly one process own writes to the shared repository. The [single committer pattern](/blog/single-committer-git-pattern/) stops concurrent agents racing each other into a broken state.
 - **Separate [worktrees](/blog/claude-code-git-worktrees-vs-hive/).** Each agent works in its own checkout, so parallel agents can't overwrite each other's files.
 
-You can set this up by hand with git, or get part of it from [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. A single committer owns its hive's own git history, and short lived agents get their own worktree by default in a git repo. The [first hour guide](/blog/your-first-hour-with-munder-difflin/) shows how to start.
+You can set this up by hand with git, or get part of it from [Minions](https://github.com/pixu1980/minions/releases/latest), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. A single committer owns its hive's own git history, and short lived agents get their own worktree by default in a git repo. The [first hour guide](/blog/your-first-hour-with-munder-difflin/) shows how to start.
 
 Controls that depend on the agent being careful aren't controls.
 

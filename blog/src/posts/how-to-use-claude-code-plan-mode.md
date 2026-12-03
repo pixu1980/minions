@@ -27,7 +27,7 @@ faq:
 
 Claude Code plan mode is the permission mode where Claude reads your code, runs exploratory commands and writes a plan, but cannot edit your source until you approve it. Press Shift+Tab until the status bar shows `⏸ plan mode on`, type `/plan`, or start with `claude --permission-mode plan`.
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Its Claude Code agents can plan first too; the last section shows how. Everything below was checked against Anthropic's [permission modes docs](https://code.claude.com/docs/en/permission-modes) and changelog on 27 Oct 2026.
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Its Claude Code agents can plan first too; the last section shows how. Everything below was checked against Anthropic's [permission modes docs](https://code.claude.com/docs/en/permission-modes) and changelog on 27 Oct 2026.
 
 ## What is the Claude Code plan mode shortcut?
 

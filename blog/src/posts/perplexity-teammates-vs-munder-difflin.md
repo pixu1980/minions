@@ -26,7 +26,7 @@ Our view: pick Perplexity Teammates if you already pay for Max and want hosted a
 
 If Turnstone is on your list too, see [Turnstone alternatives](/blog/turnstone-alternatives/).
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Other matchups live in the [Comparisons hub](/blog/topics/comparisons/).
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Other matchups live in the [Comparisons hub](/blog/topics/comparisons/).
 
 ## What are Perplexity Teammates?
 
@@ -40,7 +40,7 @@ The headline feature is follow through. "Teammates monitor ongoing work and foll
 
 ## What is Minions?
 
-Minions is a desktop app where a team of agents takes research, writing, ops and code, on your own computer. Agents can also run in its Cloud Office, always on, with your computer off. Its [README](https://github.com/HarnessMD/munder-difflin), read 7 Nov 2026, describes "A GOD orchestrator you talk to. It routes tasks, adjudicates traffic, and escalates only what needs a human."
+Minions is a desktop app where a team of agents takes research, writing, ops and code, on your own computer. Agents can also run in its Cloud Office, always on, with your computer off. Its [README](https://github.com/pixu1980/minions), read 7 Nov 2026, describes "A GOD orchestrator you talk to. It routes tasks, adjudicates traffic, and escalates only what needs a human."
 
 Work can start outside the app. The README says: "message a channel or POST a webhook; Michael can spawn an ephemeral worker, reply in-thread, and tear it down." Agents run on engines such as Claude Code, Codex and Gemini CLI, and pick up tools through MCP servers, skills and plugins. A mobile app is coming soon. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 

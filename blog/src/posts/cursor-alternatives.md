@@ -40,7 +40,7 @@ The Best for lines are our view.
 
 **1. Claude Code.** [Claude Code](https://code.claude.com/docs/en/overview) is, in Anthropic's words, "an agentic coding tool that reads your codebase, edits files, runs commands, and integrates with your development tools". Its licence file says "All rights reserved". [Anthropic's pricing page](https://claude.com/pricing) includes it in Pro, $20 if billed monthly. Best for: handing over whole tasks. See [Claude Code pricing](/blog/how-much-does-claude-code-cost/).
 
-**2. Minions.** [Minions](https://harnessmd.com/download) is what we make, and it is not a replacement for Cursor. It is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It fits you if you want several agents working at once. Start with [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+**2. Minions.** [Minions](https://github.com/pixu1980/minions/releases/latest) is what we make, and it is not a replacement for Cursor. It is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It fits you if you want several agents working at once. Start with [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 **3. Codex.** [Codex CLI](https://github.com/openai/codex) is "a coding agent from OpenAI that runs locally on your computer", with an IDE extension too. The CLI code is Apache 2.0. On OpenAI's [pricing page](https://learn.chatgpt.com/docs/pricing), Plus, $20 a month, is the first plan that lists the CLI and IDE extension. Best for: OpenAI models in the editor you already have. See [what is Codex](/blog/what-is-codex/).
 

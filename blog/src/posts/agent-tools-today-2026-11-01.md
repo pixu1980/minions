@@ -14,7 +14,7 @@ tags: ["Daily Brief", "Claude Code", "Skills", "Security"]
 
 Agent tools today, 1 Nov 2026, in one line: researchers showed how one shared ChatGPT link could take over an account (OpenAI has fixed it), Prospero arrived as a native coding harness, and Orkas climbed GitHub trending. It covers 29 Oct to 1 Nov, checked 1 Nov. An earlier edition is [31 Oct](/blog/agent-tools-today-2026-10-31/).
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It is not ranked in the lists below.
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It is not ranked in the lists below.
 
 <figure class="mg" data-scene="popup"><img src="/blog/assets/media/agent-tools-today-2026-11-01/popup.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a pop up book lies open and three cards rise out of it one at a time. The first reads ChatGPT share link with a tag Fixed 26 Oct. The second reads Prospero with a tag Native harness. The third reads Orkas with a tag Desktop agent team. Tapping a card folds it down or back up."><figcaption>The day's three lead items, from Parameter's write up, the Prospero announcement and the Orkas README, read 1 Nov 2026.</figcaption></figure>
 

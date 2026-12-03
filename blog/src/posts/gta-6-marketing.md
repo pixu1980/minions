@@ -99,6 +99,6 @@ Five habits that cost nothing but discipline:
 
 The silence. Our view: Rockstar could go 17 months between trailers because millions kept waiting; a startup quiet for 17 months is just quiet. Nor the reach. Copy the discipline, not the scale.
 
-Most of that discipline is prep: a news brief, a delay note draft, a rules page. Agents can draft those for a person to approve. [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. See a [GTA 6 tracker](/blog/gta-6-tracker/) built that way, or [every agent on our floor](/blog/ai-agent-use-cases-our-office/). Next: [the GTA 6 engine](/blog/gta-6-engine/).
+Most of that discipline is prep: a news brief, a delay note draft, a rules page. Agents can draft those for a person to approve. [Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. See a [GTA 6 tracker](/blog/gta-6-tracker/) built that way, or [every agent on our floor](/blog/ai-agent-use-cases-our-office/). Next: [the GTA 6 engine](/blog/gta-6-engine/).
 
 <link rel="stylesheet" href="/blog/assets/media/gta-6-marketing/motion.css"><script defer src="/blog/assets/media/gta-6-marketing/motion.js"></script>

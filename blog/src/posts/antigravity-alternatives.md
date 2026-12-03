@@ -26,7 +26,7 @@ faq:
 
 Our view: Claude Code is the first Google Antigravity alternative to try, because it gets Anthropic's newest models such as Fable 5.2, which Antigravity's models page doesn't list. If price or your own API keys are why you're leaving, the open source picks below fit better. Checked 19 Nov 2026.
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. For the head to head, read [Claude Code vs Antigravity](/blog/claude-code-vs-antigravity/). More pages like this are in our [Comparisons hub](/blog/topics/comparisons/).
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. For the head to head, read [Claude Code vs Antigravity](/blog/claude-code-vs-antigravity/). More pages like this are in our [Comparisons hub](/blog/topics/comparisons/).
 
 ## What is Google Antigravity?
 
@@ -65,7 +65,7 @@ Our view: Claude Code is the pick if Claude was why you used Antigravity. Its [m
 
 ## 2. Minions: if the work is more than code
 
-[Minions](https://harnessmd.com/download) is what we make. Pick it if research, writing and ops sit next to the coding on your list. Agents run on your computer, or in its Cloud Office, always on, with your computer off. A mobile app is coming soon. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+[Minions](https://github.com/pixu1980/minions/releases/latest) is what we make. Pick it if research, writing and ops sit next to the coding on your list. Agents run on your computer, or in its Cloud Office, always on, with your computer off. A mobile app is coming soon. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Codex: if you already pay for ChatGPT
 

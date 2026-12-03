@@ -24,7 +24,7 @@ faq:
 
 Our view: LibreChat is the closest LobeHub alternative, because it is also a self hosted chat and agent workspace with MCP, skills and many model providers, under the MIT licence. LobeHub stays a strong pick if its licence terms fit your plans. Checked 16 Nov 2026.
 
-We make [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More lists sit in the [Comparisons hub](/blog/topics/comparisons/) and [OmniAgent alternatives](/blog/omniagent-alternatives/).
+We make [Minions](https://github.com/pixu1980/minions/releases/latest), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More lists sit in the [Comparisons hub](/blog/topics/comparisons/) and [OmniAgent alternatives](/blog/omniagent-alternatives/).
 
 ## What is LobeHub?
 
@@ -70,7 +70,7 @@ LibreChat is a self hosted chat platform with agents, and we think the nearest m
 
 ## 2. Minions: a team of agents on your computer or in the cloud
 
-Minions runs a team of AI agents for you, on your computer or in the Cloud Office. Its [README](https://github.com/HarnessMD/munder-difflin), read 16 Nov 2026, describes "a self-coordinating team: each agent gets long-term memory, a mailbox, and a desk on a 2D office floor". Agents run on engines such as Claude Code, Codex and Gemini CLI, with MCP servers, skills and plugins, and take work from Slack or a webhook. The Cloud Office keeps your agents in the cloud, always on, so work goes on with your computer off. The README adds: "The source code is licensed under the MIT License." We think it suits research, writing, ops and code side by side. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+Minions runs a team of AI agents for you, on your computer or in the Cloud Office. Its [README](https://github.com/pixu1980/minions), read 16 Nov 2026, describes "a self-coordinating team: each agent gets long-term memory, a mailbox, and a desk on a 2D office floor". Agents run on engines such as Claude Code, Codex and Gemini CLI, with MCP servers, skills and plugins, and take work from Slack or a webhook. The Cloud Office keeps your agents in the cloud, always on, so work goes on with your computer off. The README adds: "The source code is licensed under the MIT License." We think it suits research, writing, ops and code side by side. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Open WebUI: self hosted and built to run offline
 

@@ -89,6 +89,6 @@ Use Rockstar's own material and avoid leaks and story videos:
 
 How does the in game map screen work? Rockstar's pages we read on 19 Nov 2026 do not say, so this guide does not guess.
 
-The story is big too: [how long GTA 6 takes to beat](/blog/gta-6-how-long-to-beat/). If work stands between you and Grassrivers, [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. See [the founder's city for agents](/blog/gta-6-for-ai-agents/) and [your first hour with it](/blog/your-first-hour-with-munder-difflin/).
+The story is big too: [how long GTA 6 takes to beat](/blog/gta-6-how-long-to-beat/). If work stands between you and Grassrivers, [Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. See [the founder's city for agents](/blog/gta-6-for-ai-agents/) and [your first hour with it](/blog/your-first-hour-with-munder-difflin/).
 
 <link rel="stylesheet" href="/blog/assets/media/gta-6-map/motion.css"><script defer src="/blog/assets/media/gta-6-map/motion.js"></script>

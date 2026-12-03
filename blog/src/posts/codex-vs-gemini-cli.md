@@ -9,7 +9,7 @@ type: Non-technical
 primaryKeyword: "codex vs gemini cli"
 secondaryKeywords: ["gemini cli vs codex", "codex cli vs gemini cli", "gemini cli antigravity", "codex pricing", "gemini cli free"]
 tags: ["Comparisons", "Codex", "Gemini CLI"]
-ogImage: "https://munderdiffl.in/blog/assets/media/codex-vs-gemini-cli/hero.png"
+ogImage: "/blog/assets/media/codex-vs-gemini-cli/hero.png"
 faq:
   - q: "Is Codex better than Gemini CLI?"
     a: "Unless you pay Google for API or work access, Codex is the one you can start with in Oct 2026: it comes with ChatGPT plans, and its CLI is listed from Plus at $20 a month. Gemini CLI now serves paid API keys, Vertex AI and work licences; free, Google AI Pro and Ultra users were moved to Antigravity CLI on 18 Jun 2026."
@@ -28,7 +28,7 @@ Codex vs Gemini CLI in Oct 2026: pick Codex unless you already pay Google for a 
 
 <figure class="mg" data-scene="guestlist"><img src="/blog/assets/media/codex-vs-gemini-cli/guestlist.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. A door marked Gemini CLI with a who can sign in list: paid Gemini API key, Vertex AI and Code Assist licence are ticked; free, Google AI Pro and Google AI Ultra are crossed out and move to an Antigravity CLI card dated 18 Jun 2026."><figcaption>Who Gemini CLI still serves, from Google's notice and the Gemini CLI README on 19 Oct 2026.</figcaption></figure>
 
-If you want both agents at once rather than one, [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More head to heads live in our [Comparisons hub](/blog/topics/comparisons/).
+If you want both agents at once rather than one, [Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More head to heads live in our [Comparisons hub](/blog/topics/comparisons/).
 
 ## What are Codex and Gemini CLI?
 

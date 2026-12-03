@@ -24,7 +24,7 @@ faq:
 
 To use Gemini 4 Argon today, pick one of five routes: the Gemini app, AI Mode in Search, Google AI Studio, the Gemini API or Antigravity. Each one needs a subscription or the paid API tier. This is how to use Gemini 4 by each route. Checked 13 Oct 2026.
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of coding agents such as Claude Code, Codex and Gemini CLI on your own computer. This guide follows Google's own pages, read on 13 Oct 2026. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers our own setup, the [Guides hub](/blog/topics/guides/) has more how to pages, and our [Gemini 4 Argon page](/blog/gemini-4-argon/) covers the launch.
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of coding agents such as Claude Code, Codex and Gemini CLI on your own computer. This guide follows Google's own pages, read on 13 Oct 2026. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers our own setup, the [Guides hub](/blog/topics/guides/) has more how to pages, and our [Gemini 4 Argon page](/blog/gemini-4-argon/) covers the launch.
 
 ## What do you need before you start?
 
@@ -82,7 +82,7 @@ Businesses get it another way. The Antigravity post lists "the API in Gemini pla
 
 In Gemini CLI it was not listed on 13 Oct 2026; in Minions, yes, through Antigravity or Cursor. That day the [model list file](https://github.com/google-gemini/gemini-cli/blob/main/packages/core/src/config/models.ts) in the Gemini CLI repository had no Gemini 4 entry, and Google's Antigravity post names the Antigravity CLI. Our [Gemini CLI install guide](/blog/how-to-install-gemini-cli/) explains how to set a model once an ID is supported.
 
-In Minions, Gemini 4 Argon is in the model pickers for Antigravity and Cursor, added by a [pull request](https://github.com/HarnessMD/munder-difflin/pull/738) merged on 13 Oct 2026.
+In Minions, Gemini 4 Argon is in the model pickers for Antigravity and Cursor, added by a [pull request](https://github.com/pixu1980/minions/pull/738) merged on 13 Oct 2026.
 
 ## Are there other ways in?
 

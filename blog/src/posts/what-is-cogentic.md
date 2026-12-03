@@ -24,7 +24,7 @@ faq:
 
 Cogentic is a [research harness](https://arxiv.org/abs/2609.40324) from Google Research and Google DeepMind in which several AI agents try proofs, others check them, and checked steps are kept for later rounds. Does its new factoring paper break RSA? It does not claim to: its bound is subexponential, not polynomial, and it never mentions RSA. Checked 25 Nov 2026.
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
 
 ## What is Cogentic?
 
@@ -95,8 +95,8 @@ We think it fits ordinary work:
 
 Our view: the part to copy is a reviewer who did not do the work; Cogentic's version is "adversarial verification".
 
-Cogentic is Google's research harness; Minions is not Cogentic and does not prove theorems. Its [README](https://github.com/HarnessMD/munder-difflin), checked 25 Nov 2026, says "Michael, the orchestrator, takes your request and hands each piece to the right agent", and agents talk through "the hive, a local git repository of plain files." The [Minions site](https://harnessmd.com), checked 25 Nov 2026, says: "The free plan lets you use Pro features up to a monthly allowance of work tokens." See [what a multi agent harness is](/blog/what-is-a-multi-agent-harness/).
+Cogentic is Google's research harness; Minions is not Cogentic and does not prove theorems. Its [README](https://github.com/pixu1980/minions), checked 25 Nov 2026, says "Michael, the orchestrator, takes your request and hands each piece to the right agent", and agents talk through "the hive, a local git repository of plain files." The [Minions site](https://harnessmd.com), checked 25 Nov 2026, says: "The free plan lets you use Pro features up to a monthly allowance of work tokens." See [what a multi agent harness is](/blog/what-is-a-multi-agent-harness/).
 
-To run a team like this on your own work, [download Minions](https://harnessmd.com/download).
+To run a team like this on your own work, [download Minions](https://github.com/pixu1980/minions/releases/latest).
 
 <link rel="stylesheet" href="/blog/assets/media/what-is-cogentic/motion.css"><script defer src="/blog/assets/media/what-is-cogentic/motion.js"></script>

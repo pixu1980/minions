@@ -27,7 +27,7 @@ faq:
 
 Six GTA 6 YouTube channel ideas work at launch, and every one runs on your own play: launch news, map guides, spoiler free mission help, comparisons, short tips and real places. Checked 16 Nov 2026. You play, record and voice. An AI agent team can do the research, scripts, rough cuts and tracking around you.
 
-Rockstar's own page says Grand Theft Auto VI is "Coming November 19, 2026" on PlayStation 5 and Xbox Series X|S ([Rockstar](https://www.rockstargames.com/VI), read 16 Nov 2026). The team in this guide runs in [Minions](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Every other launch hustle is in our [GTA 6 money hub](/blog/make-money-with-gta-6/).
+Rockstar's own page says Grand Theft Auto VI is "Coming November 19, 2026" on PlayStation 5 and Xbox Series X|S ([Rockstar](https://www.rockstargames.com/VI), read 16 Nov 2026). The team in this guide runs in [Minions](https://github.com/pixu1980/minions/releases/latest), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Every other launch hustle is in our [GTA 6 money hub](/blog/make-money-with-gta-6/).
 
 ## Which GTA 6 channels can you start at launch?
 
@@ -98,7 +98,7 @@ It is five agents with one job each, coordinated on a task board in Minions whil
 - **Titles helper**: drafts titles and a thumbnail brief from your captures.
 - **Analyst**: reads the channel numbers you export and says which format earned its time.
 
-The [Minions README](https://github.com/HarnessMD/munder-difflin), read 16 Nov 2026, lists "Kanban tasks with dependencies, scheduled missions + heartbeat", so the script waits for the watcher. It also lists "Slack & webhooks: message a channel or POST a webhook", so a draft reaches you where you read messages. Each agent runs an engine such as Claude Code, Codex or Gemini CLI. The Cloud Office runs agents in the cloud, always on; [harnessmd.com](https://harnessmd.com), read 16 Nov 2026, says "Close your laptop and a Cloud Office keeps going". The task board and automations are part of "the Pro workspace", and "The free plan lets you use Pro features up to a monthly allowance of work tokens".
+The [Minions README](https://github.com/pixu1980/minions), read 16 Nov 2026, lists "Kanban tasks with dependencies, scheduled missions + heartbeat", so the script waits for the watcher. It also lists "Slack & webhooks: message a channel or POST a webhook", so a draft reaches you where you read messages. Each agent runs an engine such as Claude Code, Codex or Gemini CLI. The Cloud Office runs agents in the cloud, always on; [harnessmd.com](https://harnessmd.com), read 16 Nov 2026, says "Close your laptop and a Cloud Office keeps going". The task board and automations are part of "the Pro workspace", and "The free plan lets you use Pro features up to a monthly allowance of work tokens".
 
 <figure class="mg" data-scene="bookshelf"><img src="/blog/assets/media/gta-6-youtube-channel-ideas/bookshelf.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. Five books slide onto a shelf one at a time, labelled News watcher, Script writer, Editor, Titles and Analyst, and a bookend reading You approve keeps them standing. Tap a book to tip it forward and show its one job."><figcaption>Five agents, one job each, on Kanban tasks (Minions README, read 16 Nov 2026).</figcaption></figure>
 

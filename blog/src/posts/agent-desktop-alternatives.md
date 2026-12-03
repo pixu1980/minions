@@ -24,7 +24,7 @@ faq:
 
 Our view: Claude Code's built in computer use is the first agent-desktop alternative to try if you work on a Mac and already pay for Claude, and Playwright MCP is the pick when the job lives in a browser. Checked 4 Nov 2026.
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Other tool comparisons sit in the [Comparisons hub](/blog/topics/comparisons/).
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Other tool comparisons sit in the [Comparisons hub](/blog/topics/comparisons/).
 
 ## What is agent-desktop?
 
@@ -63,7 +63,7 @@ Claude Code has computer use built in. Anthropic's [computer use docs](https://c
 
 ## 2. Minions: if you want a team of agents, not one tool
 
-[Minions](https://harnessmd.com/download) is what we make, and it is not a computer use tool. It is the desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer, and it can run Claude Code, Codex and Gemini CLI. Agents run on your computer, or in its Cloud Office, always on, with your computer off; a mobile app is coming soon. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+[Minions](https://github.com/pixu1980/minions/releases/latest) is what we make, and it is not a computer use tool. It is the desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer, and it can run Claude Code, Codex and Gemini CLI. Agents run on your computer, or in its Cloud Office, always on, with your computer off; a mobile app is coming soon. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Codex computer use: if you are on Windows or pay for ChatGPT
 

@@ -9,7 +9,7 @@ type: Non-technical
 primaryKeyword: "hermes agent alternatives"
 secondaryKeywords: ["hermes agent alternative", "best hermes agent alternative", "open source hermes agent alternative", "hermes agent vs openclaw", "apps like hermes agent"]
 tags: ["Comparisons", "AI Agents", "Open Source", "Local-First"]
-ogImage: "https://munderdiffl.in/blog/assets/media/hermes-agent-alternatives/hero.png"
+ogImage: "/blog/assets/media/hermes-agent-alternatives/hero.png"
 faq:
   - q: "What is the best Hermes Agent alternative?"
     a: "OpenClaw, if you want the same job: a personal assistant in your chat apps that you host yourself. It is MIT licensed, has the most stars of any agent here, and shipped v2026.10.5 on 18 Oct 2026. If you want a team of agents with different roles instead of one assistant, Minions fits better."
@@ -24,7 +24,7 @@ faq:
 thumb: "/blog/assets/media/hermes-agent-alternatives/hero.png"
 ---
 
-The best Hermes Agent alternative is OpenClaw if you want the same job done, a personal assistant in your chat apps, and [Minions](https://harnessmd.com/download) if you want a team of agents on one job. NanoClaw, ZeroClaw, nanobot, Goose and Claude cover containers, one Rust binary, a Python core, a desktop app and a hosted option. Checked 19 Oct 2026.
+The best Hermes Agent alternative is OpenClaw if you want the same job done, a personal assistant in your chat apps, and [Minions](https://github.com/pixu1980/minions/releases/latest) if you want a team of agents on one job. NanoClaw, ZeroClaw, nanobot, Goose and Claude cover containers, one Rust binary, a Python core, a desktop app and a hosted option. Checked 19 Oct 2026.
 
 <figure class="mg" data-scene="bento"><img src="/blog/assets/media/hermes-agent-alternatives/bento.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. A bento box with seven compartments fills one name at a time. Six names sit in the larger part of the box marked free and open source, and Claude sits alone in a compartment marked hosted."><figcaption>Seven alternatives. Six are free and open source, one is hosted.</figcaption></figure>
 

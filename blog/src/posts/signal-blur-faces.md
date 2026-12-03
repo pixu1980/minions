@@ -21,7 +21,7 @@ faq:
 
 [Signal](https://signal.org/), a messaging app, can blur faces in a photo before you send it. In a chat, pick the photo, tap the blur tool and switch on "Blur faces". Then draw over any face it missed: Signal's [post of 3 June 2020](https://signal.org/blog/blur-tools/) says "They don't detect every face 100% of the time". Checked 1 Dec 2026.
 
-This guide is on the blog of [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
+This guide is on the blog of [Minions](https://github.com/pixu1980/minions/releases/latest), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
 
 Checked on 1 Dec 2026 against Signal's [website](https://signal.org/), its store listings ([App Store](https://apps.apple.com/us/app/signal-private-messenger/id874139669) and [Google Play](https://play.google.com/store/apps/details?id=org.thoughtcrime.securesms&hl=en)) and the app's own text ([Android](https://raw.githubusercontent.com/signalapp/Signal-Android/main/app/src/main/res/values/strings.xml) and [iPhone](https://raw.githubusercontent.com/signalapp/Signal-iOS/main/Signal/translations/en.lproj/Localizable.strings)). Names in quotes are theirs. Signal's help centre did not load for this guide, so check each label against your own app.
 

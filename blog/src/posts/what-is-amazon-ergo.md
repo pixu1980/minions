@@ -24,7 +24,7 @@ faq:
 
 Amazon Ergo is an open weights model for coding and agents from Amazon Frontier Model Research, released 1 Dec 2026. Its weights are on Hugging Face, so you can run it on your own hardware, and Amazon serves it on Amazon Bedrock. Checked 2 Dec 2026.
 
-For a team of agents on your own work, [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. This page sits in our [Concepts hub](/blog/topics/concepts/).
+For a team of agents on your own work, [Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. This page sits in our [Concepts hub](/blog/topics/concepts/).
 
 Amazon's [announcement](https://www.aboutamazon.com/amazon-ergo), published December 01, 2026 and "Written by Amazon Frontier Model Research (FMR)", calls Ergo "an agentic reasoning model built for real-world work".
 

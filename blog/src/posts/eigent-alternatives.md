@@ -24,7 +24,7 @@ faq:
 
 Our view: AionUi is the closest Eigent alternative, because it is also a free desktop app where a leader agent splits one job across teammates working in parallel. Checked 14 Nov 2026.
 
-We make [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More lists sit in the [Comparisons hub](/blog/topics/comparisons/) and our [OmniAgent alternatives](/blog/omniagent-alternatives/).
+We make [Minions](https://github.com/pixu1980/minions/releases/latest), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More lists sit in the [Comparisons hub](/blog/topics/comparisons/) and our [OmniAgent alternatives](/blog/omniagent-alternatives/).
 
 ## What is Eigent?
 
@@ -68,7 +68,7 @@ AionUi is a free desktop app where a leader agent splits your request across tea
 
 ## 2. Minions: a team of agents on your computer or in the cloud
 
-Minions runs a team of AI agents on your computer or in the Cloud Office. Its [README](https://github.com/HarnessMD/munder-difflin), read 14 Nov 2026, says it "coordinates a whole office of agents on your own machine", with agents "coordinated by your clone (Michael)". Agents run on engines such as Claude Code, Codex and Gemini CLI, and the README adds "bring-your-own keys and local LLMs". Work comes in from Slack or a webhook, and agents use MCP servers, skills and plugins. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. A mobile app is coming soon. We think it suits people who want one office of agents for all kinds of knowledge work. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+Minions runs a team of AI agents on your computer or in the Cloud Office. Its [README](https://github.com/pixu1980/minions), read 14 Nov 2026, says it "coordinates a whole office of agents on your own machine", with agents "coordinated by your clone (Michael)". Agents run on engines such as Claude Code, Codex and Gemini CLI, and the README adds "bring-your-own keys and local LLMs". Work comes in from Slack or a webhook, and agents use MCP servers, skills and plugins. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. A mobile app is coming soon. We think it suits people who want one office of agents for all kinds of knowledge work. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Rowboat: agents and people in one group chat
 

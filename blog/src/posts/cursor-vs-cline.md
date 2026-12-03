@@ -9,7 +9,7 @@ type: Non-technical
 primaryKeyword: "cursor vs cline"
 secondaryKeywords: ["cline vs cursor", "cursor or cline", "cursor pricing", "cursor x subscription", "cline pricing"]
 tags: ["Comparisons", "Cursor", "IDE Agents"]
-ogImage: "https://munderdiffl.in/blog/assets/media/cursor-vs-cline/hero.png"
+ogImage: "/blog/assets/media/cursor-vs-cline/hero.png"
 faq:
   - q: "Is Cline better than Cursor?"
     a: "Neither wins outright. Cline fits people who want an Apache 2.0 agent and to pay their model provider directly with their own key. Cursor fits people who want one paid plan with its own editor and CLI, plus cloud agents from Premium up. Checked 19 Oct 2026."
@@ -28,7 +28,7 @@ Cursor vs Cline comes down to how you want to pay. Pick Cline for a free, Apache
 
 <figure class="mg" data-scene="menu"><img src="/blog/assets/media/cursor-vs-cline/menu.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. Side by side, Cursor lists Plus with Grok 4.7, Grok 4.6, Grok 4.5 and Composer 2.5, then Premium and above with other labs at API list price; Cline lists inference at cost or BYOK, bring your own key."><figcaption>Which models each one lets you use, from Cursor's docs and Cline's pricing page on 19 Oct 2026.</figcaption></figure>
 
-If you would rather run several agents side by side than pick one, [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More head to heads live in our [Comparisons hub](/blog/topics/comparisons/).
+If you would rather run several agents side by side than pick one, [Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More head to heads live in our [Comparisons hub](/blog/topics/comparisons/).
 
 ## What are Cursor and Cline?
 

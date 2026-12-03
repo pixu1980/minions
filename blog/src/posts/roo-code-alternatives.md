@@ -24,7 +24,7 @@ faq:
 
 Our view: ZooCode is the first Roo Code alternative to try, because it continues the same extension with the same modes and imports your Roo Code settings. Roo Code itself was shut down on 15 May 2026 and its repository is archived. Checked 4 Nov 2026.
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More pages like this are in our [Comparisons hub](/blog/topics/comparisons/).
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More pages like this are in our [Comparisons hub](/blog/topics/comparisons/).
 
 ## What was Roo Code?
 
@@ -63,7 +63,7 @@ The [migration guide](https://docs.zoocode.dev/roo-to-zoo-migration) is two step
 
 ## 2. Minions: if you want a team, not one agent in one editor
 
-[Minions](https://harnessmd.com/download) is what we make, a team of AI agents on your own computer. It runs on engines such as Claude Code, Codex and Gemini CLI, and connects tools through MCP servers, skills and plugins. Agents run on your computer, or in its Cloud Office, always on, with your computer off. A mobile app is coming soon. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+[Minions](https://github.com/pixu1980/minions/releases/latest) is what we make, a team of AI agents on your own computer. It runs on engines such as Claude Code, Codex and Gemini CLI, and connects tools through MCP servers, skills and plugins. Agents run on your computer, or in its Cloud Office, always on, with your computer off. A mobile app is coming soon. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Cline: if you want the project Roo Code came from
 

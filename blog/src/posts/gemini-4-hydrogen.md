@@ -24,7 +24,7 @@ faq:
 
 Our view: start everyday agent work on Gemini 4 Hydrogen and keep Argon for the jobs that need deeper reasoning. Google released Hydrogen on 12 Nov 2026, and its [pricing page](https://ai.google.dev/gemini-api/docs/pricing) lists $1.50 input and $7.50 output per 1M tokens, under Argon's $2 and $10 through 30 Nov 2026. Checked 13 Nov 2026.
 
-Models end up inside the agents you run. [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It runs engines such as Gemini CLI, Claude Code and Codex. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup, and [Herdr alternatives](/blog/herdr-alternatives/) compares other ways to run several agents side by side.
+Models end up inside the agents you run. [Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It runs engines such as Gemini CLI, Claude Code and Codex. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup, and [Herdr alternatives](/blog/herdr-alternatives/) compares other ways to run several agents side by side.
 
 ## What is Gemini 4 Hydrogen?
 

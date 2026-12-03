@@ -26,7 +26,7 @@ faq:
 
 As of 22 Oct 2026, Claude Code pricing starts at $20 a month with Claude Pro ($17 a month billed annually), and every paid plan above it includes Claude Code. The free plan does not. In India, a July 2026 TechCrunch report put Pro at ₹2,000 a month billed annually; check the price your own account sees at checkout.
 
-For light use, the cheapest way in is an API key billed per token. If you run several sessions at once, [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer, on the subscription or API key you already pay for.
+For light use, the cheapest way in is an API key billed per token. If you run several sessions at once, [Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer, on the subscription or API key you already pay for.
 
 ## What are all the ways to pay for Claude Code?
 

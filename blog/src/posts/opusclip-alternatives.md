@@ -22,7 +22,7 @@ faq:
     a: "Klap. Its pricing page, read 28 Nov 2026, says the length of your source video does not use up your plan. Basic was $14.50 a month billed yearly, or $29 billed monthly, for 100 clips a month."
 ---
 
-Our view: AutoClip is the best OpusClip alternative if you want free, open source clipping on your own computer. Second is our own [Minions](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Checked 28 Nov 2026.
+Our view: AutoClip is the best OpusClip alternative if you want free, open source clipping on your own computer. Second is our own [Minions](https://github.com/pixu1980/minions/releases/latest), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Checked 28 Nov 2026.
 
 It does not cut video itself; its agents work around your clipping tool. After it come OpenShorts, open source with a hosted plan; Klap, which says it clips in one click; and Descript or Riverside if you also edit or record.
 
@@ -62,7 +62,7 @@ AutoClip is the pick if you want OpusClip's job done free on your own machine. I
 
 ## 2. Minions: a team of agents around your clipping tool
 
-Minions does not cut video; its agents run the work around the clipping tool you pick. They can find moments worth clipping, write titles and captions, and keep a posting list. Agents can use MCP servers, skills and plugins, and its [README](https://github.com/HarnessMD/munder-difflin), read 28 Nov 2026, says "Add tools to an agent from the catalog or by hand." An MCP server such as the one AutoClip's README describes is the kind of tool they can use. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. Worked examples: [our GTA 6 clipping farm](/blog/gta-6-clipping-farm/) and the [GTA 6 content creator kit](/blog/gta-6-content-creator/). Setup: [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+Minions does not cut video; its agents run the work around the clipping tool you pick. They can find moments worth clipping, write titles and captions, and keep a posting list. Agents can use MCP servers, skills and plugins, and its [README](https://github.com/pixu1980/minions), read 28 Nov 2026, says "Add tools to an agent from the catalog or by hand." An MCP server such as the one AutoClip's README describes is the kind of tool they can use. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. Worked examples: [our GTA 6 clipping farm](/blog/gta-6-clipping-farm/) and the [GTA 6 content creator kit](/blog/gta-6-content-creator/). Setup: [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. OpenShorts: open source, or hosted
 

@@ -26,7 +26,7 @@ faq:
 
 You add Claude Code MCP servers with `claude mcp add`: a name, then a URL for a hosted server or a launch command for a local one. The server lands in one of three scopes, and `claude mcp list` tells you whether it connected.
 
-You can do all of this by hand, or use [Minions](https://harnessmd.com/download), free and open source, which writes a default set of MCP servers into every Claude Code agent it starts ([install guide](/blog/how-to-install-and-use-munder-difflin/)). The rest of this guide is the by hand route, checked against [Anthropic's MCP docs](https://code.claude.com/docs/en/mcp) on 29 Sep 2026. If you want the concept first, read [what an MCP server is](/blog/what-is-an-mcp-server/).
+You can do all of this by hand, or use [Minions](https://github.com/pixu1980/minions/releases/latest), free and open source, which writes a default set of MCP servers into every Claude Code agent it starts ([install guide](/blog/how-to-install-and-use-munder-difflin/)). The rest of this guide is the by hand route, checked against [Anthropic's MCP docs](https://code.claude.com/docs/en/mcp) on 29 Sep 2026. If you want the concept first, read [what an MCP server is](/blog/what-is-an-mcp-server/).
 
 ## Claude Code MCP commands at a glance
 

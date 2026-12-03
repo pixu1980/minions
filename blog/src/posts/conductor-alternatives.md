@@ -26,7 +26,7 @@ Our view: Emdash is the closest Conductor alternative for local work, and Orca i
 
 Paradev, formerly Superset, also calls itself a Conductor alternative, and our [Paradev alternatives](/blog/paradev-alternatives/) page compares six tools like it. Maxxwell, which adds an orchestrator agent, gets the same treatment in [Maxxwell alternatives](/blog/maxxwell-alternatives/).
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More pages like this sit in our [Comparisons hub](/blog/topics/comparisons/).
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More pages like this sit in our [Comparisons hub](/blog/topics/comparisons/).
 
 ## What is happening to Conductor?
 
@@ -68,7 +68,7 @@ The [Orca site](https://www.onorca.dev) FAQ says "Orca is completely free and op
 
 ## 2. Minions: if you want a team, not a row of worktrees
 
-[Minions](https://harnessmd.com/download) is what we make. It runs on engines such as Claude Code, Codex and Gemini CLI, and connects tools through MCP servers, skills and plugins, plus Slack and webhooks. Agents run on your computer, or in its Cloud Office, always on, with your computer off. Its [README](https://github.com/HarnessMD/munder-difflin), read 6 Nov 2026, lists "Per-agent git worktrees. Optional isolation so parallel agents never collide on branches." A mobile app is coming soon. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+[Minions](https://github.com/pixu1980/minions/releases/latest) is what we make. It runs on engines such as Claude Code, Codex and Gemini CLI, and connects tools through MCP servers, skills and plugins, plus Slack and webhooks. Agents run on your computer, or in its Cloud Office, always on, with your computer off. Its [README](https://github.com/pixu1980/minions), read 6 Nov 2026, lists "Per-agent git worktrees. Optional isolation so parallel agents never collide on branches." A mobile app is coming soon. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Emdash: if you want Conductor's shape, open source
 

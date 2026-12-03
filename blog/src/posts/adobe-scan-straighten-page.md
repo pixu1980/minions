@@ -21,7 +21,7 @@ faq:
 
 Adobe Scan is a phone app that Adobe says straightens a curved or tilted page as you scan it. On its [Google Play listing for India](https://play.google.com/store/apps/details?id=com.adobe.scan.android&hl=en&gl=IN), Adobe puts "Get straighter pages as you scan" in the list it heads "SCAN FOR FREE", and puts shadow removal under Premium. Checked 3 Dec 2026.
 
-This guide is on the blog of [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
+This guide is on the blog of [Minions](https://github.com/pixu1980/minions/releases/latest), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
 
 Adobe's help pages could not be opened that day, so tools are named only as Adobe's store listings name them. Names in quotes are Adobe's. Check labels against your own app.
 

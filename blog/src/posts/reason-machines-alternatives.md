@@ -24,7 +24,7 @@ faq:
 
 Our view: Devin is the closest Reason Machines alternative, because it also runs cloud coding agents that a team shares. Reason Machines makes Reason, a coding agent that works beside Claude Code, Codex and Cursor on one network. Checked 11 Nov 2026.
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. For the wider field, start with our pinned [Herdr alternatives](/blog/herdr-alternatives/) guide or the [Comparisons hub](/blog/topics/comparisons/).
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. For the wider field, start with our pinned [Herdr alternatives](/blog/herdr-alternatives/) guide or the [Comparisons hub](/blog/topics/comparisons/).
 
 ## What is Reason Machines?
 
@@ -72,7 +72,7 @@ Devin gives a team hosted coding agents it can share. Devin's [pricing page](htt
 
 ## 2. Minions: free, open source, on your own computer
 
-Minions is ours, and it runs a team of agents for research, writing, ops and code. Its [README](https://github.com/HarnessMD/munder-difflin), read 11 Nov 2026, says it "works with the subscriptions you already pay for, on their hourly limits" and offers "Download 0.5.6 for macOS, Windows or Linux". Work can arrive from Slack or a webhook, and agents add tools through MCP servers, skills and plugins. Agents run on your computer, or in its Cloud Office, always on, with your computer off; a mobile app is coming soon. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+Minions is ours, and it runs a team of agents for research, writing, ops and code. Its [README](https://github.com/pixu1980/minions), read 11 Nov 2026, says it "works with the subscriptions you already pay for, on their hourly limits" and offers "Download 0.5.6 for macOS, Windows or Linux". Work can arrive from Slack or a webhook, and agents add tools through MCP servers, skills and plugins. Agents run on your computer, or in its Cloud Office, always on, with your computer off; a mobile app is coming soon. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. OpenAI Codex cloud: if you already pay for ChatGPT
 

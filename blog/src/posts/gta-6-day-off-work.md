@@ -27,7 +27,7 @@ faq:
 
 The best GTA 6 day off work is a normal leave request with a cover plan, not an excuse, plus a setup where AI agents prepare the routine work and you approve it when you are back. Checked 19 Nov 2026.
 
-Grand Theft Auto VI launches on November 19 on PlayStation 5 and Xbox Series X|S, per [Rockstar's Newswire](https://www.rockstargames.com/newswire/article/k4ak9okk485712/grand-theft-auto-vi-pre-load-begins-on-november-10). That is today, a Thursday. You can do the prep by hand, or use [Minions](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Everything else about the launch is in [our GTA 6 hub](/blog/make-money-with-gta-6/).
+Grand Theft Auto VI launches on November 19 on PlayStation 5 and Xbox Series X|S, per [Rockstar's Newswire](https://www.rockstargames.com/newswire/article/k4ak9okk485712/grand-theft-auto-vi-pre-load-begins-on-november-10). That is today, a Thursday. You can do the prep by hand, or use [Minions](https://github.com/pixu1980/minions/releases/latest), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Everything else about the launch is in [our GTA 6 hub](/blog/make-money-with-gta-6/).
 
 ## Is there a good GTA 6 work excuse?
 
@@ -85,7 +85,7 @@ Thanks,
 
 Brief agents before you log off, and approve what they prepare when you choose. In Minions:
 
-1. **Before you log off**, list the repeat work in your queue: the weekly report, research for Monday, replies to triage. Give each job to one agent. The [README](https://github.com/HarnessMD/munder-difflin), read 19 Nov 2026, lists "Kanban tasks with dependencies, scheduled missions + heartbeat", so a schedule can start the work without you. harnessmd.com lists "a task board" and "automations" in "the Pro workspace", and says "The free plan lets you use Pro features up to a monthly allowance of work tokens."
+1. **Before you log off**, list the repeat work in your queue: the weekly report, research for Monday, replies to triage. Give each job to one agent. The [README](https://github.com/pixu1980/minions), read 19 Nov 2026, lists "Kanban tasks with dependencies, scheduled missions + heartbeat", so a schedule can start the work without you. harnessmd.com lists "a task board" and "automations" in "the Pro workspace", and says "The free plan lets you use Pro features up to a monthly allowance of work tokens."
 2. **While you play**, the agents work. [harnessmd.com](https://harnessmd.com) says they "plan it, do it and report back", and "Close your laptop and a Cloud Office keeps going". Set it up so anything that goes out still goes through you.
 3. **When you are back**, you approve drafts instead of starting from blank.
 

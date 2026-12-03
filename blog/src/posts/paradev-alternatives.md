@@ -24,7 +24,7 @@ faq:
 
 Our view: Orca is the closest Paradev alternative, mainly because it also runs on Windows, and Paradev itself is still a strong pick on a Mac. Paradev, formerly Superset, is an MIT licensed desktop app that runs coding agents side by side in Git worktrees. Checked 7 Nov 2026.
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Our [Comparisons hub](/blog/topics/comparisons/) collects the rest of these head to heads.
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Our [Comparisons hub](/blog/topics/comparisons/) collects the rest of these head to heads.
 
 ## What is Paradev?
 
@@ -63,7 +63,7 @@ Orca does what Paradev does and adds Windows. Its [README](https://github.com/st
 
 ## 2. Minions: a team for all kinds of work
 
-Minions is ours, and it aims wider than code. Agents run on your computer, or in its Cloud Office, always on, with your computer off. Its [README](https://github.com/HarnessMD/munder-difflin), read 7 Nov 2026, describes "A GOD orchestrator you talk to. It routes tasks, adjudicates traffic, and escalates only what needs a human." It runs engines such as Claude Code, Codex and Gemini CLI. Work can arrive from Slack or a webhook, and agents add tools through MCP servers, skills and plugins. The README also lists "Per-agent git worktrees. Optional isolation so parallel agents never collide on branches." A mobile app is coming soon. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+Minions is ours, and it aims wider than code. Agents run on your computer, or in its Cloud Office, always on, with your computer off. Its [README](https://github.com/pixu1980/minions), read 7 Nov 2026, describes "A GOD orchestrator you talk to. It routes tasks, adjudicates traffic, and escalates only what needs a human." It runs engines such as Claude Code, Codex and Gemini CLI. Work can arrive from Slack or a webhook, and agents add tools through MCP servers, skills and plugins. The README also lists "Per-agent git worktrees. Optional isolation so parallel agents never collide on branches." A mobile app is coming soon. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Orchestrator.inc: if pull requests are the job
 

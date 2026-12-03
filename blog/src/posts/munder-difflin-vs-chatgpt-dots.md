@@ -8,7 +8,7 @@ type: Non-technical
 primaryKeyword: "chatgpt dots vs minions"
 secondaryKeywords: ["minions vs chatgpt dots", "chatgpt dots open source alternative", "chatgpt dots local", "always on ai agents on your own computer", "chatgpt dots alternative"]
 tags: ["Comparisons", "AI Agents", "Local-First", "Multi-Agent", "Open Source"]
-ogImage: "https://munderdiffl.in/blog/assets/media/munder-difflin-vs-chatgpt-dots/lead-still.png"
+ogImage: "/blog/assets/media/munder-difflin-vs-chatgpt-dots/lead-still.png"
 faq:
   - q: "What is the difference between ChatGPT dots and Minions?"
     a: "A dot is one always on agent that OpenAI hosts on its own cloud computer, powered by GPT-6 Astra and reached through ChatGPT, Slack, Teams or a voice call. Minions is a free and open source desktop app that runs a team of named agents on your own computer, each one a CLI engine you choose, such as Claude Code, Codex or Gemini CLI."
@@ -27,7 +27,7 @@ Pick dots for a hosted personal agent inside ChatGPT that works while your lapto
 
 <figure class="lead-loop"><video autoplay muted loop playsinline preload="metadata" width="1360" height="764" poster="/blog/assets/media/munder-difflin-vs-chatgpt-dots/lead-still.png" aria-label="A looping sketch in two halves. On the left one dot works alone in its cloud through day and night, labelled ChatGPT dots. On the right three yellow agents tagged Claude Code, Codex and Gemini CLI pass an envelope between inboxes on a laptop, labelled Minions."><source src="/blog/assets/media/munder-difflin-vs-chatgpt-dots/lead.mp4" type="video/mp4"><img src="/blog/assets/media/munder-difflin-vs-chatgpt-dots/lead.gif" width="1360" height="764" alt="A looping sketch in two halves. On the left one dot works alone in its cloud through day and night, labelled ChatGPT dots. On the right three yellow agents tagged Claude Code, Codex and Gemini CLI pass an envelope between inboxes on a laptop, labelled Minions."></video><figcaption>One hosted dot, or a team on your computer.</figcaption></figure>
 
-[Minions](https://harnessmd.com/download) is a free and open source desktop app. It is a [multi-agent harness](/blog/what-is-a-multi-agent-harness/): you hire agents, give each a name and a role, and they share a board on your computer. [Your first hour with Minions](/blog/your-first-hour-with-munder-difflin/) shows the setup. For the dots basics, read [what ChatGPT dots is](/blog/what-is-chatgpt-dots/).
+[Minions](https://github.com/pixu1980/minions/releases/latest) is a free and open source desktop app. It is a [multi-agent harness](/blog/what-is-a-multi-agent-harness/): you hire agents, give each a name and a role, and they share a board on your computer. [Your first hour with Minions](/blog/your-first-hour-with-munder-difflin/) shows the setup. For the dots basics, read [what ChatGPT dots is](/blog/what-is-chatgpt-dots/).
 
 ## ChatGPT dots vs Minions, checked 30 Sep 2026
 
@@ -102,4 +102,4 @@ Yes, for work on code and files: Minions is MIT licensed. It does not try to mat
 It comes down to where the work lives and how many agents you need today.
 
 - **Pick ChatGPT dots** if you have Pro outside the EEA, Switzerland and the UK, or Business Premium in any supported ChatGPT region, and want one agent for errands, inbox and research on your phone.
-- **Pick Minions** if your agents work on code or files, you want several roles now, you want to choose the model, and you want the files on your own disk. [Download it free](https://harnessmd.com/download).
+- **Pick Minions** if your agents work on code or files, you want several roles now, you want to choose the model, and you want the files on your own disk. [Download it free](https://github.com/pixu1980/minions/releases/latest).

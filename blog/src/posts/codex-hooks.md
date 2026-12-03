@@ -127,6 +127,6 @@ Our [Claude Code hooks guide](/blog/claude-code-hooks-explained/) covers the oth
 
 ## Where does Minions fit?
 
-We think it fits if you run Codex next to Claude Code or Gemini CLI. [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Its [README](https://github.com/HarnessMD/munder-difflin), read 2 Dec 2026, says of engines: "Each agent picks its own, so one office can mix them." The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
+We think it fits if you run Codex next to Claude Code or Gemini CLI. [Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Its [README](https://github.com/pixu1980/minions), read 2 Dec 2026, says of engines: "Each agent picks its own, so one office can mix them." The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
 
 <link rel="stylesheet" href="/blog/assets/media/codex-hooks/motion.css"><script defer src="/blog/assets/media/codex-hooks/motion.js"></script>

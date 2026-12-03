@@ -46,7 +46,7 @@ startOrder: 1
 
 <div class="callout tldr"><span class="ic">TL;DR</span><p>Download the app, install one AI engine and sign in to it. Open the app, sign in, name your workspace, pick a simulation and name your orchestrator. On <strong>Home</strong>, give it a first job in the message box.</p></div>
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. This guide installs Minions 0.6.0 for someone who has never used an AI agent, and has a fix for every way setup can fail.
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. This guide installs Minions 0.6.0 for someone who has never used an AI agent, and has a fix for every way setup can fail.
 
 What is new in this release is in [the 0.6.0 launch post](/blog/munder-difflin-0-6-0/).
 
@@ -98,7 +98,7 @@ Good to have, and you can add them after setup: git, and two small tools called 
 
 ## How do you download and install Minions?
 
-Get the file for your system from the [download page](https://harnessmd.com/download), which lists every installer straight from the release server. For 0.6.0, these are the files:
+Get the file for your system from the [download page](https://github.com/pixu1980/minions/releases/latest), which lists every installer straight from the release server. For 0.6.0, these are the files:
 
 * **macOS, Apple silicon and Intel:** `Munder-Difflin-0.6.0-mac-universal.dmg`. It is one universal file. Open it and drag Minions into Applications. If it will not open, see [the fixes](#what-do-you-do-when-an-install-fails).
 * **Windows x64:** `Munder-Difflin-0.6.0-win-x64-setup.exe`. Run it and follow its steps.

@@ -26,7 +26,7 @@ Two Claude Code stories ran on Hacker News: one says Claude Code sent a user's e
 
 Below is what each says and what Anthropic's own release notes and docs say to change. If constant prompts are your real problem, start with [why Claude Code keeps asking for permission](/blog/why-does-claude-code-keep-asking-for-permission/).
 
-We make [Minions](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer.
+We make [Minions](https://github.com/pixu1980/minions/releases/latest), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer.
 
 ## What happened with Claude Code and email addresses?
 

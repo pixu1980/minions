@@ -100,6 +100,6 @@ Yes, as a fast step between agents, not as an agent. Google's docs list "Decide 
 
 Our view: use it to route a task to the right agent or [the right model](/blog/do-more-with-less-model-routing/), or to flag work for a person, and leave the writing to a model that writes.
 
-If you want the team itself, [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Its agents run on engines such as Claude Code, Codex and Gemini CLI, and can use MCP servers and skills. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
+If you want the team itself, [Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Its agents run on engines such as Claude Code, Codex and Gemini CLI, and can use MCP servers and skills. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
 
 <link rel="stylesheet" href="/blog/assets/media/gemini-decisions-api-vs-openai-decisions-api/motion.css"><script defer src="/blog/assets/media/gemini-decisions-api-vs-openai-decisions-api/motion.js"></script>

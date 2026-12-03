@@ -25,7 +25,7 @@ faq:
 
 To build a personal AGI on your computer today, give Claude Code what a chat window lacks: a standing team, memory that outlives a session, a clock, your accounts, a way to reach you and limits. Minions 0.5.2 wires those together, and you set up four things: a morning brief, a pull request sweep, memory, and voice with Slack.
 
-You can assemble this by hand with Claude Code, cron, a notes folder and a Slack bot, or use [Minions](https://harnessmd.com/download), a free and open source desktop app that runs Claude Code agents as an office on your own machine. An orchestrator hands out the work, every agent keeps notes on disk, and automations wake them up on time. If you have not installed it yet, start with the [install guide](/blog/how-to-install-and-use-munder-difflin/).
+You can assemble this by hand with Claude Code, cron, a notes folder and a Slack bot, or use [Minions](https://github.com/pixu1980/minions/releases/latest), a free and open source desktop app that runs Claude Code agents as an office on your own machine. An orchestrator hands out the work, every agent keeps notes on disk, and automations wake them up on time. If you have not installed it yet, start with the [install guide](/blog/how-to-install-and-use-munder-difflin/).
 
 ## What does a personal AGI need that Claude Code alone doesn't have?
 
@@ -133,4 +133,4 @@ Add your own on top: blocked tasks for anything irreversible, agents working in 
 
 It cannot outthink its models, and it cannot run while the computer is off. Every agent is still a Claude Code, Codex or OpenCode session, so the quality of the work is the quality of those models on that day. Agents without working credentials sit idle, as Angela and Oscar did. Search by meaning needs MemPalace installed. And it will make decisions you did not ask for, like any capable new hire, which is fine as long as it tells you.
 
-That is the honest shape of a personal AGI in September 2026: a team that remembers, keeps time, uses your tools and knows when to ask. When the models get smarter, the office is already set up for them. [Download Minions](https://harnessmd.com/download), start with the morning brief, and add one job a week.
+That is the honest shape of a personal AGI in September 2026: a team that remembers, keeps time, uses your tools and knows when to ask. When the models get smarter, the office is already set up for them. [Download Minions](https://github.com/pixu1980/minions/releases/latest), start with the morning brief, and add one job a week.

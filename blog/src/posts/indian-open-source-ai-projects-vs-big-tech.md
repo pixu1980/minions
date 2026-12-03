@@ -10,7 +10,7 @@ type: Non-technical
 primaryKeyword: "indian open source ai projects"
 secondaryKeywords: ["open source ai india", "indian github projects", "laya vs jev", "minions", "open source alternatives to big tech ai"]
 tags: ["Comparisons", "Open Source", "India", "AI Agents"]
-ogImage: "https://munderdiffl.in/blog/assets/media/indian-open-source-ai-projects-vs-big-tech/hero.png"
+ogImage: "/blog/assets/media/indian-open-source-ai-projects-vs-big-tech/hero.png"
 author:
   name: Chaitanya Giri
   initials: CG
@@ -316,7 +316,7 @@ Taranjeet Singh started out as an engineer at Paytm, and Deshraj Yadav led the A
 
 Meta launched Muse on 8 September with a free tier plus $20 and $100 monthly plans, and it launched for US users first. SpaceXAI's Grok Bot gives you always on agent teammates for $120 a month and passed 400,000 weekly users in its first month. People clearly want AI coworkers.
 
-[Minions](https://harnessmd.com/download) gives you a whole office of them, running on your own computer. You bring the AI engine you already have, like a Claude Code or Codex subscription, and the agents get desks, an inbox, a shared task board and a memory that survives the weekend. It is free and open source.
+[Minions](https://github.com/pixu1980/minions/releases/latest) gives you a whole office of them, running on your own computer. You bring the AI engine you already have, like a Claude Code or Codex subscription, and the agents get desks, an inbox, a shared task board and a memory that survives the weekend. It is free and open source.
 
 ## 4. Plane vs Atlassian's Jira
 
@@ -475,6 +475,6 @@ It is not a ranking of quality. It is not a claim that any of these projects has
 
 A few of these companies now have a US office or headquarters. We counted a project if Indian founders or developers started it.
 
-Missed one? We almost certainly did. Tell us on [GitHub](https://github.com/chaitanyagiri/munder-difflin) and we will look at it for the next list.
+Missed one? We almost certainly did. Tell us on [GitHub](https://github.com/pixu1980/minions) and we will look at it for the next list.
 
 </div>

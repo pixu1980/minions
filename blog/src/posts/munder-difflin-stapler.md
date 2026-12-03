@@ -39,7 +39,7 @@ faq:
 
 The Minions Stapler is a small helper that floats above every app on your computer. One click opens a ring of buttons: take a screenshot, record a message or a meeting, or hide it from screen sharing. What you capture goes to an agent in your office. The Stapler comes with Pro.
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. This guide covers the Stapler in [Minions 0.6.0](/blog/munder-difflin-0-6-0/). Captures go to your [orchestrator](/blog/munder-difflin-orchestrator/) unless you pick another agent. The free plan lets you use Pro features up to a monthly allowance of work tokens. New here? Start with [how to install Minions](/blog/how-to-install-and-use-munder-difflin/).
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. This guide covers the Stapler in [Minions 0.6.0](/blog/munder-difflin-0-6-0/). Captures go to your [orchestrator](/blog/munder-difflin-orchestrator/) unless you pick another agent. The free plan lets you use Pro features up to a monthly allowance of work tokens. New here? Start with [how to install Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## What does the Stapler bring?
 
@@ -105,4 +105,4 @@ The pricing page lists the Stapler under Pro, and Max and every Teams seat inclu
 * **A Mac asks for three permissions.** Setup asks for the Microphone. Accessibility, so dictation can type into other apps, and Screen Recording are asked the first time you use dictation or send a screenshot. If Screen Recording is off, the Stapler offers **Open System Settings**; turn it on, then quit and reopen the app.
 * As of 0.6.0, the ring also shows **Computer use**, which cannot be turned on yet.
 
-The faces come from [Blobatar](https://blobatar.dev), and the app's code is on [GitHub](https://github.com/HarnessMD/munder-difflin). For work on a timer, see [automations](/blog/munder-difflin-automations/).
+The faces come from [Blobatar](https://blobatar.dev), and the app's code is on [GitHub](https://github.com/pixu1980/minions). For work on a timer, see [automations](/blog/munder-difflin-automations/).

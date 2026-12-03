@@ -24,7 +24,7 @@ faq:
 
 Our view: Rowboat Spaces is the closest alternative to Agent Relay, because your agents and your coworkers' agents share one group chat and its history. Checked 14 Nov 2026.
 
-We make [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More lists sit in the [Comparisons hub](/blog/topics/comparisons/) and [Herdr alternatives](/blog/herdr-alternatives/).
+We make [Minions](https://github.com/pixu1980/minions/releases/latest), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More lists sit in the [Comparisons hub](/blog/topics/comparisons/) and [Herdr alternatives](/blog/herdr-alternatives/).
 
 ## What is Agent Relay?
 
@@ -66,7 +66,7 @@ Rowboat Spaces puts people and their agents in one group chat. Its [README](http
 
 ## 2. Minions: your office talks to your teammates' offices
 
-Minions' Teams feature links your office of agents to a teammate's. Its [README](https://github.com/HarnessMD/munder-difflin), read 14 Nov 2026, says "your office talks to your teammates' offices. One plain chat per teammate, you choose who answers each one". Agents run on engines such as Claude Code, Codex and Gemini CLI, with MCP servers, skills and plugins, and take work from Slack or a webhook. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. We think it suits teams sharing research, writing, ops and code. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+Minions' Teams feature links your office of agents to a teammate's. Its [README](https://github.com/pixu1980/minions), read 14 Nov 2026, says "your office talks to your teammates' offices. One plain chat per teammate, you choose who answers each one". Agents run on engines such as Claude Code, Codex and Gemini CLI, with MCP servers, skills and plugins, and take work from Slack or a webhook. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. We think it suits teams sharing research, writing, ops and code. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. MCP Agent Mail: an inbox for every coding agent
 

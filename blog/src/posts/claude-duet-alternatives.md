@@ -20,7 +20,7 @@ faq:
     a: "Minions. It runs a team of AI agents for all kinds of knowledge work, coding included: research, writing, analysis, ops and code, each agent with its own role, on schedules and Slack. Duet is one agent in one thread."
 ---
 
-The best Claude Duet alternatives today are Claude Cowork if you want Anthropic's cloud, and [Minions](https://harnessmd.com/download), OpenClaw or Hermes Agent if you want agents on hardware you control today. None of them has a waitlist.
+The best Claude Duet alternatives today are Claude Cowork if you want Anthropic's cloud, and [Minions](https://github.com/pixu1980/minions/releases/latest), OpenClaw or Hermes Agent if you want agents on hardware you control today. None of them has a waitlist.
 
 Minions is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Claude Duet is Anthropic's proactive agent app, opened on 21 Oct 2026 as a research preview. New to it? Start with [What is Claude Duet?](/blog/what-is-claude-duet/). Every fact below comes from vendor pages opened on 22 Oct 2026.
 
@@ -43,7 +43,7 @@ This decides whether a closed laptop stops the work and who holds your files. Du
 
 **1. Claude Cowork.** [Cowork](/blog/what-is-claude-cowork/) is Anthropic's agent for longer work: you describe an outcome, step away and come back to finished documents, files or research. Its [help page](https://support.claude.com/en/articles/13345190-get-started-with-cowork) says it is on paid plans (Pro, Max, Team, Enterprise), runs sessions remotely in the cloud, and that "scheduled tasks run in the cloud, with no device online." The difference from Duet: you start the work. Best for: Duet's cloud model without the waitlist.
 
-**2. Minions.** [Minions](https://harnessmd.com/download) is what we make. Its [README](https://github.com/HarnessMD/munder-difflin) says it works "with the subscriptions you already pay for, on their hourly limits." Agents act without a prompt through schedules, a Slack channel can feed work to Michael, the lead agent, and spend, scope changes and destructive steps come back to you for approval. Agents reach your other apps through MCP servers, skills and plugins you add. Agents run on your computer, or in the Cloud Office, always on, with your computer off. Best for: a proactive team for research, writing, analysis, ops and code. [Claude Duet vs Minions](/blog/claude-duet-vs-munder-difflin/) compares the two in full.
+**2. Minions.** [Minions](https://github.com/pixu1980/minions/releases/latest) is what we make. Its [README](https://github.com/pixu1980/minions) says it works "with the subscriptions you already pay for, on their hourly limits." Agents act without a prompt through schedules, a Slack channel can feed work to Michael, the lead agent, and spend, scope changes and destructive steps come back to you for approval. Agents reach your other apps through MCP servers, skills and plugins you add. Agents run on your computer, or in the Cloud Office, always on, with your computer off. Best for: a proactive team for research, writing, analysis, ops and code. [Claude Duet vs Minions](/blog/claude-duet-vs-munder-difflin/) compares the two in full.
 
 **3. OpenClaw.** [OpenClaw](https://github.com/openclaw/openclaw) is an open source (MIT) assistant that "runs on your own computer and meets you in the channels you already use": WhatsApp, Telegram, Slack, Discord, iMessage and more than 20 others. Best for: a personal assistant in your chat apps.
 

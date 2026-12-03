@@ -25,7 +25,7 @@ faq:
 
 Pick Codex if you want an agent that works inside a code repository from your terminal, editor or the cloud; pick ChatGPT for answers, drafts and finished documents. ChatGPT Free, Go, Plus, Pro, Business, Edu and Enterprise include Codex, on Free and Go in the desktop app subject to rollout, checked 28 Oct 2026.
 
-You can also run Codex next to other agents in [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. This page sits in our [Comparisons hub](/blog/topics/comparisons/). For Codex alone, start with [what is Codex](/blog/what-is-codex/).
+You can also run Codex next to other agents in [Minions](https://github.com/pixu1980/minions/releases/latest), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. This page sits in our [Comparisons hub](/blog/topics/comparisons/). For Codex alone, start with [what is Codex](/blog/what-is-codex/).
 
 ## Codex vs ChatGPT at a glance (checked 28 Oct 2026)
 

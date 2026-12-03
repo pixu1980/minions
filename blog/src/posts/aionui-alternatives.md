@@ -28,7 +28,7 @@ If LobeHub is also on your shortlist, see [LobeHub alternatives](/blog/lobehub-a
 
 Rowboat, an open source AI coworker, has [its own list](/blog/rowboat-alternatives/).
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More head to heads live in our [Comparisons hub](/blog/topics/comparisons/) and [Herdr alternatives](/blog/herdr-alternatives/).
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More head to heads live in our [Comparisons hub](/blog/topics/comparisons/) and [Herdr alternatives](/blog/herdr-alternatives/).
 
 ## What is AionUi?
 
@@ -66,7 +66,7 @@ Orca is a free desktop app that runs several agent CLIs at once. Its [README](ht
 
 ## 2. Minions: a team for all kinds of work
 
-Minions is ours, and like AionUi it covers more than code. Agents run on your computer, or in its Cloud Office, always on, with your computer off. Its [README](https://github.com/HarnessMD/munder-difflin), read 9 Nov 2026, describes "A GOD orchestrator you talk to. It routes tasks, adjudicates traffic, and escalates only what needs a human." Agents run on engines such as Claude Code, Codex and Gemini CLI, take work from Slack or a webhook, and add tools through MCP servers, skills and plugins. A mobile app is coming soon. It suits mixed work: research, writing, ops and code. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+Minions is ours, and like AionUi it covers more than code. Agents run on your computer, or in its Cloud Office, always on, with your computer off. Its [README](https://github.com/pixu1980/minions), read 9 Nov 2026, describes "A GOD orchestrator you talk to. It routes tasks, adjudicates traffic, and escalates only what needs a human." Agents run on engines such as Claude Code, Codex and Gemini CLI, take work from Slack or a webhook, and add tools through MCP servers, skills and plugins. A mobile app is coming soon. It suits mixed work: research, writing, ops and code. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. OpenWork: the Cowork style desktop app
 

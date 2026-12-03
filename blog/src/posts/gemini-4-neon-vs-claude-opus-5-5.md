@@ -69,7 +69,7 @@ Neon reads "Text, Image, Video, Audio, and PDF"; Anthropic says current Claude m
 Opus 5.5 is Claude Code's default; Google names no Gemini CLI route for Neon. Each page, read 19 Nov 2026:
 
 1. **Claude Code:** its [model configuration page](https://code.claude.com/docs/en/model-config) makes Opus 5.5 the default on Pro, Max, Ultra, Team, Enterprise and the Anthropic API; it "requires v2.1.280 or later".
-2. **[Minions](https://harnessmd.com/download):** free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It can run Claude Code and Gemini CLI as engines.
+2. **[Minions](https://github.com/pixu1980/minions/releases/latest):** free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It can run Claude Code and Gemini CLI as engines.
 3. **Gemini CLI:** its [README](https://github.com/google-gemini/gemini-cli) says it is "Not tuned for the Gemini 4 series (for example, Gemini 4 Argon) or future releases in this or later generations" and names Antigravity CLI for Gemini 4 Argon and later. Its [release notes](https://github.com/google-gemini/gemini-cli/releases), up to v0.70.0-preview.0 of 19 Nov 2026, do not mention Neon.
 4. **Google Antigravity:** Google's launch post lists it for paid Google AI Pro and Ultra subscribers, with Neon "standalone or acting as a fast, high-judgment Orchestrator directing parallel Hydrogen subagents".
 

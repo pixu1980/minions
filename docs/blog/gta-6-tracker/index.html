@@ -237,7 +237,7 @@
         </div>
 
         <p>A GTA 6 tracker is a small script plus two AI agents that check six public pages every morning, compare them with yesterday and send you one short brief on news, servers and sales. Checked 19 Nov 2026.</p>
-<p>Grand Theft Auto VI arrives today on PlayStation 5 and Xbox Series X|S, per <a href="https://www.rockstargames.com/newswire/article/517572321a549a/watch-the-grand-theft-auto-vi-launch-trailer">Rockstar’s Newswire</a>. You can build the tracker with cron and a Slack webhook, or use <a href="https://harnessmd.com/download">Minions</a>, free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Other launch angles: <a href="/blog/make-money-with-gta-6/">making money with GTA 6</a>.</p>
+<p>Grand Theft Auto VI arrives today on PlayStation 5 and Xbox Series X|S, per <a href="https://www.rockstargames.com/newswire/article/517572321a549a/watch-the-grand-theft-auto-vi-launch-trailer">Rockstar’s Newswire</a>. You can build the tracker with cron and a Slack webhook, or use <a href="https://github.com/pixu1980/minions/releases/latest">Minions</a>, free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Other launch angles: <a href="/blog/make-money-with-gta-6/">making money with GTA 6</a>.</p>
 
         <section class="sec" aria-labelledby="which-sources-should-a-gta-6-tracker-watch">
           <p class="sec-n" aria-hidden="true" data-nosnippet><i>01</i><span class="who"><span class="pf" style="--hc:#E7F1FA"><img class="px" src="/blog/assets/corkboard/cast/oscar.png" width="36" height="56" alt="" loading="lazy" decoding="async"></span>Oscar</span></p>
@@ -311,7 +311,7 @@
     <p class="uc-p" id="ucP">Schedules and webhooks start work on their own. Close your laptop and a Cloud Office keeps going, with agents that message the ones on your computer.</p>
     <div class="uc-acts">
       <a class="btn btn-ink only-computer" data-dl href="https://github.com/pixu1980/minions/releases/latest" data-event="download_clicked" data-placement="inline"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v10M5.5 8.5L10 13l4.5-4.5M4 17h12"/></svg><span data-dl-label>Download for Mac</span></a>
-      <a class="btn btn-ink only-phone" href="mailto:?subject=Munder%20Difflin%20for%20my%20computer&amp;body=Download%20Munder%20Difflin%20on%20my%20computer%3A%20https%3A%2F%2Fharnessmd.com%2Fdownload" data-event="download_clicked" data-placement="inline">Email me the link</a>
+      <a class="btn btn-ink only-phone" href="mailto:?subject=Minions%20for%20my%20computer&amp;body=Download%20Minions%20on%20my%20computer%3A%20https%3A%2F%2Fgithub.com%2Fpixu1980%2Fminions%2Freleases%2Flatest" data-event="download_clicked" data-placement="inline">Email me the link</a>
       <a class="uc-more" href="https://munderdiffl.in/" data-event="feature_clicked" data-placement="inline">See every feature</a>
     </div>
   </div>
@@ -377,7 +377,7 @@ path<span class="token punctuation">.</span>write_text<span class="token punctua
         <section class="sec" aria-labelledby="how-does-a-scheduled-mission-run-it-in-minions">
           <p class="sec-n" aria-hidden="true" data-nosnippet><i>05</i><span class="who"><span class="pf" style="--hc:#ECE7F8"><img class="px" src="/blog/assets/corkboard/cast/jim.png" width="36" height="56" alt="" loading="lazy" decoding="async"></span>Jim</span></p>
           <h2 id="how-does-a-scheduled-mission-run-it-in-minions" tabindex="-1">How does a scheduled mission run it in Minions? <a class="anchor" href="#how-does-a-scheduled-mission-run-it-in-minions" aria-hidden="true">#</a></h2>
-<p>A scheduled mission starts the tracker every morning, and Slack or a webhook delivers the brief. Minions’ <a href="https://github.com/HarnessMD/munder-difflin">README</a>, read 19 Nov 2026, lists “Kanban tasks with dependencies, scheduled missions + heartbeat, live fleet monitoring, memory search, activity log, and a CI watcher”, and: “Slack &amp; webhooks: message a channel or POST a webhook; Michael can spawn an ephemeral worker, reply in-thread, and tear it down.”</p>
+<p>A scheduled mission starts the tracker every morning, and Slack or a webhook delivers the brief. Minions’ <a href="https://github.com/pixu1980/minions">README</a>, read 19 Nov 2026, lists “Kanban tasks with dependencies, scheduled missions + heartbeat, live fleet monitoring, memory search, activity log, and a CI watcher”, and: “Slack &amp; webhooks: message a channel or POST a webhook; Michael can spawn an ephemeral worker, reply in-thread, and tear it down.”</p>
 <ol>
 <li><strong>Fetcher</strong>, a Claude Code or Codex agent, starts your script at 07:00. The script, not the agent, reads the Rockstar and Take-Two pages and writes their lines of the diff.</li>
 <li><strong>Writer</strong> waits on that task, adds the Xbox and Steam lines, and sends the brief to your channel or webhook.</li>

@@ -89,6 +89,6 @@ We think the models matter more than the agents here, so try both on a real task
 
 ## Can you use both?
 
-Yes. They are separate installs with separate sign-ins, and both vendors list MacOS and Windows. [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of coding agents such as Claude Code, Codex and Gemini CLI on your own computer. Muse Code is not on its list of supported agents, so run Muse Code in its own terminal. Start with [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+Yes. They are separate installs with separate sign-ins, and both vendors list MacOS and Windows. [Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of coding agents such as Claude Code, Codex and Gemini CLI on your own computer. Muse Code is not on its list of supported agents, so run Muse Code in its own terminal. Start with [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 <link rel="stylesheet" href="/blog/assets/media/muse-code-vs-claude-code/motion.css"><script defer src="/blog/assets/media/muse-code-vs-claude-code/motion.js"></script>

@@ -10,7 +10,7 @@ type: Non-technical
 primaryKeyword: "meta muse alternatives"
 secondaryKeywords: ["meta muse alternative", "open source meta muse alternative", "free meta muse alternative", "meta muse not available in my country", "apps like meta muse", "meta muse competitors"]
 tags: ["Comparisons", "AI Agents", "Open Source", "Local-First"]
-ogImage: "https://munderdiffl.in/blog/assets/media/meta-muse-alternatives/hero.png"
+ogImage: "/blog/assets/media/meta-muse-alternatives/hero.png"
 author:
   name: Chaitanya Giri
   initials: CG
@@ -27,7 +27,7 @@ faq:
 
 Our view: the best Meta Muse alternative depends on why you are leaving. Outside Muse's countries, start with OpenClaw, an open source assistant on your own computer. For a team of agents on your work, try Minions. For a hosted agent, Grok Bot, Gemini tasks and Claude Cowork are closest. Checked 30 Oct 2026.
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. This page sits in our [Comparisons hub](/blog/topics/comparisons/).
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. This page sits in our [Comparisons hub](/blog/topics/comparisons/).
 
 ## Why look for a Meta Muse alternative?
 
@@ -59,7 +59,7 @@ Seven, checked on 30 Oct 2026.
 
 ## 2. Minions: a team of agents for your work
 
-[Minions](https://harnessmd.com/download) is what we make. It runs a team of agents for research, writing, ops and coding on engines such as Claude Code, Codex and Gemini CLI. Each agent has its own memory and inbox, and they share a task board. Work comes in from Slack and webhooks, and tools connect through MCP servers, skills and plugins. Agents run on your computer, or in its Cloud Office, always on, with your computer off. A mobile app is coming soon.
+[Minions](https://github.com/pixu1980/minions/releases/latest) is what we make. It runs a team of agents for research, writing, ops and coding on engines such as Claude Code, Codex and Gemini CLI. Each agent has its own memory and inbox, and they share a task board. Work comes in from Slack and webhooks, and tools connect through MCP servers, skills and plugins. Agents run on your computer, or in its Cloud Office, always on, with your computer off. A mobile app is coming soon.
 
 ## 3. Grok Bot: hosted bots that keep working
 

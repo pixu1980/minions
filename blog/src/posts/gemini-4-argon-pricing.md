@@ -24,7 +24,7 @@ faq:
 
 Our view: budget for the December price, because the launch price is a seven week offer. Gemini 4 pricing on 13 Oct 2026 is $2.00 input and $10.00 output per 1M tokens for Gemini 4 Argon, rising to $4.00 and $20.00 on 1 December 2026. There is no free tier.
 
-Model prices decide what a team of agents costs to run. [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of coding agents such as Claude Code, Codex and Gemini CLI on your own computer. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup, the [Guides hub](/blog/topics/guides/) has more price pages, and our [Gemini 4 Argon page](/blog/gemini-4-argon/) covers the launch.
+Model prices decide what a team of agents costs to run. [Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of coding agents such as Claude Code, Codex and Gemini CLI on your own computer. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup, the [Guides hub](/blog/topics/guides/) has more price pages, and our [Gemini 4 Argon page](/blog/gemini-4-argon/) covers the launch.
 
 ## What does Gemini 4 Argon cost through the API?
 

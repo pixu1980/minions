@@ -25,7 +25,7 @@ ZCode is Z.ai's open source coding workspace: a desktop app, a browser interface
 
 Z.ai launched [GLM-5.4](/blog/glm-5-4/) on 23 Nov 2026, and ZCode is one of the three places it says you can use it today.
 
-Other products are also called zcode. This page is about Z.ai's ZCode only. It is one vendor's workspace. If you want several agents working side by side, that is the layer [Minions](https://harnessmd.com/download) works at. It is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup, and more explainers sit in the [concepts hub](/blog/topics/concepts/).
+Other products are also called zcode. This page is about Z.ai's ZCode only. It is one vendor's workspace. If you want several agents working side by side, that is the layer [Minions](https://github.com/pixu1980/minions/releases/latest) works at. It is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup, and more explainers sit in the [concepts hub](/blog/topics/concepts/).
 
 ## What is ZCode and who makes it?
 

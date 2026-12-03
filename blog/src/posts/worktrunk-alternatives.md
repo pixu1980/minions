@@ -26,7 +26,7 @@ Our view: keep Worktrunk if all you want is faster git worktrees, and switch whe
 
 If you are weighing Emdash itself, now that its desktop app is Emdash Classic, see [Emdash alternatives](/blog/emdash-alternatives/).
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More pages like this sit in our [Comparisons hub](/blog/topics/comparisons/).
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More pages like this sit in our [Comparisons hub](/blog/topics/comparisons/).
 
 ## What is Worktrunk?
 
@@ -78,7 +78,7 @@ Git already does the core job. Its [docs](https://git-scm.com/docs/git-worktree)
 
 ## 2. Minions: if you want a team, not only worktrees
 
-Minions is what we make, and it fits if you want agents that share work across research, writing, ops and coding. Its [README](https://github.com/HarnessMD/munder-difflin), read 4 Nov 2026, lists "Per-agent git worktrees. Optional isolation so parallel agents never collide on branches." It runs on engines such as Claude Code, Codex and Gemini CLI, takes work from Slack and webhooks, and adds tools through MCP servers, skills and plugins. Agents run on your computer, or in its Cloud Office, always on, with your computer off. A mobile app is coming soon. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+Minions is what we make, and it fits if you want agents that share work across research, writing, ops and coding. Its [README](https://github.com/pixu1980/minions), read 4 Nov 2026, lists "Per-agent git worktrees. Optional isolation so parallel agents never collide on branches." It runs on engines such as Claude Code, Codex and Gemini CLI, takes work from Slack and webhooks, and adds tools through MCP servers, skills and plugins. Agents run on your computer, or in its Cloud Office, always on, with your computer off. A mobile app is coming soon. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Claude Squad: if you want to stay in the terminal
 

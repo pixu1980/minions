@@ -24,7 +24,7 @@ faq:
 
 Our view: Rowboat is the closest alternative to Pentagon, because its Spaces put agents and your coworkers in one group chat where agents mention each other and hand off work. This page is about the AI agent product at [pentagon.run](https://pentagon.run), not the US Department of Defense. Checked 13 Nov 2026.
 
-We make [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. See also the [Comparisons hub](/blog/topics/comparisons/) and our pinned [Herdr alternatives](/blog/herdr-alternatives/) guide.
+We make [Minions](https://github.com/pixu1980/minions/releases/latest), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. See also the [Comparisons hub](/blog/topics/comparisons/) and our pinned [Herdr alternatives](/blog/herdr-alternatives/) guide.
 
 ## What is Pentagon?
 
@@ -66,7 +66,7 @@ Rowboat Spaces put people and agents in one group chat; Pentagon's FAQ says "Gro
 
 ## 2. Minions: a team of AI agents for all kinds of knowledge work
 
-Minions' [README](https://github.com/HarnessMD/munder-difflin), read 13 Nov 2026, says "each agent gets long-term memory, a mailbox, and a desk on a 2D office floor", and "envelopes fly desk to desk when they message each other." Work arrives from Slack or a webhook, and agents gain tools through MCP servers, skills and plugins. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. A mobile app is coming soon. We think it suits anyone who wants several agents sharing research, writing, ops and code. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+Minions' [README](https://github.com/pixu1980/minions), read 13 Nov 2026, says "each agent gets long-term memory, a mailbox, and a desk on a 2D office floor", and "envelopes fly desk to desk when they message each other." Work arrives from Slack or a webhook, and agents gain tools through MCP servers, skills and plugins. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. A mobile app is coming soon. We think it suits anyone who wants several agents sharing research, writing, ops and code. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 <figure class="mg" data-scene="mailslot"><img src="/blog/assets/media/pentagon-alternatives/mailslot.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a row of desks sits on a pale floor, each with a yellow mail slot labelled Mailbox and a small card that reads Memory. A blue envelope slides out of one slot, glides to the next desk and drops in with a soft bounce. Tapping the floor sends another envelope on to the next desk."><figcaption>Each Minions agent gets memory, a mailbox and a desk, per its README, read 13 Nov 2026.</figcaption></figure>
 

@@ -24,7 +24,7 @@ faq:
 
 To connect Minions to Gemini, open [gemini.google.com](https://gemini.google.com), go to Settings, Connected Apps, add a custom app with `https://mcp.harnessmd.com/mcp`, and sign in with your Minions account. Then ask "What is my Minions office status?" It needs a personal Google account, 18 or over, in the US, in English; otherwise use Gemini CLI. Checked 1 Dec 2026.
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. MCP is an open standard that lets an AI app use outside tools and data; [what an MCP server is](/blog/what-is-an-mcp-server/) explains it. Once connected, Gemini can search what your office knows and, if you allow it, hand work to your agents. The [overview of all four AI apps](/blog/connect-munder-difflin-to-ai-with-mcp/) compares them.
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. MCP is an open standard that lets an AI app use outside tools and data; [what an MCP server is](/blog/what-is-an-mcp-server/) explains it. Once connected, Gemini can search what your office knows and, if you allow it, hand work to your agents. The [overview of all four AI apps](/blog/connect-munder-difflin-to-ai-with-mcp/) compares them.
 
 This is the address you paste:
 

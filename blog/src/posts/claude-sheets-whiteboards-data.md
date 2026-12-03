@@ -109,7 +109,7 @@ Claude can then make changes in the open tool, and you "approve its actions the 
 
 ## Working with these next to a team of agents
 
-Sheets, Whiteboards and Data are Claude apps, and they sit next to whatever agents you already run. If you also want a team of agents working on your own computer, [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It runs engines such as Claude Code, Codex and Gemini CLI.
+Sheets, Whiteboards and Data are Claude apps, and they sit next to whatever agents you already run. If you also want a team of agents working on your own computer, [Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It runs engines such as Claude Code, Codex and Gemini CLI.
 
 Our [Claude Cowork explainer](/blog/what-is-claude-cowork/) covers Anthropic's agent for office work, and our [Claude Code Max plan tips](/blog/claude-code-max-plan-tips/) cover usage limits on paid plans. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup, and the [Concepts hub](/blog/topics/concepts/) explains the terms.
 

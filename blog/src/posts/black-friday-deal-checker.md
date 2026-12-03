@@ -27,7 +27,7 @@ faq:
 
 A Black Friday deal is real when today's price beats the item's own price history; a fake one only beats the "was" price on its tag. Check the history, the return date and the price match rule before you pay, and you buy what you planned at a real low price. Store pages checked 25 Nov 2026.
 
-Do every check by hand, or hand the reading to [Minions](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer.
+Do every check by hand, or hand the reading to [Minions](https://github.com/pixu1980/minions/releases/latest), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer.
 
 ## When are Black Friday and Cyber Monday 2026?
 
@@ -105,12 +105,12 @@ You get back the filled table and a short buy or wait note per item. We think th
 
 ## How do you set this up in Minions?
 
-Install it with [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/), then hire the five agents as in [your first hour](/blog/your-first-hour-with-munder-difflin/). Its [README](https://github.com/HarnessMD/munder-difflin), read 25 Nov 2026, lists "Schedules and webhooks. Triggers start work on their own, on a schedule or when a service calls in." That lets the Deal Watcher check your list every few hours over the sale weekend. It also lists "Slack. Send work from a thread and the answer comes back in the same thread."
+Install it with [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/), then hire the five agents as in [your first hour](/blog/your-first-hour-with-munder-difflin/). Its [README](https://github.com/pixu1980/minions), read 25 Nov 2026, lists "Schedules and webhooks. Triggers start work on their own, on a schedule or when a service calls in." That lets the Deal Watcher check your list every few hours over the sale weekend. It also lists "Slack. Send work from a thread and the answer comes back in the same thread."
 
 [harnessmd.com](https://harnessmd.com), read 25 Nov 2026, adds "Close your laptop and a Cloud Office keeps going". It says Pro adds "a task board, an inbox, automations" among other things, and "The free plan lets you use Pro features up to a monthly allowance of work tokens."
 
 More teams like this: [run an office of AI agents while you sleep](/blog/run-an-office-of-ai-agents/), the [GTA 6 money hustles](/blog/make-money-with-gta-6/) and [every agent on our floor](/blog/ai-agent-use-cases-our-office/).
 
-Get [Minions](https://harnessmd.com/download) tonight and let the agents check your list before Friday.
+Get [Minions](https://github.com/pixu1980/minions/releases/latest) tonight and let the agents check your list before Friday.
 
 <link rel="stylesheet" href="/blog/assets/media/black-friday-deal-checker/motion.css"><script defer src="/blog/assets/media/black-friday-deal-checker/motion.js"></script>

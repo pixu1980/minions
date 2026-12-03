@@ -24,7 +24,7 @@ faq:
 
 Our view: Cursor is the closest Windsurf alternative, because it is the same kind of desktop editor with an agent built in, on macOS, Windows and Linux. Windsurf itself is now Devin Desktop, made by Cognition, and your plan carries over if you stay. Checked 6 Nov 2026.
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More pages like this are in our [Comparisons hub](/blog/topics/comparisons/).
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More pages like this are in our [Comparisons hub](/blog/topics/comparisons/).
 
 ## What is Windsurf now?
 
@@ -72,7 +72,7 @@ Its [pricing page](https://cursor.com/pricing) on 6 Nov 2026 lists Free at $0, P
 
 ## 2. Minions: if you want a team of agents, not one editor
 
-[Minions](https://harnessmd.com/download) is what we make: a team of AI agents on your own computer, on engines such as Claude Code, Codex and Gemini CLI, with MCP servers, skills and plugins. Agents run on your computer, or in its Cloud Office, always on, with your computer off. A mobile app is coming soon. See [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+[Minions](https://github.com/pixu1980/minions/releases/latest) is what we make: a team of AI agents on your own computer, on engines such as Claude Code, Codex and Gemini CLI, with MCP servers, skills and plugins. Agents run on your computer, or in its Cloud Office, always on, with your computer off. A mobile app is coming soon. See [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Zed: if you want an open source editor
 

@@ -20,7 +20,7 @@ faq:
     a: "Yes. Each agent picks its own engine when you add it, so the brief agent can run Codex, Gemini CLI, OpenCode or another supported CLI. The prompt stays the same."
 ---
 
-You can build your own Claude Duet with one [Minions](https://harnessmd.com/download) agent, one daily schedule that asks it for a brief, and Slack for replies. It costs nothing beyond the AI subscription you already have.
+You can build your own Claude Duet with one [Minions](https://github.com/pixu1980/minions/releases/latest) agent, one daily schedule that asks it for a brief, and Slack for replies. It costs nothing beyond the AI subscription you already have.
 
 Claude Duet, Anthropic's proactive agent app, opened as a US waitlist on 21 Oct 2026 and is built for business apps ([what is Claude Duet?](/blog/what-is-claude-duet/)). Its best idea, a brief that comes to you before you ask, works for any work a team of agents can gather: a research digest, a draft weekly report, or items from another app through an MCP server you add. This guide uses a codebase as the worked example. Minions is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Labels below match the app's source on 22 Oct 2026.
 
@@ -71,7 +71,7 @@ Want more than one repository? Add one brief agent per repository, each pointed 
 
 Connect Slack once, then reply in a thread. Create the Slack app from the manifest the app gives you: press **Copy manifest** under **How to get these**. Our [Slack guide](/blog/connect-slack-to-munder-difflin/) has every step. Pick Michael, the orchestrator, as the agent that answers.
 
-Now write "Fix the failing check on main" in a channel the bot is in. The project's [README](https://github.com/HarnessMD/munder-difflin) says Michael "can spawn an ephemeral worker, reply in-thread, and tear it down."
+Now write "Fix the failing check on main" in a channel the bot is in. The project's [README](https://github.com/pixu1980/minions) says Michael "can spawn an ephemeral worker, reply in-thread, and tear it down."
 
 <figure class="mg" data-scene="thread"><img src="/blog/assets/media/build-your-own-claude-duet/thread.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. In a #standup thread you write Fix the failing check on main. The message travels to Michael, the orchestrator, which starts a short lived temp worker. The worker replies Fix ready for review in the same thread and folds away."><figcaption>A reply in Slack becomes a short lived worker and an answer in the same thread.</figcaption></figure>
 

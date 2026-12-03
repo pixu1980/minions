@@ -21,7 +21,7 @@ faq:
 
 Our view: Hermes Agent is the best goose alternative for most people, as it is also an open source general agent that works with any model. We think people look for goose alternatives when they want a team of agents, chat app access, or a tighter coding focus. Checked 20 Nov 2026.
 
-We make [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More lists: the [best AI coding agents](/blog/best-ai-coding-agents/) and [OpenHands alternatives](/blog/openhands-alternatives/).
+We make [Minions](https://github.com/pixu1980/minions/releases/latest), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More lists: the [best AI coding agents](/blog/best-ai-coding-agents/) and [OpenHands alternatives](/blog/openhands-alternatives/).
 
 ## What is goose?
 
@@ -49,7 +49,7 @@ Its [README](https://github.com/NousResearch/hermes-agent), read 20 Nov 2026, ca
 
 ## 2. Minions: a team of agents for any work
 
-Minions gives you a team of agents, not one agent. Its [README](https://github.com/HarnessMD/munder-difflin), read 20 Nov 2026, says you "hand them work in plain words: research, writing, analysis, planning, support, operations, and code too." It also says "Each agent runs the real CLI you already use, signed in with your own plan", with engines such as Claude Code, Codex and Gemini CLI. Agents can use MCP servers, skills and plugins, and pick up work from Slack or webhooks. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. We think it suits people who want a team of agents for any work, code included. Setup: [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+Minions gives you a team of agents, not one agent. Its [README](https://github.com/pixu1980/minions), read 20 Nov 2026, says you "hand them work in plain words: research, writing, analysis, planning, support, operations, and code too." It also says "Each agent runs the real CLI you already use, signed in with your own plan", with engines such as Claude Code, Codex and Gemini CLI. Agents can use MCP servers, skills and plugins, and pick up work from Slack or webhooks. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. We think it suits people who want a team of agents for any work, code included. Setup: [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. OpenCode: an open source coding agent
 

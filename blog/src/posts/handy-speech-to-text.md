@@ -21,7 +21,7 @@ faq:
 
 [Handy](https://handy.computer/) is a free and open source app that types what you say into any text box. Hold a shortcut, talk, let go, and your words are pasted at your cursor. The speech model runs on your own computer, and your voice stays there. Checked 25 Nov 2026.
 
-This guide is on the blog of [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
+This guide is on the blog of [Minions](https://github.com/pixu1980/minions/releases/latest), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
 
 Checked on 25 Nov 2026 against the makers' [website](https://handy.computer/), [documentation](https://handy.computer/docs) and [README](https://github.com/cjpais/Handy), at version [v0.10.2](https://handy.computer/download). Names in quotes are the ones those pages use.
 

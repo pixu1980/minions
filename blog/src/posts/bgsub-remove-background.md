@@ -21,7 +21,7 @@ faq:
 
 [BgSub](https://bgsub.com/) is a website that removes the background from a photo, and its own page says it does this "all in the browser". Its [FAQ](https://bgsub.com/) says "it's all free". Open the "Web App", press "Open Image", wait for the cut, fix the edges with "Edit" and press "Save". Checked 28 Nov 2026.
 
-This guide is on the blog of [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
+This guide is on the blog of [Minions](https://github.com/pixu1980/minions/releases/latest), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
 
 Checked on 28 Nov 2026 against BgSub's [home page](https://bgsub.com/), [About page](https://bgsub.com/pages/#/about) and the text of its [web app](https://bgsub.com/webapp/). Names in quotes are theirs, spelling included. The privacy policy and terms pages returned an error that day. Labels come from the site's own text, so check them against what you see.
 

@@ -21,7 +21,7 @@ faq:
     a: "Yes, if the app is built for it. ChatDev 2.0 describes itself as a platform for developing everything, and Minions runs agents for all kinds of knowledge work, coding included. OpenHands, Pixel Agents and Claude Squad are built around coding agents."
 ---
 
-An AI agent office is an app that runs several AI agents as one team, with roles, a shared board and messages. The open source ones on GitHub worth a look are ChatDev, [Minions](https://harnessmd.com/download), OpenHands, CrewAI, AG2, Pixel Agents, AgentOffice and Claude Squad. Checked 23 Oct 2026.
+An AI agent office is an app that runs several AI agents as one team, with roles, a shared board and messages. The open source ones on GitHub worth a look are ChatDev, [Minions](https://github.com/pixu1980/minions/releases/latest), OpenHands, CrewAI, AG2, Pixel Agents, AgentOffice and Claude Squad. Checked 23 Oct 2026.
 
 Licences and dates come from GitHub, read on 23 Oct 2026. This list sits in our [Comparisons hub](/blog/topics/comparisons/), next to our wider pick of [open source AI agents](/blog/open-source-ai-agents/).
 
@@ -43,7 +43,7 @@ Eight projects pass three tests: an open source licence, a commit in the last th
 
 **1. ChatDev.** [ChatDev](https://github.com/OpenBMB/ChatDev) from OpenBMB began as a "Virtual Software Company" with agents such as CEO, CTO and Programmer. Its README calls version 2.0, released on 7 Jan 2026, "a Zero-Code Multi-Agent Platform for Developing Everything", run from a web console. Apache 2.0. Best for: designing an agent team without code.
 
-**2. Minions.** This is what we make. [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. MIT licence, code at [HarnessMD/munder-difflin](https://github.com/HarnessMD/munder-difflin). Its Cloud Office runs agents in the cloud, always on, so work goes on with your computer off; a mobile app is coming soon. The [install guide](/blog/how-to-install-and-use-munder-difflin/) goes from download to a first agent. Best for: a ready office for technical and non technical work.
+**2. Minions.** This is what we make. [Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. MIT licence, code at [HarnessMD/munder-difflin](https://github.com/pixu1980/minions). Its Cloud Office runs agents in the cloud, always on, so work goes on with your computer off; a mobile app is coming soon. The [install guide](/blog/how-to-install-and-use-munder-difflin/) goes from download to a first agent. Best for: a ready office for technical and non technical work.
 
 **3. OpenHands.** [OpenHands](https://github.com/OpenHands/OpenHands) now leads its README with Agent Canvas, which "turns your coding agents into a self-hosted, always-on engineering team". It runs its own agent or Claude Code, Codex, Gemini, Pi and OpenCode, on a laptop or a server. MIT. Best for: a coding team that keeps working with your laptop shut.
 

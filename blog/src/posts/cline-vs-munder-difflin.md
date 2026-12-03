@@ -25,7 +25,7 @@ faq:
 
 Pick Cline if you want one open source coding agent that follows you from VS Code to the terminal to a desktop app; pick Minions if you want several different coding agents working one job as a team. Checked 17 Oct 2026.
 
-[Minions](https://harnessmd.com/download) is what we make. It is free and open source: a desktop app that runs a team of coding agents such as Claude Code, Codex and Gemini CLI on your own computer. Cline is a different kind of tool, and for plenty of people it is the right one. This page sets out where each fits.
+[Minions](https://github.com/pixu1980/minions/releases/latest) is what we make. It is free and open source: a desktop app that runs a team of coding agents such as Claude Code, Codex and Gemini CLI on your own computer. Cline is a different kind of tool, and for plenty of people it is the right one. This page sets out where each fits.
 
 <figure class="mg" data-scene="sockets"><img src="/blog/assets/media/cline-vs-munder-difflin/sockets.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. One block labelled Cline sits in the middle on white, with four cables running to four tiles labelled VS Code, Terminal, Desktop and SDK. The tiles light up one at a time."><figcaption>Four of the places Cline runs, from its README on 17 Oct 2026.</figcaption></figure>
 

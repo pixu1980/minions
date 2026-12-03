@@ -74,7 +74,7 @@ Here's the toolbox as it actually exists in [Minions](/), where the design const
 
 The model gives you the inner loop; the outer loop is the product. Verified stop conditions, drain loops with anti-recursion guards, backoff, scheduled compaction, a breaker ladder, progress tripwires, budget bounds, and human exits — stacked together, they're why a floor of agents can run for days and converge on finished work instead of a bill.
 
-Minions ships this outer loop as a free, MIT-licensed, local-first desktop app for the agent CLIs you already run. [Download it](https://github.com/chaitanyagiri/munder-difflin/releases/latest), and if the loop-nerdery resonates, a [GitHub star](https://github.com/chaitanyagiri/munder-difflin) helps more people find it.
+Minions ships this outer loop as a free, MIT-licensed, local-first desktop app for the agent CLIs you already run. [Download it](https://github.com/pixu1980/minions/releases/latest), and if the loop-nerdery resonates, a [GitHub star](https://github.com/pixu1980/minions) helps more people find it.
 
 ## FAQ
 

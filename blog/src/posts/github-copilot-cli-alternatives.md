@@ -23,7 +23,7 @@ faq:
 
 Our view: Claude Code is the closest GitHub Copilot CLI alternative, because it is the same kind of agent, in your terminal and your editor. Checked 19 Nov 2026.
 
-We build [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. For a wider list, see our pillar on [OmniAgent alternatives](/blog/omniagent-alternatives/).
+We build [Minions](https://github.com/pixu1980/minions/releases/latest), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. For a wider list, see our pillar on [OmniAgent alternatives](/blog/omniagent-alternatives/).
 
 ## What does GitHub Copilot CLI do well?
 
@@ -72,7 +72,7 @@ Claude Code is the nearest fit. Anthropic's [docs](https://code.claude.com/docs/
 
 ## 2. Minions: keep Copilot CLI and add a team
 
-Minions is the pick when one agent at a time is the bottleneck. Its [README](https://github.com/HarnessMD/munder-difflin), read 19 Nov 2026, says it "Wraps Claude Code, Antigravity (Gemini), OpenAI Codex" and names "GitHub Copilot CLI" in the same list, so Copilot CLI can stay as one engine. Agents take work from Slack or a webhook and use MCP servers, skills and plugins. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. We think it suits mixed work: research, writing, ops and code. Setup: [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+Minions is the pick when one agent at a time is the bottleneck. Its [README](https://github.com/pixu1980/minions), read 19 Nov 2026, says it "Wraps Claude Code, Antigravity (Gemini), OpenAI Codex" and names "GitHub Copilot CLI" in the same list, so Copilot CLI can stay as one engine. Agents take work from Slack or a webhook and use MCP servers, skills and plugins. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. We think it suits mixed work: research, writing, ops and code. Setup: [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Codex CLI: for a ChatGPT plan
 

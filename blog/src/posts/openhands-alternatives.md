@@ -22,7 +22,7 @@ faq:
 
 Our view: OpenCode is the closest OpenHands alternative, because it is also an MIT licensed, open source coding agent that you install and run yourself. Checked 19 Nov 2026.
 
-We make [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Other lists: the [Comparisons hub](/blog/topics/comparisons/) and [OmniAgent alternatives](/blog/omniagent-alternatives/). For agents that take a task and work on their own in the cloud, see [Devin alternatives](/blog/devin-alternatives/), checked 21 Nov 2026.
+We make [Minions](https://github.com/pixu1980/minions/releases/latest), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Other lists: the [Comparisons hub](/blog/topics/comparisons/) and [OmniAgent alternatives](/blog/omniagent-alternatives/). For agents that take a task and work on their own in the cloud, see [Devin alternatives](/blog/devin-alternatives/), checked 21 Nov 2026.
 
 ## What is OpenHands?
 
@@ -65,7 +65,7 @@ We think OpenCode is the nearest fit. Its [README](https://github.com/anomalyco/
 
 ## 2. Minions: a team of agents for wider work
 
-Minions gives you a team of agents, not one agent or one control center for code. Its [README](https://github.com/HarnessMD/munder-difflin), read 19 Nov 2026, says it "Wraps Claude Code, Antigravity (Gemini), OpenAI Codex, xAI Grok, Kimi Code, Gemini CLI, Qwen, OpenCode, Crush, pi.dev, GitHub Copilot CLI, and Cursor, with bring-your-own keys and local LLMs." So OpenCode or Claude Code can be one member of a team that also does research, writing and ops. Its agents can use MCP servers, skills and plugins, and pick up work from Slack or webhooks. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. We think it suits people who want agents for code and the work around it. Setup: [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+Minions gives you a team of agents, not one agent or one control center for code. Its [README](https://github.com/pixu1980/minions), read 19 Nov 2026, says it "Wraps Claude Code, Antigravity (Gemini), OpenAI Codex, xAI Grok, Kimi Code, Gemini CLI, Qwen, OpenCode, Crush, pi.dev, GitHub Copilot CLI, and Cursor, with bring-your-own keys and local LLMs." So OpenCode or Claude Code can be one member of a team that also does research, writing and ops. Its agents can use MCP servers, skills and plugins, and pick up work from Slack or webhooks. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. We think it suits people who want agents for code and the work around it. Setup: [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. goose: one open source agent for code and more
 

@@ -24,7 +24,7 @@ faq:
 
 Our view: Orca is the closest Maxxwell alternative, because it is also a free desktop app that runs many coding agents at once with one agent directing the rest. Maxxwell, from Y Combinator startup Rindler, puts every agent session in one window under an orchestrator. Checked 11 Nov 2026.
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More head to heads sit in our [Comparisons hub](/blog/topics/comparisons/) and [Herdr alternatives](/blog/herdr-alternatives/).
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More head to heads sit in our [Comparisons hub](/blog/topics/comparisons/) and [Herdr alternatives](/blog/herdr-alternatives/).
 
 ## What is Maxxwell?
 
@@ -70,7 +70,7 @@ Orca is the nearest swap: one desktop app, many agents, one agent directing the 
 
 ## 2. Minions: a team for all kinds of work
 
-Minions is ours, and it aims wider than code. Like Maxxwell, it puts one agent in charge. Its [README](https://github.com/HarnessMD/munder-difflin), read 11 Nov 2026, says "Michael is your clone and the only agent you brief. He assigns the work, routes the traffic, and escalates the few things that actually need you." Agents run on engines such as Claude Code, Codex and Gemini CLI, on your computer or in its Cloud Office. Work can arrive from Slack or a webhook, and agents add tools through MCP servers, skills and plugins. The README offers a download "for macOS, Windows or Linux". The Cloud Office is always on, so work goes on with your computer off; a mobile app is coming soon. It suits you if research, writing, ops and code share one desk. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+Minions is ours, and it aims wider than code. Like Maxxwell, it puts one agent in charge. Its [README](https://github.com/pixu1980/minions), read 11 Nov 2026, says "Michael is your clone and the only agent you brief. He assigns the work, routes the traffic, and escalates the few things that actually need you." Agents run on engines such as Claude Code, Codex and Gemini CLI, on your computer or in its Cloud Office. Work can arrive from Slack or a webhook, and agents add tools through MCP servers, skills and plugins. The README offers a download "for macOS, Windows or Linux". The Cloud Office is always on, so work goes on with your computer off; a mobile app is coming soon. It suits you if research, writing, ops and code share one desk. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Paradev: if you work on a Mac
 

@@ -24,7 +24,7 @@ faq:
 
 To connect your AI to your Minions office, add the MCP address `https://mcp.harnessmd.com/mcp` as a custom connector in Claude, ChatGPT, Grok or Gemini, and sign in with your Minions account. Your AI app can then search what your office knows and, if you allow it, hand work to your agents. Checked 1 Dec 2026.
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. MCP is an open standard that lets an AI app use outside tools and data; [what an MCP server is](/blog/what-is-an-mcp-server/) explains it. One address serves every AI app:
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. MCP is an open standard that lets an AI app use outside tools and data; [what an MCP server is](/blog/what-is-an-mcp-server/) explains it. One address serves every AI app:
 
 ```text
 https://mcp.harnessmd.com/mcp

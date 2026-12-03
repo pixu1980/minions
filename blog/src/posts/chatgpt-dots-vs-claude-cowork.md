@@ -24,7 +24,7 @@ faq:
 
 Pick ChatGPT Dots if you want one always on agent that owns an ongoing job and reaches you in Slack, Teams or a call; pick Claude Cowork if you want tasks handed back as finished files. Cowork comes with Claude Pro at $20 billed monthly, Dots with ChatGPT Pro from $100 a month, checked 28 Oct 2026.
 
-If you want agents on your own machine as well, [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. This sits in our [Comparisons hub](/blog/topics/comparisons/), next to [what is ChatGPT Dots](/blog/what-is-chatgpt-dots/) and [what is Claude Cowork](/blog/what-is-claude-cowork/).
+If you want agents on your own machine as well, [Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. This sits in our [Comparisons hub](/blog/topics/comparisons/), next to [what is ChatGPT Dots](/blog/what-is-chatgpt-dots/) and [what is Claude Cowork](/blog/what-is-claude-cowork/).
 
 ## ChatGPT Dots vs Claude Cowork at a glance (checked 28 Oct 2026)
 

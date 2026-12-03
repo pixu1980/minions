@@ -9,7 +9,7 @@ type: Non-technical
 primaryKeyword: "is meta muse safe"
 secondaryKeywords: ["meta muse privacy", "grok bot security", "grok bot privacy", "meta muse training opt out", "open source ai agent", "local ai agent", "private ai agent"]
 tags: ["Comparisons", "Security", "Local-First", "Open Source", "AI Agents"]
-ogImage: "https://munderdiffl.in/blog/assets/media/meta-muse-grok-bot-privacy/lead-still.png"
+ogImage: "/blog/assets/media/meta-muse-grok-bot-privacy/lead-still.png"
 author:
   name: Chaitanya Giri
   initials: CG
@@ -29,7 +29,7 @@ thumb: "/blog/assets/media/meta-muse-grok-bot-privacy/lead-still.png"
 
 A personal AI agent is only useful if it can act for you. To act for you, it needs your logins. Meta Muse and SpaceXAI's Grok Bot both ask for them, and both keep them on a cloud computer the company runs.
 
-We read the security pages of both, [Meta's Muse privacy page](https://www.meta.com/help/artificial-intelligence/1047255454427887/) and [SpaceXAI's Grok Bot security FAQ](https://docs.x.ai/grok-bot/security-faq), and put the answers side by side. We also cover the third option: [Minions](https://harnessmd.com/download), which runs a team of work agents on your own computer so the logins never leave it. It is free and open source.
+We read the security pages of both, [Meta's Muse privacy page](https://www.meta.com/help/artificial-intelligence/1047255454427887/) and [SpaceXAI's Grok Bot security FAQ](https://docs.x.ai/grok-bot/security-faq), and put the answers side by side. We also cover the third option: [Minions](https://github.com/pixu1980/minions/releases/latest), which runs a team of work agents on your own computer so the logins never leave it. It is free and open source.
 
 <figure class="lead-loop"><video autoplay muted loop playsinline preload="metadata" width="1360" height="764" poster="/blog/assets/media/meta-muse-grok-bot-privacy/lead-still.png" aria-label="A looping animation that follows one login token. In Muse it goes into a password store the model cannot read. In Grok Bot it lands on a computer shared by three Bots. In Minions it goes into a write only secret broker on your laptop, then the real Memory screen shows memory stored in files you can read."><source src="/blog/assets/media/meta-muse-grok-bot-privacy/lead.mp4" type="video/mp4"><img src="/blog/assets/media/meta-muse-grok-bot-privacy/lead.gif" width="1360" height="764" alt="A looping animation that follows one login token. In Muse it goes into a password store the model cannot read. In Grok Bot it lands on a computer shared by three Bots. In Minions it goes into a write only secret broker on your laptop, then the real Memory screen shows memory stored in files you can read."></video><figcaption>Where your logins live: in Meta's vault, on one computer shared by all your Bots, or on your own machine.</figcaption></figure>
 <style>.lead-loop{margin:1.4rem 0 .6rem;border:1px solid #D9CFE0;border-radius:16px;overflow:hidden;background:#FFF8E7}.lead-loop video,.lead-loop img{display:block;width:100%;height:auto;margin:0}.lead-loop figcaption{font:500 13px/1.5 "Space Grotesk",system-ui,sans-serif;color:#6B5878;padding:10px 16px 14px;margin:0;border-top:1px solid #D9CFE0;background:#FCFAF0}</style>
@@ -46,7 +46,7 @@ We read the security pages of both, [Meta's Muse privacy page](https://www.meta.
 | Where is your data? | Meta's cloud | Cursor's cloud, in the US | Your disk |
 | Can you run it yourself? | No | No | Yes, it is open source (MIT) |
 
-Checked on 26 September 2026 against Meta's help page, SpaceXAI's security FAQ and the [Minions repo](https://github.com/chaitanyagiri/munder-difflin).
+Checked on 26 September 2026 against Meta's help page, SpaceXAI's security FAQ and the [Minions repo](https://github.com/pixu1980/minions).
 
 ## How Meta Muse protects you, and where it asks for a lot
 
@@ -80,7 +80,7 @@ An agent that reads the open web, holds your logins and can send messages has al
 
 ## The third option: keep the agents on your own computer
 
-If you would rather no company holds your agents' logins and memory, run the agents yourself. For personal errands, open source assistants like OpenClaw and Hermes Agent do this. For work, [Minions](https://harnessmd.com/download) runs a team of agents on your own computer.
+If you would rather no company holds your agents' logins and memory, run the agents yourself. For personal errands, open source assistants like OpenClaw and Hermes Agent do this. For work, [Minions](https://github.com/pixu1980/minions/releases/latest) runs a team of agents on your own computer.
 
 What that changes:
 
@@ -94,6 +94,6 @@ The honest part: an agent on your computer can do whatever the tool you run it w
 
 ## So, is Meta Muse safe?
 
-Safe enough for many errands, if you switch off training and connect only what each task needs. Its locks are some of the best any hosted agent has. Grok Bot is fine for work where every Bot may share the same access, and risky where they should not. If you want your agents' memory, logins and model choice to stay yours, run them on your own machine. [Minions is free to download](https://harnessmd.com/download).
+Safe enough for many errands, if you switch off training and connect only what each task needs. Its locks are some of the best any hosted agent has. Grok Bot is fine for work where every Bot may share the same access, and risky where they should not. If you want your agents' memory, logins and model choice to stay yours, run them on your own machine. [Minions is free to download](https://github.com/pixu1980/minions/releases/latest).
 
 For a full feature and price comparison, read [Meta Muse vs Grok Bot](/blog/meta-muse-vs-grok-bot/).

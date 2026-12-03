@@ -23,7 +23,7 @@ faq:
 
 Hermes Agent is a free, MIT licensed AI agent from Nous Research. It runs on your computer or a server, keeps memory between sessions, writes its own skills, and answers from a terminal or from Telegram, Slack and Discord. Verdict: pick it for an always on personal agent, not as a replacement for your coding CLI. Checked 3 Oct 2026.
 
-Hermes is one agent that lives on a server. If you want a team of coding agents on your desk instead, that is [Minions](https://harnessmd.com/download), free and open source: a desktop office for coding CLIs such as Claude Code and Codex. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup. Our [open source AI agents](/blog/open-source-ai-agents/) list covers the wider field.
+Hermes is one agent that lives on a server. If you want a team of coding agents on your desk instead, that is [Minions](https://github.com/pixu1980/minions/releases/latest), free and open source: a desktop office for coding CLIs such as Claude Code and Codex. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup. Our [open source AI agents](/blog/open-source-ai-agents/) list covers the wider field.
 
 ## What is Hermes Agent?
 

@@ -24,9 +24,9 @@ faq:
     a: "No. Grok on X is the Grok chatbot inside the X app. Grok Bot is a separate agent app whose Bots work on their own cloud computer, sign into your tools and run routines, and SpaceXAI lists the two as separate products."
 ---
 
-The best Grok Bot alternatives are ChatGPT dots for another always on agent with its own cloud computer, [Minions](https://harnessmd.com/download) or OpenClaw for agents on your own computer, and Claude Cowork, Gemini Spark or Meta Muse if you live in those apps. Every pick was rechecked on vendor pages on 30 Sep 2026.
+The best Grok Bot alternatives are ChatGPT dots for another always on agent with its own cloud computer, [Minions](https://github.com/pixu1980/minions/releases/latest) or OpenClaw for agents on your own computer, and Claude Cowork, Gemini Spark or Meta Muse if you live in those apps. Every pick was rechecked on vendor pages on 30 Sep 2026.
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer.
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer.
 
 ## What is Grok Bot?
 
@@ -52,7 +52,7 @@ Nine, each tagged with where it runs.
 
 **1. ChatGPT dots (OpenAI's cloud).** The closest match, launched 29 Sep 2026, with plugins for over 4,000 apps. See [ChatGPT dots alternatives](/blog/chatgpt-dots-alternatives/).
 
-**2. Minions (your computer).** [Minions](https://harnessmd.com/download) is what we make. It is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Each agent runs on an engine you choose, such as Claude Code, Codex or Gemini CLI. A Slack message or a webhook can start work, and skills, plugins and MCP servers add what your agents can reach. Agents work on your computer, or in the Cloud Office, always on, with your computer off. Start with [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+**2. Minions (your computer).** [Minions](https://github.com/pixu1980/minions/releases/latest) is what we make. It is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Each agent runs on an engine you choose, such as Claude Code, Codex or Gemini CLI. A Slack message or a webhook can start work, and skills, plugins and MCP servers add what your agents can reach. Agents work on your computer, or in the Cloud Office, always on, with your computer off. Start with [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 **3. ChatGPT Work (OpenAI's cloud, or your desktop).** OpenAI's [Work help page](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex) says it runs in the cloud, can use local files in the desktop app and can start on a schedule or a Gmail, Slack or GitHub event.
 

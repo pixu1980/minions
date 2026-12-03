@@ -27,7 +27,7 @@ faq:
 
 A Claude Code subagent is a separate Claude worker that takes one task in its own context window and returns only a summary. You define one as a Markdown file in `.claude/agents/`, and Claude delegates to it when a task matches its `description`. Everything below was checked against Claude Code 2.1.284 on 29 Sep 2026.
 
-You can do all of this by hand with the files below, or use [Minions](https://harnessmd.com/download), free and open source, when what you need is several long running agents rather than helpers inside one session. The second half of this post shows where that line falls; the [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
+You can do all of this by hand with the files below, or use [Minions](https://github.com/pixu1980/minions/releases/latest), free and open source, when what you need is several long running agents rather than helpers inside one session. The second half of this post shows where that line falls; the [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
 
 ## How do you create a Claude Code subagent?
 

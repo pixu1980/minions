@@ -39,7 +39,7 @@ faq:
 
 Minions Teams joins a team's offices. It is its own plan, Teams: every seat gets Pro, teammates join with an invite code from the admin, and agents work across offices. A Cloud Office can be added to any seat.
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Teams is one of the paid plans in [Minions 0.6.0](/blog/munder-difflin-0-6-0/). New to the app? Start with [your first hour](/blog/your-first-hour-with-munder-difflin/).
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Teams is one of the paid plans in [Minions 0.6.0](/blog/munder-difflin-0-6-0/). New to the app? Start with [your first hour](/blog/your-first-hour-with-munder-difflin/).
 
 ## What does Minions Teams bring?
 

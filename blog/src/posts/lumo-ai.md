@@ -21,7 +21,7 @@ faq:
 
 Proton's [pricing page](https://proton.me/lumo/pricing) says "Lumo is free to use and you can start chatting without even creating a Proton account": open [Lumo](https://lumo.proton.me/) in a browser, stay signed out and type. Its [privacy page](https://proton.me/support/lumo-privacy) says a guest conversation "is erased at the end of each session", and its [security page](https://proton.me/lumo/security) says "The server decrypts the message temporarily". Checked 3 Dec 2026.
 
-This guide is on the blog of [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
+This guide is on the blog of [Minions](https://github.com/pixu1980/minions/releases/latest), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
 
 Words in quotes are Proton's. Labels come from the support pages, so check them against your own screen.
 

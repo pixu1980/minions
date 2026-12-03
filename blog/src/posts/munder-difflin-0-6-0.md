@@ -41,7 +41,7 @@ faq:
 
 <div class="callout tldr"><span class="ic">TL;DR</span><p><strong>Minions 0.6.0</strong> takes your office everywhere: to your phone, to any app, into the cloud and across your team. Pro brings the <a href="/blog/connect-munder-difflin-to-ai-with-mcp/">remote office</a> and <a href="/blog/munder-difflin-webhooks/">webhooks</a> with a permanent address, Max brings the <a href="/blog/munder-difflin-cloud-office/">Cloud Office</a>, and <a href="/blog/munder-difflin-teams/">Teams</a> links your team's offices. Messages got better on every plan, for free.</p></div>
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Version 0.6.0 takes your office everywhere: to your phone, to any app, into the cloud and across your team.
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Version 0.6.0 takes your office everywhere: to your phone, to any app, into the cloud and across your team.
 
 It is a workspace for individuals and teams who want to do more with the AI subscriptions they already pay for. Every feature below is checked against the 0.6.0 app's code.
 
@@ -125,9 +125,9 @@ Four short setups, each using only what 0.6.0 ships:
 
 Download it, install it over your copy and sign in.
 
-1. Download 0.6.0 for macOS, Windows or Linux from [harnessmd.com/download](https://harnessmd.com/download).
+1. Download 0.6.0 for macOS, Windows or Linux from [harnessmd.com/download](https://github.com/pixu1980/minions/releases/latest).
 2. Quit the app and install the new version over the current one. Your agents, memory and settings stay where they are.
 3. Open it, pick the same project and sign in with your Minions account. The remote office and permanent webhook addresses need Pro and a sign in.
 4. On a Pro or Max plan of your own, **Pro setup** opens once by itself. Its four steps are **This computer** (confirm this computer for your Pro account), **Webhooks** (each webhook's permanent address), **Memory** (keep a cloud copy or not) and **AI tools** (connect your AI), then **Done**. Any step can wait: open it again from the You menu, **Pro setup**.
 
-New here? [Your first hour with Minions](/blog/your-first-hour-with-munder-difflin/) gets you to your first agent, and the last release was [0.5.10](/blog/munder-difflin-0-5-10/). The code is on [GitHub](https://github.com/HarnessMD/munder-difflin).
+New here? [Your first hour with Minions](/blog/your-first-hour-with-munder-difflin/) gets you to your first agent, and the last release was [0.5.10](/blog/munder-difflin-0-5-10/). The code is on [GitHub](https://github.com/pixu1980/minions).

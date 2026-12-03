@@ -24,7 +24,7 @@ faq:
 
 Our view: Orca is the closest Nimbalyst alternative, because it is a free, MIT licensed desktop app that runs Claude Code and Codex side by side, each in its own worktree, with your GitHub and Linear tasks in one place. Checked 14 Nov 2026.
 
-We make [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. See the [Comparisons hub](/blog/topics/comparisons/) and our pinned [Herdr alternatives](/blog/herdr-alternatives/) guide.
+We make [Minions](https://github.com/pixu1980/minions/releases/latest), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. See the [Comparisons hub](/blog/topics/comparisons/) and our pinned [Herdr alternatives](/blog/herdr-alternatives/) guide.
 
 ## What is Nimbalyst?
 
@@ -66,7 +66,7 @@ Orca runs Claude Code, Codex and other agents in parallel, each in its own workt
 
 ## 2. Minions: a team of AI agents for all kinds of knowledge work
 
-Minions runs a team of AI agents for all kinds of knowledge work, coding included. Its [README](https://github.com/HarnessMD/munder-difflin), read 14 Nov 2026, describes "A GOD orchestrator you talk to. It routes tasks, adjudicates traffic, and escalates only what needs a human." Its Command Center has "Kanban tasks with dependencies". Send it work from Slack or a webhook, and give agents MCP servers, skills and plugins. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. We think it suits anyone who wants several agents on research, writing, ops and code at once; setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+Minions runs a team of AI agents for all kinds of knowledge work, coding included. Its [README](https://github.com/pixu1980/minions), read 14 Nov 2026, describes "A GOD orchestrator you talk to. It routes tasks, adjudicates traffic, and escalates only what needs a human." Its Command Center has "Kanban tasks with dependencies". Send it work from Slack or a webhook, and give agents MCP servers, skills and plugins. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. We think it suits anyone who wants several agents on research, writing, ops and code at once; setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 <figure class="mg" data-scene="conveyor"><img src="/blog/assets/media/nimbalyst-alternatives/conveyor.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a conveyor belt carries paper task cards toward a row of desks. A sorting arm labelled Routes tasks pushes each card onto a desk, and now and then one card lifts into a tray labelled Needs a human. Tapping the belt sends another card along."><figcaption>Minions' orchestrator "routes tasks, adjudicates traffic, and escalates only what needs a human", per its README, read 14 Nov 2026.</figcaption></figure>
 

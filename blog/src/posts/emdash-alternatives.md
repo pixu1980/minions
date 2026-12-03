@@ -25,7 +25,7 @@ faq:
 
 Our view: Orca is the closest Emdash alternative today, and Emdash itself is still a sound pick. On 5 Nov 2026 Emdash renamed its desktop app Emdash Classic and moved new development to Emdash 2.0. The [home page](https://emdash.com), read 24 Nov 2026, now leads with 2.0: "Coding agents for your whole team."
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More pages like this sit in our [Comparisons hub](/blog/topics/comparisons/).
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More pages like this sit in our [Comparisons hub](/blog/topics/comparisons/).
 
 ## What is Emdash?
 
@@ -64,7 +64,7 @@ We think Orca is the nearest match, with a phone app on top. Its [README](https:
 
 ## 2. Minions: a team for more than code
 
-[Minions](https://harnessmd.com/download) is ours. It runs engines such as Claude Code, Codex and Gemini CLI, takes work from Slack and webhooks, and adds tools through MCP servers, skills and plugins. Agents run on your computer, or in its Cloud Office, always on, with your computer off. Its [README](https://github.com/HarnessMD/munder-difflin), read 6 Nov 2026, lists "Per-agent git worktrees. Optional isolation so parallel agents never collide on branches." A mobile app is coming soon. Start with [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+[Minions](https://github.com/pixu1980/minions/releases/latest) is ours. It runs engines such as Claude Code, Codex and Gemini CLI, takes work from Slack and webhooks, and adds tools through MCP servers, skills and plugins. Agents run on your computer, or in its Cloud Office, always on, with your computer off. Its [README](https://github.com/pixu1980/minions), read 6 Nov 2026, lists "Per-agent git worktrees. Optional isolation so parallel agents never collide on branches." A mobile app is coming soon. Start with [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Orchestrator.inc: if you want pull requests carried to merge
 

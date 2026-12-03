@@ -9,7 +9,7 @@ type: Non-technical
 primaryKeyword: "openclaw alternatives"
 secondaryKeywords: ["openclaw alternative", "best openclaw alternative", "open source openclaw alternative", "openclaw vs hermes agent", "apps like openclaw"]
 tags: ["Comparisons", "AI Agents", "Open Source", "Local-First"]
-ogImage: "https://munderdiffl.in/blog/assets/media/openclaw-alternatives/hero.png"
+ogImage: "/blog/assets/media/openclaw-alternatives/hero.png"
 faq:
   - q: "What is the best OpenClaw alternative?"
     a: "Hermes Agent, if you want the same job: a personal assistant in your chat apps that you host yourself. It is MIT licensed and ships a command that imports an OpenClaw setup. If your real work is code, Minions fits better."
@@ -24,7 +24,7 @@ faq:
 thumb: "/blog/assets/media/openclaw-alternatives/hero.png"
 ---
 
-The best OpenClaw alternative is Hermes Agent if you want the same job done, a personal assistant in your chat apps, and [Minions](https://harnessmd.com/download) if your real work is code. NanoClaw, ZeroClaw, nanobot, Goose and Claude cover tighter isolation, smaller installs and a hosted option. Checked 5 Oct 2026.
+The best OpenClaw alternative is Hermes Agent if you want the same job done, a personal assistant in your chat apps, and [Minions](https://github.com/pixu1980/minions/releases/latest) if your real work is code. NanoClaw, ZeroClaw, nanobot, Goose and Claude cover tighter isolation, smaller installs and a hosted option. Checked 5 Oct 2026.
 
 <figure class="mg" data-scene="sorter"><img src="/blog/assets/media/openclaw-alternatives/sorter.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. Seven named pills drop out of a hopper one at a time and a tilting flap sorts them. Six land in a tray marked free and open source, and the last one, Claude, lands in a tray marked hosted."><figcaption>Seven alternatives. Six are free and open source, one is hosted.</figcaption></figure>
 

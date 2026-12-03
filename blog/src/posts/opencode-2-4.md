@@ -102,7 +102,7 @@ Still on 1.x? The [migration guide](https://opencode.ai/docs/migrate-v1/) says: 
 
 ## Minions and OpenCode
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Its [README](https://github.com/HarnessMD/munder-difflin), read on 24 Nov 2026, lists OpenCode under Engines and says: "Each agent picks its own, so one office can mix them." See [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/), or compare [OpenCode alternatives](/blog/opencode-alternatives/).
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Its [README](https://github.com/pixu1980/minions), read on 24 Nov 2026, lists OpenCode under Engines and says: "Each agent picks its own, so one office can mix them." See [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/), or compare [OpenCode alternatives](/blog/opencode-alternatives/).
 
 ## What are the key OpenCode 2.4 facts at a glance?
 

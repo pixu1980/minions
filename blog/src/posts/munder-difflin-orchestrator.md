@@ -38,7 +38,7 @@ faq:
 
 The Minions orchestrator is the one agent that runs your office. Its brief is to split each request into cards on the task board and hand each card to the agent that fits. Its screen, with routing, budget and breaker, comes with Pro, which Max and every Teams seat include.
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. This guide covers the orchestrator in [Minions 0.6.0](/blog/munder-difflin-0-6-0/). The free plan lets you use Pro features up to a monthly allowance of work tokens. The idea behind it is in [how the orchestrator works](/blog/how-the-god-orchestrator-works/), and good requests in [how to brief your orchestrator](/blog/how-to-talk-to-your-orchestrator/). New here? Start with [how to install Minions](/blog/how-to-install-and-use-munder-difflin/).
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. This guide covers the orchestrator in [Minions 0.6.0](/blog/munder-difflin-0-6-0/). The free plan lets you use Pro features up to a monthly allowance of work tokens. The idea behind it is in [how the orchestrator works](/blog/how-the-god-orchestrator-works/), and good requests in [how to brief your orchestrator](/blog/how-to-talk-to-your-orchestrator/). New here? Start with [how to install Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## What does the orchestrator bring?
 

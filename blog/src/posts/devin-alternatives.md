@@ -23,7 +23,7 @@ faq:
 
 Our view: OpenHands is the best open source Devin alternative, and OpenAI Codex is the closest hosted one. People look elsewhere to self host, to read the code, or to use a plan they already pay for: Devin Pro, at $20 a month, adds "Access to cloud agents (Devin Cloud)", checked 21 Nov 2026.
 
-We make [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More lists: the [best AI coding agents](/blog/best-ai-coding-agents/) and [Herdr alternatives](/blog/herdr-alternatives/).
+We make [Minions](https://github.com/pixu1980/minions/releases/latest), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More lists: the [best AI coding agents](/blog/best-ai-coding-agents/) and [Herdr alternatives](/blog/herdr-alternatives/).
 
 ## What is Devin?
 
@@ -47,7 +47,7 @@ We think OpenHands is the most complete open source pick. Its [README](https://g
 
 ## 2. Minions: a team of agents for all your work
 
-Minions runs a team of agents, not one agent for code. Its [README](https://github.com/HarnessMD/munder-difflin), read 21 Nov 2026, says "Use the subscriptions you already pay for to run an office of AI agents on your own computer." You hand them work "in plain words: research, writing, analysis, planning, support, operations, and code too." Each agent can run an engine such as Claude Code, Codex or Gemini CLI, use MCP servers, skills and plugins, and take work from Slack or webhooks. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. Setup: [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+Minions runs a team of agents, not one agent for code. Its [README](https://github.com/pixu1980/minions), read 21 Nov 2026, says "Use the subscriptions you already pay for to run an office of AI agents on your own computer." You hand them work "in plain words: research, writing, analysis, planning, support, operations, and code too." Each agent can run an engine such as Claude Code, Codex or Gemini CLI, use MCP servers, skills and plugins, and take work from Slack or webhooks. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. Setup: [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. OpenAI Codex: cloud tasks on a ChatGPT plan
 

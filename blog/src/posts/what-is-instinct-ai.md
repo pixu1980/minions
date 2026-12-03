@@ -24,7 +24,7 @@ faq:
 
 Instinct is a personal AI agent you reach by text or phone call, and it acts for you: it books, orders and sends things instead of only answering. It is still in private beta, so most people cannot use it yet. Below: what it does, what its privacy policy says, and six alternatives you can try. Checked 30 Oct 2026.
 
-If you want agents working on your own tasks now, [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. This page sits in our [Concepts hub](/blog/topics/concepts/).
+If you want agents working on your own tasks now, [Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. This page sits in our [Concepts hub](/blog/topics/concepts/).
 
 <figure class="mg" data-scene="bubbles"><img src="/blog/assets/media/what-is-instinct-ai/bubbles.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, three text message bubbles appear one at a time in a plain chat thread: Book a train home, Order groceries, Send flowers. Each bubble folds into a small done card with a tick beside it. Tapping a card unfolds it back into its message."><figcaption>Instinct's home page, read 30 Oct 2026, says you can text or call it, with tasks such as booking a train home, ordering groceries and sending flowers.</figcaption></figure>
 

@@ -24,7 +24,7 @@ faq:
 
 Our view: Claude Code is the closest Amp alternative, because it is also one agent that works in your terminal and your editor. Checked 19 Nov 2026.
 
-We build [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. For wider lists, see the [Comparisons hub](/blog/topics/comparisons/) or our pillar on [OmniAgent alternatives](/blog/omniagent-alternatives/).
+We build [Minions](https://github.com/pixu1980/minions/releases/latest), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. For wider lists, see the [Comparisons hub](/blog/topics/comparisons/) or our pillar on [OmniAgent alternatives](/blog/omniagent-alternatives/).
 
 ## What is Amp?
 
@@ -65,7 +65,7 @@ Claude Code is the nearest fit: one agent that works in your terminal and your e
 
 ## 2. Minions: a team of agents for more than code
 
-Minions is the pick when you want a team of agents rather than one coding agent. Its [README](https://github.com/HarnessMD/munder-difflin), read 19 Nov 2026, says it "Wraps Claude Code, Antigravity (Gemini), OpenAI Codex" and names Gemini CLI, OpenCode and Cursor in the same list. So engines like those become one part of larger work. Agents take work from Slack or a webhook and use MCP servers, skills and plugins. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. We think it suits mixed work: research, writing and code. Setup: [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+Minions is the pick when you want a team of agents rather than one coding agent. Its [README](https://github.com/pixu1980/minions), read 19 Nov 2026, says it "Wraps Claude Code, Antigravity (Gemini), OpenAI Codex" and names Gemini CLI, OpenCode and Cursor in the same list. So engines like those become one part of larger work. Agents take work from Slack or a webhook and use MCP servers, skills and plugins. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. We think it suits mixed work: research, writing and code. Setup: [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Codex CLI: OpenAI's agent on your computer
 

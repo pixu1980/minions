@@ -20,9 +20,9 @@ faq:
     a: "Yes. They do not overlap much. Duet can brief you on your inbox and invoices in the morning, while a Minions team runs your research, reports, ops and code on a schedule. Both can use the same Claude subscription, so watch your usage page."
 ---
 
-Claude Duet is one proactive agent that works in Anthropic's cloud on your business apps. [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Pick Duet for one assistant, Minions for a team.
+Claude Duet is one proactive agent that works in Anthropic's cloud on your business apps. [Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Pick Duet for one assistant, Minions for a team.
 
-Both were checked on 22 Oct 2026. Duet facts come from Anthropic's [announcement](https://claude.com/resources/articles/claude-duet) and [product page](https://claude.com/product/claude-duet). Minions facts come from its public [README](https://github.com/HarnessMD/munder-difflin). Minions is what we make, and we say where Duet is the better pick.
+Both were checked on 22 Oct 2026. Duet facts come from Anthropic's [announcement](https://claude.com/resources/articles/claude-duet) and [product page](https://claude.com/product/claude-duet). Minions facts come from its public [README](https://github.com/pixu1980/minions). Minions is what we make, and we say where Duet is the better pick.
 
 ## What is the main difference?
 

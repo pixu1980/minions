@@ -21,7 +21,7 @@ faq:
     a: "Check for messages picks them up on its next check. Stay connected picks them up with its catch up check if you picked a channel. Let Slack call the office loses them."
 ---
 
-To connect Slack to [Minions](https://harnessmd.com/download) 0.5.2, create a Slack app with four bot scopes (six to list channels), paste the bot token under Settings, Connections, Slack, press Test connection, pick the channel and press Turn on. Then mention the bot in that channel, and your orchestrator or the agent you chose answers in the thread.
+To connect Slack to [Minions](https://github.com/pixu1980/minions/releases/latest) 0.5.2, create a Slack app with four bot scopes (six to list channels), paste the bot token under Settings, Connections, Slack, press Test connection, pick the channel and press Turn on. Then mention the bot in that channel, and your orchestrator or the agent you chose answers in the thread.
 
 Slack is on every plan, free included. If the app is not installed yet, start with [how to install Minions](/blog/how-to-install-and-use-munder-difflin/). Every mode needs the app open and the laptop awake, because the connection runs on your machine. This guide was checked against the 0.5.2 source and its Settings screens on 14 Sep 2026. Our [older Slack guides](/blog/run-ai-agent-hive-from-slack-setup/) cover the ideas, and this page covers the current setup.
 
@@ -99,4 +99,4 @@ Check these first: a missing scope, a missing invite, or a sleeping laptop.
 * **A private channel stays silent.** The bot needs `groups:history` and has to be invited to that channel.
 * **Let Slack call the office stopped after a restart.** The Request URL changed. Paste the new one into Event Subscriptions.
 
-Once Slack works, point it at real work. [Your First Hour With Minions](/blog/your-first-hour-with-munder-difflin/) shows where a Slack agent fits beside scheduled automations, webhooks and the rest of a Pro office. [Get Minions](https://harnessmd.com/download).
+Once Slack works, point it at real work. [Your First Hour With Minions](/blog/your-first-hour-with-munder-difflin/) shows where a Slack agent fits beside scheduled automations, webhooks and the rest of a Pro office. [Get Minions](https://github.com/pixu1980/minions/releases/latest).

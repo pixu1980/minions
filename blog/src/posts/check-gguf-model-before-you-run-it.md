@@ -27,7 +27,7 @@ faq:
 
 To check a GGUF model before you run it, read its chat template, scan the file for extra bytes after the last tensor, get it from the original publisher, and never run a command the model tells you to. Malspark reports five malicious GGUF models on Hugging Face that used these tricks. Checked 28 Nov 2026.
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
 
 ## What does a GGUF file carry?
 
@@ -102,6 +102,6 @@ Our view: take the machine off the network, scan it, then from a clean device ch
 
 A poisoned template can give orders to your agent, as the campaign under "Hijacking Coding Agents" shows. Our view: give a community model shell tools only with permission prompts on. Claude Code's [permissions docs](https://code.claude.com/docs/en/permissions) say the default mode "Prompts before most edits, shell commands, and network requests" and "Permission rules are enforced by Claude Code, not by the model." To wire in a local model, see [how to connect Ollama to Claude Code](/blog/how-to-connect-ollama-to-claude-code/), [is Ollama good for coding](/blog/is-ollama-good-for-coding/) and [llama.cpp 1.0](/blog/llama-cpp-1-0/). For skills and tools, see [how to check an agent skill before you install it](/blog/check-agent-skill-before-install/) and [MCP tool poisoning](/blog/mcp-security-tool-poisoning/).
 
-In Minions, the [README](https://github.com/HarnessMD/munder-difflin), read 28 Nov 2026, says: "API keys and local models (Ollama, LM Studio, vLLM) go in Settings → Agents & Models." We think the same checks apply there.
+In Minions, the [README](https://github.com/pixu1980/minions), read 28 Nov 2026, says: "API keys and local models (Ollama, LM Studio, vLLM) go in Settings → Agents & Models." We think the same checks apply there.
 
 <link rel="stylesheet" href="/blog/assets/media/check-gguf-model-before-you-run-it/motion.css"><script defer src="/blog/assets/media/check-gguf-model-before-you-run-it/motion.js"></script>

@@ -20,7 +20,7 @@ faq:
     a: "Minions. It runs a team of AI agents for all kinds of knowledge work, coding included: research, writing, analysis, ops and code, each agent with its own role, with schedules and Slack. Cowork can split one task across Claude sub-agents, all on Claude models."
 ---
 
-The best Claude Cowork alternatives are Hob if you want a free app with the model on your own computer, [Minions](https://harnessmd.com/download) if you want a team of agents, and ChatGPT Work if you want a big vendor's cloud. Goose, OpenClaw and Hermes Agent round out the list.
+The best Claude Cowork alternatives are Hob if you want a free app with the model on your own computer, [Minions](https://github.com/pixu1980/minions/releases/latest) if you want a team of agents, and ChatGPT Work if you want a big vendor's cloud. Goose, OpenClaw and Hermes Agent round out the list.
 
 If you are looking at OpenWork, a free desktop app built on OpenCode, see our [OpenWork alternatives](/blog/openwork-alternatives/).
 
@@ -30,7 +30,7 @@ If you are also weighing AionUi, a free desktop app over many agent CLIs, see ou
 
 If you are weighing AWS Quick, see our [AWS Quick alternatives](/blog/aws-quick-alternatives/).
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. New to Cowork? Start with [What is Claude Cowork?](/blog/what-is-claude-cowork/). Every fact below comes from pages opened on 27 Oct 2026.
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. New to Cowork? Start with [What is Claude Cowork?](/blog/what-is-claude-cowork/). Every fact below comes from pages opened on 27 Oct 2026.
 
 ## Why look for a Claude Cowork alternative?
 
@@ -45,7 +45,7 @@ Cowork is good at office work: you describe an outcome and Claude hands back fin
 Six agents that take a task and hand back finished work, five of them free and open source.
 
 1. **[Hob](https://github.com/FrigadeHQ/hob).** A free, MIT licensed desktop app for Mac, Windows and Linux. Its README calls it "A free, open-source alternative to Claude and ChatGPT". Its Show HN post says it picks an open weight model that fits your computer (Gemma 4 or gpt-oss today), reads and changes files in a folder, runs Python in a sandbox, looks at images, searches the web and takes MCP connectors. v0.2.1 shipped on 26 Oct, and its Show HN post had more than 120 points on 27 Oct.
-2. **[Minions](https://harnessmd.com/download).** A team of AI agents on your own computer, each with a role, for research, writing, email, analysis, ops and code. Agents run on engines such as Claude Code, Codex and Gemini CLI, take MCP servers, skills and plugins, and connect through Slack and webhooks. Work can run on schedules. The Cloud Office keeps agents working in the cloud, always on, with your computer off.
+2. **[Minions](https://github.com/pixu1980/minions/releases/latest).** A team of AI agents on your own computer, each with a role, for research, writing, email, analysis, ops and code. Agents run on engines such as Claude Code, Codex and Gemini CLI, take MCP servers, skills and plugins, and connect through Slack and webhooks. Work can run on schedules. The Cloud Office keeps agents working in the cloud, always on, with your computer off.
 3. **[ChatGPT Work](https://learn.chatgpt.com/docs/get-started-with-work).** OpenAI's answer to Cowork: "ChatGPT Work is a way to delegate real work to ChatGPT." It uses your files, plugins and approved tools to create finished files you review, and in the desktop app it can also use local files, apps and the browser.
 4. **[Goose](https://github.com/aaif-goose/goose).** "a general-purpose AI agent that runs on your machine," with a desktop app for macOS, Linux and Windows, a CLI and an API. Its README names research, writing, automation and data analysis, not just code. Apache 2.0, part of the Agentic AI Foundation at the Linux Foundation, v1.56.0 on 23 Oct.
 5. **[OpenClaw](https://github.com/openclaw/openclaw).** An open source assistant that runs on your own computer and answers in the chat apps you already use: Discord, iMessage, Slack, Teams, Telegram, WhatsApp and 20 or more others. MIT, v2026.10.7 on 24 Oct. Its README says it has "no paid tier, hosted service, or token".

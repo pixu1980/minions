@@ -24,7 +24,7 @@ faq:
 
 You can run Mistral Large 4 yourself from today, but only with about 256 GB of memory or more: a 1 bit GGUF on a large Mac Studio, a 2 to 4 bit GGUF on a workstation, or the full checkpoint on 8 data center GPUs with vLLM. Mistral released the weights on 29 Oct 2026, checked the same day.
 
-If you want a team of agents on your own work, [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. For what the model is and its scores, see [Mistral Large 4](/blog/mistral-large-4/). This guide sits in our [Guides hub](/blog/topics/guides/).
+If you want a team of agents on your own work, [Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. For what the model is and its scores, see [Mistral Large 4](/blog/mistral-large-4/). This guide sits in our [Guides hub](/blog/topics/guides/).
 
 <figure class="mg" data-scene="luggage"><img src="/blog/assets/media/how-to-run-mistral-large-4/luggage.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, five suitcases ride a baggage carousel, smallest first, tagged 233 GB 1 bit, 378 GB 2 bit, 605 GB 4 bit, 1.1 TB 8 bit and 2.1 TB 16 bit. A shelf labelled 256 GB memory accepts only the smallest case. Tapping a case shows which memory size it needs."><figcaption>GGUF file sizes from Unsloth and ggml-org on Hugging Face, read 29 Oct 2026.</figcaption></figure>
 

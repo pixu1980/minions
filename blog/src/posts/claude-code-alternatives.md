@@ -9,7 +9,7 @@ type: Non-technical
 primaryKeyword: "claude code alternatives"
 secondaryKeywords: ["claude code alternative", "open source claude code alternative", "free claude code alternative", "cheaper alternative to claude code", "tools like claude code"]
 tags: ["Comparisons", "Claude Code", "CLI Agents", "Open Source", "Cost"]
-ogImage: "https://munderdiffl.in/blog/assets/media/claude-code-alternatives/hero.png"
+ogImage: "/blog/assets/media/claude-code-alternatives/hero.png"
 faq:
   - q: "What is the best Claude Code alternative?"
     a: "We think Codex CLI is the closest swap: a terminal coding agent from a model lab, with its code under Apache 2.0. On 5 Oct 2026 OpenAI's pricing page listed the CLI from ChatGPT Plus, which costs $20 a month, the same as Claude Pro billed monthly. If you want to choose the model yourself, pick OpenCode."
@@ -40,7 +40,7 @@ The Claude Code repo is public, but its licence file says "All rights reserved",
 
 **1. Codex CLI.** [Codex CLI](https://github.com/openai/codex) is OpenAI's "coding agent from OpenAI that runs locally on your computer". The code is Apache 2.0. OpenAI's [pricing page](https://learn.chatgpt.com/docs/pricing) lists the CLI from ChatGPT Plus, which was $20 a month on 5 Oct 2026, or you can use an API key. Its help centre says Codex is included in Free and Go too, but those cards on the pricing page list the desktop app only. Best for: the same way of working, on OpenAI models. More in [Codex vs Claude Code](/blog/codex-cli-vs-claude-code/).
 
-**2. Minions.** [Minions](https://harnessmd.com/download) is what we make, and it is not a replacement for Claude Code. It is a different kind of tool: a free and open source desktop app that runs a team of coding agents such as Claude Code, Codex and Gemini CLI on your own computer. It fits you if you want to mix or switch agents without choosing one. You still install each CLI and sign in with your own plan or key. Start with [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+**2. Minions.** [Minions](https://github.com/pixu1980/minions/releases/latest) is what we make, and it is not a replacement for Claude Code. It is a different kind of tool: a free and open source desktop app that runs a team of coding agents such as Claude Code, Codex and Gemini CLI on your own computer. It fits you if you want to mix or switch agents without choosing one. You still install each CLI and sign in with your own plan or key. Start with [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 **3. OpenCode.** [OpenCode](https://opencode.ai/) is an MIT licensed agent for your terminal, IDE or desktop. Its site says "free models included or connect any model from any provider", with 75+ providers and local models. OpenCode Go was $10 a month on 5 Oct 2026. Best for: model freedom. See [what is OpenCode](/blog/what-is-opencode/).
 

@@ -23,7 +23,7 @@ faq:
 
 No, Claude Code is not open source. Its GitHub repository is public, but the only licence file says "All rights reserved", and your use falls under Anthropic's Commercial Terms or Consumer Terms depending on your plan. The repo holds plugins, examples and issue scripts, not the CLI's source. Checked on 14 Sep 2026.
 
-You can juggle engines by hand in separate terminal windows, or use [Minions](https://harnessmd.com/download), a free and open source desktop app (MIT licensed) that runs Claude Code next to open source CLIs such as OpenCode and Codex, each agent a real CLI process in its own terminal. It starts the `claude` you already installed and signed in to, so nothing about Claude Code's licence changes. What you get is the choice, agent by agent, of which engine does the work. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup on macOS, Windows and Linux.
+You can juggle engines by hand in separate terminal windows, or use [Minions](https://github.com/pixu1980/minions/releases/latest), a free and open source desktop app (MIT licensed) that runs Claude Code next to open source CLIs such as OpenCode and Codex, each agent a real CLI process in its own terminal. It starts the `claude` you already installed and signed in to, so nothing about Claude Code's licence changes. What you get is the choice, agent by agent, of which engine does the work. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup on macOS, Windows and Linux.
 
 ## What licence does Claude Code use?
 

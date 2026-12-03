@@ -38,7 +38,7 @@ faq:
 
 Minions automations send work to your agents on a clock. You write the ask once, pick who gets it and when, and the app sends it on every run: every 15 minutes up to every 24 hours, or on the days and time you choose. Automations come with Pro.
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The free plan lets you use Pro features up to a monthly allowance of work tokens. The steps below match [Minions 0.6.0](/blog/munder-difflin-0-6-0/). Calls from other apps have their own guide: [webhooks](/blog/munder-difflin-webhooks/). New to the app? Start with [how to install Minions](/blog/how-to-install-and-use-munder-difflin/).
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The free plan lets you use Pro features up to a monthly allowance of work tokens. The steps below match [Minions 0.6.0](/blog/munder-difflin-0-6-0/). Calls from other apps have their own guide: [webhooks](/blog/munder-difflin-webhooks/). New to the app? Start with [how to install Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## What do automations bring?
 

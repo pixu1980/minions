@@ -23,7 +23,7 @@ faq:
 
 Our view: Crawl4AI is the closest Firecrawl alternative, an open source crawler that also turns pages into clean Markdown, under Apache 2.0. People look elsewhere for plain reasons: Firecrawl is primarily [AGPL 3.0](https://github.com/firecrawl/firecrawl), its [self hosted stack](https://docs.firecrawl.dev/contributing/self-host) leaves out some Cloud features, and [paid plans](https://www.firecrawl.dev/pricing) cost $16 to $599 a month billed yearly, checked 25 Nov 2026.
 
-We make [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More lists sit in [open source AI agents](/blog/open-source-ai-agents/) and [Herdr alternatives](/blog/herdr-alternatives/).
+We make [Minions](https://github.com/pixu1980/minions/releases/latest), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More lists sit in [open source AI agents](/blog/open-source-ai-agents/) and [Herdr alternatives](/blog/herdr-alternatives/).
 
 ## What is Firecrawl?
 
@@ -60,7 +60,7 @@ We think Crawl4AI is the nearest fit: an open source crawler with a hosted API b
 
 ## 2. Minions: a team of agents, not a scraper
 
-Minions is not a scraper: it is a desktop app that runs a team of agents, who do the work the web data is for. Its [README](https://github.com/HarnessMD/munder-difflin), read 25 Nov 2026, says you "hand them work in plain words: research, writing, analysis, planning, support, operations, and code too." Agents run on engines such as Claude Code, Codex and Gemini CLI and can use MCP servers, skills and plugins. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. Setup: [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+Minions is not a scraper: it is a desktop app that runs a team of agents, who do the work the web data is for. Its [README](https://github.com/pixu1980/minions), read 25 Nov 2026, says you "hand them work in plain words: research, writing, analysis, planning, support, operations, and code too." Agents run on engines such as Claude Code, Codex and Gemini CLI and can use MCP servers, skills and plugins. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. Setup: [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Jina Reader: Markdown from a URL prefix
 

@@ -27,7 +27,7 @@ faq:
 
 Inside the United States, ship Christmas 2026 gifts by Thursday, 17 Dec for USPS Ground Advantage. The latest is Wednesday, 23 Dec for UPS Next Day Air or a FedEx overnight service, Yahoo Shopping reports (24 Nov 2026). Give each gift a budget and an order by date, and the list can land on time. Checked 27 Nov 2026.
 
-Plan it by hand below, or hand the reading and reminders to [Minions](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer.
+Plan it by hand below, or hand the reading and reminders to [Minions](https://github.com/pixu1980/minions/releases/latest), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer.
 
 ## What are the last days to ship for Christmas 2026?
 
@@ -112,12 +112,12 @@ You get back the filled gift list, an order by date per gift and card drafts. We
 
 ## How do you set this up in Minions?
 
-Install it with [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/), then hire the five agents as in [your first hour](/blog/your-first-hour-with-munder-difflin/). Its [README](https://github.com/HarnessMD/munder-difflin), read 27 Nov 2026, lists "Schedules and webhooks. Triggers start work on their own, on a schedule or when a service calls in." That lets the Deadline Keeper remind you before each ship by date. It also lists "Slack. Send work from a thread and the answer comes back in the same thread," and calls the Command Center "The office's task board", where each gift can wait as a task.
+Install it with [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/), then hire the five agents as in [your first hour](/blog/your-first-hour-with-munder-difflin/). Its [README](https://github.com/pixu1980/minions), read 27 Nov 2026, lists "Schedules and webhooks. Triggers start work on their own, on a schedule or when a service calls in." That lets the Deadline Keeper remind you before each ship by date. It also lists "Slack. Send work from a thread and the answer comes back in the same thread," and calls the Command Center "The office's task board", where each gift can wait as a task.
 
 [harnessmd.com](https://harnessmd.com), read 27 Nov 2026, adds "Close your laptop and a Cloud Office keeps going". It says Pro adds "a task board, an inbox, automations" among other things, and "The free plan lets you use Pro features up to a monthly allowance of work tokens."
 
 More teams like this: [run an office of AI agents while you sleep](/blog/run-an-office-of-ai-agents/) and [every agent on our floor](/blog/ai-agent-use-cases-our-office/). For anyone who would rather have a donation, [check the charity first](/blog/giving-tuesday-charity-checker/) before Giving Tuesday, 1 Dec.
 
-Get [Minions](https://harnessmd.com/download) this weekend and let the Deadline Keeper watch the calendar while you wrap.
+Get [Minions](https://github.com/pixu1980/minions/releases/latest) this weekend and let the Deadline Keeper watch the calendar while you wrap.
 
 <link rel="stylesheet" href="/blog/assets/media/holiday-shipping-deadlines-gift-planner/motion.css"><script defer src="/blog/assets/media/holiday-shipping-deadlines-gift-planner/motion.js"></script>

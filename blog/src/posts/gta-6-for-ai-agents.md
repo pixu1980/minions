@@ -27,7 +27,7 @@ faq:
 
 On GTA 6 launch night, I gave my office of AI agents one request: 21 posts and a GTA 6 style office for the agents to work in. Then I logged off. Today's plan: I play the real game, the office keeps going, and I approve what ships. Checked 19 Nov 2026.
 
-Rockstar's [GTA VI page](https://www.rockstargames.com/VI) reads "Coming November 19, 2026", on PlayStation 5 and Xbox Series X|S. I build [Minions](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Launch guides: [our GTA 6 hub](/blog/make-money-with-gta-6/).
+Rockstar's [GTA VI page](https://www.rockstargames.com/VI) reads "Coming November 19, 2026", on PlayStation 5 and Xbox Series X|S. I build [Minions](https://github.com/pixu1980/minions/releases/latest), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Launch guides: [our GTA 6 hub](/blog/make-money-with-gta-6/).
 
 ## What did I ask my agents for?
 

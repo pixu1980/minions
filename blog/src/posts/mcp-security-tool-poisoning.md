@@ -23,7 +23,7 @@ faq:
 
 MCP tool poisoning hides malicious instructions in an MCP tool's metadata, such as its description, and the agent then follows them. A threat modeling [paper on arXiv](https://arxiv.org/abs/2603.22489), submitted 23 Mar 2026, found it "the most prevalent and impactful client-side vulnerability" in its analysis. Treat tool descriptions as untrusted input. Checked 27 Nov 2026.
 
-Running a team of agents with MCP tools? [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup, and the defenses below apply to any agent that calls MCP tools.
+Running a team of agents with MCP tools? [Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup, and the defenses below apply to any agent that calls MCP tools.
 
 ## What is MCP tool poisoning, and why does it work?
 

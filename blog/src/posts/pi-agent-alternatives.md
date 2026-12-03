@@ -20,7 +20,7 @@ faq:
     a: "Hermes Agent, Minions and Goose. Minions is a desktop app. Hermes Agent's README says it runs in Telegram, Discord, Slack, WhatsApp, Signal and the CLI from one gateway. Goose ships a desktop app and a CLI. Both checked 26 Oct 2026."
 ---
 
-The best Pi agent alternatives, checked 26 Oct 2026: OpenCode for another open source agent on any model, then [Minions](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Also: Claude Code, Codex CLI, Hermes Agent, Goose and Crush.
+The best Pi agent alternatives, checked 26 Oct 2026: OpenCode for another open source agent on any model, then [Minions](https://github.com/pixu1980/minions/releases/latest), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Also: Claude Code, Codex CLI, Hermes Agent, Goose and Crush.
 
 <figure class="mg" data-scene="keyring"><img src="/blog/assets/media/pi-agent-alternatives/keyring.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a large round key ring hangs from a hook. A small grey key labelled Pi sits at the top, and seven blue and lilac keys slide onto the ring one by one, labelled OpenCode, Minions, Claude Code, Codex CLI, Hermes Agent, Goose and Crush."><figcaption>Seven Pi agent alternatives, each checked on its own GitHub page or site on 26 Oct 2026.</figcaption></figure>
 
@@ -44,7 +44,7 @@ Seven tools pass, each live with a release in October 2026.
 
 **1. OpenCode.** [OpenCode](https://github.com/anomalyco/opencode) is "The open source AI coding agent", MIT licensed, in the terminal and as a desktop app in beta, with release v1.19.4 on 22 Oct 2026. Its [site](https://opencode.ai) lists "75+ LLM providers", local models included, and says "OpenCode is 100% free to use" (26 Oct 2026). Best for: a fuller open source agent on any model. See [OpenCode alternatives](/blog/opencode-alternatives/).
 
-**2. Minions.** Keep Pi and add more agents. [Minions](https://github.com/HarnessMD/munder-difflin) is MIT licensed and runs Pi as one of its CLIs, next to Claude Code, Codex, OpenCode, Gemini CLI and Copilot. Each agent gets its own terminal, and they share a task board; the [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup. Best for: a team of agents for research, writing, ops and code.
+**2. Minions.** Keep Pi and add more agents. [Minions](https://github.com/pixu1980/minions) is MIT licensed and runs Pi as one of its CLIs, next to Claude Code, Codex, OpenCode, Gemini CLI and Copilot. Each agent gets its own terminal, and they share a task board; the [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup. Best for: a team of agents for research, writing, ops and code.
 
 **3. Claude Code.** Anthropic's agent "reads your codebase, edits files, runs commands, and integrates with your development tools", per its [docs](https://code.claude.com/docs/en/overview). It runs Claude models and has permission modes built in. [Anthropic's pricing page](https://claude.com/pricing) includes it in Pro, $20 if billed monthly, as of 26 Oct 2026. Best for: Claude with permissions built in.
 

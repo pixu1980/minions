@@ -9,7 +9,7 @@ type: Non-technical
 primaryKeyword: "kilo code vs cline"
 secondaryKeywords: ["cline vs kilo code", "kilo code or cline", "kilo code pricing", "cline pricing", "kilo code alternatives"]
 tags: ["Comparisons", "Open Source", "IDE Agents"]
-ogImage: "https://munderdiffl.in/blog/assets/media/kilo-code-vs-cline/hero.png"
+ogImage: "/blog/assets/media/kilo-code-vs-cline/hero.png"
 faq:
   - q: "Is Kilo Code better than Cline?"
     a: "Neither wins outright. Kilo Code fits people who want 500+ models through one account and $15 team seats. Cline fits people who want the Apache 2.0 licence, a desktop app and an SDK. Both are free for individuals."
@@ -28,7 +28,7 @@ Kilo Code and Cline are free, open source coding agents that live in your editor
 
 <figure class="mg" data-scene="belts"><img src="/blog/assets/media/kilo-code-vs-cline/belts.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. Two tool belts, one above the other. The Kilo Code belt fills its pouches with VS Code, JetBrains, CLI and cloud; the Cline belt fills VS Code, JetBrains, CLI, desktop app and SDK."><figcaption>Where each one runs, from each README on 19 Oct 2026.</figcaption></figure>
 
-If you would rather run several agents at once than one in your editor, [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More picks in our [Comparisons hub](/blog/topics/comparisons/).
+If you would rather run several agents at once than one in your editor, [Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More picks in our [Comparisons hub](/blog/topics/comparisons/).
 
 ## What are Kilo Code and Cline?
 

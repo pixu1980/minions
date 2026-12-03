@@ -24,7 +24,7 @@ faq:
 
 Our view: Claude Code's desktop app is the T3 Code alternative to try first if Claude is the agent you use most, because T3 Code's own FAQ says its route drains Claude's 5 hour limit faster. If you use several agents, Orca is the open source swap. Checked 3 Nov 2026.
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More pages like this are in our [Comparisons hub](/blog/topics/comparisons/).
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More pages like this are in our [Comparisons hub](/blog/topics/comparisons/).
 
 ## What is T3 Code?
 
@@ -71,7 +71,7 @@ The same docs ask for "an active paid subscription: Pro, Max, Ultra, Team, or En
 
 ## 2. Minions: if you want a team for more than code
 
-[Minions](https://harnessmd.com/download) is what we make, and it fits if you want several agents on research, writing, ops and coding, not only threads in one repo. It runs on engines such as Claude Code, Codex and Gemini CLI. Work comes in from Slack and webhooks, and tools connect through MCP servers, skills and plugins. As with T3 Code, agents can run on your computer. They can also run in Minions' Cloud Office, always on, with your computer off. A mobile app is coming soon. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+[Minions](https://github.com/pixu1980/minions/releases/latest) is what we make, and it fits if you want several agents on research, writing, ops and coding, not only threads in one repo. It runs on engines such as Claude Code, Codex and Gemini CLI. Work comes in from Slack and webhooks, and tools connect through MCP servers, skills and plugins. As with T3 Code, agents can run on your computer. They can also run in Minions' Cloud Office, always on, with your computer off. A mobile app is coming soon. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Codex in the ChatGPT app: if Codex is your main agent
 

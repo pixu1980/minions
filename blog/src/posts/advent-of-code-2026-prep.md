@@ -28,7 +28,7 @@ faq:
 
 [Advent of Code 2026](https://adventofcode.com/2026) is live. Day 1 opened at midnight EST, 05:00 UTC, on Tuesday, 1 Dec, and the [about page](https://adventofcode.com/2026/about#faq_num_days) says puzzles come out every day until mid December. Set up your repo, alarm and team leaderboard once. Then each day only the puzzle is left, solved by you. Checked 1 Dec 2026.
 
-Do the prep by hand below, or hand the chores around it to [Minions](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer.
+Do the prep by hand below, or hand the chores around it to [Minions](https://github.com/pixu1980/minions/releases/latest), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer.
 
 One rule first. Eric Wastl, who makes Advent of Code, answers "Should I use AI to solve Advent of Code puzzles?" on the [about page](https://adventofcode.com/2026/about#faq_ai) with "No." We agree: the agents below never read puzzle text, see your input or write a solution.
 
@@ -150,12 +150,12 @@ Same split as [overnight AI coding](/blog/overnight-ai-coding-realistic-expectat
 
 Install it and hire the five agents. Start with [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/), then [your first hour](/blog/your-first-hour-with-munder-difflin/).
 
-Its [README](https://github.com/HarnessMD/munder-difflin), read 1 Dec 2026, lists "Schedules and webhooks. Triggers start work on their own, on a schedule or when a service calls in," so the Calendar Keeper can remind you each day, and "The office's task board," so each day can be one card.
+Its [README](https://github.com/pixu1980/minions), read 1 Dec 2026, lists "Schedules and webhooks. Triggers start work on their own, on a schedule or when a service calls in," so the Calendar Keeper can remind you each day, and "The office's task board," so each day can be one card.
 
 [harnessmd.com](https://harnessmd.com), read 1 Dec 2026, adds "Close your laptop and a Cloud Office keeps going" and "The free plan lets you use Pro features up to a monthly allowance of work tokens."
 
 We are not connected to Advent of Code; we just like December. More teams: [every agent on our floor](/blog/ai-agent-use-cases-our-office/). For AWS re:Invent, meet our [re:Invent digest team](/blog/aws-reinvent-2026-agent-team/).
 
-Get [Minions](https://harnessmd.com/download) today and let the Calendar Keeper set your alarm for the next puzzle.
+Get [Minions](https://github.com/pixu1980/minions/releases/latest) today and let the Calendar Keeper set your alarm for the next puzzle.
 
 <link rel="stylesheet" href="/blog/assets/media/advent-of-code-2026-prep/motion.css"><script defer src="/blog/assets/media/advent-of-code-2026-prep/motion.js"></script>

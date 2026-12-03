@@ -21,7 +21,7 @@ faq:
 
 The [Google Translate](https://translate.google.com/about/) camera can translate a printed menu offline, with no signal. On wifi before you travel, tap "Camera", tap the language picker and download both languages. Abroad, point the camera at the menu. Google's [Android help page](https://support.google.com/translate/answer/6142483?hl=en&co=GENIE.Platform%3DAndroid) says camera translations then work "even when you're disconnected from the internet". Checked 2 Dec 2026.
 
-This guide is on the blog of [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
+This guide is on the blog of [Minions](https://github.com/pixu1980/minions/releases/latest), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
 
 Checked on 2 Dec 2026 against Google's [Translate Help](https://support.google.com/translate/answer/6142483?hl=en&co=GENIE.Platform%3DAndroid) pages and its two store listings ([Google Play](https://play.google.com/store/apps/details?id=com.google.android.apps.translate&hl=en) and [App Store](https://apps.apple.com/us/app/google-translate/id414706506)). Names in quotes are theirs. Check labels against your own app.
 

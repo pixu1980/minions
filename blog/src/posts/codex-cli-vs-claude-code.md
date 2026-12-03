@@ -26,7 +26,7 @@ faq:
 
 The Codex CLI and Claude Code both need a $20 a month plan, billed monthly, in October 2026, so your plan should decide: pick Codex for a free desktop tier, limits published per model and background computer use on a Mac; pick Claude Code for Opus 5.5 by default and computer use inside the terminal.
 
-You can also skip the choice. [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer, with Codex and Claude Code among its engines. Everything below was checked on 27 Oct 2026 against each vendor's own pricing pages and docs.
+You can also skip the choice. [Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer, with Codex and Claude Code among its engines. Everything below was checked on 27 Oct 2026 against each vendor's own pricing pages and docs.
 
 ## Codex vs Claude Code at a glance (checked 27 Oct 2026)
 

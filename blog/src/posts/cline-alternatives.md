@@ -9,7 +9,7 @@ type: Non-technical
 primaryKeyword: "cline alternatives"
 secondaryKeywords: ["cline alternative", "alternatives to cline", "cline vs kilo code", "roo code alternative", "open source coding agent"]
 tags: ["Comparisons", "Open Source", "IDE Agents"]
-ogImage: "https://munderdiffl.in/blog/assets/media/cline-alternatives/hero.png"
+ogImage: "/blog/assets/media/cline-alternatives/hero.png"
 faq:
   - q: "What is the best Cline alternative?"
     a: "Kilo Code, if you want the same kind of tool: an open source agent in VS Code, JetBrains and the CLI. It is MIT licensed and lists 500+ models. If you want several agents on one job, Minions fits better. Checked 19 Oct 2026."
@@ -24,7 +24,7 @@ faq:
 thumb: "/blog/assets/media/cline-alternatives/hero.png"
 ---
 
-The best Cline alternative is Kilo Code if you want the same open source agent in your editor, and [Minions](https://harnessmd.com/download) if you want several agents on one job. OpenCode, Codex, Claude Code and Cursor cover the terminal, ChatGPT plans, Anthropic plans and an editor with its own models. Skip Roo Code and Continue. Checked 19 Oct 2026.
+The best Cline alternative is Kilo Code if you want the same open source agent in your editor, and [Minions](https://github.com/pixu1980/minions/releases/latest) if you want several agents on one job. OpenCode, Codex, Claude Code and Cursor cover the terminal, ChatGPT plans, Anthropic plans and an editor with its own models. Skip Roo Code and Continue. Checked 19 Oct 2026.
 
 <figure class="mg" data-scene="shelf"><img src="/blog/assets/media/cline-alternatives/shelf.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. Six seed packets slide onto a rack one by one, one per pick: Kilo Code, Minions, OpenCode, Codex, Claude Code and Cursor, each with its Best for line. Set apart under Skip are two faded packets: Roo Code, archived, and Continue, no longer actively maintained."><figcaption>Six picks and two names to skip, checked on 19 Oct 2026.</figcaption></figure>
 

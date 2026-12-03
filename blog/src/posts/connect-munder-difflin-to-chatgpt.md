@@ -24,7 +24,7 @@ faq:
 
 To connect Minions to ChatGPT, open ChatGPT on the web, go to Plugins, add a custom MCP server with the address `https://mcp.harnessmd.com/mcp`, and sign in with your Minions account when the sign in page opens. Then type @, pick the plugin and ask "What is my Minions office status?" Checked 1 Dec 2026.
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. MCP is an open standard that lets an AI app use outside tools and data; [what an MCP server is](/blog/what-is-an-mcp-server/) explains it. Once connected, ChatGPT can search what your office knows and, if you allow it and your plan permits, hand work to your agents. The [overview of all four AI apps](/blog/connect-munder-difflin-to-ai-with-mcp/) compares them.
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. MCP is an open standard that lets an AI app use outside tools and data; [what an MCP server is](/blog/what-is-an-mcp-server/) explains it. Once connected, ChatGPT can search what your office knows and, if you allow it and your plan permits, hand work to your agents. The [overview of all four AI apps](/blog/connect-munder-difflin-to-ai-with-mcp/) compares them.
 
 This is the address you paste:
 

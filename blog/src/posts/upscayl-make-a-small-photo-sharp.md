@@ -23,7 +23,7 @@ faq:
 
 [Upscayl](https://github.com/upscayl/upscayl) is a free, open source desktop app for Windows, Mac and Linux that makes a small or pixelated photo bigger and cleaner. Its default models return an image four times as wide and tall. It needs a compatible graphics chip and cannot fix blur. Checked 25 Nov 2026.
 
-This guide is on the blog of [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
+This guide is on the blog of [Minions](https://github.com/pixu1980/minions/releases/latest), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
 
 ## What is Upscayl?
 

@@ -10,7 +10,7 @@ type: Non-technical
 primaryKeyword: "grok bot pricing"
 secondaryKeywords: ["grok bot price", "grok bot cost", "is grok bot free", "grok bot free trial", "grok bot supergrok", "grok bot cursor pro", "cheapest way to get grok bot"]
 tags: ["Comparisons", "AI Agents", "Pricing", "Open Source"]
-ogImage: "https://munderdiffl.in/blog/assets/media/grok-bot-pricing/hero.png"
+ogImage: "/blog/assets/media/grok-bot-pricing/hero.png"
 author:
   name: Chaitanya Giri
   initials: CG
@@ -34,7 +34,7 @@ Grok Bot costs $30, $100 or $200 a month on the Premium, Super and Ultra plans t
 
 Grok Bot is SpaceXSI's team of always on AI agents, called Bots. They sign into your apps, do the work on a cloud computer and keep going with your laptop shut. Bloomberg reported [418,000 weekly users](https://www.bloomberg.com/news/articles/2026-09-22/spacexai-s-grok-bot-agent-tops-400-000-users-after-first-month) a month after launch. This page listed SuperGrok and Cursor plans in September; the Grok Bot page now names neither.
 
-If what you want is agents for your work, there is also a free route. [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It uses the AI engines you already have. More on it at the end.
+If what you want is agents for your work, there is also a free route. [Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It uses the AI engines you already have. More on it at the end.
 
 <figure class="mg" data-scene="till"><img src="/blog/assets/media/grok-bot-pricing/till.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a yellow till prints a receipt headed Grok Bot plans, 16 Nov 2026. Three lines print one at a time: Premium $30 / month, Super $100 / month, Ultra $200 / month, then a last line: Teams and Enterprise: included. A mint tick appears beside each line. Tapping the till prints the receipt again."><figcaption>Grok Bot plan prices on x.ai's Grok Bot page, 16 Nov 2026.</figcaption></figure>
 

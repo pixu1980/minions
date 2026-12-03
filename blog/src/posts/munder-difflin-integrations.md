@@ -38,7 +38,7 @@ faq:
 
 Minions integrations let your agents work in the apps you already use, such as Gmail, Google Calendar and Google Drive, without seeing your passwords or keys. The app keeps each key, Nango keeps each sign in, and the app adds what a call needs, so agents never hold either. The pricing page lists integrations under Pro.
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Integrations are in [Minions 0.6.0](/blog/munder-difflin-0-6-0/), and the app's What's new for 0.5.8 says: "Your agents can use 10K+ tools, APIs and MCPs, like Gmail, Google Calendar and Drive. They never see your passwords."
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Integrations are in [Minions 0.6.0](/blog/munder-difflin-0-6-0/), and the app's What's new for 0.5.8 says: "Your agents can use 10K+ tools, APIs and MCPs, like Gmail, Google Calendar and Drive. They never see your passwords."
 
 ## What do integrations bring to your office?
 

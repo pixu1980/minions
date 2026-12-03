@@ -23,7 +23,7 @@ faq:
 
 Our view: T3 Code is the closest of the Orca alternatives, because it is also free, MIT licensed, and runs the agents you already pay for from a desktop or a phone. Checked 19 Nov 2026.
 
-We build [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Head to head: [Orca vs Minions](/blog/orca-vs-munder-difflin/).
+We build [Minions](https://github.com/pixu1980/minions/releases/latest), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Head to head: [Orca vs Minions](/blog/orca-vs-munder-difflin/).
 
 ## What is Orca?
 
@@ -63,7 +63,7 @@ T3 Code is the nearest fit: free, MIT licensed, with desktop, web and phone apps
 
 ## 2. Minions: a team of agents for more than code
 
-Minions is the pick when the work is wider than code. [harnessmd.com](https://harnessmd.com), read 19 Nov 2026, says agents "take on any knowledge work you can describe: research, writing, design, planning, support and operations, and code too." Its [README](https://github.com/HarnessMD/munder-difflin), read the same day, says it "Wraps Claude Code, Antigravity (Gemini), OpenAI Codex" and lists "Per-agent git worktrees. Optional isolation so parallel agents never collide on branches." The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. Setup: [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+Minions is the pick when the work is wider than code. [harnessmd.com](https://harnessmd.com), read 19 Nov 2026, says agents "take on any knowledge work you can describe: research, writing, design, planning, support and operations, and code too." Its [README](https://github.com/pixu1980/minions), read the same day, says it "Wraps Claude Code, Antigravity (Gemini), OpenAI Codex" and lists "Per-agent git worktrees. Optional isolation so parallel agents never collide on branches." The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. Setup: [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Emdash: if your work starts in an issue tracker
 

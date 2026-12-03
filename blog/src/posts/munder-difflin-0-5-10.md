@@ -30,7 +30,7 @@ arrives and sleeps again after <strong>60 minutes</strong> of inactivity, a time
 <strong>drag an agent onto your Cloud Office</strong> to run it there, and drag it back. The rest is fixes,
 listed at the end.</p></div>
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The agents message, route and remember on their own, led by an orchestrator you talk to, on your computer or in a Cloud Office.
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The agents message, route and remember on their own, led by an orchestrator you talk to, on your computer or in a Cloud Office.
 
 Minions 0.5.10 changes how the office starts. Agents from earlier versions stay asleep when the app
 starts, instead of all starting at once. Each one wakes when a message arrives for it or you wake it. Everything below comes from the 0.5.10 release notes, read 17 Nov 2026.
@@ -111,12 +111,12 @@ The rest of 0.5.10 is fixes, grouped here by where you would notice them: the en
 
 ## Get 0.5.10
 
-Download it from [harnessmd.com/download](https://harnessmd.com/download). If this is your first look,
+Download it from [harnessmd.com/download](https://github.com/pixu1980/minions/releases/latest). If this is your first look,
 [your first hour with Minions](/blog/your-first-hour-with-munder-difflin/) is the fastest way in,
 [why we built it](/blog/why-we-built-munder-difflin/) explains the idea behind the office, and the
 [0.5.3 post](/blog/munder-difflin-0-5-3/) covers an earlier release.
 
-A star on [Minions](https://github.com/HarnessMD/munder-difflin) and on the
+A star on [Minions](https://github.com/pixu1980/minions) and on the
 [capabilities list](https://github.com/HarnessMD/awesome-agent-capabilities) helps us reach more people.
 
 <link rel="stylesheet" href="/blog/assets/media/munder-difflin-0-5-10/motion.css"><script defer src="/blog/assets/media/munder-difflin-0-5-10/motion.js"></script>

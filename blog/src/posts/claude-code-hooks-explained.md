@@ -27,7 +27,7 @@ faq:
 
 Claude Code hooks are handlers that Claude Code runs automatically at fixed points in a session: before a tool call (`PreToolUse`), after it succeeds (`PostToolUse`), when Claude finishes a reply (`Stop`) and 30 other events. Each one gets a JSON payload on stdin, and exit code 2 or a JSON reply lets it block or redirect Claude.
 
-You can wire hooks by hand for one session, as this guide shows, or use [Minions](https://harnessmd.com/download), free and open source, which attaches a hook set to every Claude Code agent it launches and turns the events into a live view of the whole team.
+You can wire hooks by hand for one session, as this guide shows, or use [Minions](https://github.com/pixu1980/minions/releases/latest), free and open source, which attaches a hook set to every Claude Code agent it launches and turns the events into a live view of the whole team.
 
 Everything below was checked on 29 Sep 2026 against the official [hooks reference](https://code.claude.com/docs/en/hooks) and Claude Code 2.1.284.
 

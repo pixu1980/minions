@@ -24,7 +24,7 @@ faq:
 
 Our view: Antigravity CLI is the first Gemini CLI alternative to try, because Google moved free users and Google AI Pro and Ultra subscribers to it on 18 Jun 2026. If you would rather leave Google, Claude Code, Codex CLI, OpenCode and Qwen Code are the main options. Checked 4 Nov 2026.
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More pages like this sit in our [Comparisons hub](/blog/topics/comparisons/).
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More pages like this sit in our [Comparisons hub](/blog/topics/comparisons/).
 
 ## What is Gemini CLI, and what does it cost now?
 
@@ -65,7 +65,7 @@ The [models page](https://antigravity.google/docs/models/) lists Gemini 4 Argon,
 
 ## 2. Minions: if one agent at a time is the bottleneck
 
-[Minions](https://harnessmd.com/download) is ours, for several agents on research, writing, ops and code side by side. Engines such as Claude Code, Codex and Gemini CLI do the work, so Gemini CLI can stay as one engine. Slack and webhooks bring jobs in; MCP servers, skills and plugins add tools. Agents run on your computer, or in its Cloud Office, always on, with your computer off. A mobile app is coming soon. See [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+[Minions](https://github.com/pixu1980/minions/releases/latest) is ours, for several agents on research, writing, ops and code side by side. Engines such as Claude Code, Codex and Gemini CLI do the work, so Gemini CLI can stay as one engine. Slack and webhooks bring jobs in; MCP servers, skills and plugins add tools. Agents run on your computer, or in its Cloud Office, always on, with your computer off. A mobile app is coming soon. See [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Claude Code: if you want Anthropic's models
 

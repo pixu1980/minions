@@ -26,7 +26,7 @@ faq:
     a: "No. The agents, schedules and connections run on your own computer, so they stop when it sleeps. Two of our scheduled agents check for mains power first and skip the run on battery."
 ---
 
-We run our own company on [Minions](https://harnessmd.com/download), and these are the AI agent use cases on our floor: fourteen agents, each with one job, one way its work starts and one thing it hands back. Checked against our own records on 14 Oct 2026.
+We run our own company on [Minions](https://github.com/pixu1980/minions/releases/latest), and these are the AI agent use cases on our floor: fourteen agents, each with one job, one way its work starts and one thing it hands back. Checked against our own records on 14 Oct 2026.
 
 Minions is free and open source: a desktop app that runs a team of coding agents such as Claude Code, Codex and Gemini CLI on your own computer. New here? The [install guide](/blog/how-to-install-and-use-munder-difflin/) gets you a working office, [your first hour](/blog/your-first-hour-with-munder-difflin/) covers the first jobs, and the [Guides hub](/blog/topics/guides/) has the rest.
 

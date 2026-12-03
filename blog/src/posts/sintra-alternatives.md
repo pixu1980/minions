@@ -24,7 +24,7 @@ faq:
 
 Our view: Marblism is the closest Sintra alternative, because it also sells a cast of named AI employees to small business owners on one plan. Sintra gives you 12 helpers on the web and in mobile apps, paid up front for one, three or 12 months. Checked 14 Nov 2026.
 
-We make [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Our own agents are in [AI agent use cases from our office](/blog/ai-agent-use-cases-our-office/); more lists are in the [Comparisons hub](/blog/topics/comparisons/).
+We make [Minions](https://github.com/pixu1980/minions/releases/latest), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Our own agents are in [AI agent use cases from our office](/blog/ai-agent-use-cases-our-office/); more lists are in the [Comparisons hub](/blog/topics/comparisons/).
 
 ## What is Sintra?
 
@@ -72,7 +72,7 @@ Marblism sells seven named AI employees on one plan. Its [pricing page](https://
 
 ## 2. Minions: a team of agents on your computer or in the cloud
 
-Minions runs a team of AI agents for research, writing, ops and code. [harnessmd.com](https://harnessmd.com), read 14 Nov 2026, says "Use subscriptions you already pay for to run agents in your personal simulation." Its [README](https://github.com/HarnessMD/munder-difflin) that day says "each agent gets long-term memory, a mailbox, and a desk on a 2D office floor". Work comes in from Slack or a webhook, and agents gain tools through MCP servers, skills and plugins. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off; a mobile app is coming soon. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+Minions runs a team of AI agents for research, writing, ops and code. [harnessmd.com](https://harnessmd.com), read 14 Nov 2026, says "Use subscriptions you already pay for to run agents in your personal simulation." Its [README](https://github.com/pixu1980/minions) that day says "each agent gets long-term memory, a mailbox, and a desk on a 2D office floor". Work comes in from Slack or a webhook, and agents gain tools through MCP servers, skills and plugins. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off; a mobile app is coming soon. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Lindy: one assistant with a model per task
 

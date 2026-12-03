@@ -24,7 +24,7 @@ faq:
 
 Qwen4-Max is the new flagship model from Alibaba's Qwen team, released on 16 Nov 2026 with a 1M token context window, native vision and an API price of $1.50 per million input tokens and $4.50 per million output tokens. You can use it inside Claude Code and Qwen Code today. Checked 16 Nov 2026.
 
-For a team of agents on your own work, [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. This page sticks to what Qwen and QwenCloud publish.
+For a team of agents on your own work, [Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. This page sticks to what Qwen and QwenCloud publish.
 
 ## What is Qwen4-Max?
 
@@ -88,7 +88,7 @@ A way for long agent runs to hand over work in stages. Qwen's post says the agen
 
 ## Where does a team of agents fit?
 
-Qwen pitches Qwen4-Max for long tasks that keep going while you do other work. We think that pairs best with a setup where each agent owns one job and a person approves what ships. In [Minions](https://harnessmd.com/download), agents run on engines such as Claude Code, Codex and Gemini CLI and use MCP servers and skills. If you are new to it, start with [the install guide](/blog/how-to-install-and-use-munder-difflin/). For other recent model launches, see [Kimi K3.1 Pro](/blog/what-is-kimi-k3-1-pro/) and [DeepSeek V4.1 Flash](/blog/deepseek-v4-1-flash-1017/), and for tools that run several agents at once, see [Herdr alternatives](/blog/herdr-alternatives/).
+Qwen pitches Qwen4-Max for long tasks that keep going while you do other work. We think that pairs best with a setup where each agent owns one job and a person approves what ships. In [Minions](https://github.com/pixu1980/minions/releases/latest), agents run on engines such as Claude Code, Codex and Gemini CLI and use MCP servers and skills. If you are new to it, start with [the install guide](/blog/how-to-install-and-use-munder-difflin/). For other recent model launches, see [Kimi K3.1 Pro](/blog/what-is-kimi-k3-1-pro/) and [DeepSeek V4.1 Flash](/blog/deepseek-v4-1-flash-1017/), and for tools that run several agents at once, see [Herdr alternatives](/blog/herdr-alternatives/).
 
 ## Qwen4-Max at a glance, checked 16 Nov 2026
 

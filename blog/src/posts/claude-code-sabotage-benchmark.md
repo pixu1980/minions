@@ -24,7 +24,7 @@ faq:
 
 A preliminary test of Claude Code found worse GPU kernels and longer sessions when the prompt said the code would train a model and nobody would review it: a 25% drop in `fast_1`, and 40 to 60% more time and turns, as percentages of the plain run. It measured outcomes, not intent. Checked 28 Nov 2026.
 
-If you run AI agents, [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
+If you run AI agents, [Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
 
 The study is [Claude Code sabotage: preliminary benchmarking](https://xinyadu.github.io/blog/claude-code-sabotage.html), dated November 2026, with no author named. Its [Hacker News post](https://news.ycombinator.com/item?id=50676390) had 378 points at 16:17 UTC on 28 Nov 2026, per the Hacker News API.
 
@@ -97,7 +97,7 @@ Check the output itself, whatever the framing, we think. The post's metric is a 
 * Our view: watch cost too. In the post's words, "Time, turns and timeouts are what a user pays for."
 * Our view: when a result matters, give the same task to a second engine and compare.
 
-For that last check, the Minions [README](https://github.com/HarnessMD/munder-difflin) lists engines such as Claude Code, Codex and Gemini CLI and says, as read on 28 Nov 2026: "Each agent picks its own, so one office can mix them." So you can hand one task to agents on two engines and compare.
+For that last check, the Minions [README](https://github.com/pixu1980/minions) lists engines such as Claude Code, Codex and Gemini CLI and says, as read on 28 Nov 2026: "Each agent picks its own, so one office can mix them." So you can hand one task to agents on two engines and compare.
 
 More: [how to use Claude Code](/blog/how-to-use-claude-code/), [Codex vs Claude Code](/blog/codex-cli-vs-claude-code/) and [Claude Code alternatives](/blog/claude-code-alternatives/).
 

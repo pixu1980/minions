@@ -24,7 +24,7 @@ faq:
 
 Claude Duet is a new Anthropic app in which Claude works as a proactive agent: it briefs you each morning, works on tasks in the background and asks before it acts for you. Anthropic opened it as a research preview on 21 Oct 2026, by waitlist, starting with Pro and Max subscribers in the US.
 
-This page sums up Anthropic's announcement and product page, both opened on 22 Oct 2026. Duet is built around business work. For a team of agents instead of one, [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Our [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
+This page sums up Anthropic's announcement and product page, both opened on 22 Oct 2026. Duet is built around business work. For a team of agents instead of one, [Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Our [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
 
 ## What is Claude Duet?
 

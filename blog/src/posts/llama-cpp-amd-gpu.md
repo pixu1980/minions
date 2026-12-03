@@ -105,6 +105,6 @@ The post calls llama-cpp-rdna-boosts "a minimal set of changes that you apply ag
 
 ## Can an agent team use your local model?
 
-It can, when the agent app accepts your local engine. [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Its [README](https://github.com/HarnessMD/munder-difflin), read 1 Dec 2026, says: "API keys and local models (Ollama, LM Studio, vLLM) go in Settings → Agents & Models." It does not name llama.cpp. The [install guide](/blog/how-to-install-and-use-munder-difflin/) walks through setup.
+It can, when the agent app accepts your local engine. [Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Its [README](https://github.com/pixu1980/minions), read 1 Dec 2026, says: "API keys and local models (Ollama, LM Studio, vLLM) go in Settings → Agents & Models." It does not name llama.cpp. The [install guide](/blog/how-to-install-and-use-munder-difflin/) walks through setup.
 
 <link rel="stylesheet" href="/blog/assets/media/llama-cpp-amd-gpu/motion.css"><script defer src="/blog/assets/media/llama-cpp-amd-gpu/motion.js"></script>

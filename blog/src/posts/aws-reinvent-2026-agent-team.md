@@ -27,7 +27,7 @@ faq:
 
 AWS re:Invent 2026 runs Monday 30 Nov to Friday 4 Dec in Las Vegas, and the keynotes stream free online. You do not have to watch it all. Read AWS's own news pages once a day and turn them into a short digest for the services your team runs. Checked 30 Nov 2026.
 
-Use the checklist below, or hand the reading to [Minions](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer.
+Use the checklist below, or hand the reading to [Minions](https://github.com/pixu1980/minions/releases/latest), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer.
 
 We are not connected to AWS; every AWS fact below is from AWS's own pages.
 
@@ -138,12 +138,12 @@ Same split as our [Advent of Code 2026 team](/blog/advent-of-code-2026-prep/): a
 
 Install it, hire the five agents, give each its line. Start with [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/), then [your first hour](/blog/your-first-hour-with-munder-difflin/).
 
-Its [README](https://github.com/HarnessMD/munder-difflin), read 30 Nov 2026, lists "Schedules and webhooks. Triggers start work on their own, on a schedule or when a service calls in," so the News Reader can run each morning of the event. It also lists "Slack. Send work from a thread and the answer comes back in the same thread," so your team can ask for the digest in Slack ([setup guide](/blog/connect-slack-to-munder-difflin/)).
+Its [README](https://github.com/pixu1980/minions), read 30 Nov 2026, lists "Schedules and webhooks. Triggers start work on their own, on a schedule or when a service calls in," so the News Reader can run each morning of the event. It also lists "Slack. Send work from a thread and the answer comes back in the same thread," so your team can ask for the digest in Slack ([setup guide](/blog/connect-slack-to-munder-difflin/)).
 
 [harnessmd.com](https://harnessmd.com), read 30 Nov 2026, adds "Close your laptop and a Cloud Office keeps going" and "The free plan lets you use Pro features up to a monthly allowance of work tokens."
 
 More teams: [every agent on our floor](/blog/ai-agent-use-cases-our-office/).
 
-Get [Minions](https://harnessmd.com/download) today, and your first digest can be ready after the Developer Keynote.
+Get [Minions](https://github.com/pixu1980/minions/releases/latest) today, and your first digest can be ready after the Developer Keynote.
 
 <link rel="stylesheet" href="/blog/assets/media/aws-reinvent-2026-agent-team/motion.css"><script defer src="/blog/assets/media/aws-reinvent-2026-agent-team/motion.js"></script>

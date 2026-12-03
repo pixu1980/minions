@@ -24,7 +24,7 @@ faq:
 
 Our view: Stagehand is the closest Browser Use alternative, because it is also an open source library where an AI model works in a real browser, local Chrome included. Checked 16 Nov 2026.
 
-We make [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More lists sit in the [Comparisons hub](/blog/topics/comparisons/) and [OmniAgent alternatives](/blog/omniagent-alternatives/).
+We make [Minions](https://github.com/pixu1980/minions/releases/latest), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More lists sit in the [Comparisons hub](/blog/topics/comparisons/) and [OmniAgent alternatives](/blog/omniagent-alternatives/).
 
 ## What is Browser Use?
 

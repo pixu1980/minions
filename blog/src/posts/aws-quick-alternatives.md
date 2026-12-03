@@ -22,9 +22,9 @@ faq:
     a: "Minions is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Its README, read 30 Nov 2026, says you \"use the subscriptions you already pay for\" to run it. AWS Quick itself also has a Free plan."
 ---
 
-The best AWS Quick alternatives are Microsoft 365 Copilot if your team works in Word and Outlook, [Minions](https://harnessmd.com/download) for a team of agents on your own computer, Gemini in Google Workspace for Gmail and Docs teams, ChatGPT Business for OpenAI's assistant, and Notion AI if your docs live in Notion. Checked 30 Nov 2026.
+The best AWS Quick alternatives are Microsoft 365 Copilot if your team works in Word and Outlook, [Minions](https://github.com/pixu1980/minions/releases/latest) for a team of agents on your own computer, Gemini in Google Workspace for Gmail and Docs teams, ChatGPT Business for OpenAI's assistant, and Notion AI if your docs live in Notion. Checked 30 Nov 2026.
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Every fact below comes from pages opened on 30 Nov 2026.
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Every fact below comes from pages opened on 30 Nov 2026.
 
 ## What did AWS launch for Quick on 30 Nov 2026?
 
@@ -54,7 +54,7 @@ Microsoft's [docs](https://learn.microsoft.com/en-us/copilot/plan/copilot-overvi
 
 ### 2. Minions
 
-[Minions](https://harnessmd.com/download) runs a team of AI agents on your own computer. Its [README](https://github.com/HarnessMD/munder-difflin), read 30 Nov 2026, says you "hand them work in plain words: research, writing, analysis, planning, support, operations, and code too." Agents run on engines such as Claude Code, Codex and Gemini CLI, take MCP servers, skills and plugins, and connect through Slack and webhooks. The Cloud Office keeps agents working in the cloud, always on, with your computer off.
+[Minions](https://github.com/pixu1980/minions/releases/latest) runs a team of AI agents on your own computer. Its [README](https://github.com/pixu1980/minions), read 30 Nov 2026, says you "hand them work in plain words: research, writing, analysis, planning, support, operations, and code too." Agents run on engines such as Claude Code, Codex and Gemini CLI, take MCP servers, skills and plugins, and connect through Slack and webhooks. The Cloud Office keeps agents working in the cloud, always on, with your computer off.
 
 ### 3. Gemini in Google Workspace
 

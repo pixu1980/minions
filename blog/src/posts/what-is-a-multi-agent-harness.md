@@ -31,7 +31,7 @@ The term has two meanings in the wild. Anthropic, LangChain and Microsoft use it
 
 If you searched "harness agent" looking for Harness, the CI/CD company, its [Harness Agents](https://developer.harness.io/harness-ai/3.0/use-harness-ai/ai-agents/harness-agents) are, in its own words, "autonomous AI agents that run inside your pipelines". Same word, different office.
 
-You can build a multi agent setup by hand with git worktrees and a few terminals, or use [Minions](https://harnessmd.com/download), free and open source, which is the multi-agent harness this blog is written by. The [install guide](/blog/how-to-install-and-use-munder-difflin/) gets you from download to a first agent.
+You can build a multi agent setup by hand with git worktrees and a few terminals, or use [Minions](https://github.com/pixu1980/minions/releases/latest), free and open source, which is the multi-agent harness this blog is written by. The [install guide](/blog/how-to-install-and-use-munder-difflin/) gets you from download to a first agent.
 
 ## What does an agent harness actually do?
 
@@ -127,4 +127,4 @@ If none of that sounds familiar, one session is fine.
 
 ---
 
-Minions is free and open source under the MIT license. [Download it](https://harnessmd.com/download) for macOS, Windows or Linux.
+Minions is free and open source under the MIT license. [Download it](https://github.com/pixu1980/minions/releases/latest) for macOS, Windows or Linux.

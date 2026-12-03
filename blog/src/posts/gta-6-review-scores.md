@@ -99,6 +99,6 @@ We think three groups should check first:
 
 Player reviews are not in yet; if you trust players over critics, wait for the user score.
 
-For these numbers in a morning note, [the GTA 6 tracker guide](/blog/gta-6-tracker/) sets that up with agents in [Minions](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. New to it? Start with [your first hour](/blog/your-first-hour-with-munder-difflin/).
+For these numbers in a morning note, [the GTA 6 tracker guide](/blog/gta-6-tracker/) sets that up with agents in [Minions](https://github.com/pixu1980/minions/releases/latest), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. New to it? Start with [your first hour](/blog/your-first-hour-with-munder-difflin/).
 
 <link rel="stylesheet" href="/blog/assets/media/gta-6-review-scores/motion.css"><script defer src="/blog/assets/media/gta-6-review-scores/motion.js"></script>

@@ -24,7 +24,7 @@ faq:
 
 Our view: Gemini 4 Argon is worth a test on your longest agent jobs, but the launch price is a countdown. Google put Gemini 4 Argon on general release on 13 October 2026 at $2 input and $10 output per 1M tokens through 30 November 2026. Checked 13 Oct 2026.
 
-New models end up inside the agents you run. [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It runs engines such as Claude Code, Codex and Gemini CLI. Gemini 4 Argon is already in the app's model pickers for Antigravity and Cursor, added by a [pull request](https://github.com/HarnessMD/munder-difflin/pull/738) merged on 13 Oct 2026. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup, and the [Concepts hub](/blog/topics/concepts/) explains the terms.
+New models end up inside the agents you run. [Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It runs engines such as Claude Code, Codex and Gemini CLI. Gemini 4 Argon is already in the app's model pickers for Antigravity and Cursor, added by a [pull request](https://github.com/pixu1980/minions/pull/738) merged on 13 Oct 2026. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup, and the [Concepts hub](/blog/topics/concepts/) explains the terms.
 
 ## What is Gemini 4 Argon?
 

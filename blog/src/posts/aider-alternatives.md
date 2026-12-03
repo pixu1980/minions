@@ -21,7 +21,7 @@ faq:
 
 Our view: OpenCode is the best Aider alternative, because it is an MIT licensed agent that runs in your terminal and works with many model providers. People look elsewhere because Aider's repo shows no commits since 22 May 2026 and no PyPI release since 12 Feb 2026, checked 20 Nov 2026.
 
-We make [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More in our [best AI coding agents](/blog/best-ai-coding-agents/) hub and the pinned [Herdr alternatives](/blog/herdr-alternatives/) guide.
+We make [Minions](https://github.com/pixu1980/minions/releases/latest), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More in our [best AI coding agents](/blog/best-ai-coding-agents/) hub and the pinned [Herdr alternatives](/blog/herdr-alternatives/) guide.
 
 ## What is Aider?
 
@@ -45,7 +45,7 @@ OpenCode's [README](https://github.com/anomalyco/opencode), read 20 Nov 2026, ca
 
 ## 2. Minions: a team of agents on the engines you pick
 
-Minions runs a team of agents, and each can run its own engine, such as Claude Code, Codex or Gemini CLI. Its [README](https://github.com/HarnessMD/munder-difflin), read 20 Nov 2026, says "Each agent runs the real CLI you already use, signed in with your own plan" and "Each agent picks its own, so one office can mix them." You hand them "research, writing, analysis, planning, support, operations, and code too." Agents can use MCP servers, skills and plugins, and take work from Slack or webhooks. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. We think it suits Aider users who want several agents on code and the work around it. Setup: [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+Minions runs a team of agents, and each can run its own engine, such as Claude Code, Codex or Gemini CLI. Its [README](https://github.com/pixu1980/minions), read 20 Nov 2026, says "Each agent runs the real CLI you already use, signed in with your own plan" and "Each agent picks its own, so one office can mix them." You hand them "research, writing, analysis, planning, support, operations, and code too." Agents can use MCP servers, skills and plugins, and take work from Slack or webhooks. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. We think it suits Aider users who want several agents on code and the work around it. Setup: [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Qwen Code: any provider or local model
 

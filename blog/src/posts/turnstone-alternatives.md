@@ -25,7 +25,7 @@ faq:
 
 Our view: Claude Cowork is the closest Turnstone alternative for most people, because it runs AI teammates for everyday work on a Claude plan you may already pay for. Turnstone runs AI agents on a Mac, on plans you already pay for; its Cloud add on is still "Coming soon". Checked 11 Nov 2026 and again 19 Nov 2026.
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Our pinned [Herdr alternatives](/blog/herdr-alternatives/) guide and the [Comparisons hub](/blog/topics/comparisons/) cover the wider field.
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Our pinned [Herdr alternatives](/blog/herdr-alternatives/) guide and the [Comparisons hub](/blog/topics/comparisons/) cover the wider field.
 
 ## What is Turnstone?
 
@@ -73,7 +73,7 @@ Cowork does Turnstone's job inside Claude. Anthropic's [Cowork guide](https://su
 
 ## 2. Minions: free, open source, three systems
 
-Minions is ours, and it runs on Windows and Linux as well as macOS. Its [README](https://github.com/HarnessMD/munder-difflin), read 19 Nov 2026, says it "works with the subscriptions you already pay for, on their hourly limits" and offers a download "for macOS, Windows or Linux". Work can arrive from Slack or a webhook, and agents add tools through MCP servers, skills and plugins. Minions' Cloud Office runs agents in the cloud, always on, so work goes on with your computer off; a mobile app is coming soon. It suits research, writing, ops and code. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+Minions is ours, and it runs on Windows and Linux as well as macOS. Its [README](https://github.com/pixu1980/minions), read 19 Nov 2026, says it "works with the subscriptions you already pay for, on their hourly limits" and offers a download "for macOS, Windows or Linux". Work can arrive from Slack or a webhook, and agents add tools through MCP servers, skills and plugins. Minions' Cloud Office runs agents in the cloud, always on, so work goes on with your computer off; a mobile app is coming soon. It suits research, writing, ops and code. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Grok Bot: the one Turnstone measures itself against
 

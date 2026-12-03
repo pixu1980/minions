@@ -27,7 +27,7 @@ faq:
 
 The Game Awards 2026 is on Thursday 10 December 2026 at the Peacock Theater in Los Angeles, per [Wikipedia](https://en.wikipedia.org/wiki/The_Game_Awards_2026). Below is a ready plan for your predictions, a watch party, clips and a recap, with the nominees filled in. Checked 2 Dec 2026.
 
-Do it by hand below, or hand the reading and drafting to [Minions](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer.
+Do it by hand below, or hand the reading and drafting to [Minions](https://github.com/pixu1980/minions/releases/latest), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer.
 
 ## When and where is The Game Awards 2026?
 
@@ -126,10 +126,10 @@ You get back a nominee sheet, a predictions script, a party plan, a recap draft 
 
 Install it, hire the five agents and give the Recap Writer a schedule. Start with [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/), then hire the team as in [your first hour](/blog/your-first-hour-with-munder-difflin/).
 
-Its [README](https://github.com/HarnessMD/munder-difflin), read 2 Dec 2026, lists "Schedules and webhooks. Triggers start work on their own, on a schedule or when a service calls in." One schedule on Friday 11 December can have the Recap Writer check the winners list and draft your recap. [harnessmd.com](https://harnessmd.com), read 2 Dec 2026, adds "Close your laptop and a Cloud Office keeps going". It says Pro adds "a task board, an inbox, automations" among other things, and "The free plan lets you use Pro features up to a monthly allowance of work tokens."
+Its [README](https://github.com/pixu1980/minions), read 2 Dec 2026, lists "Schedules and webhooks. Triggers start work on their own, on a schedule or when a service calls in." One schedule on Friday 11 December can have the Recap Writer check the winners list and draft your recap. [harnessmd.com](https://harnessmd.com), read 2 Dec 2026, adds "Close your laptop and a Cloud Office keeps going". It says Pro adds "a task board, an inbox, automations" among other things, and "The free plan lets you use Pro features up to a monthly allowance of work tokens."
 
 More teams like this: [every agent on our floor](/blog/ai-agent-use-cases-our-office/).
 
-Get [Minions](https://harnessmd.com/download) before Thursday and have your predictions script drafted before the show.
+Get [Minions](https://github.com/pixu1980/minions/releases/latest) before Thursday and have your predictions script drafted before the show.
 
 <link rel="stylesheet" href="/blog/assets/media/the-game-awards-2026-content-plan/motion.css"><script defer src="/blog/assets/media/the-game-awards-2026-content-plan/motion.js"></script>

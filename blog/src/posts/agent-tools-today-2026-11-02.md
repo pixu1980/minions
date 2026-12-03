@@ -14,7 +14,7 @@ tags: ["Daily Brief", "Codex", "Skills", "Security"]
 
 Agent tools today, 2 Nov 2026, in one line: OpenAI told subscribers, by BleepingComputer's account, that ChatGPT and Codex will draw from one allowance, Memdoor showed five small models matching a published harness, and T3 Code took 3,094 GitHub stars in a day. It covers 1 to 2 Nov, checked 2 Nov. An earlier edition is [31 Oct](/blog/agent-tools-today-2026-10-31/).
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It is not ranked in the lists below.
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It is not ranked in the lists below.
 
 <figure class="mg" data-scene="washing"><img src="/blog/assets/media/agent-tools-today-2026-11-02/washing.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, three cards hang from pegs on a washing line and swing in a light breeze. The first reads ChatGPT and Codex with a tag One allowance. The second reads Memdoor with a tag Five small models. The third reads T3 Code with a tag 3,094 stars in a day. Tapping a card makes it swing."><figcaption>The day's three lead items, from BleepingComputer's report, Memdoor's README and GitHub trending, read 2 Nov 2026.</figcaption></figure>
 

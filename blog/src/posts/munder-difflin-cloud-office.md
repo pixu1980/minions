@@ -42,7 +42,7 @@ faq:
 
 The Minions Cloud Office is a second office that runs on our servers instead of your laptop. Its agents, schedules and webhooks keep working while your computer sleeps, the battery dies or the lid is shut. It comes with the Max plan, and Teams can add one to some or all seats.
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The free plan lets you use Pro features up to a monthly allowance of work tokens. The Cloud Office is one of the paid features in [Minions 0.6.0](/blog/munder-difflin-0-6-0/). New to the app? Start with [how to install Minions](/blog/how-to-install-and-use-munder-difflin/).
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The free plan lets you use Pro features up to a monthly allowance of work tokens. The Cloud Office is one of the paid features in [Minions 0.6.0](/blog/munder-difflin-0-6-0/). New to the app? Start with [how to install Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## What does the Cloud Office bring?
 

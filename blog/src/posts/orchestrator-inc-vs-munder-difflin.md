@@ -24,7 +24,7 @@ faq:
 
 Our view: pick Orchestrator.inc if your day is pull requests and CI, and Minions if you want a team of agents for research, writing, ops and code on your own computer. Both are free and open source for local use. Checked 6 Nov 2026.
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More pages like this sit in our [Comparisons hub](/blog/topics/comparisons/).
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More pages like this sit in our [Comparisons hub](/blog/topics/comparisons/).
 
 ## What is Orchestrator.inc?
 
@@ -38,7 +38,7 @@ The repo description says "Supports Claude Code, Codex & 35+ coding agents" and 
 
 ## What is Minions?
 
-Minions is a desktop app where a team of AI agents takes research, writing, email, ops and code, on your own computer. Agents can also run in its Cloud Office, always on, with your computer off. Its [README](https://github.com/HarnessMD/munder-difflin), read 6 Nov 2026, describes "A GOD orchestrator you talk to. It routes tasks, adjudicates traffic, and escalates only what needs a human."
+Minions is a desktop app where a team of AI agents takes research, writing, email, ops and code, on your own computer. Agents can also run in its Cloud Office, always on, with your computer off. Its [README](https://github.com/pixu1980/minions), read 6 Nov 2026, describes "A GOD orchestrator you talk to. It routes tasks, adjudicates traffic, and escalates only what needs a human."
 
 It runs on engines such as Claude Code, Codex and Gemini CLI. Work can come in from Slack and webhooks, and agents pick up tools through MCP servers, skills and plugins. The README offers downloads "for macOS, Windows or Linux". A mobile app is coming soon. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 

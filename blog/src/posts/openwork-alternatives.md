@@ -24,7 +24,7 @@ faq:
 
 Our view: Eigent is the closest OpenWork alternative, because it is also a free, open source Cowork style desktop app where agents work on your own files with the model you choose. OpenWork itself stays a strong pick for teams that want to share skills and MCP servers. Checked 14 Nov 2026.
 
-We make [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More lists sit in the [Comparisons hub](/blog/topics/comparisons/) and our pillar, [OmniAgent alternatives](/blog/omniagent-alternatives/).
+We make [Minions](https://github.com/pixu1980/minions/releases/latest), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More lists sit in the [Comparisons hub](/blog/topics/comparisons/) and our pillar, [OmniAgent alternatives](/blog/omniagent-alternatives/).
 
 ## What is OpenWork?
 
@@ -64,7 +64,7 @@ Eigent is a free, open source Cowork desktop app with a team of agents. Its [REA
 
 ## 2. Minions: a team of agents for all kinds of work
 
-Minions runs a team of AI agents on your computer, or in the Cloud Office. Its [README](https://github.com/HarnessMD/munder-difflin), read 14 Nov 2026, says "Agents that message, route, and remember, coordinated by your clone (Michael)". Agents take work from Slack or webhooks and use MCP servers, skills and plugins. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. A mobile app is coming soon. We think it suits research, writing, ops and code in one team. Setup: [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+Minions runs a team of AI agents on your computer, or in the Cloud Office. Its [README](https://github.com/pixu1980/minions), read 14 Nov 2026, says "Agents that message, route, and remember, coordinated by your clone (Michael)". Agents take work from Slack or webhooks and use MCP servers, skills and plugins. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. A mobile app is coming soon. We think it suits research, writing, ops and code in one team. Setup: [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. AionUi: one app over many agent CLIs
 

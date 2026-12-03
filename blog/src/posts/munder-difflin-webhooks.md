@@ -38,7 +38,7 @@ faq:
 
 Minions webhooks let Zapier, GitHub, Linear, Telegram or your own code start work in your office with one web call. Each accepted call becomes a task for your orchestrator or for the agent you pick. Webhooks come with Pro, which gives each one a permanent address that keeps calls while your computer is off.
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Webhooks with a permanent address are new in [Minions 0.6.0](/blog/munder-difflin-0-6-0/). The free plan lets you use Pro features up to a monthly allowance of work tokens. New to the app? Start with [how to install Minions](/blog/how-to-install-and-use-munder-difflin/).
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Webhooks with a permanent address are new in [Minions 0.6.0](/blog/munder-difflin-0-6-0/). The free plan lets you use Pro features up to a monthly allowance of work tokens. New to the app? Start with [how to install Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## What do webhooks bring to your office?
 

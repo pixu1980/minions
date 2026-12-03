@@ -23,7 +23,7 @@ faq:
 
 Our view: LangGraph is the best CrewAI alternative for Python, and Mastra is the best for TypeScript. People look elsewhere for another language, lower level control, or a team of agents without writing code. CrewAI is a Python framework, and its cloud runs from a free Basic plan to a Custom Enterprise plan, checked 24 Nov 2026.
 
-We make [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More: [open source AI agents](/blog/open-source-ai-agents/), [Herdr alternatives](/blog/herdr-alternatives/) and [CrewAI and AutoGen vs a local agent harness](/blog/crewai-autogen-vs-a-local-agent-harness/).
+We make [Minions](https://github.com/pixu1980/minions/releases/latest), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More: [open source AI agents](/blog/open-source-ai-agents/), [Herdr alternatives](/blog/herdr-alternatives/) and [CrewAI and AutoGen vs a local agent harness](/blog/crewai-autogen-vs-a-local-agent-harness/).
 
 ## What is CrewAI?
 
@@ -47,7 +47,7 @@ We think LangGraph suits teams that want to draw the graph themselves. Its [READ
 
 ## 2. Minions: a team of agents without framework code
 
-Minions is an app, not a framework: you do not write your agents in Python. Its [README](https://github.com/HarnessMD/munder-difflin), read 24 Nov 2026, says "Use the subscriptions you already pay for to run an office of AI agents on your own computer." and "You hire agents, give each one a role, a face and a model, and hand them work in plain words: research, writing, analysis, planning, support, operations, and code too." It says "Each agent runs the real CLI you already use, signed in with your own plan", and its engines include Claude Code, Codex and Gemini CLI. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. Setup: [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+Minions is an app, not a framework: you do not write your agents in Python. Its [README](https://github.com/pixu1980/minions), read 24 Nov 2026, says "Use the subscriptions you already pay for to run an office of AI agents on your own computer." and "You hire agents, give each one a role, a face and a model, and hand them work in plain words: research, writing, analysis, planning, support, operations, and code too." It says "Each agent runs the real CLI you already use, signed in with your own plan", and its engines include Claude Code, Codex and Gemini CLI. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. Setup: [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. OpenAI Agents SDK: handoffs between agents
 

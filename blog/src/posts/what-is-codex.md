@@ -24,7 +24,7 @@ faq:
 
 Codex is OpenAI's coding agent: it reads your repo, edits files and runs commands to finish a task. It runs in your terminal, your editor, the ChatGPT desktop app and Codex Cloud on OpenAI's machines. ChatGPT Free, Go, Plus, Pro, Business, Edu and Enterprise include it. Checked 15 Oct 2026.
 
-You can run Codex on its own, or inside [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Its agents run on engines such as Claude Code, Codex and Gemini CLI. If several agents on one repo is new to you, [what an agent harness is](/blog/what-is-a-multi-agent-harness/) explains the setup.
+You can run Codex on its own, or inside [Minions](https://github.com/pixu1980/minions/releases/latest), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Its agents run on engines such as Claude Code, Codex and Gemini CLI. If several agents on one repo is new to you, [what an agent harness is](/blog/what-is-a-multi-agent-harness/) explains the setup.
 
 ## What is OpenAI Codex?
 

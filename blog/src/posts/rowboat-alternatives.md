@@ -24,7 +24,7 @@ faq:
 
 Our view: AnythingLLM is the closest alternative to Rowboat's desktop app, because it is also a free, open source desktop app that runs on your computer and remembers your work. Rowboat, from Y Combinator's Summer 2024 batch, pairs a desktop coworker that builds a local knowledge graph with Spaces, a group chat for agent teams. Checked 13 Nov 2026.
 
-We make [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. See also our pinned [Herdr alternatives](/blog/herdr-alternatives/) guide, the [Comparisons hub](/blog/topics/comparisons/) and [open source AI agents](/blog/open-source-ai-agents/).
+We make [Minions](https://github.com/pixu1980/minions/releases/latest), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. See also our pinned [Herdr alternatives](/blog/herdr-alternatives/) guide, the [Comparisons hub](/blog/topics/comparisons/) and [open source AI agents](/blog/open-source-ai-agents/).
 
 ## What is Rowboat?
 
@@ -70,7 +70,7 @@ AnythingLLM is a free, open source AI app that learns from your files on your co
 
 ## 2. Minions: a team of agents on your own computer
 
-We build this one. Its [README](https://github.com/HarnessMD/munder-difflin), read 13 Nov 2026, says "each agent gets long-term memory, a mailbox, and a desk on a 2D office floor". Work arrives from Slack or a webhook, and agents gain tools through MCP servers, skills and plugins. Agents run on your computer, or in our Cloud Office, always on, with your computer off; a mobile app is coming soon. We think it suits several agents sharing research, writing, ops and code. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
+We build this one. Its [README](https://github.com/pixu1980/minions), read 13 Nov 2026, says "each agent gets long-term memory, a mailbox, and a desk on a 2D office floor". Work arrives from Slack or a webhook, and agents gain tools through MCP servers, skills and plugins. Agents run on your computer, or in our Cloud Office, always on, with your computer off; a mobile app is coming soon. We think it suits several agents sharing research, writing, ops and code. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Eigent: an agent workforce on your desktop
 

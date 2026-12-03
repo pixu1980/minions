@@ -36,7 +36,7 @@ faq:
 
 <div class="callout tldr"><span class="ic">TL;DR</span><p>Minions Office Memory is the memory your agents share, and they search it by meaning. On Pro, a private cloud copy of its text lets Claude, ChatGPT, Grok or Gemini search it while your computer is off.</p></div>
 
-[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Its Office Memory is what your agents remember, searched by meaning, plus a private cloud copy on Pro that your AI app can search while your computer is off.
+[Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Its Office Memory is what your agents remember, searched by meaning, plus a private cloud copy on Pro that your AI app can search while your computer is off.
 
 The cloud copy is new in [Minions 0.6.0](/blog/munder-difflin-0-6-0/). New to the app? Start with [how to install Minions](/blog/how-to-install-and-use-munder-difflin/).
 

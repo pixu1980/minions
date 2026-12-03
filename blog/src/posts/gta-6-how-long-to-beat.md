@@ -102,6 +102,6 @@ Every night instead: 7, 14 or 21 hours a week, so about 11, 6 or 4 weeks. At IGN
 
 ## How do you keep work moving while you play?
 
-Set the work up so it moves while you play, then approve it in minutes. [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Agents prepare the repetitive work and you approve what goes out. [Our day off guide](/blog/gta-6-day-off-work/) shows that setup without a fake excuse, [the launch week playbook](/blog/gta-6-productivity/) does it for a whole team, and [your first hour with it](/blog/your-first-hour-with-munder-difflin/) covers the install.
+Set the work up so it moves while you play, then approve it in minutes. [Minions](https://github.com/pixu1980/minions/releases/latest) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Agents prepare the repetitive work and you approve what goes out. [Our day off guide](/blog/gta-6-day-off-work/) shows that setup without a fake excuse, [the launch week playbook](/blog/gta-6-productivity/) does it for a whole team, and [your first hour with it](/blog/your-first-hour-with-munder-difflin/) covers the install.
 
 <link rel="stylesheet" href="/blog/assets/media/gta-6-how-long-to-beat/motion.css"><script defer src="/blog/assets/media/gta-6-how-long-to-beat/motion.js"></script>
