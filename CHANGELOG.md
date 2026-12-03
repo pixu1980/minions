@@ -4,6 +4,25 @@ All notable changes to this project are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.6.3] — the upgrade keeps its hive
+
+0.6.2 was the first release with installers. This one fixes what that exposed: an installed copy of
+the app before the rename found itself with a different data folder.
+
+### Fixed
+
+- **An upgrade keeps its data.** Electron derives the userData folder from the product name, so the
+  rename moved it and an installed copy looked like a fresh install. `src/main/legacyHome.ts` adopts
+  the old folder once, before anything reads the path, keeps a first run alone, and merges instead
+  of overwriting when the new folder already holds something.
+- **Blog links point here.** The posts' download, blog and repository links no longer leave for the
+  project this code came from.
+
+### Under the hood
+
+- **Dependency updates have a channel.** Dependabot watches the app, the blog and the workflows, with
+  minor and patch bumps grouped into one pull request per ecosystem.
+
 ## [0.6.2] — Minions on its own
 
 The fork stops depending on the project it started from, and ships installers from its own
@@ -29,9 +48,6 @@ releases.
 
 ### Fixed
 
-- **An upgrade keeps its data.** Electron derives the userData folder from the product name, so the
-  rename moved it and an installed copy looked like a fresh install. `src/main/legacyHome.ts` adopts
-  the old folder once, before anything reads the path, and leaves a first run alone.
 - **The release gate survives the rename.** `check-release-links` accepts the `Minions-` prefix,
   checks the README version badge, and fails when a release note points at a vendor host.
 - **A CI macOS build is ad-hoc signed.** A runner has no certificate, and electron-builder skips its

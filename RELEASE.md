@@ -1,41 +1,33 @@
 <!-- RELEASE RUNNER: releases are built by .github/workflows/release.yml, which attaches the installers and their checksums to this release. Pushing a v* tag publishes this file as the release body. This comment is not rendered in the published notes. -->
-# Minions v0.6.2
+# Minions v0.6.3
 
 **This build stands on its own.** The app, the update feed, the model catalog and every help link
 now point at this repository. Nothing is read from, or sent to, the project this code started from.
 
 ---
 
-## What changed in 0.6.2
+## What changed in 0.6.3
 
-### The fork is the product now
+### An upgrade keeps its hive
 
-- **Updates come from here.** The update check polls this repository's releases, and a notice opens
-  this repository's release page. Installed copies will no longer be offered a build from anywhere
-  else.
-- **The model catalog and the Settings hero load from here.** They are read from `docs/` on `main`,
-  so a model or a piece of plan copy ships as an edit to this repository, with no upstream in the
-  path.
-- **Links inside the app stay inside the app.** The local-models help links open the source files in
-  this repository instead of a vendor blog.
-- **One identity file.** The name, the repository, the release URLs and the HTTP user agent live in
-  `src/shared/identity.ts`. Moving this project to another repository is an edit there, not a hunt
-  through the main process.
+Electron derives the data folder from the product name, and the rename moved it. Anyone who had the
+app installed before it was called Minions started 0.6.2 with an empty office while the real hive sat
+on disk under the old name. On the first start of this version that folder is adopted — moved into
+place, before anything reads it — so agents, memory, history and settings are all there.
 
-### Releases carry installers again
+If the new folder already holds something, nothing is overwritten: the old data is copied in beside
+it and the original is left where it is.
 
-- Every `v*` tag builds macOS, Windows and Linux in CI and attaches the installers plus a SHA-256
-  checksum file per platform. macOS ships one build per architecture, each signed ad-hoc at the
-  end of packaging, because a universal merge happens after the point where a hook can sign.
-- Releases before this one were source-only. From 0.6.2 the download table below is the supported
-  way to install without a toolchain.
+### Links inside the posts
 
-### Fixed while doing it
+The blog's download links, cross-post links and repository links point at this repository now. The
+prose that still names the old domains is the remaining editorial pass.
 
-- The release gate understands the `Minions-` artifact prefix, checks the README version badge, and
-  refuses a release note that points back at the old vendor hosts.
-- `package.json` now declares the MIT licence and this repository as its home, and the README no
-  longer advertises a paid edition or a community the fork does not run.
+### Still true from 0.6.2
+
+- Updates, the model catalog, the Settings hero and the in-app help links all read from here.
+- One identity file (`src/shared/identity.ts`) holds the name, repository and URLs.
+- Every release carries installers with a SHA-256 checksum per platform.
 
 ---
 
@@ -43,10 +35,10 @@ now point at this repository. Nothing is read from, or sent to, the project this
 
 | Platform | File |
 | --- | --- |
-| macOS, Apple Silicon | [Minions-0.6.2-mac-arm64.dmg](https://github.com/pixu1980/minions/releases/latest/download/Minions-0.6.2-mac-arm64.dmg) |
-| macOS, Intel | [Minions-0.6.2-mac-x64.dmg](https://github.com/pixu1980/minions/releases/latest/download/Minions-0.6.2-mac-x64.dmg) |
-| Windows (installer) | [Minions-0.6.2-win-x64-setup.exe](https://github.com/pixu1980/minions/releases/latest/download/Minions-0.6.2-win-x64-setup.exe) |
-| Linux (AppImage) | [Minions-0.6.2-linux-x86_64.AppImage](https://github.com/pixu1980/minions/releases/latest/download/Minions-0.6.2-linux-x86_64.AppImage) |
+| macOS, Apple Silicon | [Minions-0.6.3-mac-arm64.dmg](https://github.com/pixu1980/minions/releases/latest/download/Minions-0.6.3-mac-arm64.dmg) |
+| macOS, Intel | [Minions-0.6.3-mac-x64.dmg](https://github.com/pixu1980/minions/releases/latest/download/Minions-0.6.3-mac-x64.dmg) |
+| Windows (installer) | [Minions-0.6.3-win-x64-setup.exe](https://github.com/pixu1980/minions/releases/latest/download/Minions-0.6.3-win-x64-setup.exe) |
+| Linux (AppImage) | [Minions-0.6.3-linux-x86_64.AppImage](https://github.com/pixu1980/minions/releases/latest/download/Minions-0.6.3-linux-x86_64.AppImage) |
 
 Each build is attached with a `SHA256SUMS-*.txt`. Verify before you run:
 
