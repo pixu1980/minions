@@ -14,7 +14,6 @@ Works with Claude, ChatGPT, Grok, Gemini and more. Free and open source.
   <a href="./CHANGELOG.md"><img alt="Version: 0.6.2" src="https://img.shields.io/badge/version-0.6.2-F4D35E.svg?style=flat-square&labelColor=6E1423"></a>
   <img alt="Platform: macOS | Windows | Linux" src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-F4F1EA.svg?style=flat-square&labelColor=6E1423">
   <a href="./CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-F4D35E.svg?style=flat-square&labelColor=6E1423"></a>
-  <a href="https://discord.gg/SEDzP5ZPk5"><img alt="Discord" src="https://img.shields.io/badge/Discord-join%20the%20office-F4D35E.svg?style=flat-square&labelColor=6E1423"></a>
 </p>
 
 </div>
@@ -114,7 +113,7 @@ Installers are built and attached to every release by
 [the release workflow](https://github.com/pixu1980/minions/releases). A macOS build is signed
 ad-hoc and **not notarized**, so the first open needs right click → **Open** (or
 `xattr -dr com.apple.quarantine /Applications/Minions.app`). Windows and Linux builds are unsigned
-too, and both are attached with a SHA-256 checksum.
+too, and every installer is attached with a SHA-256 checksum.
 
 ## Build from source
 
