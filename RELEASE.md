@@ -25,7 +25,8 @@ now point at this repository. Nothing is read from, or sent to, the project this
 ### Releases carry installers again
 
 - Every `v*` tag builds macOS, Windows and Linux in CI and attaches the installers plus a SHA-256
-  checksum file. There is no vendor download page in the way.
+  checksum file per platform. macOS ships one build per architecture, each signed ad-hoc at the
+  end of packaging, because a universal merge happens after the point where a hook can sign.
 - Releases before this one were source-only. From 0.6.2 the download table below is the supported
   way to install without a toolchain.
 
@@ -42,7 +43,8 @@ now point at this repository. Nothing is read from, or sent to, the project this
 
 | Platform | File |
 | --- | --- |
-| macOS (universal) | [Minions-0.6.2-mac-universal.dmg](https://github.com/pixu1980/minions/releases/latest/download/Minions-0.6.2-mac-universal.dmg) |
+| macOS, Apple Silicon | [Minions-0.6.2-mac-arm64.dmg](https://github.com/pixu1980/minions/releases/latest/download/Minions-0.6.2-mac-arm64.dmg) |
+| macOS, Intel | [Minions-0.6.2-mac-x64.dmg](https://github.com/pixu1980/minions/releases/latest/download/Minions-0.6.2-mac-x64.dmg) |
 | Windows (installer) | [Minions-0.6.2-win-x64-setup.exe](https://github.com/pixu1980/minions/releases/latest/download/Minions-0.6.2-win-x64-setup.exe) |
 | Linux (AppImage) | [Minions-0.6.2-linux-x86_64.AppImage](https://github.com/pixu1980/minions/releases/latest/download/Minions-0.6.2-linux-x86_64.AppImage) |
 

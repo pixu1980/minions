@@ -1,17 +1,20 @@
-// electron-builder `afterPack` hook — sign the macOS bundle ad-hoc when there is
-// no certificate to sign it with.
+// electron-builder `afterPack` hook — give the macOS bundle an ad-hoc signature.
 //
 // WHY afterPack AND NOT afterSign: electron-builder skips the afterSign hook
 // entirely when it found no identity ("skipping afterSign hook as no signing
 // occurred"), so a CI machine with an empty keychain never reaches it. afterPack
-// always runs. That matters because an arm64 bundle with no signature at all is
-// refused by the kernel as damaged — right-click → Open does not get around it —
-// while an ad-hoc signature turns the first launch into the ordinary
-// "unidentified developer" prompt the release notes describe.
+// always runs. That matters because a bundle whose signature does not cover the
+// files electron-builder just replaced is not launchable on Apple Silicon:
+// Gatekeeper reports it as damaged, and right-click → Open does not get around it.
 //
-// With a Developer ID in the keychain, electron-builder signs and notarizes after
-// this runs and overwrites the ad-hoc signature, so this never weakens a real
-// signing setup.
+// WHY NOT CHECK FIRST: `codesign -dv` succeeds on a signature that is present
+// but stale, which is exactly what the copied arm64 Electron app has after
+// electron-builder rewrites its Info.plist. Reading the signature is not the same
+// as having one that verifies, so this signs unconditionally instead.
+//
+// With a Developer ID in the keychain, electron-builder signs again after this
+// hook and overwrites the ad-hoc signature, so this never weakens a real signing
+// setup.
 const { execFileSync } = require('node:child_process');
 const path = require('node:path');
 
@@ -21,13 +24,6 @@ exports.default = async function adHocSign(context) {
 
   const appPath = path.join(appOutDir, `${context.packager.appInfo.productFilename}.app`);
 
-  try {
-    execFileSync('/usr/bin/codesign', ['-dv', '--verbose=0', appPath], { stdio: 'pipe' });
-    return; // already signed — leave it alone
-  } catch {
-    // not signed at all
-  }
-
-  console.log('[adhoc-sign] no signing identity — applying an ad-hoc signature.');
+  console.log('[adhoc-sign] signing ad-hoc — no certificate is required for this.');
   execFileSync('/usr/bin/codesign', ['--force', '--deep', '--sign', '-', appPath], { stdio: 'inherit' });
 };

@@ -110,8 +110,8 @@ The full design is in [`HIVE.md`](./HIVE.md), [`SPEC.md`](./SPEC.md) and
 ## Download
 
 Installers are built and attached to every release by
-[the release workflow](https://github.com/pixu1980/minions/releases). A macOS build is signed
-ad-hoc and **not notarized**, so the first open needs right click → **Open** (or
+[the release workflow](https://github.com/pixu1980/minions/releases). macOS ships an Apple Silicon
+and an Intel build, each signed ad-hoc and **not notarized**, so the first open needs right click → **Open** (or
 `xattr -dr com.apple.quarantine /Applications/Minions.app`). Windows and Linux builds are unsigned
 too, and every installer is attached with a SHA-256 checksum.
 

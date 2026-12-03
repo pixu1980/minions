@@ -33,7 +33,8 @@ releases.
   checks the README version badge, and fails when a release note points at a vendor host.
 - **A CI macOS build is ad-hoc signed.** A runner has no certificate, and electron-builder skips its
   `afterSign` hook entirely in that case, so the bundle used to be unsigned — which arm64 refuses to
-  launch. `build/adhoc-sign.cjs` runs in `afterPack` and signs it when nothing else did.
+  launch. `build/adhoc-sign.cjs` runs in `afterPack` and signs it when nothing else did, which is
+  also why macOS ships one build per architecture: a universal merge would discard the signature.
 
 ## [0.6.1] — Minions
 

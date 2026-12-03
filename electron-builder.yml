@@ -104,12 +104,16 @@ mac:
   #   To sign: install your "Developer ID Application" cert into the keychain.
   #   (Override with CSC_LINK=<path-to.p12> + CSC_KEY_PASSWORD for CI.)
   # Notarization happens in the root-level `afterSign` hook (top of this file).
-  # A dmg to open and a zip of the same app, both universal.
+  # One dmg and one zip per architecture, not a universal merge. A universal
+  # build merges two packed apps before signing, and electron-builder calls
+  # afterPack once, on the first slice — so any signature applied there makes the
+  # two trees differ and @electron/universal refuses to merge them. Shipping each
+  # arch separately keeps signing (ad-hoc or Developer ID) on the app that ships.
   target:
     - target: dmg
-      arch: [universal]
+      arch: [x64, arm64]
     - target: zip
-      arch: [universal]
+      arch: [x64, arm64]
   artifactName: Minions-${version}-mac-${arch}.${ext}
 
 dmg:
