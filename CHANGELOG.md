@@ -31,6 +31,9 @@ releases.
 
 - **The release gate survives the rename.** `check-release-links` accepts the `Minions-` prefix,
   checks the README version badge, and fails when a release note points at a vendor host.
+- **A CI macOS build is ad-hoc signed.** A runner has no certificate, and electron-builder skips its
+  `afterSign` hook entirely in that case, so the bundle used to be unsigned — which arm64 refuses to
+  launch. `build/adhoc-sign.cjs` runs in `afterPack` and signs it when nothing else did.
 
 ## [0.6.1] — Minions
 
