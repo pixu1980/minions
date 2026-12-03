@@ -5,6 +5,9 @@ export default {
   name: "Minions",
   blogName: "Minions Blog",
   // Origin with no trailing slash; pathPrefix (/blog/) is applied by Eleventy.
+  // STILL THE OLD DOMAIN: this fork has no domain of its own yet. Every canonical
+  // URL, pillar anchor and OG image below derives from it, so it changes once,
+  // here, when the new home exists — not before, and not in 400 posts.
   origin: "https://munderdiffl.in",
   baseUrl: "https://munderdiffl.in/blog/",
   // Blog-index description (Kevin's SEO_METADATA.md §3.9).
@@ -28,7 +31,7 @@ export default {
     opensource: "https://munderdiffl.in/#opensource",
   },
   social: {
-    github: "https://github.com/chaitanyagiri/munder-difflin",
+    github: "https://github.com/pixu1980/minions",
     site: "https://munderdiffl.in",
   },
   // Default OG image (absolute). Per-post `ogImage` overrides this.

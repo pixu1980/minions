@@ -110,5 +110,5 @@ export default {
   },
 
   // Topic page intros live in topic.njk (shared with the press theme).
-  download: "https://harnessmd.com/download",
+  download: "https://github.com/pixu1980/minions/releases/latest",
 };
