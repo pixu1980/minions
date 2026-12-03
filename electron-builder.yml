@@ -2,10 +2,14 @@ appId: com.minions.desktop
 productName: Minions
 copyright: Copyright © 2026 Chaitanya Giri
 
+# Sign the macOS bundle ad-hoc when no certificate exists. afterPack, not
+# afterSign: electron-builder skips afterSign entirely when it found no identity,
+# which is exactly the CI case this covers.
+afterPack: build/adhoc-sign.cjs
+
 # Notarize + staple after signing, but only when APPLE_* creds are in the env.
-# Public releases are source only and unsigned, so the hook does nothing in a
-# normal build; it is kept so a person who signs their own build can notarize
-# it too. Root-level hook.
+# A normal build reaches this with an ad-hoc signature and no credentials, and the
+# hook returns without contacting Apple. Root-level hook.
 afterSign: build/notarize.cjs
 
 # Register the minions:// URL scheme (shareable-hires deep link) in the

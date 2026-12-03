@@ -52,7 +52,7 @@ jobs:
               Minions-VERSION-mac-universal.dmg
               Minions-VERSION-mac-universal.zip
           - label: windows
-            os: windows-latest
+            os: windows-2022
             script: dist:win
             artifacts: |
               Minions-VERSION-win-x64-setup.exe
@@ -62,7 +62,16 @@ jobs:
             script: dist:linux
             artifacts: |
               Minions-VERSION-linux-x86_64.AppImage
+    # windows-2022, not windows-latest: the 2026 image ships Visual Studio 18,
+    # which the node-gyp bundled with @electron/rebuild cannot identify, so the
+    # postinstall rebuild fails before anything is built.
     runs-on: ${{ matrix.os }}
+    env:
+      # The runners have no Apple certificate. Turn discovery off explicitly so
+      # the mac job always takes build/adhoc-sign.cjs, instead of depending on
+      # whatever the image happens to have in its keychain that week. With a real
+      # Developer ID, add CSC_LINK/CSC_KEY_PASSWORD and drop this.
+      CSC_IDENTITY_AUTO_DISCOVERY: "false"
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
