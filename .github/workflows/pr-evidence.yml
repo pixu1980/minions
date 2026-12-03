@@ -58,6 +58,15 @@ jobs:
               return;
             }
 
+            // A dependency bump has no screen to photograph. Dependabot cannot
+            // label its own pull requests, so waiting for a maintainer to apply
+            // the waiver would turn every update into a red check that everyone
+            // learns to ignore.
+            if (pr.user?.login === 'dependabot[bot]') {
+              core.info('Waived: dependency updates have no visual change to show.');
+              return;
+            }
+
             // ── What counts as evidence ──────────────────────────────────────
             // Anything a reader can actually SEE in the rendered description.
             // A bare link to a file elsewhere does not count: it rots, it may be
