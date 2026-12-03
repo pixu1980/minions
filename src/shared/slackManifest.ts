@@ -22,13 +22,13 @@
  * Pure and dependency free: the renderer copies it and a test pins it.
  */
 import { SLACK_BOT_SCOPES } from './slackMode';
+import { SLACK_BOT_HANDLE } from './identity';
 
 /** The bot events the live way needs, one per kind of conversation. */
 export const SLACK_BOT_EVENTS: readonly string[] = ['message.channels', 'message.groups', 'message.im', 'message.mpim'];
 
-/** The bot's handle in Slack: what `/invite @...` takes. Slack allows a to z,
- *  0 to 9, and - _ . in it. */
-export const SLACK_BOT_HANDLE = 'munder-difflin';
+/** The bot's handle in Slack, re-exported from identity.ts. */
+export { SLACK_BOT_HANDLE } from './identity';
 
 export interface SlackManifest {
   display_information: { name: string; description: string };

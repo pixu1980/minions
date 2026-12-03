@@ -1,4 +1,5 @@
 import type { AgentProvider } from './agentProvider';
+import { SOURCE_BASE } from './identity';
 
 /**
  * Open-source model quick-picks for the Add-Agent modal (ondev-c part-2).
@@ -71,6 +72,6 @@ export function hasOssQuickPicks(provider: AgentProvider): boolean {
 
 /** Canonical blog URLs the local-setup UI hyperlinks to (ondev-c part-3). */
 export const OSS_BLOG_LINKS = {
-  openModels: 'https://munderdiffl.in/blog/run-munder-difflin-on-open-models/',
-  macMini: 'https://munderdiffl.in/blog/run-munder-difflin-on-a-mac-mini/'
+  openModels: `${SOURCE_BASE}/blog/src/posts/run-munder-difflin-on-open-models.md`,
+  macMini: `${SOURCE_BASE}/blog/src/posts/run-munder-difflin-on-a-mac-mini.md`
 } as const;

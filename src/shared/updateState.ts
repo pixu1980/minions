@@ -1,10 +1,9 @@
 /**
  * Update notice status model + presentation mapping.
  *
- * Releases are source only: a GitHub release carries notes and GitHub's own
- * source archive, and people build the app themselves. So the app never
- * downloads or installs anything. Main (src/main/updater.ts) polls
- * releases/latest and reports what it found, the toolbar badge
+ * Releases carry notes and installers, and this build only ever *reports* one:
+ * it never downloads or installs anything. Main (src/main/updater.ts) polls
+ * releases/latest of this repository and reports what it found, the toolbar badge
  * (src/renderer/src/components/UpdateBadge.tsx), the toast and Settings render
  * it, and the rules that matter (which state wins when two arrive out of order,
  * what the button says and does) live here where they can be unit tested
@@ -27,9 +26,9 @@ export type UpdateStatus =
 
 export type UpdateAction = 'none' | 'check' | 'open-release';
 
-/** Where releases are published. GitHub redirects the old name, and the poll
- *  follows one redirect, but this is the name to keep current. */
-export const REPO = 'HarnessMD/munder-difflin';
+/** Where releases are published. Re-exported so the updater, the toast and the
+ *  tests keep one import, while the value itself lives in identity.ts. */
+export { REPO } from './identity';
 
 /** The newer release a status knows about, or null. */
 export function pendingVersion(status: UpdateStatus | null, current: string): string | null {

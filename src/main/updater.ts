@@ -6,6 +6,7 @@ import { join } from 'node:path';
 import { readConfig } from './config';
 import { DEFAULT_DROP_HTML } from '../shared/releaseDrop';
 import { reduceStatus, isNewer, REPO, shouldShowReleaseDrop, type UpdateStatus } from '../shared/updateState';
+import { USER_AGENT } from '../shared/identity';
 
 /**
  * The update notice.
@@ -106,7 +107,7 @@ function getJson(url: string, done: (r: Fetched) => void, redirects = 1): void {
       url,
       {
         method: 'GET',
-        headers: { 'User-Agent': 'munder-difflin-updater', Accept: 'application/vnd.github+json' },
+        headers: { 'User-Agent': `${USER_AGENT}-updater`, Accept: 'application/vnd.github+json' },
         timeout: REQUEST_TIMEOUT_MS
       },
       (res) => {
