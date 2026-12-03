@@ -27,7 +27,7 @@ faq:
 
 Giving Tuesday 2026 is Tuesday, 1 Dec. Two checks matter most: find the charity on its official register (the IRS in the US, the Charity Commission in England and Wales), and never pay with gift card numbers or a wire. Your gift goes to a registered charity and your receipts are ready. Checked 28 Nov 2026.
 
-Do it by hand below, or hand the legwork to [Munder Difflin](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer.
+Do it by hand below, or hand the legwork to [Minions](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer.
 
 ## When is Giving Tuesday 2026?
 
@@ -109,14 +109,14 @@ Receipt Keeper: Flag gifts of $250 or more missing an acknowledgment; remind me 
 
 You get back registered charities per cause with register links, flags to look at, a budget split and a receipt list. We think the Receipt Keeper earns its seat.
 
-## How do you set this up in Munder Difflin?
+## How do you set this up in Minions?
 
-Install it with [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/), then hire the five agents as in [your first hour](/blog/your-first-hour-with-munder-difflin/). Its [README](https://github.com/HarnessMD/munder-difflin), read 28 Nov 2026, lists "Schedules and webhooks. Triggers start work on their own, on a schedule or when a service calls in," so the Receipt Keeper can remind you in January.
+Install it with [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/), then hire the five agents as in [your first hour](/blog/your-first-hour-with-munder-difflin/). Its [README](https://github.com/HarnessMD/munder-difflin), read 28 Nov 2026, lists "Schedules and webhooks. Triggers start work on their own, on a schedule or when a service calls in," so the Receipt Keeper can remind you in January.
 
 [harnessmd.com](https://harnessmd.com), read 28 Nov 2026, adds "Close your laptop and a Cloud Office keeps going" and "The free plan lets you use Pro features up to a monthly allowance of work tokens."
 
 More teams: [every agent on our floor](/blog/ai-agent-use-cases-our-office/), the [Black Friday deal checker](/blog/black-friday-deal-checker/) and the [holiday gift planner](/blog/holiday-shipping-deadlines-gift-planner/).
 
-Get [Munder Difflin](https://harnessmd.com/download) before Tuesday and let the Registry Checker do the looking up.
+Get [Minions](https://harnessmd.com/download) before Tuesday and let the Registry Checker do the looking up.
 
 <link rel="stylesheet" href="/blog/assets/media/giving-tuesday-charity-checker/motion.css"><script defer src="/blog/assets/media/giving-tuesday-charity-checker/motion.js"></script>

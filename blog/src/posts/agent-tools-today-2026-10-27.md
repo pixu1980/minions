@@ -14,7 +14,7 @@ tags: ["Daily Brief", "Claude Code", "MCP", "Open Source"]
 
 Agent tools today, 27 Oct 2026, in one line: OpenAI released GPT-6.1 Terra, the open source app Hob pitched itself as an on device alternative to Claude Cowork, and the Hacker News thread on Anthropic's Form S-1 passed 1,500 points. This edition covers 26 to 27 Oct. Every number was checked on 27 Oct. The last edition is [26 Oct](/blog/agent-tools-today-2026-10-26/).
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It is not ranked in the lists below.
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It is not ranked in the lists below.
 
 <figure class="mg" data-scene="today"><img src="/blog/assets/media/agent-tools-today-2026-10-27/today.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a laptop labelled Your computer holds a small chip labelled Open weight model. A folder labelled Files slides into the laptop and a sheet labelled Chart comes out the other side. A cloud labelled Online stays at the top with a dotted line to the laptop, and a switch labelled Web search flips off, so the dotted line fades."><figcaption>How Hob describes its design: the model runs on your computer, and web search is the part that goes online, per its Show HN post of 26 Oct 2026.</figcaption></figure>
 

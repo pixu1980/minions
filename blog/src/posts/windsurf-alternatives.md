@@ -19,12 +19,12 @@ faq:
   - q: "Is Windsurf for JetBrains still supported?"
     a: "It is in maintenance mode. The Devin Desktop FAQ, read 6 Nov 2026, warns that \"Newer JetBrains IDE releases can break the legacy plugin\" and points to Devin over ACP instead. GitHub Copilot and Cline both list JetBrains support."
   - q: "What is the best free Windsurf alternative?"
-    a: "Our view: Zed, if you want an open source editor; its pricing page, read 6 Nov 2026, lists Personal at \"$0 forever\" with your own keys. Munder Difflin is free and open source too, if you want a team of agents on your computer. Cline's pricing page, read 6 Nov 2026, says it is free for individual developers, and you pay for inference."
+    a: "Our view: Zed, if you want an open source editor; its pricing page, read 6 Nov 2026, lists Personal at \"$0 forever\" with your own keys. Minions is free and open source too, if you want a team of agents on your computer. Cline's pricing page, read 6 Nov 2026, says it is free for individual developers, and you pay for inference."
 ---
 
 Our view: Cursor is the closest Windsurf alternative, because it is the same kind of desktop editor with an agent built in, on macOS, Windows and Linux. Windsurf itself is now Devin Desktop, made by Cognition, and your plan carries over if you stay. Checked 6 Nov 2026.
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More pages like this are in our [Comparisons hub](/blog/topics/comparisons/).
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More pages like this are in our [Comparisons hub](/blog/topics/comparisons/).
 
 ## What is Windsurf now?
 
@@ -56,13 +56,13 @@ Six, ordered by the reason you are leaving. All pages were read on 6 Nov 2026.
 | Alternative | What it is | Where it runs | Price or licence, 6 Nov 2026 |
 | --- | --- | --- | --- |
 | Cursor | Desktop editor with a coding agent | macOS, Windows, Linux | Free $0; Plus $8 a month, Grok models only; Premium $30 a month (6 Nov). |
-| Munder Difflin | A team of AI agents for knowledge work, coding included | Your computer | Free and open source. |
+| Minions | A team of AI agents for knowledge work, coding included | Your computer | Free and open source. |
 | Zed | Open source code editor with AI | macOS, Linux, Windows | Mainly GPL 3.0 or later. Personal $0; Pro $10 a month (6 Nov). |
 | GitHub Copilot | GitHub's assistant for VS Code and other editors | VS Code, JetBrains, Visual Studio, Xcode and more | Free $0; Pro $10 a month; Pro+ $39 a month (6 Nov). |
 | Cline | Open source coding agent | VS Code, JetBrains, CLI, desktop | Apache 2.0. Free for individuals; you pay for inference. |
 | Claude Code | Anthropic's coding agent | Terminal, IDE, desktop, browser | All rights reserved. In Pro from $17 a month (6 Nov). |
 
-<figure class="mg" data-scene="bento"><img src="/blog/assets/media/windsurf-alternatives/bento.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, the lid of a bento box lifts to show six compartments. A small card pops up in each one in turn: Cursor, Munder Difflin, Zed, GitHub Copilot, Cline, Claude Code. Tapping a card turns it over to show its price or licence line from the table."><figcaption>Six Windsurf alternatives with their price or licence, from each vendor's pages, read 6 Nov 2026.</figcaption></figure>
+<figure class="mg" data-scene="bento"><img src="/blog/assets/media/windsurf-alternatives/bento.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, the lid of a bento box lifts to show six compartments. A small card pops up in each one in turn: Cursor, Minions, Zed, GitHub Copilot, Cline, Claude Code. Tapping a card turns it over to show its price or licence line from the table."><figcaption>Six Windsurf alternatives with their price or licence, from each vendor's pages, read 6 Nov 2026.</figcaption></figure>
 
 ## 1. Cursor: if you want the same kind of editor
 
@@ -70,9 +70,9 @@ Cursor is the nearest swap. Its [download page](https://cursor.com/download), re
 
 Its [pricing page](https://cursor.com/pricing) on 6 Nov 2026 lists Free at $0, Plus at $8 a month ("Only Grok models are available on this plan") and Premium at $30 a month. Third party models are "billed separately by usage". Our view: check which models you need first. More in [Cursor alternatives](/blog/cursor-alternatives/) and [Cursor pricing](/blog/cursor-pricing/).
 
-## 2. Munder Difflin: if you want a team of agents, not one editor
+## 2. Minions: if you want a team of agents, not one editor
 
-[Munder Difflin](https://harnessmd.com/download) is what we make: a team of AI agents on your own computer, on engines such as Claude Code, Codex and Gemini CLI, with MCP servers, skills and plugins. Agents run on your computer, or in its Cloud Office, always on, with your computer off. A mobile app is coming soon. See [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+[Minions](https://harnessmd.com/download) is what we make: a team of AI agents on your own computer, on engines such as Claude Code, Codex and Gemini CLI, with MCP servers, skills and plugins. Agents run on your computer, or in its Cloud Office, always on, with your computer off. A mobile app is coming soon. See [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Zed: if you want an open source editor
 
@@ -100,6 +100,6 @@ Claude Code is Anthropic's coding agent, and its [overview](https://code.claude.
 
 ## Which one should you pick?
 
-Our view: Cursor for the closest editor, if its models suit you. Munder Difflin for several agents on research, writing, ops and coding at once. Zed for an open source editor, Copilot for JetBrains, Cline to pay your provider directly, and Claude Code if you already pay Anthropic. If you wanted the Agent Command Center all along, stay on Devin Desktop.
+Our view: Cursor for the closest editor, if its models suit you. Minions for several agents on research, writing, ops and coding at once. Zed for an open source editor, Copilot for JetBrains, Cline to pay your provider directly, and Claude Code if you already pay Anthropic. If you wanted the Agent Command Center all along, stay on Devin Desktop.
 
 <link rel="stylesheet" href="/blog/assets/media/windsurf-alternatives/motion.css"><script defer src="/blog/assets/media/windsurf-alternatives/motion.js"></script>

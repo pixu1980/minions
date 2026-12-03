@@ -14,7 +14,7 @@ tags: ["Daily Brief", "Claude Code", "Codex", "Skills", "Open Source"]
 
 Agent tools today, 10 Oct 2026, in one line: Microsoft shipped the first stable SDK for its code sandbox and a new decision model, Claude Code and Codex both shipped releases, and the Deno team said it is joining Cloudflare. Every number was checked on 10 Oct, one day after [the 9 Oct edition](/blog/agent-tools-today-2026-10-09/).
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of coding agents such as Claude Code, Codex and Gemini CLI on your own computer. It shipped no release in the last 24 hours, so it is not in the lists below.
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of coding agents such as Claude Code, Codex and Gemini CLI on your own computer. It shipped no release in the last 24 hours, so it is not in the lists below.
 
 <figure class="mg" data-scene="today"><img src="/blog/assets/media/agent-tools-today-2026-10-10/today.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. A blue rubber ball bounces across a white background. A glass cake dome lowers over it and the ball keeps bouncing inside the dome. Three labels appear beside the dome one after another: filesystem policy, network policy, UI policy."><figcaption>The MXC README on 10 Oct 2026 lists three kinds of sandbox policy: filesystem, network and UI. The drawing shows untrusted code as a ball under a dome. Tap a label for its one line.</figcaption></figure>
 
@@ -35,7 +35,7 @@ Agent tools today, 10 Oct 2026, in one line: Microsoft shipped the first stable 
 
 ## Top 4 moves from multi agent tools
 
-1. **Orca.** v1.4.224 on 10 Oct. Automations can now set the agent's model and effort for each run, and SSH hosts now run a managed Orca server that Orca sets up when you connect. MIT, 88,820 stars on 10 Oct. See [Orca vs Munder Difflin](/blog/orca-vs-munder-difflin/). [Source](https://github.com/stablyai/orca/releases/tag/v1.4.224)
+1. **Orca.** v1.4.224 on 10 Oct. Automations can now set the agent's model and effort for each run, and SSH hosts now run a managed Orca server that Orca sets up when you connect. MIT, 88,820 stars on 10 Oct. See [Orca vs Minions](/blog/orca-vs-munder-difflin/). [Source](https://github.com/stablyai/orca/releases/tag/v1.4.224)
 2. **Hermes Agent.** v0.21.6 on 8 Oct. The notes call it a patch release that rolls up about 2,100 merged PRs into a stable tag for Docker and Hermes Cloud. MIT, 252,362 stars on 10 Oct. See [what is Hermes Agent](/blog/what-is-hermes-agent/). [Source](https://github.com/NousResearch/hermes-agent/releases/tag/v0.21.6)
 3. **OpenHands.** v1.26.0 on 8 Oct. Among the features listed: a verify-openhands skill with a control-openhands CLI, and a message that explains a suspended workspace and offers a switch. MIT, 90,441 stars on 10 Oct. [Source](https://github.com/OpenHands/OpenHands/releases/tag/v1.26.0)
 4. **Crush.** v0.98.1 on 9 Oct. The notes call it a "Tiny patch". It routes newer Copilot models through the Responses API, which the notes say fixes new GPT-6 models via Copilot. 28,582 stars on 10 Oct. [Source](https://github.com/charmbracelet/crush/releases/tag/v0.98.1)

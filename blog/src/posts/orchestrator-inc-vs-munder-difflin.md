@@ -1,13 +1,13 @@
 ---
-title: "Orchestrator.inc vs Munder Difflin: An Honest Comparison (Nov 2026)"
-seoTitle: "Orchestrator.inc vs Munder Difflin (Nov 2026)"
-description: "Orchestrator.inc takes coding agents from task to merged PR. Munder Difflin runs a team of agents for all knowledge work. Compared, checked 6 Nov 2026."
+title: "Orchestrator.inc vs Minions: An Honest Comparison (Nov 2026)"
+seoTitle: "Orchestrator.inc vs Minions (Nov 2026)"
+description: "Orchestrator.inc takes coding agents from task to merged PR. Minions runs a team of agents for all knowledge work. Compared, checked 6 Nov 2026."
 date: 2026-11-06
 category: comparisons
 categoryLabel: Comparisons
 type: Non-technical
-primaryKeyword: "orchestrator.inc vs munder difflin"
-secondaryKeywords: ["orchestrator.inc", "agent orchestrator", "orchestrator.inc alternative", "orchestrator.inc pricing", "agent orchestrator vs munder difflin"]
+primaryKeyword: "orchestrator.inc vs minions"
+secondaryKeywords: ["orchestrator.inc", "agent orchestrator", "orchestrator.inc alternative", "orchestrator.inc pricing", "agent orchestrator vs minions"]
 tags: ["Comparisons", "Orchestration", "Worktrees", "Claude Code", "Codex", "Open Source"]
 faq:
   - q: "What is Orchestrator.inc?"
@@ -18,13 +18,13 @@ faq:
     a: "For local use, yes. Its pricing page, read 6 Nov 2026, lists Free at $0 a month, Starter at $20 a month and Pro at $40 a month, and says \"Plan limits apply only to cloud agents.\" The paid plans add cloud agents."
   - q: "Does Orchestrator.inc have a mobile app?"
     a: "Yes. Its home page, read 6 Nov 2026, says to \"Pair the free iPhone, iPad and Android app with your desktop by QR code.\" The agents still run on your machine. The phone reaches it on the same network, or from anywhere through a managed tunnel on Starter and up, per its FAQ."
-  - q: "How is Munder Difflin different from Orchestrator.inc?"
-    a: "Our view: Orchestrator.inc is about getting code merged, and Munder Difflin is a team of agents for all kinds of knowledge work, coding included. Munder Difflin is free and open source and runs on your own computer. Its Cloud Office runs agents in the cloud, always on, so work goes on with your computer off; a mobile app is coming soon."
+  - q: "How is Minions different from Orchestrator.inc?"
+    a: "Our view: Orchestrator.inc is about getting code merged, and Minions is a team of agents for all kinds of knowledge work, coding included. Minions is free and open source and runs on your own computer. Its Cloud Office runs agents in the cloud, always on, so work goes on with your computer off; a mobile app is coming soon."
 ---
 
-Our view: pick Orchestrator.inc if your day is pull requests and CI, and Munder Difflin if you want a team of agents for research, writing, ops and code on your own computer. Both are free and open source for local use. Checked 6 Nov 2026.
+Our view: pick Orchestrator.inc if your day is pull requests and CI, and Minions if you want a team of agents for research, writing, ops and code on your own computer. Both are free and open source for local use. Checked 6 Nov 2026.
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More pages like this sit in our [Comparisons hub](/blog/topics/comparisons/).
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More pages like this sit in our [Comparisons hub](/blog/topics/comparisons/).
 
 ## What is Orchestrator.inc?
 
@@ -36,17 +36,17 @@ The repo description says "Supports Claude Code, Codex & 35+ coding agents" and 
 
 <figure class="mg" data-scene="muffins"><img src="/blog/assets/media/orchestrator-inc-vs-munder-difflin/muffins.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a mixing bowl labelled Main agent tips over a muffin tray. Batter pours into three cups one after another, and each cup gets a paper flag: Worker one, Worker two, Worker three. A small card rises over each cup that reads Own worktree. Tapping the bowl tips it again and refills the cups."><figcaption>Orchestrator.inc's main agent plans the work and starts a worker for each piece in its own worktree, per its README, read 6 Nov 2026.</figcaption></figure>
 
-## What is Munder Difflin?
+## What is Minions?
 
-Munder Difflin is a desktop app where a team of AI agents takes research, writing, email, ops and code, on your own computer. Agents can also run in its Cloud Office, always on, with your computer off. Its [README](https://github.com/HarnessMD/munder-difflin), read 6 Nov 2026, describes "A GOD orchestrator you talk to. It routes tasks, adjudicates traffic, and escalates only what needs a human."
+Minions is a desktop app where a team of AI agents takes research, writing, email, ops and code, on your own computer. Agents can also run in its Cloud Office, always on, with your computer off. Its [README](https://github.com/HarnessMD/munder-difflin), read 6 Nov 2026, describes "A GOD orchestrator you talk to. It routes tasks, adjudicates traffic, and escalates only what needs a human."
 
-It runs on engines such as Claude Code, Codex and Gemini CLI. Work can come in from Slack and webhooks, and agents pick up tools through MCP servers, skills and plugins. The README offers downloads "for macOS, Windows or Linux". A mobile app is coming soon. Setup is in [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+It runs on engines such as Claude Code, Codex and Gemini CLI. Work can come in from Slack and webhooks, and agents pick up tools through MCP servers, skills and plugins. The README offers downloads "for macOS, Windows or Linux". A mobile app is coming soon. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## How do they compare side by side?
 
 They share worktrees and differ in scope. Every row was read on 6 Nov 2026.
 
-| | Orchestrator.inc | Munder Difflin |
+| | Orchestrator.inc | Minions |
 | --- | --- | --- |
 | What it is | A fleet of coding agents, from task to merged PR | A team of AI agents for knowledge work, coding included |
 | Where it runs | Your machine, plus cloud agents on paid plans and iPhone and Android apps | Your computer, or the Cloud Office, always on. Mobile app coming soon |
@@ -71,9 +71,9 @@ It is stronger at carrying a pull request all the way to merge, and at reaching 
 
 <figure class="mg" data-scene="boomerang"><img src="/blog/assets/media/orchestrator-inc-vs-munder-difflin/boomerang.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, three paper boomerangs rest on a desk, each with a tag: Branch one, Branch two, Branch three. A slip that reads CI failed clips onto the second one. It flies out in a wide curve and lands back in the same spot, and its tag flips to read Fixed. Tapping any boomerang throws it again."><figcaption>Failed checks, review comments and merge conflicts go back to the worker that owns the branch, per Orchestrator.inc's README, read 6 Nov 2026.</figcaption></figure>
 
-## Where is Munder Difflin different?
+## Where is Minions different?
 
-Munder Difflin aims wider than code. Orchestrator.inc's own tagline is "Run a fleet of coding agents while keeping branches, reviews, and CI failures manageable." That is a clear, focused promise. Munder Difflin puts research, writing, email and ops on the same floor as the code, under one orchestrator you brief.
+Minions aims wider than code. Orchestrator.inc's own tagline is "Run a fleet of coding agents while keeping branches, reviews, and CI failures manageable." That is a clear, focused promise. Minions puts research, writing, email and ops on the same floor as the code, under one orchestrator you brief.
 
 Worktrees are a switch, not the whole model. The README, read 6 Nov 2026, lists "Per-agent git worktrees. Optional isolation so parallel agents never collide on branches." Work also arrives from outside the app: a Slack message or a webhook can start it. Tools come through MCP servers, skills and plugins.
 
@@ -81,8 +81,8 @@ Worktrees are a switch, not the whole model. The README, read 6 Nov 2026, lists 
 
 Our view: it depends on what fills your day. Pick Orchestrator.inc if most of it is pull requests, and you want CI failures and review comments sent back to the right agent, or a phone app now.
 
-Pick Munder Difflin if you want one orchestrator running a team across research, writing, ops and code, with work arriving from Slack or webhooks, on your own computer.
+Pick Minions if you want one orchestrator running a team across research, writing, ops and code, with work arriving from Slack or webhooks, on your own computer.
 
-Both run Claude Code and Codex, so starting with one does not lock you out of the other. For other matchups, read [Orca vs Munder Difflin](/blog/orca-vs-munder-difflin/) or our [Conductor alternatives](/blog/conductor-alternatives/) roundup. If you are weighing Reason Machines too, our [Reason Machines alternatives](/blog/reason-machines-alternatives/) page sets it against five other tools.
+Both run Claude Code and Codex, so starting with one does not lock you out of the other. For other matchups, read [Orca vs Minions](/blog/orca-vs-munder-difflin/) or our [Conductor alternatives](/blog/conductor-alternatives/) roundup. If you are weighing Reason Machines too, our [Reason Machines alternatives](/blog/reason-machines-alternatives/) page sets it against five other tools.
 
 <link rel="stylesheet" href="/blog/assets/media/orchestrator-inc-vs-munder-difflin/motion.css"><script defer src="/blog/assets/media/orchestrator-inc-vs-munder-difflin/motion.js"></script>

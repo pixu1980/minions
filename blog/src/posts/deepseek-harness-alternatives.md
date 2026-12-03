@@ -19,12 +19,12 @@ faq:
   - q: "Can DeepSeek Harness use Claude or GPT models?"
     a: "Yes, with an API key. Its model guide, read 2 Nov 2026, lists provider ids such as anthropic and openai, and lets you add a custom API that speaks OpenAI Chat Completions, OpenAI Responses or Anthropic Messages."
   - q: "What is the best open source alternative to DeepSeek Harness?"
-    a: "Our view: OpenCode, if you want one agent with any provider. Munder Difflin is free and open source too, if you want a team of agents on your computer. Codex CLI, Qwen Code and Pi are open source as well. Claude Code is not. Checked 2 Nov 2026."
+    a: "Our view: OpenCode, if you want one agent with any provider. Minions is free and open source too, if you want a team of agents on your computer. Codex CLI, Qwen Code and Pi are open source as well. Claude Code is not. Checked 2 Nov 2026."
 ---
 
 Our view: Claude Code is the first DeepSeek Harness alternative to try if you want a shipped product, because DeepSeek itself calls its tool a developer preview with breaking changes coming. You can also keep DeepSeek's models and drop only the harness. Checked 2 Nov 2026.
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More pages like this are in our [Comparisons hub](/blog/topics/comparisons/).
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More pages like this are in our [Comparisons hub](/blog/topics/comparisons/).
 
 ## What is DeepSeek Harness?
 
@@ -51,13 +51,13 @@ Six, sorted by why you would leave. Every page below was read on 2 Nov 2026, and
 | Alternative | What it is | Where it runs | Price or licence, 2 Nov 2026 |
 | --- | --- | --- | --- |
 | Claude Code | Anthropic's coding agent | Terminal, IDE, desktop, web | All rights reserved. Pro from $17 a month. |
-| Munder Difflin | A team of AI agents for knowledge work, coding included | Your computer | Free and open source. |
+| Minions | A team of AI agents for knowledge work, coding included | Your computer | Free and open source. |
 | Codex CLI | OpenAI's coding agent | Your computer, plus IDE and desktop | Apache 2.0. Plus $20 a month or API pricing. |
 | OpenCode | Open source coding agent | Terminal, beta desktop app | MIT. Optional [Go](https://opencode.ai/docs/go/) $10 a month. |
 | Qwen Code | Open source coding agent | Terminal, editor, desktop, browser, chat | Apache 2.0. Provider costs. |
 | Pi | Minimal agent harness | Terminal | MIT. Provider costs. |
 
-<figure class="mg" data-scene="keyring"><img src="/blog/assets/media/deepseek-harness-alternatives/keyring.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, six keys hang from one ring, each with a paper tag: Claude Code, Munder Difflin, Codex CLI, OpenCode, Qwen Code, Pi. The ring turns and each tag flips in turn to show what that key opens: Claude models; Models from its engines; OpenAI models or an API key; 75+ providers; Any compatible API; 15+ providers. Tapping a key flips its tag."><figcaption>What each tool can reach, from each vendor's docs, read 2 Nov 2026.</figcaption></figure>
+<figure class="mg" data-scene="keyring"><img src="/blog/assets/media/deepseek-harness-alternatives/keyring.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, six keys hang from one ring, each with a paper tag: Claude Code, Minions, Codex CLI, OpenCode, Qwen Code, Pi. The ring turns and each tag flips in turn to show what that key opens: Claude models; Models from its engines; OpenAI models or an API key; 75+ providers; Any compatible API; 15+ providers. Tapping a key flips its tag."><figcaption>What each tool can reach, from each vendor's docs, read 2 Nov 2026.</figcaption></figure>
 
 ## 1. Claude Code: if you want a shipped product
 
@@ -67,9 +67,9 @@ Our view: Claude Code is the pick if the preview warning is why you're leaving, 
 
 DeepSeek's [Claude Code page](https://api-docs.deepseek.com/quick_start/agent_integrations/claude_code) shows how to point it at DeepSeek's API. Anthropic's [gateway docs](https://code.claude.com/docs/en/llm-gateway), same day, say it "doesn't support routing Claude Code to non-Claude models through any gateway", so that recipe is DeepSeek's, not Anthropic's.
 
-## 2. Munder Difflin: if you want a team, not one session
+## 2. Minions: if you want a team, not one session
 
-[Munder Difflin](https://harnessmd.com/download) is what we make, and it fits if you want several agents on research, writing, ops and coding. It runs on engines such as Claude Code, Codex and Gemini CLI, so your models depend on the engine you pick. Work comes in from Slack and webhooks, and tools connect through MCP servers, skills and plugins. Agents run on your computer, or in its Cloud Office, always on, with your computer off. A mobile app is coming soon. Setup is in [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+[Minions](https://harnessmd.com/download) is what we make, and it fits if you want several agents on research, writing, ops and coding. It runs on engines such as Claude Code, Codex and Gemini CLI, so your models depend on the engine you pick. Work comes in from Slack and webhooks, and tools connect through MCP servers, skills and plugins. Agents run on your computer, or in its Cloud Office, always on, with your computer off. A mobile app is coming soon. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Codex CLI: if you already pay for ChatGPT
 

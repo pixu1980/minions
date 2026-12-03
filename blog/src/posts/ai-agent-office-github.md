@@ -1,6 +1,6 @@
 ---
 title: "Open Source AI Agent Office Apps on GitHub (Oct 2026)"
-description: "Open source AI agent office apps on GitHub, checked 23 Oct 2026: ChatDev, Munder Difflin, OpenHands, CrewAI, AG2 and three more, with licences."
+description: "Open source AI agent office apps on GitHub, checked 23 Oct 2026: ChatDev, Minions, OpenHands, CrewAI, AG2 and three more, with licences."
 date: 2026-10-23
 category: comparisons
 categoryLabel: Comparisons
@@ -18,10 +18,10 @@ faq:
   - q: "What happened to AutoGen?"
     a: "Microsoft's AutoGen README now says the project is archived and no longer maintained, and points new users to Microsoft Agent Framework. AG2, which describes itself as formerly AutoGen, is still active and Apache 2.0 licensed."
   - q: "Can an AI agent office do work that is not coding?"
-    a: "Yes, if the app is built for it. ChatDev 2.0 describes itself as a platform for developing everything, and Munder Difflin runs agents for all kinds of knowledge work, coding included. OpenHands, Pixel Agents and Claude Squad are built around coding agents."
+    a: "Yes, if the app is built for it. ChatDev 2.0 describes itself as a platform for developing everything, and Minions runs agents for all kinds of knowledge work, coding included. OpenHands, Pixel Agents and Claude Squad are built around coding agents."
 ---
 
-An AI agent office is an app that runs several AI agents as one team, with roles, a shared board and messages. The open source ones on GitHub worth a look are ChatDev, [Munder Difflin](https://harnessmd.com/download), OpenHands, CrewAI, AG2, Pixel Agents, AgentOffice and Claude Squad. Checked 23 Oct 2026.
+An AI agent office is an app that runs several AI agents as one team, with roles, a shared board and messages. The open source ones on GitHub worth a look are ChatDev, [Minions](https://harnessmd.com/download), OpenHands, CrewAI, AG2, Pixel Agents, AgentOffice and Claude Squad. Checked 23 Oct 2026.
 
 Licences and dates come from GitHub, read on 23 Oct 2026. This list sits in our [Comparisons hub](/blog/topics/comparisons/), next to our wider pick of [open source AI agents](/blog/open-source-ai-agents/).
 
@@ -43,7 +43,7 @@ Eight projects pass three tests: an open source licence, a commit in the last th
 
 **1. ChatDev.** [ChatDev](https://github.com/OpenBMB/ChatDev) from OpenBMB began as a "Virtual Software Company" with agents such as CEO, CTO and Programmer. Its README calls version 2.0, released on 7 Jan 2026, "a Zero-Code Multi-Agent Platform for Developing Everything", run from a web console. Apache 2.0. Best for: designing an agent team without code.
 
-**2. Munder Difflin.** This is what we make. [Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. MIT licence, code at [HarnessMD/munder-difflin](https://github.com/HarnessMD/munder-difflin). Its Cloud Office runs agents in the cloud, always on, so work goes on with your computer off; a mobile app is coming soon. The [install guide](/blog/how-to-install-and-use-munder-difflin/) goes from download to a first agent. Best for: a ready office for technical and non technical work.
+**2. Minions.** This is what we make. [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. MIT licence, code at [HarnessMD/munder-difflin](https://github.com/HarnessMD/munder-difflin). Its Cloud Office runs agents in the cloud, always on, so work goes on with your computer off; a mobile app is coming soon. The [install guide](/blog/how-to-install-and-use-munder-difflin/) goes from download to a first agent. Best for: a ready office for technical and non technical work.
 
 **3. OpenHands.** [OpenHands](https://github.com/OpenHands/OpenHands) now leads its README with Agent Canvas, which "turns your coding agents into a self-hosted, always-on engineering team". It runs its own agent or Claude Code, Codex, Gemini, Pi and OpenCode, on a laptop or a server. MIT. Best for: a coding team that keeps working with your laptop shut.
 
@@ -55,16 +55,16 @@ Eight projects pass three tests: an open source licence, a commit in the last th
 
 **7. AgentOffice.** [AgentOffice](https://github.com/harishkotra/agent-office) promises "Self-growing AI teams in a pixel-art virtual office" on local models through Ollama. Agents talk, take tasks from a TaskBoard and can hire new team members on their own, which is more autonomy than most interns get. MIT, last commit 25 Sep 2026. Best for: tinkering with a local, visual team.
 
-**8. Claude Squad.** [Claude Squad](https://github.com/smtg-ai/claude-squad) is "a terminal app that manages multiple" agents such as Claude Code, Codex and Gemini, each task in "its own isolated git workspace". No roles or board; it is the lean option. AGPL 3.0, v1.0.20 on 20 Aug 2026. See [Claude Squad vs Munder Difflin](/blog/claude-squad-vs-munder-difflin/).
+**8. Claude Squad.** [Claude Squad](https://github.com/smtg-ai/claude-squad) is "a terminal app that manages multiple" agents such as Claude Code, Codex and Gemini, each task in "its own isolated git workspace". No roles or board; it is the lean option. AGPL 3.0, v1.0.20 on 20 Aug 2026. See [Claude Squad vs Minions](/blog/claude-squad-vs-munder-difflin/).
 
-<figure class="mg" data-scene="shelf"><img src="/blog/assets/media/ai-agent-office-github/shelf.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. Eight plain boxes slide one by one onto a long white shelf, labelled ChatDev, Munder Difflin, OpenHands, CrewAI, AG2, Pixel Agents, AgentOffice and Claude Squad. As each box lands, a small tag drops onto it with its licence: Apache 2.0, MIT or AGPL 3.0."><figcaption>Eight open source agent office projects, licences checked on 23 Oct 2026.</figcaption></figure>
+<figure class="mg" data-scene="shelf"><img src="/blog/assets/media/ai-agent-office-github/shelf.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. Eight plain boxes slide one by one onto a long white shelf, labelled ChatDev, Minions, OpenHands, CrewAI, AG2, Pixel Agents, AgentOffice and Claude Squad. As each box lands, a small tag drops onto it with its licence: Apache 2.0, MIT or AGPL 3.0."><figcaption>Eight open source agent office projects, licences checked on 23 Oct 2026.</figcaption></figure>
 
 ## Agent office apps compared, checked 23 Oct 2026
 
 | Project | Kind | Licence | Latest activity |
 | --- | --- | --- | --- |
 | ChatDev | Web app | Apache 2.0 | Commit 16 Oct 2026 |
-| Munder Difflin | Desktop app | MIT | Commit 22 Oct 2026 |
+| Minions | Desktop app | MIT | Commit 22 Oct 2026 |
 | OpenHands | Self hosted app | MIT | Commit 23 Oct 2026 |
 | CrewAI | Python framework | MIT | Commit 23 Oct 2026 |
 | AG2 | Python framework | Apache 2.0 | Commit 22 Oct 2026 |
@@ -76,9 +76,9 @@ Licences come from the GitHub API, dates from commit histories and releases. The
 
 ## Is an agent framework the same as an agent office app?
 
-No. A framework is a library you write code against; an office app is something you open and use. ChatDev, Munder Difflin, OpenHands and AgentOffice are apps you run. CrewAI and AG2 are what you would build one with. Our view: if you do not want to write Python, start with an app. [How to choose a multi-agent tool](/blog/how-to-choose-a-multi-agent-tool/) has a checklist, and [CrewAI and AutoGen vs a local agent harness](/blog/crewai-autogen-vs-a-local-agent-harness/) covers the split.
+No. A framework is a library you write code against; an office app is something you open and use. ChatDev, Minions, OpenHands and AgentOffice are apps you run. CrewAI and AG2 are what you would build one with. Our view: if you do not want to write Python, start with an app. [How to choose a multi-agent tool](/blog/how-to-choose-a-multi-agent-tool/) has a checklist, and [CrewAI and AutoGen vs a local agent harness](/blog/crewai-autogen-vs-a-local-agent-harness/) covers the split.
 
-<figure class="mg" data-scene="bins"><img src="/blog/assets/media/ai-agent-office-github/bins.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. Three white bins stand in a row, labelled Apps you run, Frameworks you code and Viewers you watch. Name cards drop from above: ChatDev, Munder Difflin and OpenHands land in Apps you run, CrewAI and AG2 in Frameworks you code, and Pixel Agents in Viewers you watch."><figcaption>Apps you run, frameworks you code against, and a viewer, as their READMEs described them on 23 Oct 2026.</figcaption></figure>
+<figure class="mg" data-scene="bins"><img src="/blog/assets/media/ai-agent-office-github/bins.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. Three white bins stand in a row, labelled Apps you run, Frameworks you code and Viewers you watch. Name cards drop from above: ChatDev, Minions and OpenHands land in Apps you run, CrewAI and AG2 in Frameworks you code, and Pixel Agents in Viewers you watch."><figcaption>Apps you run, frameworks you code against, and a viewer, as their READMEs described them on 23 Oct 2026.</figcaption></figure>
 
 ## Which projects did we leave out, and why?
 
@@ -97,7 +97,7 @@ Six well known names failed the check on 23 Oct 2026:
 Pick by whether you want to write code and what work the team does.
 
 - **ChatDev** to design an agent team without code.
-- **Munder Difflin** for a ready desktop office for any knowledge work, coding included.
+- **Minions** for a ready desktop office for any knowledge work, coding included.
 - **OpenHands** for an always on coding team on a server.
 - **CrewAI** or **AG2** to build your own in Python.
 - **Pixel Agents** or **AgentOffice** to watch agents as pixel art.

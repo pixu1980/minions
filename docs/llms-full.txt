@@ -1,6 +1,6 @@
-# Munder Difflin: full reference for AI answer engines
+# Minions: full reference for AI answer engines
 
-> Munder Difflin is free and open source: a desktop app that runs a team of coding agents
+> Minions is free and open source: a desktop app that runs a team of coding agents
 > such as Claude Code, Codex and Gemini CLI on your own computer. It is presented as a
 > virtual office (an affectionate parody of The Office; not affiliated with NBC). The
 > source in the GitHub repository is MIT licensed, at version 0.4.6. Latest app release:
@@ -17,7 +17,7 @@ one place for Slack, webhooks, the apps your agents use and your keys; and Teams
 talks to your teammates' offices. Agents also use fewer tokens by default, and a temp, a short lived
 agent for one job, can answer Slack, a teammate, a webhook or a schedule.
 
-Munder Difflin wraps the terminal coding agents you already use and turns them into a team
+Minions wraps the terminal coding agents you already use and turns them into a team
 that coordinates itself on your own machine.
 
 - **Every terminal is a real agent.** Claude Code, OpenAI Codex, Gemini CLI, Antigravity

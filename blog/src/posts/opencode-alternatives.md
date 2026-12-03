@@ -17,7 +17,7 @@ faq:
   - q: "Will my OpenCode 1.x plugins work in OpenCode 2.0?"
     a: "No. Anomaly's OpenCode 2.0 post lists \"1.0 plugins will not work in 2.0\" as a breaking change. OpenCode's migration guide says to port plugins, because V1 plugin implementations do not run in V2."
   - q: "Can I use OpenCode and Claude Code together?"
-    a: "Yes. They are separate CLIs, so you can install both. Munder Difflin is free and open source: a desktop app that runs a team of coding agents such as Claude Code, Codex and Gemini CLI on your own computer, and it can start the OpenCode CLI you installed as one of them."
+    a: "Yes. They are separate CLIs, so you can install both. Minions is free and open source: a desktop app that runs a team of coding agents such as Claude Code, Codex and Gemini CLI on your own computer, and it can start the OpenCode CLI you installed as one of them."
 ---
 
 In our view the closest OpenCode alternative is Kilo Code, whose CLI is a fork of OpenCode. Claude Code, Codex CLI and Gemini CLI are the big vendor agents, and Crush, Pi and Goose are agents that take many models. Checked 15 Oct 2026.
@@ -40,7 +40,7 @@ Here are seven coding agents and one desktop app for running agents; the "Best f
 
 **1. Claude Code.** [Claude Code](https://code.claude.com/docs/en/overview) is, in Anthropic's words, "an agentic coding tool that reads your codebase, edits files, runs commands, and integrates with your development tools". Its [licence file](https://github.com/anthropics/claude-code/blob/main/LICENSE.md) says "All rights reserved", so the code is not open source ([more here](/blog/is-claude-code-open-source/)). Latest release v2.1.300 (14 Oct), more than 151,000 stars. Best for: Claude models. See [OpenCode vs Claude Code](/blog/opencode-vs-claude-code/) and [Claude Code alternatives](/blog/claude-code-alternatives/).
 
-**2. Munder Difflin.** [Munder Difflin](https://harnessmd.com/download) is what we make, and it is not a replacement for OpenCode. It is free and open source: a desktop app that runs a team of coding agents such as Claude Code, Codex and Gemini CLI on your own computer. OpenCode can be one of those agents, because it starts the CLI you installed. Best for: keeping OpenCode and adding others. Start with [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+**2. Minions.** [Minions](https://harnessmd.com/download) is what we make, and it is not a replacement for OpenCode. It is free and open source: a desktop app that runs a team of coding agents such as Claude Code, Codex and Gemini CLI on your own computer. OpenCode can be one of those agents, because it starts the CLI you installed. Best for: keeping OpenCode and adding others. Start with [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 **3. Codex CLI.** OpenAI's [README](https://github.com/openai/codex) calls it "a coding agent from OpenAI that runs locally on your computer". It is Apache 2.0. You sign in with ChatGPT to use your Plus, Pro, Business, Edu or Enterprise plan, or use an API key with extra setup. Latest release rust-v0.162.1 (9 Oct), more than 129,000 stars. Best for: OpenAI models.
 
@@ -64,7 +64,7 @@ Every cell comes from the tool's GitHub repo, README or docs, opened on 15 Oct 2
 | --- | --- | --- | --- | --- |
 | OpenCode | Anomaly | MIT | 75+ providers, local models | v1.19.0, 11 Oct |
 | Claude Code | Anthropic | All rights reserved | Claude, direct or via cloud providers | v2.1.300, 14 Oct |
-| Munder Difflin | Munder Difflin | Free and open source | Whatever your agents run | See the download page |
+| Minions | Minions | Free and open source | Whatever your agents run | See the download page |
 | Codex CLI | OpenAI | Apache 2.0 | OpenAI, ChatGPT sign in or API key | rust-v0.162.1, 9 Oct |
 | Gemini CLI | Google | Apache 2.0 | Gemini | v0.64.0, 13 Oct |
 | Kilo Code | Kilo | MIT | 500+ models | v7.8.12, 15 Oct |
@@ -89,7 +89,7 @@ Kilo Code, because its CLI is a fork of OpenCode, per Kilo's README. Our view: t
 Our view: pick by why you are leaving.
 
 - **You want the shortest move:** Kilo Code.
-- **You want to keep OpenCode and add other agents:** Munder Difflin.
+- **You want to keep OpenCode and add other agents:** Minions.
 - **You want Claude models:** Claude Code.
 - **You pay for ChatGPT already:** Codex CLI.
 - **You want a free tier:** Gemini CLI.

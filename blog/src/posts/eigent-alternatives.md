@@ -17,14 +17,14 @@ faq:
   - q: "Is Eigent open source?"
     a: "Yes. The eigent-ai/eigent repo on GitHub is Apache 2.0, and v1.0.7 came out on 30 Oct 2026. Its README recommends a local deployment that needs no cloud account."
   - q: "What is the closest Eigent alternative?"
-    a: "Our view: AionUi, a free Apache 2.0 desktop app whose Team Mode has a leader agent split work across teammates in parallel. Munder Difflin is the pick for a team of AI agents for all kinds of knowledge work, on your computer or in the Cloud Office."
+    a: "Our view: AionUi, a free Apache 2.0 desktop app whose Team Mode has a leader agent split work across teammates in parallel. Minions is the pick for a team of AI agents for all kinds of knowledge work, on your computer or in the Cloud Office."
   - q: "Can Eigent use local models?"
     a: "Yes. Its README lists local model support through vLLM, Ollama and LM Studio, and its pricing page says the Free plan covers your own keys and local models. Paid plans add task credits and more hosted models."
 ---
 
 Our view: AionUi is the closest Eigent alternative, because it is also a free desktop app where a leader agent splits one job across teammates working in parallel. Checked 14 Nov 2026.
 
-We make [Munder Difflin](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More lists sit in the [Comparisons hub](/blog/topics/comparisons/) and our [OmniAgent alternatives](/blog/omniagent-alternatives/).
+We make [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More lists sit in the [Comparisons hub](/blog/topics/comparisons/) and our [OmniAgent alternatives](/blog/omniagent-alternatives/).
 
 ## What is Eigent?
 
@@ -57,7 +57,7 @@ Five tools, as of 14 Nov 2026. Each had a release, a dated update or a commit in
 | Tool | What it is | How it runs | Open source, licence | Price, 14 Nov 2026 |
 | --- | --- | --- | --- | --- |
 | AionUi | Cowork app with a Team Mode | Desktop | Yes, Apache 2.0 | Free. |
-| Munder Difflin | A team of AI agents for knowledge work | Desktop app; Cloud Office | Yes, MIT | Desktop app free and open source. |
+| Minions | A team of AI agents for knowledge work | Desktop app; Cloud Office | Yes, MIT | Desktop app free and open source. |
 | Rowboat | Agents and people in group chats | Web, iPhone, desktop, self host | Yes, Apache 2.0 | Free. |
 | Claude Cowork | Anthropic's agent for files and tools | Web, desktop, mobile | No source published | Claude Pro, $20 if billed monthly (14 Nov 2026). |
 | CrewAI | Python framework for crews of agents | Your own code | Yes, MIT | Free. |
@@ -66,9 +66,9 @@ Five tools, as of 14 Nov 2026. Each had a release, a dated update or a commit in
 
 AionUi is a free desktop app where a leader agent splits your request across teammate agents. Its [README](https://github.com/iOfficeAI/AionUi), read 14 Nov 2026, says "a Leader agent receives your instructions, breaks them into subtasks, and delegates to Teammate agents", which "execute in parallel". It also brings in agents you already run, such as Claude Code. It is Apache 2.0 for macOS, Windows and Linux, and its [last commit](https://github.com/iOfficeAI/AionUi/commits/main) landed on 5 Nov 2026. We think it suits Eigent users who want their own agents on the team. See [AionUi alternatives](/blog/aionui-alternatives/).
 
-## 2. Munder Difflin: a team of agents on your computer or in the cloud
+## 2. Minions: a team of agents on your computer or in the cloud
 
-Munder Difflin runs a team of AI agents on your computer or in the Cloud Office. Its [README](https://github.com/HarnessMD/munder-difflin), read 14 Nov 2026, says it "coordinates a whole office of agents on your own machine", with agents "coordinated by your clone (Michael)". Agents run on engines such as Claude Code, Codex and Gemini CLI, and the README adds "bring-your-own keys and local LLMs". Work comes in from Slack or a webhook, and agents use MCP servers, skills and plugins. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. A mobile app is coming soon. We think it suits people who want one office of agents for all kinds of knowledge work. Setup is in [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+Minions runs a team of AI agents on your computer or in the Cloud Office. Its [README](https://github.com/HarnessMD/munder-difflin), read 14 Nov 2026, says it "coordinates a whole office of agents on your own machine", with agents "coordinated by your clone (Michael)". Agents run on engines such as Claude Code, Codex and Gemini CLI, and the README adds "bring-your-own keys and local LLMs". Work comes in from Slack or a webhook, and agents use MCP servers, skills and plugins. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. A mobile app is coming soon. We think it suits people who want one office of agents for all kinds of knowledge work. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Rowboat: agents and people in one group chat
 
@@ -87,7 +87,7 @@ CrewAI is an open source Python framework for building teams of agents yourself.
 Pick by how you want the work split. Our view:
 
 - AionUi for a leader and teammates in one free desktop app.
-- Munder Difflin for a team of AI agents for all kinds of knowledge work, on your computer or in the Cloud Office.
+- Minions for a team of AI agents for all kinds of knowledge work, on your computer or in the Cloud Office.
 - Rowboat if people and agents share one chat.
 - Claude Cowork if you already pay for Claude.
 - CrewAI if you want to build the team in Python.
@@ -95,6 +95,6 @@ Pick by how you want the work split. Our view:
 
 More free picks sit in our list of [open source AI agents](/blog/open-source-ai-agents/).
 
-<figure class="mg" data-scene="pegboard"><img src="/blog/assets/media/eigent-alternatives/pegboard.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a pale blue pegboard titled Pick your tool holds tags on hooks that read Closest app: AionUi, Team of agents: Munder Difflin, Group chat: Rowboat, Pay for Claude: Claude Cowork, Python: CrewAI, and Credits and models: Eigent. Each tag swings in turn and glows green. Tapping a tag makes it swing again."><figcaption>Five Eigent alternatives, from pages read 14 Nov 2026.</figcaption></figure>
+<figure class="mg" data-scene="pegboard"><img src="/blog/assets/media/eigent-alternatives/pegboard.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a pale blue pegboard titled Pick your tool holds tags on hooks that read Closest app: AionUi, Team of agents: Minions, Group chat: Rowboat, Pay for Claude: Claude Cowork, Python: CrewAI, and Credits and models: Eigent. Each tag swings in turn and glows green. Tapping a tag makes it swing again."><figcaption>Five Eigent alternatives, from pages read 14 Nov 2026.</figcaption></figure>
 
 <link rel="stylesheet" href="/blog/assets/media/eigent-alternatives/motion.css"><script defer src="/blog/assets/media/eigent-alternatives/motion.js"></script>

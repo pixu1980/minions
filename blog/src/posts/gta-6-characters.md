@@ -87,6 +87,6 @@ Know the eight names and how Rockstar's pages link them; meet everyone else over
 
 Changed your mind? [Our refund guide](/blog/gta-6-refund/) covers PlayStation and Xbox.
 
-If launch week also has work in it, our founder's post on [running AI agents while you play](/blog/gta-6-for-ai-agents/) shows the other side of the couch. It uses [Munder Difflin](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Agents prepare the repetitive work and you approve what goes out. [The install guide](/blog/how-to-install-and-use-munder-difflin/) is a short read.
+If launch week also has work in it, our founder's post on [running AI agents while you play](/blog/gta-6-for-ai-agents/) shows the other side of the couch. It uses [Minions](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Agents prepare the repetitive work and you approve what goes out. [The install guide](/blog/how-to-install-and-use-munder-difflin/) is a short read.
 
 <link rel="stylesheet" href="/blog/assets/media/gta-6-characters/motion.css"><script defer src="/blog/assets/media/gta-6-characters/motion.js"></script>

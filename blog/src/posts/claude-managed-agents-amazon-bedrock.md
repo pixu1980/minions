@@ -97,6 +97,6 @@ Our view: check that page against your plan before you build on a feature from A
 
 ## Is there another way to run a team of agents?
 
-Yes: managed agents run in a cloud you rent, and a team of agents can also run on your own computer. [Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Its [README](https://github.com/HarnessMD/munder-difflin), read 2 Dec 2026, lists engines such as Claude Code and Codex, and says "Each agent picks its own, so one office can mix them." Our [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
+Yes: managed agents run in a cloud you rent, and a team of agents can also run on your own computer. [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Its [README](https://github.com/HarnessMD/munder-difflin), read 2 Dec 2026, lists engines such as Claude Code and Codex, and says "Each agent picks its own, so one office can mix them." Our [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
 
 <link rel="stylesheet" href="/blog/assets/media/claude-managed-agents-amazon-bedrock/motion.css"><script defer src="/blog/assets/media/claude-managed-agents-amazon-bedrock/motion.js"></script>

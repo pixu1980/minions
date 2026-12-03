@@ -16,16 +16,16 @@ faq:
   - q: "Is Turnstone free?"
     a: "On a Mac, yes. Its pricing page, read 19 Nov 2026, lists Free at $0 forever when you bring your own subscription or API key, and prepaid Turnstone Credits from $10 if you have no AI plan. Turnstone Cloud is still marked coming soon at $49 a month, and the home page says \"The first 1,000 people get their first month of Cloud free.\""
   - q: "Does Turnstone run on Windows?"
-    a: "Not today. Its facts page, read 19 Nov 2026, lists Windows, Linux and Android as \"Not available\", and Cloud, an iPhone app and a web app as \"Coming soon\". Claude Cowork, Munder Difflin and OpenClaw all name Windows on their own pages."
+    a: "Not today. Its facts page, read 19 Nov 2026, lists Windows, Linux and Android as \"Not available\", and Cloud, an iPhone app and a web app as \"Coming soon\". Claude Cowork, Minions and OpenClaw all name Windows on their own pages."
   - q: "Is Turnstone open source?"
-    a: "No. Turnstone's own OpenClaw comparison page, read 19 Nov 2026, answers its open source row with \"No. Closed source.\" OpenClaw and Munder Difflin are MIT licensed."
+    a: "No. Turnstone's own OpenClaw comparison page, read 19 Nov 2026, answers its open source row with \"No. Closed source.\" OpenClaw and Minions are MIT licensed."
   - q: "What is the best free Turnstone alternative?"
-    a: "Our view: OpenClaw if you want an assistant in your chat apps, and Munder Difflin if you want a desktop team of agents for research, writing, ops and code. Both are free and MIT licensed, per their pages read 19 Nov 2026."
+    a: "Our view: OpenClaw if you want an assistant in your chat apps, and Minions if you want a desktop team of agents for research, writing, ops and code. Both are free and MIT licensed, per their pages read 19 Nov 2026."
 ---
 
 Our view: Claude Cowork is the closest Turnstone alternative for most people, because it runs AI teammates for everyday work on a Claude plan you may already pay for. Turnstone runs AI agents on a Mac, on plans you already pay for; its Cloud add on is still "Coming soon". Checked 11 Nov 2026 and again 19 Nov 2026.
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Our pinned [Herdr alternatives](/blog/herdr-alternatives/) guide and the [Comparisons hub](/blog/topics/comparisons/) cover the wider field.
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Our pinned [Herdr alternatives](/blog/herdr-alternatives/) guide and the [Comparisons hub](/blog/topics/comparisons/) cover the wider field.
 
 ## What is Turnstone?
 
@@ -62,7 +62,7 @@ Five tools, every row read on 19 Nov 2026.
 | Alternative | What it is | How it runs | Licence or source | Price, 19 Nov 2026 |
 | --- | --- | --- | --- | --- |
 | Claude Cowork | Claude doing multi step work for you | Anthropic's cloud; desktop app for local files | Part of paid Claude plans | Claude Pro $20 a month, billed monthly. |
-| Munder Difflin | A team of AI agents for knowledge work, coding included | Desktop app on macOS, Windows or Linux | MIT | Free and open source. |
+| Minions | A team of AI agents for knowledge work, coding included | Desktop app on macOS, Windows or Linux | MIT | Free and open source. |
 | Grok Bot | Always on agents with a computer of their own | xAI's cloud, with desktop and iOS apps | Part of The X Subscription | Included on Premium, Super and Ultra. |
 | Perplexity Teammates | Agents that own ongoing work in Perplexity | Perplexity's web app, iOS soon | Part of Perplexity Max | $167 a month, billed annually (19 Nov 2026). |
 | OpenClaw | An assistant that meets you in your chat apps | Your own computer; macOS, Windows, Linux, iOS, Android | MIT, v2026.11.5 (17 Nov 2026) | Free, no paid tier. |
@@ -71,9 +71,9 @@ Five tools, every row read on 19 Nov 2026.
 
 Cowork does Turnstone's job inside Claude. Anthropic's [Cowork guide](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork), read 19 Nov 2026, says "Cowork is available to paid Claude plans (Pro, Max, Ultra, Team, Enterprise) only." It adds "Work continues if you close your laptop", which Turnstone Cloud still lists as coming soon. [Claude's pricing page](https://claude.com/pricing) listed Pro at $20 a month billed monthly on 19 Nov 2026. It suits people who already pay for Claude; see [Claude Cowork alternatives](/blog/claude-cowork-alternatives/).
 
-## 2. Munder Difflin: free, open source, three systems
+## 2. Minions: free, open source, three systems
 
-Munder Difflin is ours, and it runs on Windows and Linux as well as macOS. Its [README](https://github.com/HarnessMD/munder-difflin), read 19 Nov 2026, says it "works with the subscriptions you already pay for, on their hourly limits" and offers a download "for macOS, Windows or Linux". Work can arrive from Slack or a webhook, and agents add tools through MCP servers, skills and plugins. Munder Difflin's Cloud Office runs agents in the cloud, always on, so work goes on with your computer off; a mobile app is coming soon. It suits research, writing, ops and code. Setup is in [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+Minions is ours, and it runs on Windows and Linux as well as macOS. Its [README](https://github.com/HarnessMD/munder-difflin), read 19 Nov 2026, says it "works with the subscriptions you already pay for, on their hourly limits" and offers a download "for macOS, Windows or Linux". Work can arrive from Slack or a webhook, and agents add tools through MCP servers, skills and plugins. Minions' Cloud Office runs agents in the cloud, always on, so work goes on with your computer off; a mobile app is coming soon. It suits research, writing, ops and code. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Grok Bot: the one Turnstone measures itself against
 
@@ -81,7 +81,7 @@ Grok Bot is xAI's team of cloud agents. xAI's [launch post](https://x.ai/news/in
 
 ## 4. Perplexity Teammates: if you live in Perplexity
 
-Teammates are Perplexity's agents for ongoing work. Its [launch post](https://www.perplexity.ai/hub/blog/teammates-are-agents-for-complex-ongoing-work) of 4 Nov 2026 says "Teammates are initially launching on the web and soon on iOS for Perplexity Max subscribers." On 19 Nov 2026 the [pricing page](https://www.perplexity.ai/hub/pricing) listed the plan with "Maximum Computer usage" at $167 a month billed annually. It suits people already working in Perplexity. We compare it in [Perplexity Teammates vs Munder Difflin](/blog/perplexity-teammates-vs-munder-difflin/).
+Teammates are Perplexity's agents for ongoing work. Its [launch post](https://www.perplexity.ai/hub/blog/teammates-are-agents-for-complex-ongoing-work) of 4 Nov 2026 says "Teammates are initially launching on the web and soon on iOS for Perplexity Max subscribers." On 19 Nov 2026 the [pricing page](https://www.perplexity.ai/hub/pricing) listed the plan with "Maximum Computer usage" at $167 a month billed annually. It suits people already working in Perplexity. We compare it in [Perplexity Teammates vs Minions](/blog/perplexity-teammates-vs-munder-difflin/).
 
 ## 5. OpenClaw: if you want open source in your chat apps
 
@@ -89,6 +89,6 @@ OpenClaw is a free assistant that lives in your chat apps. Its [README](https://
 
 ## How to choose
 
-Our view: pick Claude Cowork if you pay for Claude and want work to go on with your laptop closed. Pick Munder Difflin for a free, open source team of agents on macOS, Windows or Linux. Pick Grok Bot if you already have Premium or higher on The X Subscription, Perplexity Teammates if you already pay for its top plan, and OpenClaw for MIT code in your chat apps. Or stay on Turnstone if you work on a Mac and want several AI plans behind one team.
+Our view: pick Claude Cowork if you pay for Claude and want work to go on with your laptop closed. Pick Minions for a free, open source team of agents on macOS, Windows or Linux. Pick Grok Bot if you already have Premium or higher on The X Subscription, Perplexity Teammates if you already pay for its top plan, and OpenClaw for MIT code in your chat apps. Or stay on Turnstone if you work on a Mac and want several AI plans behind one team.
 
 <link rel="stylesheet" href="/blog/assets/media/turnstone-alternatives/motion.css"><script defer src="/blog/assets/media/turnstone-alternatives/motion.js"></script>

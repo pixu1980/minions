@@ -21,13 +21,13 @@ faq:
     a: "HRD reports Csiszar's advice is not to: \"it's not for us to judge\", and she would not encourage probing unless there is a pattern. Check your own policy and local law first."
   - q: "Can AI agents do my work while I play GTA 6?"
     a: "They can draft the routine parts: status notes, changelogs, ticket triage and meeting summaries. A person reads and approves each one before it goes out. Agents should never pose as you or show you online when you are not."
-  - q: "Does Munder Difflin keep working with my computer off?"
+  - q: "Does Minions keep working with my computer off?"
     a: "Yes, in a Cloud Office: agents run in the cloud, always on. harnessmd.com says \"Close your laptop and a Cloud Office keeps going\". Set it up so the drafts still wait for a person to approve them."
 ---
 
 GTA 6 productivity survives launch week if you run the week like a release: queue work early, freeze anything risky, move standups into writing, and let AI agents draft the routine updates for a person to approve. Checked 19 Nov 2026.
 
-Grand Theft Auto VI launches on November 19 on PlayStation 5 and Xbox Series X|S, per [Rockstar's Newswire](https://www.rockstargames.com/newswire/article/k4ak9okk485712/grand-theft-auto-vi-pre-load-begins-on-november-10). You can run this playbook by hand, or use [Munder Difflin](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More launch guides: [our GTA 6 hub](/blog/make-money-with-gta-6/).
+Grand Theft Auto VI launches on November 19 on PlayStation 5 and Xbox Series X|S, per [Rockstar's Newswire](https://www.rockstargames.com/newswire/article/k4ak9okk485712/grand-theft-auto-vi-pre-load-begins-on-november-10). You can run this playbook by hand, or use [Minions](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More launch guides: [our GTA 6 hub](/blog/make-money-with-gta-6/).
 
 ## How much will GTA 6 hurt productivity?
 
@@ -74,9 +74,9 @@ Every card names what it waits on, so an absent person blocks visibly instead of
 
 <figure class="lead-loop"><img src="/blog/assets/media/gta-6-productivity/sim-board.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="Pixel art: two crew members pin notes on a corkboard task board in the motel lobby while the rest of the crew works at their desks."><figcaption>Planning on the board: every task pinned where the whole crew can see it. From Palmira Beach Crew, the office simulation our AI agents now work in: an original sunny caper world made for launch week, not from any game. <a href="/blog/gta-6-for-ai-agents/">How we built it</a>.</figcaption></figure>
 
-Munder Difflin's task board tracks this: its [README](https://github.com/HarnessMD/munder-difflin), read 19 Nov 2026, lists "Kanban tasks with dependencies, scheduled missions + heartbeat". The changelog card waits for the fix card, and a schedule can start the status note draft each morning. [harnessmd.com](https://harnessmd.com) lists "a task board" and "automations" in "the Pro workspace", and says "The free plan lets you use Pro features up to a monthly allowance of work tokens."
+Minions' task board tracks this: its [README](https://github.com/HarnessMD/munder-difflin), read 19 Nov 2026, lists "Kanban tasks with dependencies, scheduled missions + heartbeat". The changelog card waits for the fix card, and a schedule can start the status note draft each morning. [harnessmd.com](https://harnessmd.com) lists "a task board" and "automations" in "the Pro workspace", and says "The free plan lets you use Pro features up to a monthly allowance of work tokens."
 
-<figure class="mg" data-scene="chain"><img src="/blog/assets/media/gta-6-productivity/chain.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. A board has columns To do, Doing and Done; a card labelled Changelog is chained to a card labelled Fix login bug and shakes in place under a tag reading Blocked by Fix login bug. When Fix login bug flies into Done, the chain snaps and Changelog flies into Doing. Last label: Blocked cards wait, nobody pings. Tapping a card shows what it waits on."><figcaption>Munder Difflin's README, read 19 Nov 2026, lists Kanban tasks with dependencies.</figcaption></figure>
+<figure class="mg" data-scene="chain"><img src="/blog/assets/media/gta-6-productivity/chain.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. A board has columns To do, Doing and Done; a card labelled Changelog is chained to a card labelled Fix login bug and shakes in place under a tag reading Blocked by Fix login bug. When Fix login bug flies into Done, the chain snaps and Changelog flies into Doing. Last label: Blocked cards wait, nobody pings. Tapping a card shows what it waits on."><figcaption>Minions' README, read 19 Nov 2026, lists Kanban tasks with dependencies.</figcaption></figure>
 
 ## How do batched approvals work?
 
@@ -95,7 +95,7 @@ Four jobs repeat every launch week; each is a draft for a person.
 3. **Ticket triage:** labels, flagged duplicates, a suggested priority and owner; a person confirms anything urgent.
 4. **Meeting summaries:** decisions, owners and dates from notes or a transcript; the meeting owner checks them.
 
-Engines such as Claude Code, Codex or Gemini CLI can draft these; Munder Difflin gives each job its own agent, connected through Slack, webhooks, MCP servers and skills; harnessmd.com says "Schedules and webhooks start work on their own." The Cloud Office is live: agents in the cloud, always on, so the morning drafts are ready with your computer off.
+Engines such as Claude Code, Codex or Gemini CLI can draft these; Minions gives each job its own agent, connected through Slack, webhooks, MCP servers and skills; harnessmd.com says "Schedules and webhooks start work on their own." The Cloud Office is live: agents in the cloud, always on, so the morning drafts are ready with your computer off.
 
 The line we hold: agents prepare, a person approves, nobody pretends. No auto replies posing as you, no fake online status, no invented sick notes. Set the work up so it moves while you play, then approve it in minutes. More: [every agent on our floor](/blog/ai-agent-use-cases-our-office/) and, if you are taking the day, [GTA 6 day off work](/blog/gta-6-day-off-work/). Next up, for freelancers: [make money while playing GTA 6](/blog/make-money-while-playing-gta-6/).
 

@@ -79,7 +79,7 @@
   SC.vending = {
     dur: 3,
     build(svg, api) {
-      const NAMES = ["Claude Code", "Munder Difflin", "Codex", "Cursor", "Cline", "Zed"];
+      const NAMES = ["Claude Code", "Minions", "Codex", "Cursor", "Cline", "Zed"];
       const RUNS = ["Terminal, IDE, desktop, web", "Your computer", "CLI, IDE, desktop app, web", "Desktop, CLI, cloud agents", "VS Code, JetBrains, terminal, desktop", "Your computer"];
       const COL = [YEL, MINT, LIL, SKY, YEL, MINT];
       const WX = 116, WY = 50, WW = 568, WH = 240, slot = WW / 6, cx = (i) => WX + slot * (i + 0.5);
@@ -182,7 +182,7 @@
       el("path", { d: "M66 182 H420", stroke: YEL, "stroke-width": 12, "stroke-linecap": "round" }, svg);
       txt(svg, 64, 230, "6 picks by why you are leaving", { "font-size": 27, "font-weight": 500, fill: MUTE });
       txt(svg, 64, 266, "Checked 4 Nov 2026", { "font-family": MONO, "font-size": 17, "font-weight": 700, fill: MUTE });
-      const NAMES = ["Claude Code", "Munder Difflin", "Codex", "Cursor", "Cline", "Zed"], COL = [YEL, MINT, LIL, SKY, YEL, MINT];
+      const NAMES = ["Claude Code", "Minions", "Codex", "Cursor", "Cline", "Zed"], COL = [YEL, MINT, LIL, SKY, YEL, MINT];
       const TW = 132, GAP = (832 - 6 * TW) / 5, tx = (i) => 64 + i * (TW + GAP);
       el("rect", { x: 380, y: 300, width: 200, height: 52, rx: 14, fill: GREY, stroke: INK, "stroke-width": 2.5 }, svg);
       txt(svg, 480, 333, "Antigravity", { "text-anchor": "middle", "font-family": MONO, "font-size": 19, "font-weight": 700, fill: MUTE });

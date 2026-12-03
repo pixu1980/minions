@@ -4,7 +4,7 @@
 {%- from "corkboard/usecase-mock.njk" import mock -%}
 {%- set fkey = feature if (feature and corkboard.features[feature]) else (corkboard.categoryFeature[category] or corkboard.defaultFeature) -%}
 {%- set f = corkboard.features[fkey] -%}
-<aside class="usecase" id="usecase" data-feature="{{ fkey }}" data-variants="{{ '/assets/corkboard/usecases.json' | u }}" aria-label="Use case: Munder Difflin" data-nosnippet data-placement="inline" data-event="blog_ad_shown">
+<aside class="usecase" id="usecase" data-feature="{{ fkey }}" data-variants="{{ '/assets/corkboard/usecases.json' | u }}" aria-label="Use case: Minions" data-nosnippet data-placement="inline" data-event="blog_ad_shown">
   <span class="tape c t-ink"></span>
   <div class="uc-text">
     <p class="uc-k"><span class="chip c-guides">Use case</span><span id="ucKey">{{ f.key }}</span></p>

@@ -28,13 +28,13 @@ Kilo Code and Cline are free, open source coding agents that live in your editor
 
 <figure class="mg" data-scene="belts"><img src="/blog/assets/media/kilo-code-vs-cline/belts.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. Two tool belts, one above the other. The Kilo Code belt fills its pouches with VS Code, JetBrains, CLI and cloud; the Cline belt fills VS Code, JetBrains, CLI, desktop app and SDK."><figcaption>Where each one runs, from each README on 19 Oct 2026.</figcaption></figure>
 
-If you would rather run several agents at once than one in your editor, [Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More picks in our [Comparisons hub](/blog/topics/comparisons/).
+If you would rather run several agents at once than one in your editor, [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More picks in our [Comparisons hub](/blog/topics/comparisons/).
 
 ## What are Kilo Code and Cline?
 
 **Kilo Code** calls itself "an AI coding agent that meets you everywhere you work": VS Code, JetBrains and the CLI. Its README says you pick from 500+ models and can switch models in the middle of a task. It ships agents named Code, Plan, Ask and Debug, and you can build your own. The Kilo Marketplace adds agents, skills, MCP servers and plugins. The README also says "Kilo CLI is a fork of OpenCode". MIT licensed, 27,654 stars and VS Code release v7.8.12 (15 Oct) on 19 Oct 2026.
 
-**Cline** calls itself "The open source coding agent in your IDE, terminal, & desktop." It runs as a CLI that also works headless for CI and scripts, a desktop app for macOS and Windows, a VS Code extension, a JetBrains plugin and an SDK for building your own agents. By default it asks for your approval before it acts. Apache 2.0, 70,527 stars on 19 Oct 2026. Our [Cline vs Munder Difflin](/blog/cline-vs-munder-difflin/) page has more on Cline's own releases.
+**Cline** calls itself "The open source coding agent in your IDE, terminal, & desktop." It runs as a CLI that also works headless for CI and scripts, a desktop app for macOS and Windows, a VS Code extension, a JetBrains plugin and an SDK for building your own agents. By default it asks for your approval before it acts. Apache 2.0, 70,527 stars on 19 Oct 2026. Our [Cline vs Minions](/blog/cline-vs-munder-difflin/) page has more on Cline's own releases.
 
 ## Kilo Code vs Cline at a glance, checked 19 Oct 2026
 
@@ -86,6 +86,6 @@ Pick by where you work and who pays for the model.
 - **Pick Cline** if you want the Apache 2.0 licence, a desktop app, or an SDK to build on.
 - **Pick neither** if you want different agents, such as Claude Code and Codex, working one job side by side: see [best Claude Code multi agent tools](/blog/best-claude-code-multi-agent-tools/).
 
-Both ship releases every few days, so recheck the prices before you commit a team. New to running agents side by side? Start with the [Munder Difflin install guide](/blog/how-to-install-and-use-munder-difflin/).
+Both ship releases every few days, so recheck the prices before you commit a team. New to running agents side by side? Start with the [Minions install guide](/blog/how-to-install-and-use-munder-difflin/).
 
 <link rel="stylesheet" href="/blog/assets/media/kilo-code-vs-cline/motion.css"><script defer src="/blog/assets/media/kilo-code-vs-cline/motion.js"></script>

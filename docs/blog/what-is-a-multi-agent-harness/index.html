@@ -18,7 +18,7 @@
 
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>What Is an AI Agent Harness? Single vs Multi-Agent Harness Explained — Munder Difflin Blog</title>
+<title>What Is an AI Agent Harness? Single vs Multi-Agent Harness Explained — Minions Blog</title>
 <meta name="description" content="An agent harness is the code around an AI model that runs its tool loop, memory and permissions. Single vs multi-agent harnesses, compared and dated." />
 <link rel="canonical" href="https://munderdiffl.in/blog/what-is-a-multi-agent-harness/" />
 
@@ -27,9 +27,9 @@
 <meta name="theme-color" content="#F5F2E8" />
 
 <!-- Open Graph -->
-<meta property="og:site_name" content="Munder Difflin Blog" />
+<meta property="og:site_name" content="Minions Blog" />
 <meta property="og:type" content="article" />
-<meta property="og:title" content="What Is an AI Agent Harness? Single vs Multi-Agent Harness Explained — Munder Difflin Blog" />
+<meta property="og:title" content="What Is an AI Agent Harness? Single vs Multi-Agent Harness Explained — Minions Blog" />
 <meta property="og:description" content="An agent harness is the code around an AI model that runs its tool loop, memory and permissions. Single vs multi-agent harnesses, compared and dated." />
 <meta property="og:url" content="https://munderdiffl.in/blog/what-is-a-multi-agent-harness/" />
 <meta property="og:image" content="https://munderdiffl.in/blog/assets/media/what-is-a-multi-agent-harness/hero.png" />
@@ -46,12 +46,12 @@
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="What Is an AI Agent Harness? Single vs Multi-Agent Harness Explained — Munder Difflin Blog" />
+<meta name="twitter:title" content="What Is an AI Agent Harness? Single vs Multi-Agent Harness Explained — Minions Blog" />
 <meta name="twitter:description" content="An agent harness is the code around an AI model that runs its tool loop, memory and permissions. Single vs multi-agent harnesses, compared and dated." />
 <meta name="twitter:image" content="https://munderdiffl.in/blog/assets/media/what-is-a-multi-agent-harness/hero.png" />
 <meta name="twitter:image:alt" content="Illustration: What Is a Multi-Agent Harness? (Plain-English Guide)" />
 
-<link rel="alternate" type="application/atom+xml" title="Munder Difflin Blog" href="https://munderdiffl.in/blog/feed.xml" />
+<link rel="alternate" type="application/atom+xml" title="Minions Blog" href="https://munderdiffl.in/blog/feed.xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=JetBrains+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet" />
@@ -70,7 +70,7 @@
   "author": { "@type": "Person", "name": "Chaitanya Giri" },
   "publisher": {
     "@type": "Organization",
-    "name": "Munder Difflin",
+    "name": "Minions",
     "logo": { "@type": "ImageObject", "url": "https://munderdiffl.in/logo.png" }
   },
   "mainEntityOfPage": { "@type": "WebPage", "@id": "https://munderdiffl.in/blog/what-is-a-multi-agent-harness/" },
@@ -147,7 +147,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav" id="top">
   <div class="nav-in">
-    <a class="brand" href="https://munderdiffl.in/" aria-label="Munder Difflin home"><img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt=""><span>Munder Difflin</span></a>
+    <a class="brand" href="https://munderdiffl.in/" aria-label="Minions home"><img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt=""><span>Minions</span></a>
     <a class="brand-tag" href="/blog/">Blog</a>
     <nav class="nav-links" aria-label="Blog">
       <a href="/blog/">Latest</a>
@@ -244,7 +244,7 @@
         <p>An agent harness is the software around an AI model that turns it into an agent: it calls the model, runs the tools the model asks for, feeds the results back, and keeps track of memory, permissions and the workspace. The model thinks. The harness does everything else.</p>
 <p>The term has two meanings in the wild. Anthropic, LangChain and Microsoft use it for the loop around one model, so Claude Code is a harness. Others, us included, also use it for the layer that runs several of those agents as one team: a <strong>multi-agent harness</strong>. This page covers both, then what the multi agent version adds.</p>
 <p>If you searched “harness agent” looking for Harness, the CI/CD company, its <a href="https://developer.harness.io/harness-ai/3.0/use-harness-ai/ai-agents/harness-agents">Harness Agents</a> are, in its own words, “autonomous AI agents that run inside your pipelines”. Same word, different office.</p>
-<p>You can build a multi agent setup by hand with git worktrees and a few terminals, or use <a href="https://harnessmd.com/download">Munder Difflin</a>, free and open source, which is the multi-agent harness this blog is written by. The <a href="/blog/how-to-install-and-use-munder-difflin/">install guide</a> gets you from download to a first agent.</p>
+<p>You can build a multi agent setup by hand with git worktrees and a few terminals, or use <a href="https://harnessmd.com/download">Minions</a>, free and open source, which is the multi-agent harness this blog is written by. The <a href="/blog/how-to-install-and-use-munder-difflin/">install guide</a> gets you from download to a first agent.</p>
 
         <section class="sec" aria-labelledby="what-does-an-agent-harness-actually-do">
           <p class="sec-n" aria-hidden="true" data-nosnippet><i>01</i><span class="who"><span class="pf" style="--hc:#E7F1FA"><img class="px" src="/blog/assets/corkboard/cast/oscar.png" width="36" height="56" alt="" loading="lazy" decoding="async"></span>Oscar</span></p>
@@ -271,7 +271,7 @@
           <h2 id="is-an-agent-harness-the-same-as-an-agent-framework" tabindex="-1">Is an agent harness the same as an agent framework? <a class="anchor" href="#is-an-agent-harness-the-same-as-an-agent-framework" aria-hidden="true">#</a></h2>
 <p>No, though the line is blurry. A framework is a library you write an agent with; a harness is the runtime that drives it. Microsoft ships a Harness inside Agent Framework, and LangChain’s <a href="https://github.com/langchain-ai/deepagents">Deep Agents</a> is a library that calls itself “the batteries-included agent harness”. A useful test: are you writing the agent, or running one that already exists? Our <a href="/blog/crewai-autogen-vs-a-local-agent-harness/">CrewAI and AutoGen comparison</a> covers that choice in more detail.</p>
 
-          <aside class="usecase" id="usecase" data-feature="team" data-variants="/blog/assets/corkboard/usecases.json" aria-label="Use case: Munder Difflin" data-nosnippet data-placement="inline" data-event="blog_ad_shown">
+          <aside class="usecase" id="usecase" data-feature="team" data-variants="/blog/assets/corkboard/usecases.json" aria-label="Use case: Minions" data-nosnippet data-placement="inline" data-event="blog_ad_shown">
   <span class="tape c t-ink"></span>
   <div class="uc-text">
     <p class="uc-k"><span class="chip c-guides">Use case</span><span id="ucKey">Team</span></p>
@@ -306,8 +306,8 @@
         <section class="sec" aria-labelledby="what-does-a-multi-agent-harness-look-like-in-code">
           <p class="sec-n" aria-hidden="true" data-nosnippet><i>05</i><span class="who"><span class="pf" style="--hc:#ECE7F8"><img class="px" src="/blog/assets/corkboard/cast/jim.png" width="36" height="56" alt="" loading="lazy" decoding="async"></span>Jim</span></p>
           <h2 id="what-does-a-multi-agent-harness-look-like-in-code" tabindex="-1">What does a multi-agent harness look like in code? <a class="anchor" href="#what-does-a-multi-agent-harness-look-like-in-code" aria-hidden="true">#</a></h2>
-<p>Mostly files and a router. We read the Munder Difflin source at tag v0.5.3 on 29 Sep 2026, and the coordination layer lives in <code>src/main/hive.ts</code>. Every agent gets a folder with an identity, a memory file, an inbox, an outbox and a read cursor. A router in the main process moves each outbox message into the recipient’s inbox, and that process is the only one that commits to the hive’s git repo, so agents never race on git. The shared plan is <code>board.md</code>, and by protocol only the orchestrator (Michael, your clone) edits it; other agents propose changes.</p>
-<p>This page was refreshed by a Munder Difflin worker. Running this inside its own hive folder on 29 Sep 2026 (the grep hides unrelated files) printed:</p>
+<p>Mostly files and a router. We read the Minions source at tag v0.5.3 on 29 Sep 2026, and the coordination layer lives in <code>src/main/hive.ts</code>. Every agent gets a folder with an identity, a memory file, an inbox, an outbox and a read cursor. A router in the main process moves each outbox message into the recipient’s inbox, and that process is the only one that commits to the hive’s git repo, so agents never race on git. The shared plan is <code>board.md</code>, and by protocol only the orchestrator (Michael, your clone) edits it; other agents propose changes.</p>
+<p>This page was refreshed by a Minions worker. Running this inside its own hive folder on 29 Sep 2026 (the grep hides unrelated files) printed:</p>
 <pre><code>$ ls -1p | grep -E '^(identity\.md|memory\.md|cursor\.json|inbox/|outbox/)$'
 cursor.json
 identity.md
@@ -327,7 +327,7 @@ outbox/
         <section class="sec" aria-labelledby="which-agent-harnesses-can-you-use-today">
           <p class="sec-n" aria-hidden="true" data-nosnippet><i>06</i><span class="who"><span class="pf" style="--hc:#E7F1FA"><img class="px" src="/blog/assets/corkboard/cast/kevin.png" width="36" height="56" alt="" loading="lazy" decoding="async"></span>Kevin</span></p>
           <h2 id="which-agent-harnesses-can-you-use-today" tabindex="-1">Which agent harnesses can you use today? <a class="anchor" href="#which-agent-harnesses-can-you-use-today" aria-hidden="true">#</a></h2>
-<p>Here is how the main options line up, checked on 29 Sep 2026. Munder Difflin rows come from the v0.5.3 source; the rest from each vendor’s own docs.</p>
+<p>Here is how the main options line up, checked on 29 Sep 2026. Minions rows come from the v0.5.3 source; the rest from each vendor’s own docs.</p>
 <div class="table-scroll">
 <table>
 <thead>
@@ -348,7 +348,7 @@ outbox/
 <td><a href="https://code.claude.com/docs/en/agent-teams">Anthropic docs</a></td>
 </tr>
 <tr>
-<td>Munder Difflin</td>
+<td>Minions</td>
 <td>Multi-agent harness, desktop app, MIT</td>
 <td>Twelve coding CLIs, each in its own terminal</td>
 <td>Orchestrator, mailboxes, shared board, per agent memory, circuit breaker</td>
@@ -386,7 +386,7 @@ outbox/
 </table>
 </div>
 <figure class="fig fig-inline"><img src="/blog/assets/media/what-is-a-multi-agent-harness/note-2.png" alt="Hand-drawn sketch from “What Is a Multi-Agent Harness? (Plain-English Guide)”" loading="lazy" decoding="async" /></figure>
-<p><strong>Pick Claude Code</strong> if one agent in one terminal does the job. <strong>Pick Munder Difflin</strong> if you run several CLIs at once, want them to message each other and remember across sessions, and would rather watch a floor than tail five terminals. <strong>Pick agent teams</strong> if every worker is Claude Code and the team only needs to last one session. <strong>Pick the Agent SDK, Microsoft Agent Framework or Deep Agents</strong> if you are building an agent into your own application.</p>
+<p><strong>Pick Claude Code</strong> if one agent in one terminal does the job. <strong>Pick Minions</strong> if you run several CLIs at once, want them to message each other and remember across sessions, and would rather watch a floor than tail five terminals. <strong>Pick agent teams</strong> if every worker is Claude Code and the team only needs to last one session. <strong>Pick the Agent SDK, Microsoft Agent Framework or Deep Agents</strong> if you are building an agent into your own application.</p>
 
         </section>
         <section class="sec" aria-labelledby="do-you-need-a-multi-agent-harness">
@@ -412,7 +412,7 @@ outbox/
 <li><a href="/blog/best-claude-code-multi-agent-tools/">The best tools to run multiple Claude Code agents</a>, compared.</li>
 </ul>
 <hr>
-<p>Munder Difflin is free and open source under the MIT license. <a href="https://harnessmd.com/download">Download it</a> for macOS, Windows or Linux.</p>
+<p>Minions is free and open source under the MIT license. <a href="https://harnessmd.com/download">Download it</a> for macOS, Windows or Linux.</p>
 
         </section>
         <section class="sec faq" aria-labelledby="faq">
@@ -467,13 +467,13 @@ outbox/
   <div class="foot-cast" aria-hidden="true"><img class="px" src="/blog/assets/corkboard/cast/jim-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/pam-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/dwight-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/angela-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/kevin-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/oscar-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/stanley-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/phyllis-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/toby-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"></div>
   <div class="foot-in">
     <div>
-      <a class="brand" href="https://munderdiffl.in/"><img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt="" loading="lazy">Munder Difflin</a>
+      <a class="brand" href="https://munderdiffl.in/"><img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt="" loading="lazy">Minions</a>
       <p>Guides, comparisons and pricing for AI agents and coding tools such as Claude Code, Codex and Cursor, each checked and dated.</p>
     </div>
     <div><h2>Blog</h2><ul><li><a href="/blog/">Latest</a></li><li><a href="/blog/topics/">Topics</a></li><li><a href="/blog/about/">About</a></li><li><a href="https://munderdiffl.in/blog/feed.xml">RSS</a></li></ul></div>
-    <div><h2>Munder Difflin</h2><ul><li><a href="https://munderdiffl.in/">munderdiffl.in</a></li><li><a href="https://harnessmd.com/download" data-dl data-event="download_clicked" data-placement="footer">Download</a></li><li><a href="https://github.com/chaitanyagiri/munder-difflin">GitHub</a></li></ul></div>
+    <div><h2>Minions</h2><ul><li><a href="https://munderdiffl.in/">munderdiffl.in</a></li><li><a href="https://harnessmd.com/download" data-dl data-event="download_clicked" data-placement="footer">Download</a></li><li><a href="https://github.com/chaitanyagiri/munder-difflin">GitHub</a></li></ul></div>
   </div>
-  <p class="foot-meta">&copy; 2026 Munder Difflin</p>
+  <p class="foot-meta">&copy; 2026 Minions</p>
 </footer>
 
 <script>
@@ -506,18 +506,18 @@ outbox/
 
 <script defer src="/blog/assets/corkboard/blog.js"></script>
 <!-- the pop up: end of body, outside the article; minimise only -->
-<aside class="mdad" id="mdad" aria-label="Munder Difflin" data-nosnippet data-state="hidden">
+<aside class="mdad" id="mdad" aria-label="Minions" data-nosnippet data-state="hidden">
   <div class="ad-card" id="adCard" data-event="blog_ad_shown" data-placement="popup" tabindex="-1">
     <span class="tape c t-pink"></span>
     <button class="ad-grab" type="button" aria-label="Minimise" data-event="blog_ad_minimised" data-placement="popup"><span></span></button>
     <div class="ad-scroll">
       <div class="ad-top">
-        <img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt=""><b>Munder Difflin</b>
+        <img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt=""><b>Minions</b>
         <button class="ad-x" type="button" id="adMin" aria-label="Minimise" data-event="blog_ad_minimised" data-placement="popup"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></button>
       </div>
       <div class="ad-body">
         <p class="ad-h">Coolest app to use agents</p>
-        <p class="ad-line">Munder Difflin is <a href="https://harnessmd.com/download" data-event="download_clicked" data-placement="popup">free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer</a>.</p>
+        <p class="ad-line">Minions is <a href="https://harnessmd.com/download" data-event="download_clicked" data-placement="popup">free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer</a>.</p>
         <div class="ad-pts" role="tablist" aria-label="What you get" aria-orientation="horizontal">
           <button class="pt" type="button" role="tab" id="adPt0" aria-selected="true" aria-controls="adPanel" data-i="0" data-id="remote" data-kind="px" data-end="21.98" data-sec="remote" data-event="blog_ad_feature" data-placement="popup"><span class="nm">Remote office</span><span class="plan" data-plan="Pro">Pro</span><i></i></button>
           <button class="pt" type="button" role="tab" id="adPt1" aria-selected="false" aria-controls="adPanel" tabindex="-1" data-i="1" data-id="phoneline" data-kind="px" data-end="12.48" data-sec="hooks" data-event="blog_ad_feature" data-placement="popup"><span class="nm">Webhooks</span><span class="plan" data-plan="Pro">Pro</span><i></i></button>
@@ -526,7 +526,7 @@ outbox/
           <button class="pt" type="button" role="tab" id="adPt4" aria-selected="false" aria-controls="adPanel" tabindex="-1" data-i="4" data-id="sims" data-kind="video" data-end="19.17" data-sec="themes" data-event="blog_ad_feature" data-placement="popup"><span class="nm">Simulations</span><span class="plan" data-plan="Free">Free</span><i></i></button>
         </div>
         <div class="ad-panel" id="adPanel" role="tabpanel" aria-labelledby="adPt0">
-          <div class="ad-stage" id="adStage"><img class="pp on" data-src="/art/posters/remote.webp" width="2080" height="1300" alt="You leave your laptop working, ask Claude on your phone what you were working on, and hand the next task back to your office." decoding="async"><img class="pp" data-src="/art/posters/phoneline.webp" width="2080" height="1300" alt="Your office&#39;s phone line rings with Zapier, GitHub, your own code, Linear and Telegram, day and night, and an agent goes to work on your laptop while you watch TV." decoding="async"><img class="pp" data-src="/art/posters/cloud.webp" width="2080" height="1300" alt="Agents step out of your laptop and ride a glass lift up to Cloud Munder Difflin. Your battery dies and you close the lid, but the cloud office keeps working and replies on your phone." decoding="async"><img class="pp" data-src="/art/posters/teams.webp" width="2200" height="1000" alt="Three laptops on a desk, Your Munder Difflin, Sam’s and Alex’s, pass messages while you, Sam and Alex relax on a beach." decoding="async"><img class="pp" data-src="/media/sim-switch-poster.webp" width="1600" height="1000" alt="Recorded in the app: the Simulation menu switches the same team between Munder Difflin, the Off-white House, One Fragment, Star Hike, Hurry Porter and South of Market, then to the dark theme." decoding="async"><iframe class="pf" title="" tabindex="-1" aria-hidden="true"></iframe>
+          <div class="ad-stage" id="adStage"><img class="pp on" data-src="/art/posters/remote.webp" width="2080" height="1300" alt="You leave your laptop working, ask Claude on your phone what you were working on, and hand the next task back to your office." decoding="async"><img class="pp" data-src="/art/posters/phoneline.webp" width="2080" height="1300" alt="Your office&#39;s phone line rings with Zapier, GitHub, your own code, Linear and Telegram, day and night, and an agent goes to work on your laptop while you watch TV." decoding="async"><img class="pp" data-src="/art/posters/cloud.webp" width="2080" height="1300" alt="Agents step out of your laptop and ride a glass lift up to Cloud Minions. Your battery dies and you close the lid, but the cloud office keeps working and replies on your phone." decoding="async"><img class="pp" data-src="/art/posters/teams.webp" width="2200" height="1000" alt="Three laptops on a desk, Your Minions, Sam’s and Alex’s, pass messages while you, Sam and Alex relax on a beach." decoding="async"><img class="pp" data-src="/media/sim-switch-poster.webp" width="1600" height="1000" alt="Recorded in the app: the Simulation menu switches the same team between Minions, the Off-white House, One Fragment, Star Hike, Hurry Porter and South of Market, then to the dark theme." decoding="async"><iframe class="pf" title="" tabindex="-1" aria-hidden="true"></iframe>
             <video class="pv" muted playsinline preload="none" width="1600" height="1000" tabindex="-1" aria-hidden="true"></video>
           </div>
           <div class="ad-feats">
@@ -553,7 +553,7 @@ outbox/
           <div class="ad-feat" hidden>
             <p class="ad-ft"><span class="plan" data-plan="Free">Free</span><b>Build custom simulations for your agents.</b></p>
             <p class="ad-fl">Pick a world for your team, or say what you want and an agent builds it.</p>
-            <ul class="ad-fp"><li><b>Pick a world</b>Munder Difflin, Star Hike, One Fragment, Hurry Porter, South of Market and more.</li><li><b>Create your own</b>Say what you want and an agent builds it on a copy. Nothing changes until you save.</li><li><b>Edit or import</b>Every simulation has an Edit button, and you can bring in one that someone else made.</li><li><b>No tokens to run</b>Simulations do not use tokens. Once designed, they play on their own.</li></ul>
+            <ul class="ad-fp"><li><b>Pick a world</b>Minions, Star Hike, One Fragment, Hurry Porter, South of Market and more.</li><li><b>Create your own</b>Say what you want and an agent builds it on a copy. Nothing changes until you save.</li><li><b>Edit or import</b>Every simulation has an Edit button, and you can bring in one that someone else made.</li><li><b>No tokens to run</b>Simulations do not use tokens. Once designed, they play on their own.</li></ul>
           </div>
           </div>
         </div>

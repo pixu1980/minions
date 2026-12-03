@@ -19,7 +19,7 @@ faq:
   - q: "What is the closest AionUi alternative?"
     a: "Our view: Orca. Its README, read 9 Nov 2026, says it runs Claude Code, Codex and other coding agents in parallel, and its site calls it \"Free and open source\" for macOS, Windows and Linux."
   - q: "Which AionUi alternatives are free and open source?"
-    a: "Orca, Munder Difflin, the OpenWork desktop app and Paperclip, per their pages read 9 Nov 2026. Claude Cowork needs a paid Claude plan."
+    a: "Orca, Minions, the OpenWork desktop app and Paperclip, per their pages read 9 Nov 2026. Claude Cowork needs a paid Claude plan."
 ---
 
 Our view: Orca is the closest AionUi alternative, because it is also a free desktop app that runs Claude Code, Codex and other agent CLIs side by side. AionUi is a free, Apache 2.0 desktop app for macOS, Windows and Linux, with a WebUI and a Team mode, and it stays a strong pick. Checked 9 Nov 2026.
@@ -28,7 +28,7 @@ If LobeHub is also on your shortlist, see [LobeHub alternatives](/blog/lobehub-a
 
 Rowboat, an open source AI coworker, has [its own list](/blog/rowboat-alternatives/).
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More head to heads live in our [Comparisons hub](/blog/topics/comparisons/) and [Herdr alternatives](/blog/herdr-alternatives/).
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More head to heads live in our [Comparisons hub](/blog/topics/comparisons/) and [Herdr alternatives](/blog/herdr-alternatives/).
 
 ## What is AionUi?
 
@@ -50,23 +50,23 @@ Mostly to compare tools like AionUi before you pick, and three facts can tip it.
 
 ## What are the best AionUi alternatives?
 
-Orca, Munder Difflin, OpenWork, Claude Cowork and Paperclip. Every row was read on 9 Nov 2026.
+Orca, Minions, OpenWork, Claude Cowork and Paperclip. Every row was read on 9 Nov 2026.
 
 | Alternative | What it is | How it runs | Licence, latest release | Price, 9 Nov 2026 |
 | --- | --- | --- | --- | --- |
 | Orca | Coding agents in parallel, one worktree each | Desktop app for macOS, Windows, Linux | MIT, v1.4.255 (9 Nov 2026) | Free and open source |
-| Munder Difflin | A team of AI agents for knowledge work, coding included | Desktop app for macOS, Windows, Linux | MIT | Free and open source |
+| Minions | A team of AI agents for knowledge work, coding included | Desktop app for macOS, Windows, Linux | MIT | Free and open source |
 | OpenWork | Agents on your own files, built on OpenCode | Desktop app for macOS, Windows, Linux | MIT desktop app, v0.18.65 (5 Nov 2026) | Free plan; paid Team plan |
 | Claude Cowork | Anthropic's agent for office work | Claude Desktop; work runs on Anthropic's servers | Part of Claude | Paid Claude plans only |
 | Paperclip | Server and web UI that runs agents as a company | Self hosted server | MIT, v2026.1106.0 (6 Nov 2026) | Open source; Cloud waitlist |
 
 ## 1. Orca: the closest match
 
-Orca is a free desktop app that runs several agent CLIs at once. Its [README](https://github.com/stablyai/orca), read 9 Nov 2026, says "Run Claude Code, Codex, and any other coding agent in parallel, each in its own worktree." One agent can also lead: "It splits the work, starts worker agents in their own workspaces". The [Orca site](https://www.onorca.dev) answers "Is it free?" with "Free and open source." It suits people whose agents mostly write code. See [Orca vs Munder Difflin](/blog/orca-vs-munder-difflin/).
+Orca is a free desktop app that runs several agent CLIs at once. Its [README](https://github.com/stablyai/orca), read 9 Nov 2026, says "Run Claude Code, Codex, and any other coding agent in parallel, each in its own worktree." One agent can also lead: "It splits the work, starts worker agents in their own workspaces". The [Orca site](https://www.onorca.dev) answers "Is it free?" with "Free and open source." It suits people whose agents mostly write code. See [Orca vs Minions](/blog/orca-vs-munder-difflin/).
 
-## 2. Munder Difflin: a team for all kinds of work
+## 2. Minions: a team for all kinds of work
 
-Munder Difflin is ours, and like AionUi it covers more than code. Agents run on your computer, or in its Cloud Office, always on, with your computer off. Its [README](https://github.com/HarnessMD/munder-difflin), read 9 Nov 2026, describes "A GOD orchestrator you talk to. It routes tasks, adjudicates traffic, and escalates only what needs a human." Agents run on engines such as Claude Code, Codex and Gemini CLI, take work from Slack or a webhook, and add tools through MCP servers, skills and plugins. A mobile app is coming soon. It suits mixed work: research, writing, ops and code. Setup is in [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+Minions is ours, and like AionUi it covers more than code. Agents run on your computer, or in its Cloud Office, always on, with your computer off. Its [README](https://github.com/HarnessMD/munder-difflin), read 9 Nov 2026, describes "A GOD orchestrator you talk to. It routes tasks, adjudicates traffic, and escalates only what needs a human." Agents run on engines such as Claude Code, Codex and Gemini CLI, take work from Slack or a webhook, and add tools through MCP servers, skills and plugins. A mobile app is coming soon. It suits mixed work: research, writing, ops and code. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. OpenWork: the Cowork style desktop app
 
@@ -87,7 +87,7 @@ Paperclip is a self hosted server that runs a team of agents as a business. Its 
 Our view: pick by the shape of your work.
 
 - Orca for the closest swap: one desktop app, many agent CLIs, a worktree each.
-- Munder Difflin for a team of agents on research, writing, ops and code, run from one orchestrator.
+- Minions for a team of agents on research, writing, ops and code, run from one orchestrator.
 - OpenWork if your team wants a Cowork style app with shared skills and MCP servers.
 - Claude Cowork if you already pay for Claude and want Anthropic to run it.
 - Paperclip for goals, budgets and an org chart around your agents.

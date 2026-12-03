@@ -31,7 +31,7 @@
     st.tap = (now) => { const cur = Math.round(st.last); st.o = { from: cur, to: 1 - cur, at: now }; };
     return st;
   };
-  const PICKS = [["Antigravity CLI", "Plan $0", YEL], ["Munder Difflin", "Free and open source", BLUE], ["Claude Code", "Pro from $17", LIL], ["Codex CLI", "Plus $20", SKY], ["OpenCode", "MIT", MINT], ["Qwen Code", "Apache 2.0", YEL]];
+  const PICKS = [["Antigravity CLI", "Plan $0", YEL], ["Minions", "Free and open source", BLUE], ["Claude Code", "Pro from $17", LIL], ["Codex CLI", "Plus $20", SKY], ["OpenCode", "MIT", MINT], ["Qwen Code", "Apache 2.0", YEL]];
 
   const SC = {};
 

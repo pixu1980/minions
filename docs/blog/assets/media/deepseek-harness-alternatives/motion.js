@@ -125,7 +125,7 @@
     dur: 14, still: 13.9,
     build(svg, api) {
       const C = [400, 300], R = 52, TW = 220, TH = 72;
-      const K = [["Claude Code", ["Claude models"], YEL], ["Munder Difflin", ["Models from", "its engines"], BLUE], ["Codex CLI", ["OpenAI models", "or an API key"], LIL], ["OpenCode", ["75+ providers"], SKY], ["Qwen Code", ["Any compatible API"], MINT], ["Pi", ["15+ providers"], YEL]];
+      const K = [["Claude Code", ["Claude models"], YEL], ["Minions", ["Models from", "its engines"], BLUE], ["Codex CLI", ["OpenAI models", "or an API key"], LIL], ["OpenCode", ["75+ providers"], SKY], ["Qwen Code", ["Any compatible API"], MINT], ["Pi", ["15+ providers"], YEL]];
       const pos = [[140, 140], [660, 140], [140, 300], [660, 300], [140, 460], [660, 460]];
       const flipAt = K.map((_, i) => 1.0 + i * 1.35), backAt = K.map((_, i) => 9.8 + i * 0.12);
       const tapAt = K.map(() => -99);
@@ -194,7 +194,7 @@
       const top = el("g", {}, svg);
       el("rect", { x: 340, y: 342, width: 280, height: 46, rx: 12, fill: SOFT, stroke: MUTE, "stroke-width": 2, "stroke-dasharray": "6 5" }, top);
       txt(top, 480, 371, "DeepSeek Harness", { "text-anchor": "middle", "font-family": MONO, "font-size": 18, "font-weight": 700, fill: MUTE });
-      const names = ["Claude Code", "Munder Difflin", "Codex CLI", "OpenCode", "Qwen Code", "Pi"], cols = [YEL, BLUE, LIL, SKY, MINT, YEL];
+      const names = ["Claude Code", "Minions", "Codex CLI", "OpenCode", "Qwen Code", "Pi"], cols = [YEL, BLUE, LIL, SKY, MINT, YEL];
       const TW = 138, G = 10, x0 = (960 - (6 * TW + 5 * G)) / 2;
       const wires = el("path", { d: `M480 388 V414 M${x0 + TW / 2} 414 H${x0 + 5 * (TW + G) + TW / 2}` + names.map((_, i) => ` M${x0 + i * (TW + G) + TW / 2} 414 V444`).join(""), stroke: INK, "stroke-width": 2, fill: "none", "stroke-linecap": "round" }, svg);
       const tiles = names.map((n, i) => {

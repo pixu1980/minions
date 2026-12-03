@@ -96,7 +96,7 @@ const row = (p) => {
 
 const body = `# Contributors
 
-Everyone on this list has code in Munder Difflin. If that is you, this file is yours to point at.
+Everyone on this list has code in Minions. If that is you, this file is yours to point at.
 
 It is generated from the pull requests themselves rather than from commit metadata, so nobody is
 dropped because their git email does not happen to match their GitHub account. It is regenerated

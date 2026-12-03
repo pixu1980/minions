@@ -177,7 +177,7 @@
     dur: 12, still: 12,
     build(svg, api) {
       const R = [1, 2.5, 4, 5.5, 7, 8.5, 10], F = 0.4;
-      const ANS = [["Which one"], ["Group chat", "Rowboat"], ["Team of agents", "Munder Difflin"], ["Agents talk", "Agent Relay"], ["Perplexity Max", "Teammates"], ["Claude plan", "Cowork"], ["Mac canvas", "Pentagon"]];
+      const ANS = [["Which one"], ["Group chat", "Rowboat"], ["Team of agents", "Minions"], ["Agents talk", "Agent Relay"], ["Perplexity Max", "Teammates"], ["Claude plan", "Cowork"], ["Mac canvas", "Pentagon"]];
       el("rect", { x: 86, y: 450, width: 628, height: 116, rx: 6, fill: SOFT, stroke: INK, "stroke-width": 3 }, svg);
       [296, 504].forEach((x) => el("path", { d: `M${x} 460 V556`, stroke: INK, "stroke-width": 2, "stroke-linecap": "round" }, svg));
       el("rect", { x: 66, y: 430, width: 668, height: 22, rx: 8, fill: SOFT, stroke: INK, "stroke-width": 3 }, svg);
@@ -236,7 +236,7 @@
       txt(svg, 64, 170, "Pentagon alternatives", { "font-size": 66, "font-weight": 700 });
       el("path", { d: "M66 200 H372", stroke: YEL, "stroke-width": 12, "stroke-linecap": "round" }, svg);
       txt(svg, 64, 250, "5 tools like Pentagon for AI teammates", { "font-size": 26, "font-weight": 500, fill: MUTE });
-      const NAMES = ["Rowboat", "Munder Difflin", "Agent Relay", "Perplexity Teammates", "Claude Cowork"], COL = [YEL, BLUE, LIL, SKY, MINT];
+      const NAMES = ["Rowboat", "Minions", "Agent Relay", "Perplexity Teammates", "Claude Cowork"], COL = [YEL, BLUE, LIL, SKY, MINT];
       const W = NAMES.map((s) => s.length * 9.6 + 28), GAP = 14;
       let x = (960 - W.reduce((a, b) => a + b) - GAP * 4) / 2;
       const tiles = NAMES.map((s, i) => {

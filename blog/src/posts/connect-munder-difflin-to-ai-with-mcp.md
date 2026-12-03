@@ -1,30 +1,30 @@
 ---
-title: "Connect Your AI to Your Munder Difflin Office With MCP"
-seoTitle: "Munder Difflin MCP: Connect Claude, ChatGPT, Grok, Gemini"
-description: "Connect Claude, ChatGPT, Grok or Gemini to your Munder Difflin office with one MCP address: where to add it, which plan you need, and who answers."
+title: "Connect Your AI to Your Minions Office With MCP"
+seoTitle: "Minions MCP: Connect Claude, ChatGPT, Grok, Gemini"
+description: "Connect Claude, ChatGPT, Grok or Gemini to your Minions office with one MCP address: where to add it, which plan you need, and who answers."
 date: 2026-12-02
 category: guides
 categoryLabel: Guides
 type: Technical
-primaryKeyword: "munder difflin mcp"
-secondaryKeywords: ["connect munder difflin to ai", "munder difflin mcp server", "munder difflin claude chatgpt", "remote mcp server for ai office", "munder difflin ai tools"]
+primaryKeyword: "minions mcp"
+secondaryKeywords: ["connect minions to ai", "minions mcp server", "minions claude chatgpt", "remote mcp server for ai office", "minions ai tools"]
 tags: ["Guides", "MCP", "Integrations", "Getting Started"]
 faq:
-  - q: "What is the Munder Difflin MCP address?"
-    a: "It is https://mcp.harnessmd.com/mcp. Paste it into Claude, ChatGPT, Grok or Gemini, then sign in with your Munder Difflin account."
-  - q: "Do I need Munder Difflin Pro?"
+  - q: "What is the Minions MCP address?"
+    a: "It is https://mcp.harnessmd.com/mcp. Paste it into Claude, ChatGPT, Grok or Gemini, then sign in with your Minions account."
+  - q: "Do I need Minions Pro?"
     a: "Yes. Without it, the AI tools tab says \"No address yet. This computer needs Pro and a sign in first.\" Max adds your Cloud Office."
   - q: "Does my AI app see everything in my office?"
     a: "It sees what you allow. A new install starts on Search only. You can switch it to Nothing, or to Search and hand off work, in Integrations, AI tools."
   - q: "Does it work when my computer is off?"
     a: "Search does: your cloud copy answers and says when it was synced. Hand offs wait up to 7 days for your computer, or on Max can go to your Cloud Office."
   - q: "Which email do I sign in with?"
-    a: "Your own account in the AI app, any email. On the harnessmd.com page, your Munder Difflin account, the same one as your app. The emails do not need to match."
+    a: "Your own account in the AI app, any email. On the harnessmd.com page, your Minions account, the same one as your app. The emails do not need to match."
 ---
 
-To connect your AI to your Munder Difflin office, add the MCP address `https://mcp.harnessmd.com/mcp` as a custom connector in Claude, ChatGPT, Grok or Gemini, and sign in with your Munder Difflin account. Your AI app can then search what your office knows and, if you allow it, hand work to your agents. Checked 1 Dec 2026.
+To connect your AI to your Minions office, add the MCP address `https://mcp.harnessmd.com/mcp` as a custom connector in Claude, ChatGPT, Grok or Gemini, and sign in with your Minions account. Your AI app can then search what your office knows and, if you allow it, hand work to your agents. Checked 1 Dec 2026.
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. MCP is an open standard that lets an AI app use outside tools and data; [what an MCP server is](/blog/what-is-an-mcp-server/) explains it. One address serves every AI app:
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. MCP is an open standard that lets an AI app use outside tools and data; [what an MCP server is](/blog/what-is-an-mcp-server/) explains it. One address serves every AI app:
 
 ```text
 https://mcp.harnessmd.com/mcp
@@ -58,13 +58,13 @@ If Google's rules leave you out, the Gemini guide covers Gemini CLI, which the a
 Two accounts take part, and their emails do not need to match.
 
 * **In the AI app:** your own Claude, ChatGPT, Grok or Google account, any email.
-* **On the harnessmd.com sign in page that opens:** your Munder Difflin account, the same one your app is signed in to.
+* **On the harnessmd.com sign in page that opens:** your Minions account, the same one your app is signed in to.
 
-The Munder Difflin account picks which office answers. Do the whole flow in one browser where you are signed in to the AI app, and sign out of harnessmd.com first if it is signed in as a different Munder Difflin account.
+The Minions account picks which office answers. Do the whole flow in one browser where you are signed in to the AI app, and sign out of harnessmd.com first if it is signed in as a different Minions account.
 
 ## What can your AI do in your office?
 
-Your AI can do only what you allow. In Munder Difflin, open **Integrations**, then the **AI tools** tab, and find **What AI tools may do**. Under **AI tools may**, the app offers three choices:
+Your AI can do only what you allow. In Minions, open **Integrations**, then the **AI tools** tab, and find **What AI tools may do**. Under **AI tools may**, the app offers three choices:
 
 * **Nothing:** "Nothing reaches this office from an AI tool."
 * **Search only:** "They can search what your office knows and see its status. They cannot start work."
@@ -94,4 +94,4 @@ The [Cloud Office](/blog/munder-difflin-cloud-office/) is a computer of your own
 
 The steps are manual until the directory listings are approved. The app says "Find us in the Claude and ChatGPT directories, once listed." Until then, paste the address by hand, as each guide shows.
 
-To check any of them worked, ask your AI "What is my Munder Difflin office status?" New to the app? Start with [how to install Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+To check any of them worked, ask your AI "What is my Minions office status?" New to the app? Start with [how to install Minions](/blog/how-to-install-and-use-munder-difflin/).

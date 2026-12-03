@@ -15,16 +15,16 @@ faq:
   - q: "How much does Reason Machines cost?"
     a: "Reason's plans docs, read 11 Nov 2026, list Pro at $50 a month per person and Max at $200 a month per person. Sending work needs a plan, and eligible new customers get a 3 day Pro trial. Reason Network is separate and free."
   - q: "Does Reason Machines run on Windows?"
-    a: "Not as a desktop app yet; Windows gets the CLI, and Reason also runs on the web. Its download page, read 11 Nov 2026, says \"The Windows app is not published yet\". Claude Code on the web runs in a browser, and Munder Difflin's README offers a download for macOS, Windows or Linux."
+    a: "Not as a desktop app yet; Windows gets the CLI, and Reason also runs on the web. Its download page, read 11 Nov 2026, says \"The Windows app is not published yet\". Claude Code on the web runs in a browser, and Minions' README offers a download for macOS, Windows or Linux."
   - q: "Is Reason Machines open source?"
-    a: "Not the agent. The Reason Network docs, read 11 Nov 2026, say the engine is open source under MIT and Apache 2.0, and a Reason page says the agent \"isn't open source\". The Codex CLI is Apache-2.0, and Munder Difflin is free and open source."
+    a: "Not the agent. The Reason Network docs, read 11 Nov 2026, say the engine is open source under MIT and Apache 2.0, and a Reason page says the agent \"isn't open source\". The Codex CLI is Apache-2.0, and Minions is free and open source."
   - q: "What is the best free Reason Machines alternative?"
-    a: "Our view: Devin's Free plan if you want hosted coding agents, since its pricing page listed Free at $0 on 11 Nov 2026. Munder Difflin if you want a free and open source team of agents for research, writing, ops and code on your own computer."
+    a: "Our view: Devin's Free plan if you want hosted coding agents, since its pricing page listed Free at $0 on 11 Nov 2026. Minions if you want a free and open source team of agents for research, writing, ops and code on your own computer."
 ---
 
 Our view: Devin is the closest Reason Machines alternative, because it also runs cloud coding agents that a team shares. Reason Machines makes Reason, a coding agent that works beside Claude Code, Codex and Cursor on one network. Checked 11 Nov 2026.
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. For the wider field, start with our pinned [Herdr alternatives](/blog/herdr-alternatives/) guide or the [Comparisons hub](/blog/topics/comparisons/).
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. For the wider field, start with our pinned [Herdr alternatives](/blog/herdr-alternatives/) guide or the [Comparisons hub](/blog/topics/comparisons/).
 
 ## What is Reason Machines?
 
@@ -61,7 +61,7 @@ Five tools, every row read on 11 Nov 2026.
 | Alternative | What it is | Where it runs | Open source | Price, 11 Nov 2026 |
 | --- | --- | --- | --- | --- |
 | Devin | Hosted coding agents with multiplayer sessions | Devin Cloud, plus a desktop app | Not stated | Pro $20 a month; Teams $80 a month plus $40 per dev seat. |
-| Munder Difflin | A team of AI agents for knowledge work, coding included | Desktop app on macOS, Windows or Linux | Yes | Free and open source. |
+| Minions | A team of AI agents for knowledge work, coding included | Desktop app on macOS, Windows or Linux | Yes | Free and open source. |
 | OpenAI Codex cloud | Coding tasks in OpenAI's cloud | OpenAI's cloud | CLI is Apache-2.0 | ChatGPT Plus $20 a month. |
 | Claude Code on the web | Claude Code sessions in the cloud | Anthropic's cloud, from browser or phone | Not stated | Claude Pro $20 a month, billed monthly. |
 | Cursor Cloud Agents | Cursor agents on their own virtual machines | Cursor's cloud | Not stated | Premium $30 a month. |
@@ -70,9 +70,9 @@ Five tools, every row read on 11 Nov 2026.
 
 Devin gives a team hosted coding agents it can share. Devin's [pricing page](https://devin.ai/pricing), read 11 Nov 2026, lists Pro at $20 a month with "Access to cloud agents (Devin Cloud)", and Teams at $80 a month plus $40 per full dev seat, for up to 100 users with "multiplayer sessions". Integrations include Slack and Teams, Linear and Jira. It suits engineering teams, and its Free plan was $0 on 11 Nov 2026.
 
-## 2. Munder Difflin: free, open source, on your own computer
+## 2. Minions: free, open source, on your own computer
 
-Munder Difflin is ours, and it runs a team of agents for research, writing, ops and code. Its [README](https://github.com/HarnessMD/munder-difflin), read 11 Nov 2026, says it "works with the subscriptions you already pay for, on their hourly limits" and offers "Download 0.5.6 for macOS, Windows or Linux". Work can arrive from Slack or a webhook, and agents add tools through MCP servers, skills and plugins. Agents run on your computer, or in its Cloud Office, always on, with your computer off; a mobile app is coming soon. Setup is in [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+Minions is ours, and it runs a team of agents for research, writing, ops and code. Its [README](https://github.com/HarnessMD/munder-difflin), read 11 Nov 2026, says it "works with the subscriptions you already pay for, on their hourly limits" and offers "Download 0.5.6 for macOS, Windows or Linux". Work can arrive from Slack or a webhook, and agents add tools through MCP servers, skills and plugins. Agents run on your computer, or in its Cloud Office, always on, with your computer off; a mobile app is coming soon. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. OpenAI Codex cloud: if you already pay for ChatGPT
 
@@ -88,6 +88,6 @@ Cursor's Cloud Agents run on their own virtual machines. Cursor's [Cloud Agents 
 
 ## How to choose
 
-Our view: pick Devin for hosted agents a coding team shares. Pick Munder Difflin for a free, open source team of agents for research, writing, ops and code on macOS, Windows or Linux. Pick Codex cloud if you pay for ChatGPT, Claude Code on the web if you pay for Claude, and Cursor Cloud Agents if your team lives in Cursor. Stay on Reason if you want agents from several vendors on one network, with turns that roll over at a limit. For more, read [Paperclip alternatives](/blog/paperclip-alternatives/) or [Turnstone alternatives](/blog/turnstone-alternatives/).
+Our view: pick Devin for hosted agents a coding team shares. Pick Minions for a free, open source team of agents for research, writing, ops and code on macOS, Windows or Linux. Pick Codex cloud if you pay for ChatGPT, Claude Code on the web if you pay for Claude, and Cursor Cloud Agents if your team lives in Cursor. Stay on Reason if you want agents from several vendors on one network, with turns that roll over at a limit. For more, read [Paperclip alternatives](/blog/paperclip-alternatives/) or [Turnstone alternatives](/blog/turnstone-alternatives/).
 
 <link rel="stylesheet" href="/blog/assets/media/reason-machines-alternatives/motion.css"><script defer src="/blog/assets/media/reason-machines-alternatives/motion.js"></script>

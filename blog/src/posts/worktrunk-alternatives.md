@@ -1,7 +1,7 @@
 ---
 title: "Worktrunk Alternatives: 6 Picks for Parallel AI Agents (Nov 2026)"
 seoTitle: "6 Worktrunk Alternatives (Nov 2026): Git Worktrees for Agents"
-description: "Worktrunk alternatives checked 4 Nov 2026: plain git worktree, Munder Difflin, Claude Squad, Orca, Emdash and Conductor, sorted by why you would leave."
+description: "Worktrunk alternatives checked 4 Nov 2026: plain git worktree, Minions, Claude Squad, Orca, Emdash and Conductor, sorted by why you would leave."
 date: 2026-11-04
 category: comparisons
 categoryLabel: Comparisons
@@ -19,14 +19,14 @@ faq:
   - q: "Do I need Worktrunk if Claude Code has a worktree flag?"
     a: "Not always. Claude Code's docs, read 4 Nov 2026, start an isolated session with claude --worktree and a name. Worktrunk adds listing with status, merging, hooks and cleanup, and works across several agents."
   - q: "What is the best free desktop alternative to Worktrunk?"
-    a: "Our view: Orca, Munder Difflin or Emdash, all free and open source. Orca and Emdash give each coding task its own worktree. Munder Difflin runs a team of agents for all kinds of work, coding included. Checked 4 Nov 2026."
+    a: "Our view: Orca, Minions or Emdash, all free and open source. Orca and Emdash give each coding task its own worktree. Minions runs a team of agents for all kinds of work, coding included. Checked 4 Nov 2026."
 ---
 
-Our view: keep Worktrunk if all you want is faster git worktrees, and switch when you want a window, a review screen or agents that work as a team. The main Worktrunk alternatives are plain git worktree, Munder Difflin, Claude Squad, Orca, Emdash and Conductor. Checked 4 Nov 2026.
+Our view: keep Worktrunk if all you want is faster git worktrees, and switch when you want a window, a review screen or agents that work as a team. The main Worktrunk alternatives are plain git worktree, Minions, Claude Squad, Orca, Emdash and Conductor. Checked 4 Nov 2026.
 
 If you are weighing Emdash itself, now that its desktop app is Emdash Classic, see [Emdash alternatives](/blog/emdash-alternatives/).
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More pages like this sit in our [Comparisons hub](/blog/topics/comparisons/).
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More pages like this sit in our [Comparisons hub](/blog/topics/comparisons/).
 
 ## What is Worktrunk?
 
@@ -64,21 +64,21 @@ Six, sorted by why you would leave. Every page below was read on 4 Nov 2026.
 | Alternative | What it is | Where it runs | Price or licence, 4 Nov 2026 |
 | --- | --- | --- | --- |
 | Plain git worktree | Git's own command | Your terminal | Free and open source. |
-| Munder Difflin | A team of AI agents for knowledge work, coding included | Your computer | Free and open source. |
+| Minions | A team of AI agents for knowledge work, coding included | Your computer | Free and open source. |
 | Claude Squad | Terminal UI on tmux | Terminal | AGPL 3.0. |
 | Orca | Desktop app, a worktree per agent | macOS, Windows, Linux, Android | MIT. |
 | Emdash | Desktop app, a worktree per task | macOS, Windows, Linux | Apache 2.0. |
 | Conductor | Mac app plus cloud workspaces | Mac, cloud | Free. Pro $50 a month, 4 Nov 2026. |
 
-<figure class="mg" data-scene="teacups"><img src="/blog/assets/media/worktrunk-alternatives/teacups.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, six teacups sit in a row on saucers, labelled Plain git, Munder Difflin, Claude Squad, Orca, Emdash and Conductor. Steam rises from each cup in turn and its saucer shows where it runs: Your terminal, Your computer, Terminal, Desktop and Android, Desktop, Mac or cloud. Tapping a cup lifts it to show its licence or price."><figcaption>Six ways to run agents side by side, from each project's own pages, read 4 Nov 2026.</figcaption></figure>
+<figure class="mg" data-scene="teacups"><img src="/blog/assets/media/worktrunk-alternatives/teacups.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, six teacups sit in a row on saucers, labelled Plain git, Minions, Claude Squad, Orca, Emdash and Conductor. Steam rises from each cup in turn and its saucer shows where it runs: Your terminal, Your computer, Terminal, Desktop and Android, Desktop, Mac or cloud. Tapping a cup lifts it to show its licence or price."><figcaption>Six ways to run agents side by side, from each project's own pages, read 4 Nov 2026.</figcaption></figure>
 
 ## 1. Plain git worktree: if you want no extra tool
 
 Git already does the core job. Its [docs](https://git-scm.com/docs/git-worktree) say "A git repository can support multiple working trees, allowing you to check out more than one branch at a time." Claude Code wraps it too: its [workflow docs](https://code.claude.com/docs/en/common-workflows), read 4 Nov 2026, start an isolated session with `claude --worktree feature-auth`. Our [git worktrees vs a hive](/blog/claude-code-git-worktrees-vs-hive/) page covers where worktrees stop.
 
-## 2. Munder Difflin: if you want a team, not only worktrees
+## 2. Minions: if you want a team, not only worktrees
 
-Munder Difflin is what we make, and it fits if you want agents that share work across research, writing, ops and coding. Its [README](https://github.com/HarnessMD/munder-difflin), read 4 Nov 2026, lists "Per-agent git worktrees. Optional isolation so parallel agents never collide on branches." It runs on engines such as Claude Code, Codex and Gemini CLI, takes work from Slack and webhooks, and adds tools through MCP servers, skills and plugins. Agents run on your computer, or in its Cloud Office, always on, with your computer off. A mobile app is coming soon. Setup is in [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+Minions is what we make, and it fits if you want agents that share work across research, writing, ops and coding. Its [README](https://github.com/HarnessMD/munder-difflin), read 4 Nov 2026, lists "Per-agent git worktrees. Optional isolation so parallel agents never collide on branches." It runs on engines such as Claude Code, Codex and Gemini CLI, takes work from Slack and webhooks, and adds tools through MCP servers, skills and plugins. Agents run on your computer, or in its Cloud Office, always on, with your computer off. A mobile app is coming soon. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Claude Squad: if you want to stay in the terminal
 
@@ -86,7 +86,7 @@ Claude Squad is "a terminal app that manages multiple Claude Code, Codex, Gemini
 
 ## 4. Orca: if you want a desktop app and a phone
 
-Orca runs Codex, Claude Code, OpenCode or Pi "each in its own worktree, tracked in one place", per its [README](https://github.com/stablyai/orca). It can "Fan one prompt across five agents" and merge the winner. Builds cover macOS, Windows and Linux, with an Android APK. The README says it "is free and open source under the MIT License", and v1.4.248 shipped on 4 Nov 2026. More in [Orca vs Munder Difflin](/blog/orca-vs-munder-difflin/).
+Orca runs Codex, Claude Code, OpenCode or Pi "each in its own worktree, tracked in one place", per its [README](https://github.com/stablyai/orca). It can "Fan one prompt across five agents" and merge the winner. Builds cover macOS, Windows and Linux, with an Android APK. The README says it "is free and open source under the MIT License", and v1.4.248 shipped on 4 Nov 2026. More in [Orca vs Minions](/blog/orca-vs-munder-difflin/).
 
 ## 5. Emdash: if you want tickets in and pull requests out
 

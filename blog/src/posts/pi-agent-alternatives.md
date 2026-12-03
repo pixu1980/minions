@@ -1,7 +1,7 @@
 ---
 title: "Pi Agent Alternatives: 7 Coding Agents to Try (Oct 2026)"
 seoTitle: "Pi Agent Alternatives (Oct 2026): 7 Coding Agents Compared"
-description: "Seven Pi agent alternatives checked 26 Oct 2026: OpenCode, Munder Difflin, Claude Code, Codex CLI, Hermes Agent, Goose and Crush, with licences and prices."
+description: "Seven Pi agent alternatives checked 26 Oct 2026: OpenCode, Minions, Claude Code, Codex CLI, Hermes Agent, Goose and Crush, with licences and prices."
 date: 2026-10-26
 category: comparisons
 categoryLabel: Comparisons
@@ -15,14 +15,14 @@ faq:
   - q: "Is there a Pi alternative with permissions built in?"
     a: "Yes. Claude Code has permission modes, from Manual, which asks before edits and commands, to auto, which runs actions with background safety checks. Codex CLI runs in a sandbox and asks before it leaves the workspace or uses the network. Pi's README says it does not include a built in permission system and points to containers or a sandbox instead, as of 26 Oct 2026."
   - q: "Can I keep Pi and use other agents too?"
-    a: "Yes. Munder Difflin is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Pi is one of the CLIs it runs, next to Claude Code, Codex and OpenCode."
+    a: "Yes. Minions is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Pi is one of the CLIs it runs, next to Claude Code, Codex and OpenCode."
   - q: "Which Pi alternative works outside the terminal?"
-    a: "Hermes Agent, Munder Difflin and Goose. Munder Difflin is a desktop app. Hermes Agent's README says it runs in Telegram, Discord, Slack, WhatsApp, Signal and the CLI from one gateway. Goose ships a desktop app and a CLI. Both checked 26 Oct 2026."
+    a: "Hermes Agent, Minions and Goose. Minions is a desktop app. Hermes Agent's README says it runs in Telegram, Discord, Slack, WhatsApp, Signal and the CLI from one gateway. Goose ships a desktop app and a CLI. Both checked 26 Oct 2026."
 ---
 
-The best Pi agent alternatives, checked 26 Oct 2026: OpenCode for another open source agent on any model, then [Munder Difflin](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Also: Claude Code, Codex CLI, Hermes Agent, Goose and Crush.
+The best Pi agent alternatives, checked 26 Oct 2026: OpenCode for another open source agent on any model, then [Minions](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Also: Claude Code, Codex CLI, Hermes Agent, Goose and Crush.
 
-<figure class="mg" data-scene="keyring"><img src="/blog/assets/media/pi-agent-alternatives/keyring.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a large round key ring hangs from a hook. A small grey key labelled Pi sits at the top, and seven blue and lilac keys slide onto the ring one by one, labelled OpenCode, Munder Difflin, Claude Code, Codex CLI, Hermes Agent, Goose and Crush."><figcaption>Seven Pi agent alternatives, each checked on its own GitHub page or site on 26 Oct 2026.</figcaption></figure>
+<figure class="mg" data-scene="keyring"><img src="/blog/assets/media/pi-agent-alternatives/keyring.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a large round key ring hangs from a hook. A small grey key labelled Pi sits at the top, and seven blue and lilac keys slide onto the ring one by one, labelled OpenCode, Minions, Claude Code, Codex CLI, Hermes Agent, Goose and Crush."><figcaption>Seven Pi agent alternatives, each checked on its own GitHub page or site on 26 Oct 2026.</figcaption></figure>
 
 New to Pi itself? Start with [what is Pi agent](/blog/what-is-pi-agent/). This list sits in our [Comparisons hub](/blog/topics/comparisons/).
 
@@ -44,7 +44,7 @@ Seven tools pass, each live with a release in October 2026.
 
 **1. OpenCode.** [OpenCode](https://github.com/anomalyco/opencode) is "The open source AI coding agent", MIT licensed, in the terminal and as a desktop app in beta, with release v1.19.4 on 22 Oct 2026. Its [site](https://opencode.ai) lists "75+ LLM providers", local models included, and says "OpenCode is 100% free to use" (26 Oct 2026). Best for: a fuller open source agent on any model. See [OpenCode alternatives](/blog/opencode-alternatives/).
 
-**2. Munder Difflin.** Keep Pi and add more agents. [Munder Difflin](https://github.com/HarnessMD/munder-difflin) is MIT licensed and runs Pi as one of its CLIs, next to Claude Code, Codex, OpenCode, Gemini CLI and Copilot. Each agent gets its own terminal, and they share a task board; the [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup. Best for: a team of agents for research, writing, ops and code.
+**2. Minions.** Keep Pi and add more agents. [Minions](https://github.com/HarnessMD/munder-difflin) is MIT licensed and runs Pi as one of its CLIs, next to Claude Code, Codex, OpenCode, Gemini CLI and Copilot. Each agent gets its own terminal, and they share a task board; the [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup. Best for: a team of agents for research, writing, ops and code.
 
 **3. Claude Code.** Anthropic's agent "reads your codebase, edits files, runs commands, and integrates with your development tools", per its [docs](https://code.claude.com/docs/en/overview). It runs Claude models and has permission modes built in. [Anthropic's pricing page](https://claude.com/pricing) includes it in Pro, $20 if billed monthly, as of 26 Oct 2026. Best for: Claude with permissions built in.
 
@@ -62,7 +62,7 @@ Seven tools pass, each live with a release in October 2026.
 | --- | --- | --- | --- |
 | Pi | MIT | 15+ providers, Ollama included | Free; you pay your model provider. |
 | OpenCode | MIT | 75+ LLM providers, local included | Free to use. |
-| Munder Difflin | MIT | The CLIs you run, Pi included | Free and open source. |
+| Minions | MIT | The CLIs you run, Pi included | Free and open source. |
 | Claude Code | None listed on GitHub | Claude | In Pro, $20 if billed monthly (26 Oct 2026). |
 | Codex CLI | Apache 2.0 | OpenAI | CLI from Plus, $20 a month (26 Oct 2026), or an API key. |
 | Hermes Agent | MIT | Any model, Nous Portal and OpenRouter among them | Free; you pay your model provider. |
@@ -71,14 +71,14 @@ Seven tools pass, each live with a release in October 2026.
 
 The rows are our selection. Licences come from GitHub and prices from each vendor's page, all read on 26 Oct 2026. Pi's provider count is from our [Pi explainer](/blog/what-is-pi-agent/), checked 2 Oct 2026.
 
-<figure class="mg" data-scene="dial"><img src="/blog/assets/media/pi-agent-alternatives/dial.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. A big round selector dial on a white card has seven stops labelled OpenCode, Munder Difflin, Claude Code, Codex CLI, Hermes Agent, Goose and Crush. The pointer turns from stop to stop, and a small blue card under the dial shows each tool's Best for line."><figcaption>Pick by who you already pay and what the work is.</figcaption></figure>
+<figure class="mg" data-scene="dial"><img src="/blog/assets/media/pi-agent-alternatives/dial.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. A big round selector dial on a white card has seven stops labelled OpenCode, Minions, Claude Code, Codex CLI, Hermes Agent, Goose and Crush. The pointer turns from stop to stop, and a small blue card under the dial shows each tool's Best for line."><figcaption>Pick by who you already pay and what the work is.</figcaption></figure>
 
 ## Which Pi agent alternative should you pick?
 
 Pick by what you missed in Pi.
 
 - **OpenCode** if you want Pi's openness with more in the box.
-- **Munder Difflin** if you want to keep Pi and run other agents beside it for any knowledge work, coding included.
+- **Minions** if you want to keep Pi and run other agents beside it for any knowledge work, coding included.
 - **Claude Code** if you want permission modes and Anthropic's models.
 - **Codex CLI** if you already pay for ChatGPT.
 - **Hermes Agent** for an agent you reach from chat apps, on a schedule.

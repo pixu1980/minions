@@ -278,7 +278,7 @@ export function App() {
   const [newFloorOpen, setNewFloorOpen] = useState(false);
   useEffect(() => window.cth.onFloorPickerOpen(() => setNewFloorOpen(true)), []);
 
-  // Shareable hires: a validated manifest arriving via the munderdifflin://
+  // Shareable hires: a validated manifest arriving via the minions://
   // deep link (or file import) pre-fills the Add-Agent surface. Never spawns by
   // itself.
   const enqueuePendingHires = useStore(s => s.enqueuePendingHires);
@@ -443,7 +443,7 @@ export function App() {
         {!OWN_FRAME && (
           <img
             src={brandLogo}
-            alt="Munder Difflin"
+            alt="Minions"
             style={{ height: 20, width: 'auto', display: 'block' }}
           />
         )}

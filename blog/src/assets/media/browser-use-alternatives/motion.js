@@ -138,7 +138,7 @@
     dur: 14, still: 14,
     build(svg, api) {
       const CH = ["Your code", "Team of agents", "No code", "MCP client", "Shell"];
-      const PK = ["Stagehand", "Munder Difflin", "Skyvern", "Playwright MCP", "Rust CLI"];
+      const PK = ["Stagehand", "Minions", "Skyvern", "Playwright MCP", "Rust CLI"];
       const RY = 96, LX = 400, LY = 248, P = 2.8;
       let user = null, last = null;
       const slotL = el("g", {}, svg);
@@ -209,7 +209,7 @@
       const tb = el("rect", { y: 300, height: 50, rx: 12, fill: GREY, stroke: INK, "stroke-width": 2.5 }, svg);
       const w0 = Math.ceil(tw(txt(svg, 480, 332, "Browser Use", { "text-anchor": "middle", "font-family": MONO, "font-size": 20, "font-weight": 700 }))) + 48;
       tb.setAttribute("x", 480 - w0 / 2); tb.setAttribute("width", w0);
-      const tiles = [["Stagehand", YEL], ["Munder Difflin", BLUE], ["Skyvern", LIL], ["Playwright MCP", SKY], ["+1", MINT]].map(([s, col]) => {
+      const tiles = [["Stagehand", YEL], ["Minions", BLUE], ["Skyvern", LIL], ["Playwright MCP", SKY], ["+1", MINT]].map(([s, col]) => {
         const g = el("g", {}, svg), r = el("rect", { y: -23, height: 46, rx: 12, fill: col, stroke: INK, "stroke-width": 2.5 }, g);
         const w = Math.max(64, Math.ceil(tw(txt(g, 0, 6, s, { "text-anchor": "middle", "font-family": MONO, "font-size": 18, "font-weight": 700 }))) + 32);
         r.setAttribute("x", -w / 2); r.setAttribute("width", w);

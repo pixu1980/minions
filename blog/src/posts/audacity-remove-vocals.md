@@ -21,7 +21,7 @@ faq:
 
 To remove vocals from a song in Audacity, add Intel's [free](https://www.audacityteam.org/blog/openvino-mac/) [OpenVINO AI effects](https://www.audacityteam.org/download/openvino/), select the track and run "OpenVINO Music Separation" with "2-Stem". You get a vocals track and an instrumental track. The effects need an older Audacity: [3.7.1 on Windows](https://github.com/intel/openvino-plugins-ai-audacity/releases/tag/v3.7.1-R4.2), [3.7.4 on a Mac](https://www.audacityteam.org/blog/openvino-mac/). Checked 27 Nov 2026.
 
-This guide is on the blog of [Munder Difflin](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
+This guide is on the blog of [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
 
 Checked on 27 Nov 2026 against Audacity's [website](https://www.audacityteam.org/), [blog](https://www.audacityteam.org/blog/openvino-mac/) and [help pages](https://support.audacityteam.org/music/isolating-or-removing-vocals-from-a-song) and Intel's [repository](https://github.com/intel/openvino-plugins-ai-audacity) for the effects. Names in quotes are the ones those pages use.
 

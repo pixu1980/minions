@@ -27,7 +27,7 @@ faq:
 
 To check an agent skill before you install it, read its `SKILL.md` and every script it calls, search them for network calls and remote scripts, pin the version you read, scan it, and keep your permission prompts on. Anthropic's own docs put it in four words: "Treat like installing software." Checked 28 Nov 2026.
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Agents there can use skills, MCP servers and plugins, and the [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup. The checks below apply to any agent that loads skills.
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Agents there can use skills, MCP servers and plugins, and the [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup. The checks below apply to any agent that loads skills.
 
 ## What is an agent skill, and why can it reach the network?
 

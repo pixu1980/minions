@@ -25,7 +25,7 @@ faq:
 
 Pick Codex if you want an agent that works inside a code repository from your terminal, editor or the cloud; pick ChatGPT for answers, drafts and finished documents. ChatGPT Free, Go, Plus, Pro, Business, Edu and Enterprise include Codex, on Free and Go in the desktop app subject to rollout, checked 28 Oct 2026.
 
-You can also run Codex next to other agents in [Munder Difflin](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. This page sits in our [Comparisons hub](/blog/topics/comparisons/). For Codex alone, start with [what is Codex](/blog/what-is-codex/).
+You can also run Codex next to other agents in [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. This page sits in our [Comparisons hub](/blog/topics/comparisons/). For Codex alone, start with [what is Codex](/blog/what-is-codex/).
 
 ## Codex vs ChatGPT at a glance (checked 28 Oct 2026)
 
@@ -106,6 +106,6 @@ For other coding agents, see [Codex vs Claude Code](/blog/codex-cli-vs-claude-co
 
 Yes. Codex is one CLI among several, and they can run side by side.
 
-Munder Difflin is one place to do that. It runs a team of agents for research, writing, ops and coding on engines such as Claude Code, Codex and Gemini CLI, takes work in from Slack and webhooks, and connects tools through MCP servers, skills and plugins. The agents run on your computer, or in its Cloud Office, always on, with your computer off; a mobile app is coming soon. [How to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/) walks through setup.
+Minions is one place to do that. It runs a team of agents for research, writing, ops and coding on engines such as Claude Code, Codex and Gemini CLI, takes work in from Slack and webhooks, and connects tools through MCP servers, skills and plugins. The agents run on your computer, or in its Cloud Office, always on, with your computer off; a mobile app is coming soon. [How to install and use Minions](/blog/how-to-install-and-use-munder-difflin/) walks through setup.
 
 <link rel="stylesheet" href="/blog/assets/media/codex-vs-chatgpt/motion.css"><script defer src="/blog/assets/media/codex-vs-chatgpt/motion.js"></script>

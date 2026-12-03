@@ -193,7 +193,7 @@
   SC.viewfinder = {
     dur: 10,
     build(svg, api) {
-      const CARDS = [[["On your computer:"], "AutoClip"], [["Agents around", "the clips:"], "Munder Difflin"], [["One click:"], "Klap"], [["Edit too:"], "Descript"]];
+      const CARDS = [[["On your computer:"], "AutoClip"], [["Agents around", "the clips:"], "Minions"], [["One click:"], "Klap"], [["Edit too:"], "Descript"]];
       const CW = 326, CH = 420, CY = 620, CX = [0, 1, 2, 3].map((i) => 251 + i * 366), LAND = [2.4, 4.4, 6.4, 8.4];
       const strip = el("rect", { x: 40, y: 370, width: 1520, height: 500, rx: 44, fill: SOFT, stroke: INK, "stroke-width": 3 }, svg);
       const cards = CARDS.map(([lab, name]) => {

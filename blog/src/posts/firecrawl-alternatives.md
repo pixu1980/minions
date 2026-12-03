@@ -16,14 +16,14 @@ faq:
   - q: "Can you self host Firecrawl?"
     a: "Yes. Firecrawl Local runs as one binary, and the full server runs on your own infrastructure. The self hosting guide, read 25 Nov 2026, says Fire-engine is \"not included\" and screenshots or page actions are \"Not available in the default stack.\" Alexandria runs only on Firecrawl Cloud."
   - q: "What is the best open source Firecrawl alternative?"
-    a: "Our view: Crawl4AI, an Apache 2.0 crawler that turns pages into clean Markdown and runs with Python or Docker. Munder Difflin is the pick for a team of agents rather than a scraper: a desktop app that runs a team of AI agents for all kinds of knowledge work. Jina Reader, ScrapeGraphAI and Crawlee follow."
+    a: "Our view: Crawl4AI, an Apache 2.0 crawler that turns pages into clean Markdown and runs with Python or Docker. Minions is the pick for a team of agents rather than a scraper: a desktop app that runs a team of AI agents for all kinds of knowledge work. Jina Reader, ScrapeGraphAI and Crawlee follow."
   - q: "Firecrawl vs Crawl4AI: which should I use?"
     a: "Our view: Crawl4AI if you want Apache 2.0 code; Firecrawl if you want search and its 550+ data providers in one API. On 25 Nov 2026, billed monthly, Firecrawl Hobby was $19 a month and Crawl4AI Starter $10 a month, and the two count credits per page differently."
 ---
 
 Our view: Crawl4AI is the closest Firecrawl alternative, an open source crawler that also turns pages into clean Markdown, under Apache 2.0. People look elsewhere for plain reasons: Firecrawl is primarily [AGPL 3.0](https://github.com/firecrawl/firecrawl), its [self hosted stack](https://docs.firecrawl.dev/contributing/self-host) leaves out some Cloud features, and [paid plans](https://www.firecrawl.dev/pricing) cost $16 to $599 a month billed yearly, checked 25 Nov 2026.
 
-We make [Munder Difflin](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More lists sit in [open source AI agents](/blog/open-source-ai-agents/) and [Herdr alternatives](/blog/herdr-alternatives/).
+We make [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More lists sit in [open source AI agents](/blog/open-source-ai-agents/) and [Herdr alternatives](/blog/herdr-alternatives/).
 
 ## What is Firecrawl?
 
@@ -48,7 +48,7 @@ Five picks as of 25 Nov 2026, with Firecrawl last for reference.
 | Tool | Licence | Form | Latest release | Price, checked 25 Nov 2026 |
 | --- | --- | --- | --- | --- |
 | Crawl4AI | Apache 2.0 | Python library, Docker, API | v0.9.6, 20 Nov 2026 | Free; from $10 a month billed monthly. |
-| Munder Difflin | Free and open source | Desktop app for a team of agents | See its GitHub | Free app. |
+| Minions | Free and open source | Desktop app for a team of agents | See its GitHub | Free app. |
 | Jina Reader | Apache 2.0 | URL prefix API, Docker | No GitHub releases | Free; 20 requests a minute without a key. |
 | ScrapeGraphAI | MIT | Python library, API | v2.3.1, 6 Oct 2026 | Library free; API from $20 a month billed monthly. |
 | Crawlee | Apache 2.0 | TypeScript library, Python version | v3.18.2, 29 Sep 2026 | Library free. |
@@ -58,9 +58,9 @@ Five picks as of 25 Nov 2026, with Firecrawl last for reference.
 
 We think Crawl4AI is the nearest fit: an open source crawler with a hosted API beside it. Its [README](https://github.com/unclecode/crawl4ai), read 25 Nov 2026, says "Turn pages into clean Markdown for RAG" and calls the repo "the Apache-2.0 crawler that powers Crawl4AI Cloud", to run "with Python or Docker." [v0.9.6](https://github.com/unclecode/crawl4ai/releases/tag/v0.9.6) came out on 20 Nov 2026, and the repo had 87,856 stars on 25 Nov 2026. On 25 Nov 2026 its [pricing page](https://crawl4ai.com/pricing) listed 1,000 free credits a month, with a plain page at 0.1 credit, and Starter at $10 a month billed monthly or $100 a year. We think it suits anyone who wants Firecrawl's job done under Apache 2.0.
 
-## 2. Munder Difflin: a team of agents, not a scraper
+## 2. Minions: a team of agents, not a scraper
 
-Munder Difflin is not a scraper: it is a desktop app that runs a team of agents, who do the work the web data is for. Its [README](https://github.com/HarnessMD/munder-difflin), read 25 Nov 2026, says you "hand them work in plain words: research, writing, analysis, planning, support, operations, and code too." Agents run on engines such as Claude Code, Codex and Gemini CLI and can use MCP servers, skills and plugins. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. Setup: [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+Minions is not a scraper: it is a desktop app that runs a team of agents, who do the work the web data is for. Its [README](https://github.com/HarnessMD/munder-difflin), read 25 Nov 2026, says you "hand them work in plain words: research, writing, analysis, planning, support, operations, and code too." Agents run on engines such as Claude Code, Codex and Gemini CLI and can use MCP servers, skills and plugins. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. Setup: [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Jina Reader: Markdown from a URL prefix
 
@@ -81,7 +81,7 @@ Crawlee suits developers who want to own the crawler. Its [README](https://githu
 Pick by what your agent needs back. Our view:
 
 - Firecrawl's job under Apache 2.0, self hosted or as an API: Crawl4AI.
-- A team of agents for research, writing, analysis and code too: Munder Difflin.
+- A team of agents for research, writing, analysis and code too: Minions.
 - Clean Markdown from one URL with nothing to install: Jina Reader.
 - Named fields, not whole pages: ScrapeGraphAI.
 - Your own crawler in TypeScript or Python: Crawlee.

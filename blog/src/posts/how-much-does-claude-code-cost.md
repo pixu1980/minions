@@ -26,7 +26,7 @@ faq:
 
 As of 22 Oct 2026, Claude Code pricing starts at $20 a month with Claude Pro ($17 a month billed annually), and every paid plan above it includes Claude Code. The free plan does not. In India, a July 2026 TechCrunch report put Pro at ₹2,000 a month billed annually; check the price your own account sees at checkout.
 
-For light use, the cheapest way in is an API key billed per token. If you run several sessions at once, [Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer, on the subscription or API key you already pay for.
+For light use, the cheapest way in is an API key billed per token. If you run several sessions at once, [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer, on the subscription or API key you already pay for.
 
 ## What are all the ways to pay for Claude Code?
 
@@ -99,6 +99,6 @@ It multiplies. Each agent has its own context window, all drawing on the same pl
 
 {% img "note-2" %}
 
-Claude Code's own guard, `--max-budget-usd`, works in print mode only, according to the [CLI reference](https://code.claude.com/docs/en/cli-reference) (checked 22 Oct 2026), so it covers scripted runs, not interactive sessions. Munder Difflin has guards across the whole team: token limits per period (every 5 hours, daily, weekly or monthly) for the office and for each agent, and a circuit breaker that steers, then constrains, then stops an agent that loops, storms errors or blows its budget. None of this changes what Anthropic charges. Our [multi agent cost playbook](/blog/the-multi-agent-cost-playbook/) covers other levers.
+Claude Code's own guard, `--max-budget-usd`, works in print mode only, according to the [CLI reference](https://code.claude.com/docs/en/cli-reference) (checked 22 Oct 2026), so it covers scripted runs, not interactive sessions. Minions has guards across the whole team: token limits per period (every 5 hours, daily, weekly or monthly) for the office and for each agent, and a circuit breaker that steers, then constrains, then stops an agent that loops, storms errors or blows its budget. None of this changes what Anthropic charges. Our [multi agent cost playbook](/blog/the-multi-agent-cost-playbook/) covers other levers.
 
 Anthropic revises these numbers often, so check [claude.com/pricing](https://claude.com/pricing) before you commit a team to a plan.

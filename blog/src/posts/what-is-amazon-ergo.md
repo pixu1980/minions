@@ -24,7 +24,7 @@ faq:
 
 Amazon Ergo is an open weights model for coding and agents from Amazon Frontier Model Research, released 1 Dec 2026. Its weights are on Hugging Face, so you can run it on your own hardware, and Amazon serves it on Amazon Bedrock. Checked 2 Dec 2026.
 
-For a team of agents on your own work, [Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. This page sits in our [Concepts hub](/blog/topics/concepts/).
+For a team of agents on your own work, [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. This page sits in our [Concepts hub](/blog/topics/concepts/).
 
 Amazon's [announcement](https://www.aboutamazon.com/amazon-ergo), published December 01, 2026 and "Written by Amazon Frontier Model Research (FMR)", calls Ergo "an agentic reasoning model built for real-world work".
 
@@ -103,6 +103,6 @@ The other three cover a narrower focus, incorrect output and bias. On incorrect 
 
 For Kimi K3.1 Pro, which scores 77.9 to Ergo's 74.2 on DeepSWE in Amazon's runs, see [What is Kimi K3.1 Pro?](/blog/what-is-kimi-k3-1-pro/). Our [AWS re:Invent 2026 guide](/blog/aws-reinvent-2026-agent-team/) has the keynote times for the week.
 
-Munder Difflin's README, read 2 Dec 2026, calls it "a desktop app that runs a team of AI agents as an office you can watch." Its Cloud Office runs agents in the cloud, always on, so work goes on with your computer off. [How to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/) walks through setup, and the [blog](/blog/) has the rest.
+Minions' README, read 2 Dec 2026, calls it "a desktop app that runs a team of AI agents as an office you can watch." Its Cloud Office runs agents in the cloud, always on, so work goes on with your computer off. [How to install and use Minions](/blog/how-to-install-and-use-munder-difflin/) walks through setup, and the [blog](/blog/) has the rest.
 
 <link rel="stylesheet" href="/blog/assets/media/what-is-amazon-ergo/motion.css"><script defer src="/blog/assets/media/what-is-amazon-ergo/motion.js"></script>

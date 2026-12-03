@@ -200,7 +200,7 @@
   SC.bumpercars = {
     dur: 8.6, still: 8.6,
     build(svg, api) {
-      const NAME = ["OpenHands", "Munder Difflin", "Codex", "Copilot", "Jules", "OpenComputer"];
+      const NAME = ["OpenHands", "Minions", "Codex", "Copilot", "Jules", "OpenComputer"];
       const SUIT = ["Open source", "Team of agents", "ChatGPT", "GitHub", "Gemini", "Slack"];
       const FILL = [SKY, YEL, SKY, SKY, SKY, LIL];
       const POS = [[175, 280], [400, 280], [625, 280], [175, 502], [400, 502], [625, 502]];
@@ -273,7 +273,7 @@
   SC.hero = {
     w: 960, h: 540, dur: 6, still: 6,
     build(svg) {
-      const NAME = ["OpenHands", "Munder Difflin", "Codex", "Copilot", "Jules", "OpenComputer"], FILL = [SKY, YEL, SKY, SKY, SKY, LIL];
+      const NAME = ["OpenHands", "Minions", "Codex", "Copilot", "Jules", "OpenComputer"], FILL = [SKY, YEL, SKY, SKY, SKY, LIL];
       const ul = el("path", { stroke: YEL, "stroke-width": 12, "stroke-linecap": "round", fill: "none" }, svg);
       const pill = el("g", {}, svg);
       el("rect", { x: 64, y: 102, width: 162, height: 40, rx: 20, fill: LIL, stroke: INK, "stroke-width": 2.5 }, pill);

@@ -26,7 +26,7 @@ The OpenAI Decisions API is an endpoint that answers fixed questions with a prob
 
 Google launched a rival on 11 Nov 2026: [Gemini Decisions API vs OpenAI Decisions API](/blog/gemini-decisions-api-vs-openai-decisions-api/).
 
-Agents need sorting and routing too, which is why we looked. [Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup and the [Concepts hub](/blog/topics/concepts/) explains the terms.
+Agents need sorting and routing too, which is why we looked. [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup and the [Concepts hub](/blog/topics/concepts/) explains the terms.
 
 ## What is the OpenAI Decisions API?
 

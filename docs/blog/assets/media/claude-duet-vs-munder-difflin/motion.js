@@ -1,4 +1,4 @@
-/* Bright coded scenes for "Claude Duet vs Munder Difflin". Vanilla JS, no library.
+/* Bright coded scenes for "Claude Duet vs Minions". Vanilla JS, no library.
    <figure class="mg" data-scene="NAME"> holds a still image; this script swaps in a live SVG.
    Plays only in view, honours reduced motion, "?mgstill" freezes each scene on its still frame. */
 (() => {
@@ -67,7 +67,7 @@
       const l1g = el("g", {}, svg), l2g = el("g", {}, svg);
       const l1 = txt(l1g, 60, 194, "Claude Duet ", { "font-size": 68, "font-weight": 700 });
       el("tspan", { fill: MUTE }, l1).textContent = "vs";
-      const l2 = txt(l2g, 60, 268, "Munder Difflin", { "font-size": 68, "font-weight": 700 });
+      const l2 = txt(l2g, 60, 268, "Minions", { "font-size": 68, "font-weight": 700 });
       const TW = 400, tmax = Math.max(l1.getComputedTextLength(), l2.getComputedTextLength());
       if (tmax > TW) [l1, l2].forEach((n) => n.setAttribute("font-size", (68 * TW) / tmax));
       const UL = Math.round(l2.getComputedTextLength() * 0.62);
@@ -162,7 +162,7 @@
     build(svg, api) {
       const END = 13, ADD = 8.3;
       const tL = txt(svg, 48, 62, "Claude Duet", { "font-size": 26, "font-weight": 700 });
-      const tR = txt(svg, 384, 62, "Munder Difflin", { "font-size": 26, "font-weight": 700 });
+      const tR = txt(svg, 384, 62, "Minions", { "font-size": 26, "font-weight": 700 });
       const hintT = hint(svg, "Tap Add an agent", 772, 62);
 
       /* left: one tall thread */
@@ -311,7 +311,7 @@
       const tTop = txt(svg, 40, 50, "Claude Duet", { "font-size": 24, "font-weight": 700 });
       const gLab = txt(svg, GX, 50, "Your approval", { "text-anchor": "middle", "font-size": 17, "font-weight": 700 });
       const divider = el("path", { d: "M40 186 H760", stroke: SOFT, "stroke-width": 3, "stroke-linecap": "round" }, svg);
-      const tBot = txt(svg, 40, 232, "Munder Difflin", { "font-size": 24, "font-weight": 700 });
+      const tBot = txt(svg, 40, 232, "Minions", { "font-size": 24, "font-weight": 700 });
 
       const belt = (x0, x1, y) => {
         const g = el("g", {}, svg);
@@ -484,7 +484,7 @@
       const pL = el("rect", { x: 40, y: 78, width: 300, height: 440, rx: 24, fill: SOFT }, svg);
       const pR = el("rect", { x: 368, y: 78, width: 392, height: 440, rx: 24, fill: SOFT }, svg);
       const tL = txt(svg, 64, 122, "Claude Duet", { "font-size": 26, "font-weight": 700 });
-      const tR = txt(svg, 392, 122, "Munder Difflin", { "font-size": 26, "font-weight": 700 });
+      const tR = txt(svg, 392, 122, "Minions", { "font-size": 26, "font-weight": 700 });
 
       /* left: one plan bar */
       const planL = txt(svg, 64, 196, "Your Claude plan", { "font-size": 20, "font-weight": 700 });

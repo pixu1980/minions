@@ -24,7 +24,7 @@ faq:
 
 GLM-5.4 is Z.ai's new flagship model, launched 23 Nov 2026, and the first it built as a loop transformer: it runs one block of layers twice to reason deeper without adding parameters. You can use it today in the GLM Coding Plan, ZCode and Z.ai Chat; the API is not out yet. Checked 24 Nov 2026.
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer, with engines such as Claude Code, Codex and Gemini CLI. ZCode is a separate app, Z.ai's own. Setup for ours is in the [install guide](/blog/how-to-install-and-use-munder-difflin/).
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer, with engines such as Claude Code, Codex and Gemini CLI. ZCode is a separate app, Z.ai's own. Setup for ours is in the [install guide](/blog/how-to-install-and-use-munder-difflin/).
 
 | GLM-5.4 at a glance | As of 24 Nov 2026 |
 | --- | --- |

@@ -159,7 +159,7 @@
       const D = [
         { label: "Not in my country", at: [152, 112], w: 232, col: YEL, pick: ["OpenClaw and", "Hermes Agent"] },
         { label: "Keep my data", at: [400, 72], w: 184, col: MINT, pick: ["Open source picks"] },
-        { label: "Agents for work", at: [648, 112], w: 212, col: LIL, pick: ["Claude Cowork", "and Munder Difflin"] },
+        { label: "Agents for work", at: [648, 112], w: 212, col: LIL, pick: ["Claude Cowork", "and Minions"] },
       ];
       D.forEach((d) => { d.ang = (Math.atan2(d.at[0] - C[0], C[1] - d.at[1]) * 180) / Math.PI; });
       const g = el("g", {}, svg); tf(g, C[0], C[1]);

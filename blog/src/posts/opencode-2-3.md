@@ -118,8 +118,8 @@ It finishes an idea 2.0 started: background subagents went from one option to th
 
 Our [OpenCode 2.0 guide](/blog/opencode-2-0/) covers the service, Code Mode and the plugin break that came first. On the [GitHub releases page](https://github.com/anomalyco/opencode/releases), v2.2.0 (27 Oct 2026) through v2.2.7 (10 Nov 2026) sit between them. Unlike v2.2.0, the v2.3.0 notes have no breaking changes section, so we think 2.3 is a defaults release, not a migration.
 
-## Munder Difflin and OpenCode
+## Minions and OpenCode
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Its [README](https://github.com/HarnessMD/munder-difflin), read on 13 Nov 2026, names OpenCode among the agent CLIs it "Wraps". For other options, see [OpenCode alternatives](/blog/opencode-alternatives/) and [OpenCode vs Claude Code](/blog/opencode-vs-claude-code/).
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Its [README](https://github.com/HarnessMD/munder-difflin), read on 13 Nov 2026, names OpenCode among the agent CLIs it "Wraps". For other options, see [OpenCode alternatives](/blog/opencode-alternatives/) and [OpenCode vs Claude Code](/blog/opencode-vs-claude-code/).
 
 <link rel="stylesheet" href="/blog/assets/media/opencode-2-3/motion.css"><script defer src="/blog/assets/media/opencode-2-3/motion.js"></script>

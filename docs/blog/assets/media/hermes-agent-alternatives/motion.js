@@ -94,7 +94,7 @@
       el("rect", { x: 806, y: 216, width: 342, height: 924, rx: 10, fill: SOFT, stroke: INK, "stroke-width": SW }, svg);
       el("rect", { x: 1172, y: 216, width: 342, height: 924, rx: 10, fill: SOFT, stroke: INK, "stroke-width": SW }, svg);
       const FL = [
-        ["your computer", ["OpenClaw", "Munder Difflin", "NanoClaw", "ZeroClaw", "Goose", "Hermes Agent", "nanobot"]],
+        ["your computer", ["OpenClaw", "Minions", "NanoClaw", "ZeroClaw", "Goose", "Hermes Agent", "nanobot"]],
         ["a server", ["Hermes Agent", "nanobot"]],
         ["Anthropic's servers", ["Claude"]],
       ];

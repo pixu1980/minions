@@ -1,4 +1,4 @@
-/* Bright coded scenes for "How to Install Munder Difflin 0.5.6". Vanilla JS, no library.
+/* Bright coded scenes for "How to Install Minions 0.5.6". Vanilla JS, no library.
    <figure class="mg" data-scene="NAME"> holds a still image; this script swaps in a live SVG.
    Plays only in view, honours reduced motion, "?mgstill" freezes each scene on its still frame.
 
@@ -63,7 +63,7 @@
     w: 960, h: 540, dur: 4, still: 2.6,
     build(svg) {
       txt(svg, 66, 92, "From zero to a working office", { "font-size": 25, "font-weight": 500, fill: MUTE });
-      const L = ["Install", "Munder Difflin", "0.6.0"].map((s, i) => txt(svg, 62, 170 + i * 78, s, { "font-size": 76, "font-weight": 700 }));
+      const L = ["Install", "Minions", "0.6.0"].map((s, i) => txt(svg, 62, 170 + i * 78, s, { "font-size": 76, "font-weight": 700 }));
       const w = L[1].getComputedTextLength();
       if (w > 500) L.forEach((n) => n.setAttribute("font-size", Math.floor((76 * 500) / w)));
       el("path", { d: `M68 356 H${Math.round(56 + L[2].getComputedTextLength())}`, stroke: YEL, "stroke-width": 14, "stroke-linecap": "round" }, svg);
@@ -121,7 +121,7 @@
   SC.office = {
     dur: 14, still: 12,
     build(svg, api) {
-      head(svg, "What is Munder Difflin?", "tap the front desk");
+      head(svg, "What is Minions?", "tap the front desk");
       const BX = [118, 306, 494, 682], COL = [SKY, LIL, MINT, BLUE], SY = 172, FX = 400, FY = 354;
       const pp = (v, L) => L - Math.abs((((v % (2 * L)) + 2 * L) % (2 * L)) - L);
       el("path", { d: "M60 130 V108 H306 M494 108 H740 V130", fill: "none", stroke: LIL, "stroke-width": 3, "stroke-linecap": "round", "stroke-linejoin": "round", "stroke-dasharray": "1 9" }, svg);
@@ -916,7 +916,7 @@
       const mid = { "text-anchor": "middle" }, T0 = 0.9, GAP = 2, B0 = [68, 356];
       const ST = [[176, 344, 56, 36], [312, 326, 60, 39], [456, 308, 64, 42], [608, 290, 68, 45]];
       const NAME = [["Check again"], ["restart", "the agent"], ["reopen", "the app"], ["restart the", "computer"]];
-      const STEP = ["Press Check again or Try again", "Close that agent and start it again", "Quit Munder Difflin completely and open it again", "Restart the computer"];
+      const STEP = ["Press Check again or Try again", "Close that agent and start it again", "Quit Minions completely and open it again", "Restart the computer"];
       const LP = ST.map(([x, y, rx]) => [x - rx + 22, y + 2]);
       const tick = (p) => el("path", { d: "M-6 1 l4.5 4.5 l8 -10", fill: "none", stroke: INK, "stroke-width": 3, "stroke-linecap": "round", "stroke-linejoin": "round" }, p);
       let goal = 2, lastT = 0, held = false;

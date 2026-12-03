@@ -21,7 +21,7 @@ faq:
 
 Buzz is a [free and open source](https://buzzcaptions.com/) app that turns a recording into text on your own computer, using [OpenAI's Whisper](https://github.com/chidiwilliams/buzz). Import the audio or video file, pick the language and a model, click "Run", then export the text. It can also label who is speaking. Checked 26 Nov 2026.
 
-This guide is on the blog of [Munder Difflin](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
+This guide is on the blog of [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
 
 Checked on 26 Nov 2026 against the project [README](https://github.com/chidiwilliams/buzz), the [latest release](https://github.com/chidiwilliams/buzz/releases/latest) and the [documentation](https://chidiwilliams.github.io/buzz/docs), at version 1.4.5. Names in quotes are the ones those pages use.
 

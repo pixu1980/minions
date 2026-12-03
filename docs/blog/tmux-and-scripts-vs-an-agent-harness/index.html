@@ -18,7 +18,7 @@
 
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Running Agents in tmux vs an Agent Harness — Munder Difflin Blog</title>
+<title>Running Agents in tmux vs an Agent Harness — Minions Blog</title>
 <meta name="description" content="tmux panes, git worktrees, shell scripts, and cron will absolutely run several Claude Code sessions at once. Here&#39;s what that DIY setup does well, where it breaks at scale, and what a purpose-built agent harness automates." />
 <link rel="canonical" href="https://munderdiffl.in/blog/tmux-and-scripts-vs-an-agent-harness/" />
 
@@ -27,9 +27,9 @@
 <meta name="theme-color" content="#F5F2E8" />
 
 <!-- Open Graph -->
-<meta property="og:site_name" content="Munder Difflin Blog" />
+<meta property="og:site_name" content="Minions Blog" />
 <meta property="og:type" content="article" />
-<meta property="og:title" content="Running Agents in tmux vs an Agent Harness — Munder Difflin Blog" />
+<meta property="og:title" content="Running Agents in tmux vs an Agent Harness — Minions Blog" />
 <meta property="og:description" content="tmux panes, git worktrees, shell scripts, and cron will absolutely run several Claude Code sessions at once. Here&#39;s what that DIY setup does well, where it breaks at scale, and what a purpose-built agent harness automates." />
 <meta property="og:url" content="https://munderdiffl.in/blog/tmux-and-scripts-vs-an-agent-harness/" />
 <meta property="og:image" content="https://munderdiffl.in/blog/assets/media/tmux-and-scripts-vs-an-agent-harness/hero.png" />
@@ -48,12 +48,12 @@
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Running Agents in tmux vs an Agent Harness — Munder Difflin Blog" />
+<meta name="twitter:title" content="Running Agents in tmux vs an Agent Harness — Minions Blog" />
 <meta name="twitter:description" content="tmux panes, git worktrees, shell scripts, and cron will absolutely run several Claude Code sessions at once. Here&#39;s what that DIY setup does well, where it breaks at scale, and what a purpose-built agent harness automates." />
 <meta name="twitter:image" content="https://munderdiffl.in/blog/assets/media/tmux-and-scripts-vs-an-agent-harness/hero.png" />
 <meta name="twitter:image:alt" content="Illustration: Running Agents in tmux vs an Agent Harness" />
 
-<link rel="alternate" type="application/atom+xml" title="Munder Difflin Blog" href="https://munderdiffl.in/blog/feed.xml" />
+<link rel="alternate" type="application/atom+xml" title="Minions Blog" href="https://munderdiffl.in/blog/feed.xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=JetBrains+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet" />
@@ -72,7 +72,7 @@
   "author": { "@type": "Person", "name": "Chaitanya Giri" },
   "publisher": {
     "@type": "Organization",
-    "name": "Munder Difflin",
+    "name": "Minions",
     "logo": { "@type": "ImageObject", "url": "https://munderdiffl.in/logo.png" }
   },
   "mainEntityOfPage": { "@type": "WebPage", "@id": "https://munderdiffl.in/blog/tmux-and-scripts-vs-an-agent-harness/" },
@@ -100,11 +100,11 @@
   "@type": "FAQPage",
   "mainEntity": [
     { "@type": "Question", "name": "Can I run multiple Claude Code sessions with just tmux and git worktrees?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, and it works well at small scale. Give each session its own tmux pane or window and its own git worktree so branches never collide, then detach and reattach as you like. This is a widely used pattern — Claude Code's own creators endorse worktrees for parallel sessions. The pain starts when you go past two or three agents: no routing between sessions, no shared memory, no budgets, and you become the coordination layer." } },
-    { "@type": "Question", "name": "What does an agent harness add over tmux plus shell scripts?", "acceptedAnswer": { "@type": "Answer", "text": "The parts you'd otherwise build by hand: a router that moves messages between agents, an orchestrator that assigns and adjudicates work, shared long-term memory across sessions, per-agent token budgets with a circuit breaker, approval gates for destructive operations, triggers from Slack, webhooks, and schedules, and a live view of every agent instead of scrollback archaeology. Munder Difflin does all of this while still running the same CLI processes you'd run in tmux." } },
-    { "@type": "Question", "name": "Does using a harness mean giving up the terminal?", "acceptedAnswer": { "@type": "Answer", "text": "No. In Munder Difflin every agent is still a real CLI process — claude, codex, copilot, and others — running in a genuine pseudo-terminal via node-pty. You can open any agent's live terminal and type into it directly, exactly like a tmux pane. The harness sits around the terminals, not instead of them." } },
+    { "@type": "Question", "name": "What does an agent harness add over tmux plus shell scripts?", "acceptedAnswer": { "@type": "Answer", "text": "The parts you'd otherwise build by hand: a router that moves messages between agents, an orchestrator that assigns and adjudicates work, shared long-term memory across sessions, per-agent token budgets with a circuit breaker, approval gates for destructive operations, triggers from Slack, webhooks, and schedules, and a live view of every agent instead of scrollback archaeology. Minions does all of this while still running the same CLI processes you'd run in tmux." } },
+    { "@type": "Question", "name": "Does using a harness mean giving up the terminal?", "acceptedAnswer": { "@type": "Answer", "text": "No. In Minions every agent is still a real CLI process — claude, codex, copilot, and others — running in a genuine pseudo-terminal via node-pty. You can open any agent's live terminal and type into it directly, exactly like a tmux pane. The harness sits around the terminals, not instead of them." } },
     { "@type": "Question", "name": "Is the DIY tmux approach ever the right choice?", "acceptedAnswer": { "@type": "Answer", "text": "Often, yes. If you run one or two parallel sessions, review everything yourself, and don't need triggers or unattended operation, tmux plus worktrees is simple, transparent, and has zero new dependencies. The harness earns its keep when agents need to hand work to each other, run while you're away, remember across sessions, or stay inside a budget." } },
-    { "@type": "Question", "name": "Do tmux-based agents share memory between sessions?", "acceptedAnswer": { "@type": "Answer", "text": "No. Each CLI session starts with a fresh context, and anything one agent learned dies with its scrollback unless you manually paste it into another session or a file. A harness like Munder Difflin gives every agent markdown-first long-term memory plus a shared semantic index, so what one agent learns is recallable by all of them across restarts." } },
-    { "@type": "Question", "name": "Is Munder Difflin free if I already pay for Claude Code?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It's MIT-licensed and free, and it drives the CLI subscriptions you already have — Claude Code, Codex, Antigravity, OpenCode, Crush, pi.dev, and GitHub Copilot CLI — so there's no extra platform fee on top of your existing model spend." } }
+    { "@type": "Question", "name": "Do tmux-based agents share memory between sessions?", "acceptedAnswer": { "@type": "Answer", "text": "No. Each CLI session starts with a fresh context, and anything one agent learned dies with its scrollback unless you manually paste it into another session or a file. A harness like Minions gives every agent markdown-first long-term memory plus a shared semantic index, so what one agent learns is recallable by all of them across restarts." } },
+    { "@type": "Question", "name": "Is Minions free if I already pay for Claude Code?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It's MIT-licensed and free, and it drives the CLI subscriptions you already have — Claude Code, Codex, Antigravity, OpenCode, Crush, pi.dev, and GitHub Copilot CLI — so there's no extra platform fee on top of your existing model spend." } }
     
   ]
 }
@@ -150,7 +150,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav" id="top">
   <div class="nav-in">
-    <a class="brand" href="https://munderdiffl.in/" aria-label="Munder Difflin home"><img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt=""><span>Munder Difflin</span></a>
+    <a class="brand" href="https://munderdiffl.in/" aria-label="Minions home"><img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt=""><span>Minions</span></a>
     <a class="brand-tag" href="/blog/">Blog</a>
     <nav class="nav-links" aria-label="Blog">
       <a href="/blog/">Latest</a>
@@ -202,7 +202,7 @@
     <div class="band-in">
       <div class="answer">
         <p class="lbl">The short answer</p>
-        <div class="a long"><p><strong>tmux + git worktrees + shell scripts is a real, respectable way to run several Claude Code sessions in parallel</strong> — it's the setup half the community uses, and at two or three agents it's genuinely fine. What breaks at scale is everything <em>between</em> the panes: <strong>no routing, no shared memory, no budgets, no crash recovery, coordination via copy-paste, and scrollback archaeology to find out what happened overnight</strong>. An agent harness automates exactly that layer while still running the same CLI processes. <strong>Munder Difflin is, roughly, the tmux setup you would have built yourself after six months</strong> — free, open source, and local-first.</p></div>
+        <div class="a long"><p><strong>tmux + git worktrees + shell scripts is a real, respectable way to run several Claude Code sessions in parallel</strong> — it's the setup half the community uses, and at two or three agents it's genuinely fine. What breaks at scale is everything <em>between</em> the panes: <strong>no routing, no shared memory, no budgets, no crash recovery, coordination via copy-paste, and scrollback archaeology to find out what happened overnight</strong>. An agent harness automates exactly that layer while still running the same CLI processes. <strong>Minions is, roughly, the tmux setup you would have built yourself after six months</strong> — free, open source, and local-first.</p></div>
         <p class="checked"><span class="dot" aria-hidden="true"></span>Published <time datetime="2026-07-03">3 Jul 2026</time></p>
       </div>
     </div>
@@ -260,7 +260,7 @@
 <p>None of these are tmux’s fault. tmux is a terminal multiplexer, and it’s excellent at multiplexing terminals. Everything above is a <em>coordination</em> problem, and coordination is a different program — one you end up writing yourself, script by script, incident by incident. Agent aware multiplexers such as herdr sit in between, and our <a href="/blog/herdr-alternatives/">herdr alternatives</a> post compares them with the rest.</p>
 <figure class="fig fig-inline"><img src="/blog/assets/media/tmux-and-scripts-vs-an-agent-harness/note-1.png" alt="Hand-drawn sketch from “Running Agents in tmux vs an Agent Harness”" loading="lazy" decoding="async" /></figure>
 
-          <aside class="usecase" id="usecase" data-feature="subscriptions" data-variants="/blog/assets/corkboard/usecases.json" aria-label="Use case: Munder Difflin" data-nosnippet data-placement="inline" data-event="blog_ad_shown">
+          <aside class="usecase" id="usecase" data-feature="subscriptions" data-variants="/blog/assets/corkboard/usecases.json" aria-label="Use case: Minions" data-nosnippet data-placement="inline" data-event="blog_ad_shown">
   <span class="tape c t-ink"></span>
   <div class="uc-text">
     <p class="uc-k"><span class="chip c-guides">Use case</span><span id="ucKey">Subscriptions</span></p>
@@ -279,7 +279,7 @@
         <section class="sec" aria-labelledby="what-a-harness-automates">
           <p class="sec-n" aria-hidden="true" data-nosnippet><i>02</i><span class="who"><span class="pf" style="--hc:#FCE8F3"><img class="px" src="/blog/assets/corkboard/cast/pam.png" width="36" height="56" alt="" loading="lazy" decoding="async"></span>Pam</span></p>
           <h2 id="what-a-harness-automates" tabindex="-1">What a harness automates <a class="anchor" href="#what-a-harness-automates" aria-hidden="true">#</a></h2>
-<p>This is the layer <a href="/">Munder Difflin</a> is. Our landing page has a <a href="/#compare">full comparison table</a>, but it maps almost one-to-one onto the breakage list:</p>
+<p>This is the layer <a href="/">Minions</a> is. Our landing page has a <a href="/#compare">full comparison table</a>, but it maps almost one-to-one onto the breakage list:</p>
 <ul>
 <li><strong>Routing and orchestration.</strong> Agents get mailboxes; a router moves messages between them; a <a href="/blog/how-the-god-orchestrator-works/">GOD orchestrator</a> assigns work, adjudicates, and escalates only what genuinely needs a human. Coordination by copy-paste becomes envelopes flying between desks — literally, on the office floor.</li>
 <li><strong>Worktrees, provisioned for you.</strong> The same git-worktree isolation you’d script by hand is a toggle: each agent gets a dedicated worktree on spawn, torn down on kill. (Deeper dive: <a href="/blog/claude-code-git-worktrees-vs-hive/">worktrees vs the hive</a>.)</li>
@@ -295,7 +295,7 @@
         <section class="sec" aria-labelledby="the-honest-framing">
           <p class="sec-n" aria-hidden="true" data-nosnippet><i>03</i><span class="who"><span class="pf" style="--hc:#FFF3D2"><img class="px" src="/blog/assets/corkboard/cast/angela.png" width="36" height="56" alt="" loading="lazy" decoding="async"></span>Angela</span></p>
           <h2 id="the-honest-framing" tabindex="-1">The honest framing <a class="anchor" href="#the-honest-framing" aria-hidden="true">#</a></h2>
-<p>The DIY path isn’t wrong; it’s version one. Every feature above started life as somebody’s shell script, and if you kept iterating on your tmux setup — add a router script, a memory file, a budget checker, a Slack bridge, a recovery script — you’d converge on a harness. Munder Difflin is that convergence, already built, MIT-licensed, and local-first, so the six months of scripting goes into your actual work instead.</p>
+<p>The DIY path isn’t wrong; it’s version one. Every feature above started life as somebody’s shell script, and if you kept iterating on your tmux setup — add a router script, a memory file, a budget checker, a Slack bridge, a recovery script — you’d converge on a harness. Minions is that convergence, already built, MIT-licensed, and local-first, so the six months of scripting goes into your actual work instead.</p>
 <p>If you’re at two panes, enjoy them. If you’re at five and tired of being the message bus, <a href="https://github.com/chaitanyagiri/munder-difflin/releases/latest">download the latest release</a> — and if it saves you a script or two, <a href="https://github.com/chaitanyagiri/munder-difflin">a GitHub star</a> is appreciated.</p>
 
         </section>
@@ -303,11 +303,11 @@
           <p class="sec-n" aria-hidden="true" data-nosnippet><i>04</i><span>FAQ</span><span class="mid">&middot;</span><span class="who"><span class="pf" style="--hc:#E6F7EC"><img class="px" src="/blog/assets/corkboard/cast/dwight.png" width="36" height="56" alt="" loading="lazy" decoding="async"></span>Dwight</span></p>
           <h2 id="faq">FAQ</h2>
           <details open><summary>Can I run multiple Claude Code sessions with just tmux and git worktrees?<span class="pm" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span></summary><p>Yes, and it works well at small scale. Give each session its own tmux pane or window and its own git worktree so branches never collide, then detach and reattach as you like. This is a widely used pattern — Claude Code&#39;s own creators endorse worktrees for parallel sessions. The pain starts when you go past two or three agents: no routing between sessions, no shared memory, no budgets, and you become the coordination layer.</p></details>
-          <details><summary>What does an agent harness add over tmux plus shell scripts?<span class="pm" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span></summary><p>The parts you&#39;d otherwise build by hand: a router that moves messages between agents, an orchestrator that assigns and adjudicates work, shared long-term memory across sessions, per-agent token budgets with a circuit breaker, approval gates for destructive operations, triggers from Slack, webhooks, and schedules, and a live view of every agent instead of scrollback archaeology. Munder Difflin does all of this while still running the same CLI processes you&#39;d run in tmux.</p></details>
-          <details><summary>Does using a harness mean giving up the terminal?<span class="pm" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span></summary><p>No. In Munder Difflin every agent is still a real CLI process — claude, codex, copilot, and others — running in a genuine pseudo-terminal via node-pty. You can open any agent&#39;s live terminal and type into it directly, exactly like a tmux pane. The harness sits around the terminals, not instead of them.</p></details>
+          <details><summary>What does an agent harness add over tmux plus shell scripts?<span class="pm" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span></summary><p>The parts you&#39;d otherwise build by hand: a router that moves messages between agents, an orchestrator that assigns and adjudicates work, shared long-term memory across sessions, per-agent token budgets with a circuit breaker, approval gates for destructive operations, triggers from Slack, webhooks, and schedules, and a live view of every agent instead of scrollback archaeology. Minions does all of this while still running the same CLI processes you&#39;d run in tmux.</p></details>
+          <details><summary>Does using a harness mean giving up the terminal?<span class="pm" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span></summary><p>No. In Minions every agent is still a real CLI process — claude, codex, copilot, and others — running in a genuine pseudo-terminal via node-pty. You can open any agent&#39;s live terminal and type into it directly, exactly like a tmux pane. The harness sits around the terminals, not instead of them.</p></details>
           <details><summary>Is the DIY tmux approach ever the right choice?<span class="pm" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span></summary><p>Often, yes. If you run one or two parallel sessions, review everything yourself, and don&#39;t need triggers or unattended operation, tmux plus worktrees is simple, transparent, and has zero new dependencies. The harness earns its keep when agents need to hand work to each other, run while you&#39;re away, remember across sessions, or stay inside a budget.</p></details>
-          <details><summary>Do tmux-based agents share memory between sessions?<span class="pm" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span></summary><p>No. Each CLI session starts with a fresh context, and anything one agent learned dies with its scrollback unless you manually paste it into another session or a file. A harness like Munder Difflin gives every agent markdown-first long-term memory plus a shared semantic index, so what one agent learns is recallable by all of them across restarts.</p></details>
-          <details><summary>Is Munder Difflin free if I already pay for Claude Code?<span class="pm" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span></summary><p>Yes. It&#39;s MIT-licensed and free, and it drives the CLI subscriptions you already have — Claude Code, Codex, Antigravity, OpenCode, Crush, pi.dev, and GitHub Copilot CLI — so there&#39;s no extra platform fee on top of your existing model spend.</p></details>
+          <details><summary>Do tmux-based agents share memory between sessions?<span class="pm" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span></summary><p>No. Each CLI session starts with a fresh context, and anything one agent learned dies with its scrollback unless you manually paste it into another session or a file. A harness like Minions gives every agent markdown-first long-term memory plus a shared semantic index, so what one agent learns is recallable by all of them across restarts.</p></details>
+          <details><summary>Is Minions free if I already pay for Claude Code?<span class="pm" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span></summary><p>Yes. It&#39;s MIT-licensed and free, and it drives the CLI subscriptions you already have — Claude Code, Codex, Antigravity, OpenCode, Crush, pi.dev, and GitHub Copilot CLI — so there&#39;s no extra platform fee on top of your existing model spend.</p></details>
         </section>
 
         <p class="filed"><span>Filed under</span><a class="chip c-comparisons" href="/blog/topics/comparisons/">Comparisons</a><a class="chip c-plain" href="/blog/tags/tmux/">tmux</a><a class="chip c-plain" href="/blog/tags/claude-code/">Claude Code</a><a class="chip c-plain" href="/blog/tags/multi-agent/">Multi-Agent</a><a class="chip c-plain" href="/blog/tags/git-worktrees/">Git Worktrees</a></p>
@@ -322,7 +322,7 @@
   <div class="body">
     <p class="meta"><span class="chip c-comparisons">Comparisons</span><time datetime="2026-11-30">30 Nov 2026</time></p>
     <h3><a href="/blog/aws-quick-alternatives/">AWS Quick Alternatives: 5 AI Workspaces for Work (2026)</a></h3>
-    <p>The best AWS Quick alternatives are Microsoft 365 Copilot, Munder Difflin, Gemini in Google Workspace, ChatGPT Business and Notion AI. Checked 30 Nov 2026.</p>
+    <p>The best AWS Quick alternatives are Microsoft 365 Copilot, Minions, Gemini in Google Workspace, ChatGPT Business and Notion AI. Checked 30 Nov 2026.</p>
   </div>
 </div>
 <div class="pcard">
@@ -352,13 +352,13 @@
   <div class="foot-cast" aria-hidden="true"><img class="px" src="/blog/assets/corkboard/cast/jim-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/pam-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/dwight-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/angela-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/kevin-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/oscar-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/stanley-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/phyllis-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/toby-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"></div>
   <div class="foot-in">
     <div>
-      <a class="brand" href="https://munderdiffl.in/"><img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt="" loading="lazy">Munder Difflin</a>
+      <a class="brand" href="https://munderdiffl.in/"><img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt="" loading="lazy">Minions</a>
       <p>Guides, comparisons and pricing for AI agents and coding tools such as Claude Code, Codex and Cursor, each checked and dated.</p>
     </div>
     <div><h2>Blog</h2><ul><li><a href="/blog/">Latest</a></li><li><a href="/blog/topics/">Topics</a></li><li><a href="/blog/about/">About</a></li><li><a href="https://munderdiffl.in/blog/feed.xml">RSS</a></li></ul></div>
-    <div><h2>Munder Difflin</h2><ul><li><a href="https://munderdiffl.in/">munderdiffl.in</a></li><li><a href="https://harnessmd.com/download" data-dl data-event="download_clicked" data-placement="footer">Download</a></li><li><a href="https://github.com/chaitanyagiri/munder-difflin">GitHub</a></li></ul></div>
+    <div><h2>Minions</h2><ul><li><a href="https://munderdiffl.in/">munderdiffl.in</a></li><li><a href="https://harnessmd.com/download" data-dl data-event="download_clicked" data-placement="footer">Download</a></li><li><a href="https://github.com/chaitanyagiri/munder-difflin">GitHub</a></li></ul></div>
   </div>
-  <p class="foot-meta">&copy; 2026 Munder Difflin</p>
+  <p class="foot-meta">&copy; 2026 Minions</p>
 </footer>
 
 <script>
@@ -391,18 +391,18 @@
 
 <script defer src="/blog/assets/corkboard/blog.js"></script>
 <!-- the pop up: end of body, outside the article; minimise only -->
-<aside class="mdad" id="mdad" aria-label="Munder Difflin" data-nosnippet data-state="hidden">
+<aside class="mdad" id="mdad" aria-label="Minions" data-nosnippet data-state="hidden">
   <div class="ad-card" id="adCard" data-event="blog_ad_shown" data-placement="popup" tabindex="-1">
     <span class="tape c t-pink"></span>
     <button class="ad-grab" type="button" aria-label="Minimise" data-event="blog_ad_minimised" data-placement="popup"><span></span></button>
     <div class="ad-scroll">
       <div class="ad-top">
-        <img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt=""><b>Munder Difflin</b>
+        <img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt=""><b>Minions</b>
         <button class="ad-x" type="button" id="adMin" aria-label="Minimise" data-event="blog_ad_minimised" data-placement="popup"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></button>
       </div>
       <div class="ad-body">
         <p class="ad-h">Coolest app to use agents</p>
-        <p class="ad-line">Munder Difflin is <a href="https://harnessmd.com/download" data-event="download_clicked" data-placement="popup">free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer</a>.</p>
+        <p class="ad-line">Minions is <a href="https://harnessmd.com/download" data-event="download_clicked" data-placement="popup">free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer</a>.</p>
         <div class="ad-pts" role="tablist" aria-label="What you get" aria-orientation="horizontal">
           <button class="pt" type="button" role="tab" id="adPt0" aria-selected="true" aria-controls="adPanel" data-i="0" data-id="remote" data-kind="px" data-end="21.98" data-sec="remote" data-event="blog_ad_feature" data-placement="popup"><span class="nm">Remote office</span><span class="plan" data-plan="Pro">Pro</span><i></i></button>
           <button class="pt" type="button" role="tab" id="adPt1" aria-selected="false" aria-controls="adPanel" tabindex="-1" data-i="1" data-id="phoneline" data-kind="px" data-end="12.48" data-sec="hooks" data-event="blog_ad_feature" data-placement="popup"><span class="nm">Webhooks</span><span class="plan" data-plan="Pro">Pro</span><i></i></button>
@@ -411,7 +411,7 @@
           <button class="pt" type="button" role="tab" id="adPt4" aria-selected="false" aria-controls="adPanel" tabindex="-1" data-i="4" data-id="sims" data-kind="video" data-end="19.17" data-sec="themes" data-event="blog_ad_feature" data-placement="popup"><span class="nm">Simulations</span><span class="plan" data-plan="Free">Free</span><i></i></button>
         </div>
         <div class="ad-panel" id="adPanel" role="tabpanel" aria-labelledby="adPt0">
-          <div class="ad-stage" id="adStage"><img class="pp on" data-src="/art/posters/remote.webp" width="2080" height="1300" alt="You leave your laptop working, ask Claude on your phone what you were working on, and hand the next task back to your office." decoding="async"><img class="pp" data-src="/art/posters/phoneline.webp" width="2080" height="1300" alt="Your office&#39;s phone line rings with Zapier, GitHub, your own code, Linear and Telegram, day and night, and an agent goes to work on your laptop while you watch TV." decoding="async"><img class="pp" data-src="/art/posters/cloud.webp" width="2080" height="1300" alt="Agents step out of your laptop and ride a glass lift up to Cloud Munder Difflin. Your battery dies and you close the lid, but the cloud office keeps working and replies on your phone." decoding="async"><img class="pp" data-src="/art/posters/teams.webp" width="2200" height="1000" alt="Three laptops on a desk, Your Munder Difflin, Sam’s and Alex’s, pass messages while you, Sam and Alex relax on a beach." decoding="async"><img class="pp" data-src="/media/sim-switch-poster.webp" width="1600" height="1000" alt="Recorded in the app: the Simulation menu switches the same team between Munder Difflin, the Off-white House, One Fragment, Star Hike, Hurry Porter and South of Market, then to the dark theme." decoding="async"><iframe class="pf" title="" tabindex="-1" aria-hidden="true"></iframe>
+          <div class="ad-stage" id="adStage"><img class="pp on" data-src="/art/posters/remote.webp" width="2080" height="1300" alt="You leave your laptop working, ask Claude on your phone what you were working on, and hand the next task back to your office." decoding="async"><img class="pp" data-src="/art/posters/phoneline.webp" width="2080" height="1300" alt="Your office&#39;s phone line rings with Zapier, GitHub, your own code, Linear and Telegram, day and night, and an agent goes to work on your laptop while you watch TV." decoding="async"><img class="pp" data-src="/art/posters/cloud.webp" width="2080" height="1300" alt="Agents step out of your laptop and ride a glass lift up to Cloud Minions. Your battery dies and you close the lid, but the cloud office keeps working and replies on your phone." decoding="async"><img class="pp" data-src="/art/posters/teams.webp" width="2200" height="1000" alt="Three laptops on a desk, Your Minions, Sam’s and Alex’s, pass messages while you, Sam and Alex relax on a beach." decoding="async"><img class="pp" data-src="/media/sim-switch-poster.webp" width="1600" height="1000" alt="Recorded in the app: the Simulation menu switches the same team between Minions, the Off-white House, One Fragment, Star Hike, Hurry Porter and South of Market, then to the dark theme." decoding="async"><iframe class="pf" title="" tabindex="-1" aria-hidden="true"></iframe>
             <video class="pv" muted playsinline preload="none" width="1600" height="1000" tabindex="-1" aria-hidden="true"></video>
           </div>
           <div class="ad-feats">
@@ -438,7 +438,7 @@
           <div class="ad-feat" hidden>
             <p class="ad-ft"><span class="plan" data-plan="Free">Free</span><b>Build custom simulations for your agents.</b></p>
             <p class="ad-fl">Pick a world for your team, or say what you want and an agent builds it.</p>
-            <ul class="ad-fp"><li><b>Pick a world</b>Munder Difflin, Star Hike, One Fragment, Hurry Porter, South of Market and more.</li><li><b>Create your own</b>Say what you want and an agent builds it on a copy. Nothing changes until you save.</li><li><b>Edit or import</b>Every simulation has an Edit button, and you can bring in one that someone else made.</li><li><b>No tokens to run</b>Simulations do not use tokens. Once designed, they play on their own.</li></ul>
+            <ul class="ad-fp"><li><b>Pick a world</b>Minions, Star Hike, One Fragment, Hurry Porter, South of Market and more.</li><li><b>Create your own</b>Say what you want and an agent builds it on a copy. Nothing changes until you save.</li><li><b>Edit or import</b>Every simulation has an Edit button, and you can bring in one that someone else made.</li><li><b>No tokens to run</b>Simulations do not use tokens. Once designed, they play on their own.</li></ul>
           </div>
           </div>
         </div>

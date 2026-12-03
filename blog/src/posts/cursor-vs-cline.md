@@ -28,7 +28,7 @@ Cursor vs Cline comes down to how you want to pay. Pick Cline for a free, Apache
 
 <figure class="mg" data-scene="menu"><img src="/blog/assets/media/cursor-vs-cline/menu.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. Side by side, Cursor lists Plus with Grok 4.7, Grok 4.6, Grok 4.5 and Composer 2.5, then Premium and above with other labs at API list price; Cline lists inference at cost or BYOK, bring your own key."><figcaption>Which models each one lets you use, from Cursor's docs and Cline's pricing page on 19 Oct 2026.</figcaption></figure>
 
-If you would rather run several agents side by side than pick one, [Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More head to heads live in our [Comparisons hub](/blog/topics/comparisons/).
+If you would rather run several agents side by side than pick one, [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More head to heads live in our [Comparisons hub](/blog/topics/comparisons/).
 
 ## What are Cursor and Cline?
 
@@ -85,9 +85,9 @@ Both reach the editor and the terminal, in different ways.
 Pick by who you want to pay.
 
 - **Pick Cline** if you want an open source licence, your own model keys, or to stay in VS Code without a subscription.
-- **Pick Munder Difflin** if you want different agents, such as Claude Code and Codex, working on one job side by side; see also [best Claude Code multi agent tools](/blog/best-claude-code-multi-agent-tools/).
+- **Pick Minions** if you want different agents, such as Claude Code and Codex, working on one job side by side; see also [best Claude Code multi agent tools](/blog/best-claude-code-multi-agent-tools/).
 - **Pick Cursor** if you want the editor, the agent and Cursor's own models on one plan: Grok and Composer models on Plus, or Premium at $30 a month (19 Oct 2026) plus prepaid credit for models from other labs.
 
-For more options on either side, read [Cursor alternatives](/blog/cursor-alternatives/). New to running agents together? Start with the [Munder Difflin install guide](/blog/how-to-install-and-use-munder-difflin/).
+For more options on either side, read [Cursor alternatives](/blog/cursor-alternatives/). New to running agents together? Start with the [Minions install guide](/blog/how-to-install-and-use-munder-difflin/).
 
 <link rel="stylesheet" href="/blog/assets/media/cursor-vs-cline/motion.css"><script defer src="/blog/assets/media/cursor-vs-cline/motion.js"></script>

@@ -14,7 +14,7 @@ tags: ["Daily Brief", "Claude Code", "Skills", "Security"]
 
 Agent tools today, 31 Oct 2026, in one line: a tampered Claude Code extension reached Cursor's marketplace, Claude Code 2.1.316 adds an effort setting for subagents, and OpenCode can now use your Claude Code login. It covers 29 to 31 Oct, checked 31 Oct. An earlier edition is [26 Oct](/blog/agent-tools-today-2026-10-26/).
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It is not ranked in the lists below.
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It is not ranked in the lists below.
 
 <figure class="mg" data-scene="shutters"><img src="/blog/assets/media/agent-tools-today-2026-10-31/shutters.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a small shopfront has three roller shutters that roll up one at a time. Behind the first, a card reads Claude Code extension with a tag Check Cursor. Behind the second, Claude Code 2.1.316 with a tag Subagent effort. Behind the third, OpenCode 2.2.3 with a tag Claude Agent. Tapping a shutter rolls it down or back up."><figcaption>The day's three lead items, from Cursor's security notice and the release notes of Claude Code and OpenCode, read 31 Oct 2026.</figcaption></figure>
 

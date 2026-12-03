@@ -14,7 +14,7 @@ tags: ["Daily Brief", "Claude Code", "MCP", "Open Source"]
 
 Agent tools today, 17 Oct 2026, in one line: Apple ran Meta's open weights model on four Mac Studios, a StarCraft benchmark put coding agents in their own CLIs, and Claude Code says standalone Claude Design is closing. Every number was checked on 17 Oct. The edition before this one on the site is [16 Oct](/blog/agent-tools-today-2026-10-16/).
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It shipped no release in the last 24 hours, so it is not in the lists below.
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It shipped no release in the last 24 hours, so it is not in the lists below.
 
 <figure class="mg" data-scene="today"><img src="/blog/assets/media/agent-tools-today-2026-10-17/today.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, four small boxes labelled Mac Studio sit in a row joined by a blue cable, their lights turn green, and a counter above them rolls up to 36, with the label tokens per second."><figcaption>Muse Spark Open on four Mac Studios, from Apple's machine learning research post of 15 Oct 2026.</figcaption></figure>
 
@@ -33,7 +33,7 @@ Agent tools today, 17 Oct 2026, in one line: Apple ran Meta's open weights model
 ## Top 3 moves from multi agent tools
 
 1. **Claude Code v2.1.302.** Published 16 Oct. The notes add "a notice to `/design-sync` and `/design-login` that standalone Claude Design (claude.ai/design) closes by December 14, 2026", an `Idle compaction` row in `/config` to turn idle compaction off, and `CLAUDE_CODE_AUTO_MODE_MODEL` for the client side auto mode classifier. See [Claude Code best practices](/blog/claude-code-best-practices/). [Source](https://github.com/anthropics/claude-code/releases/tag/v2.1.302)
-2. **Cline CLI v3.0.73.** Published 17 Oct. GPT-6 models now work on OpenAI and Azure OpenAI compatible endpoints, where before "every request was rejected", and with no model chosen the Cline provider "uses Claude Sonnet 5.5 again". See [Cline vs Munder Difflin](/blog/cline-vs-munder-difflin/). [Source](https://github.com/cline/cline/releases/tag/cli-v3.0.73)
+2. **Cline CLI v3.0.73.** Published 17 Oct. GPT-6 models now work on OpenAI and Azure OpenAI compatible endpoints, where before "every request was rejected", and with no model chosen the Cline provider "uses Claude Sonnet 5.5 again". See [Cline vs Minions](/blog/cline-vs-munder-difflin/). [Source](https://github.com/cline/cline/releases/tag/cli-v3.0.73)
 3. **OpenCode v1.19.3.** Published 16 Oct, one day after v1.19.1 ended session sharing. The one listed change lets you "Configure model reasoning options to generate reasoning variants". See [what is OpenCode](/blog/what-is-opencode/). [Source](https://github.com/anomalyco/opencode/releases/tag/v1.19.3)
 
 ## Top 3 rising repos

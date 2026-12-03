@@ -162,7 +162,7 @@
     build(svg, api) {
       const DATA = [
         [SKY, ["LangGraph"], ["Control", "over state"], "LangGraph"],
-        [YEL, ["Munder", "Difflin"], ["Team of", "agents"], "Munder Difflin"],
+        [YEL, ["Munder", "Difflin"], ["Team of", "agents"], "Minions"],
         [SKY, ["OpenAI", "Agents SDK"], ["Handoffs"], "OpenAI Agents SDK"],
         [SKY, ["Google", "ADK"], ["Gemini"], "Google ADK"],
         [SKY, ["Mastra"], ["TypeScript"], "Mastra"],

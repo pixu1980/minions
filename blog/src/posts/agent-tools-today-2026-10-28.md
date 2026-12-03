@@ -14,7 +14,7 @@ tags: ["Daily Brief", "Claude Code", "Skills", "Open Source"]
 
 Agent tools today, 28 Oct 2026, in one line: OpenCode 2.2.0 opened its desktop app to plugins, Entire launched a Git forge where review agents score every push, and the design skill Hallmark gained more than 2,800 stars in a day. It covers 27 to 28 Oct, checked 28 Oct. An earlier edition is [26 Oct](/blog/agent-tools-today-2026-10-26/).
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It is not ranked in the lists below.
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It is not ranked in the lists below.
 
 <figure class="mg" data-scene="today"><img src="/blog/assets/media/agent-tools-today-2026-10-28/today.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a small cabinet with three drawers opens one drawer at a time. The top drawer holds a card labelled OpenCode 2.2.0 with a tag Desktop plugins, the middle one a card labelled Entire with a tag Trails, and the bottom one a card labelled Hallmark with a tag Design skill. Tapping a drawer opens or closes it."><figcaption>The day's three lead items, from OpenCode's release notes, Entire's blog and the Hallmark repo, read 28 Oct 2026.</figcaption></figure>
 

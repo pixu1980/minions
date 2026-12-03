@@ -14,7 +14,7 @@ tags: ["Daily Brief", "Claude Code", "MCP", "Open Source"]
 
 Agent tools today, 26 Oct 2026, in one line: Moonshot AI shipped Kimi K3.1 Pro, Anthropic made chat and Cowork one Claude for Enterprise plans, and JetBrains' ThinkRail IDE drew more than 190 points on Hacker News. This edition covers 23 to 26 Oct. Every number was checked on 26 Oct. The last edition is [23 Oct](/blog/agent-tools-today-2026-10-23/).
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It is not ranked in the lists below.
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It is not ranked in the lists below.
 
 <figure class="mg" data-scene="today"><img src="/blog/assets/media/agent-tools-today-2026-10-26/today.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a laptop labelled Chat shows a short question and a quick answer. A second message asks for a report, and a thin blue line carries it up to a cloud labelled Cloud session. The laptop lid closes and a tag reads Laptop closed, but a progress bar inside the cloud keeps filling. A sheet labelled Report drops onto a phone labelled Mobile, which shows a green tick."><figcaption>How unified Claude for Enterprise keeps a task running in the cloud after the laptop closes, drawn from Anthropic's post of 23 Oct 2026.</figcaption></figure>
 

@@ -135,7 +135,7 @@
     dur: 11.5, still: 11,
     build(svg, api) {
       const C = [400, 262];
-      const PTS = [["Local memory", "AnythingLLM"], ["Agent team", "Munder Difflin"], ["Big task", "Eigent"], ["Many CLIs", "AionUi"], ["Claude plan", "Claude Cowork"], ["Stay put", "Rowboat"]];
+      const PTS = [["Local memory", "AnythingLLM"], ["Agent team", "Minions"], ["Big task", "Eigent"], ["Many CLIs", "AionUi"], ["Claude plan", "Claude Cowork"], ["Stay put", "Rowboat"]];
       const chips = PTS.map(([s], i) => {
         const a = (i * 60 * Math.PI) / 180, x = C[0] + Math.sin(a) * 190, y = C[1] - Math.cos(a) * 190;
         const anchor = i === 0 || i === 3 ? "middle" : i < 3 ? "start" : "end", ty = i === 0 ? y - 4 : i === 3 ? y + 20 : y + 8;
@@ -189,7 +189,7 @@
       const top = el("g", {}, svg), rw = 176;
       el("rect", { x: 480 - rw / 2, y: 330, width: rw, height: 52, rx: 14, fill: GREY, stroke: INK, "stroke-width": 2.5 }, top);
       txt(top, 480, 364, "Rowboat", { "text-anchor": "middle", "font-family": MONO, "font-size": 22, "font-weight": 700 });
-      const NAMES = ["AnythingLLM", "Munder Difflin", "Eigent", "AionUi", "Claude Cowork"], COLS = [YEL, BLUE, LIL, SKY, MINT];
+      const NAMES = ["AnythingLLM", "Minions", "Eigent", "AionUi", "Claude Cowork"], COLS = [YEL, BLUE, LIL, SKY, MINT];
       const ws = NAMES.map((s) => MW(s, 20) + 32), gap = 18, total = ws.reduce((a, b) => a + b, 0) + gap * 4;
       let x = (960 - total) / 2;
       const mids = ws.map((w) => { const m = x + w / 2; x += w + gap; return m; });

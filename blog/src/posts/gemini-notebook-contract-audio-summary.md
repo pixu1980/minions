@@ -23,7 +23,7 @@ faq:
 
 Gemini Notebook, Google's [free](https://support.google.com/gemininotebook/answer/16213268?hl=en) research tool [once called NotebookLM](https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/), reads a contract you upload, answers questions with quotes from it, draws a mind map and turns it into a spoken Audio Overview. Use it as a first read, then check the clauses that matter yourself. Checked 25 Nov 2026.
 
-This guide is on the blog of [Munder Difflin](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
+This guide is on the blog of [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
 
 ## What is Gemini Notebook?
 

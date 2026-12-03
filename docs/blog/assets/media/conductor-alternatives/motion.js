@@ -66,7 +66,7 @@
   SC.pencils = {
     dur: 8.4, still: 7.2,
     build(svg, api) {
-      const P = [["Orca", "macOS, Windows, Linux", YEL], ["Munder Difflin", "Your computer", BLUE], ["Emdash", "macOS, Windows, Linux", MINT], ["T3 Code", "Desktop, web, mobile", SKY], ["Worktrunk", "Your terminal", YEL], ["Claude Code", "Your terminal", MINT]];
+      const P = [["Orca", "macOS, Windows, Linux", YEL], ["Minions", "Your computer", BLUE], ["Emdash", "macOS, Windows, Linux", MINT], ["T3 Code", "Desktop, web, mobile", SKY], ["Worktrunk", "Your terminal", YEL], ["Claude Code", "Your terminal", MINT]];
       const GEO = [[330, 250, 340], [355, 290, 230], [380, 340, 120], [420, 460, 120], [445, 510, 230], [470, 550, 340]];
       const BY = 550, RIM = 455, FW = 236;
       el("ellipse", { cx: 400, cy: RIM, rx: 132, ry: 26, fill: SOFT, stroke: INK, "stroke-width": 3 }, svg);
@@ -186,7 +186,7 @@
       el("rect", { x: -110, y: -29, width: 220, height: 58, rx: 14, fill: SOFT, stroke: INK, "stroke-width": 3 }, top);
       txt(top, 0, 8, "Conductor", { "text-anchor": "middle", "font-family": MONO, "font-size": 24, "font-weight": 700, fill: MUTE });
       const COL = [YEL, BLUE, MINT, SKY, YEL, MINT];
-      const tiles = ["Orca", "Munder Difflin", "Emdash", "T3 Code", "Worktrunk", "Claude Code"].map((n, i) => {
+      const tiles = ["Orca", "Minions", "Emdash", "T3 Code", "Worktrunk", "Claude Code"].map((n, i) => {
         const g = el("g", {}, svg), x = 40 + i * 148;
         el("rect", { x, y: 410, width: 140, height: 58, rx: 12, fill: COL[i], stroke: INK, "stroke-width": 3 }, g);
         const tn = fit(txt(g, x + 70, 445, n, { "text-anchor": "middle", "font-family": MONO, "font-size": 18, "font-weight": 700 }), 124);

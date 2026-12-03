@@ -1,4 +1,4 @@
-/* Bright coded scenes for "Your First Hour With Munder Difflin 0.5.6". Vanilla JS, no library.
+/* Bright coded scenes for "Your First Hour With Minions 0.5.6". Vanilla JS, no library.
    <figure class="mg" data-scene="NAME"> holds a still image; this script swaps in a live SVG.
    Plays only in view, honours reduced motion, "?mgstill" freezes each scene on its still frame.
 
@@ -63,7 +63,7 @@
     w: 960, h: 540, dur: 4, still: 2.6,
     build(svg) {
       txt(svg, 66, 92, "From first sign in to a working office", { "font-size": 25, "font-weight": 500, fill: MUTE });
-      const L = ["Your First Hour", "With Munder Difflin", "0.6.0"].map((s, i) => txt(svg, 62, 176 + i * 74, s, { "font-size": 76, "font-weight": 700 }));
+      const L = ["Your First Hour", "With Minions", "0.6.0"].map((s, i) => txt(svg, 62, 176 + i * 74, s, { "font-size": 76, "font-weight": 700 }));
       const w = Math.max(...L.map((n) => n.getComputedTextLength()));
       if (w > 556) L.forEach((n) => n.setAttribute("font-size", Math.floor((76 * 556) / w)));
       el("path", { d: `M68 344 H${Math.round(56 + L[2].getComputedTextLength())}`, stroke: YEL, "stroke-width": 14, "stroke-linecap": "round" }, svg);

@@ -38,7 +38,7 @@
     const parts = name.split(" "), gap = size + 3;
     parts.forEach((p, j) => txt(g, x, y + (j - (parts.length - 1) / 2) * gap + size * 0.36, p, Object.assign({ "text-anchor": "middle", "font-family": MONO, "font-size": size, "font-weight": 700 }, a)));
   };
-  const PICKS = ["OpenCode", "Munder Difflin", "Claude Code", "Codex CLI", "Hermes Agent", "Goose", "Crush"];
+  const PICKS = ["OpenCode", "Minions", "Claude Code", "Codex CLI", "Hermes Agent", "Goose", "Crush"];
   const BEST = ["More in the box, any model", "A team of agents, Pi included", "Permission modes, Claude models", "You already pay for ChatGPT", "Chat apps and schedules", "Code and workflows, desktop app", "Swap models mid session"];
 
   const SC = {};

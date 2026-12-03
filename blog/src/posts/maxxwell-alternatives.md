@@ -15,16 +15,16 @@ faq:
   - q: "Is Maxxwell free?"
     a: "For individuals, yes. Its site, read 11 Nov 2026, says \"Free to use\", and its docs say \"Free forever for individuals, paid for teams.\" Neither page gave a team price that day. You bring your own coding agent subscriptions or API keys."
   - q: "Is Maxxwell open source?"
-    a: "Its pages do not say so. Its public releases repo on GitHub, read 11 Nov 2026, lists no licence and says \"Source lives in rindler-ai/maxxwell-ide\", and GitHub showed no public repo by that name that day. Orca, Munder Difflin, Paradev, AionUi and Agent Deck all publish their source."
+    a: "Its pages do not say so. Its public releases repo on GitHub, read 11 Nov 2026, lists no licence and says \"Source lives in rindler-ai/maxxwell-ide\", and GitHub showed no public repo by that name that day. Orca, Minions, Paradev, AionUi and Agent Deck all publish their source."
   - q: "Which coding agents does Maxxwell work with?"
     a: "Claude Code, Codex and Cursor Agent, per Rindler's YC page, read 11 Nov 2026, which calls each worker \"your own tool, unmodified\". Its docs name Claude Code and Codex as runtimes, or a provider API key you set up yourself."
   - q: "What is the best free Maxxwell alternative?"
-    a: "Our view: Orca, which its site calls \"Free and open source\" and which runs on macOS, Windows and Linux. Munder Difflin is free and open source too, if you want a team of agents for all kinds of work. AionUi and Agent Deck are open source as well, per their pages read 11 Nov 2026."
+    a: "Our view: Orca, which its site calls \"Free and open source\" and which runs on macOS, Windows and Linux. Minions is free and open source too, if you want a team of agents for all kinds of work. AionUi and Agent Deck are open source as well, per their pages read 11 Nov 2026."
 ---
 
 Our view: Orca is the closest Maxxwell alternative, because it is also a free desktop app that runs many coding agents at once with one agent directing the rest. Maxxwell, from Y Combinator startup Rindler, puts every agent session in one window under an orchestrator. Checked 11 Nov 2026.
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More head to heads sit in our [Comparisons hub](/blog/topics/comparisons/) and [Herdr alternatives](/blog/herdr-alternatives/).
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More head to heads sit in our [Comparisons hub](/blog/topics/comparisons/) and [Herdr alternatives](/blog/herdr-alternatives/).
 
 ## What is Maxxwell?
 
@@ -57,20 +57,20 @@ Five tools. Every row was read on 11 Nov 2026.
 | Alternative | What it is | Platforms | Licence, latest release | Price, 11 Nov 2026 |
 | --- | --- | --- | --- | --- |
 | Orca | Desktop app, many agents in parallel worktrees | macOS, Windows, Linux; iOS and Android companion | MIT, v1.4.256 (10 Nov 2026) | Free and open source |
-| Munder Difflin | A team of AI agents for knowledge work, coding included | macOS, Windows, Linux | Open source | Free and open source |
+| Minions | A team of AI agents for knowledge work, coding included | macOS, Windows, Linux | Open source | Free and open source |
 | Paradev | Desktop app, one Git worktree per task | macOS; Linux experimental; no Windows yet | MIT, desktop-v2.0.8 (10 Nov 2026) | Free plan; paid plans too |
 | AionUi | Cowork app with a Leader agent | macOS, Windows, Linux | Apache 2.0, v2.2.2 (9 Sep 2026) | Free and open source |
 | Agent Deck | Terminal app that manages many agent sessions | macOS, Linux, Windows (WSL), with tmux | MIT, v1.16.38 (7 Nov 2026) | No price listed |
 
-<figure class="mg" data-scene="spinningtop"><img src="/blog/assets/media/maxxwell-alternatives/spinningtop.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, five spinning tops whirl in a row, each with a paper flag that reads Orca, Munder Difflin, Paradev, AionUi or Agent Deck. Tapping a top turns its flag over to show its licence, MIT, Open source, MIT, Apache 2.0 or MIT, and the top keeps spinning."><figcaption>Five alternatives and their licences, per each project's pages, read 11 Nov 2026.</figcaption></figure>
+<figure class="mg" data-scene="spinningtop"><img src="/blog/assets/media/maxxwell-alternatives/spinningtop.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, five spinning tops whirl in a row, each with a paper flag that reads Orca, Minions, Paradev, AionUi or Agent Deck. Tapping a top turns its flag over to show its licence, MIT, Open source, MIT, Apache 2.0 or MIT, and the top keeps spinning."><figcaption>Five alternatives and their licences, per each project's pages, read 11 Nov 2026.</figcaption></figure>
 
 ## 1. Orca: the closest match
 
-Orca is the nearest swap: one desktop app, many agents, one agent directing the rest. Its [README](https://github.com/stablyai/orca), read 11 Nov 2026, says "Run Claude Code, Codex, and any other coding agent in parallel, each in its own worktree." On orchestration: "Hand a big task to one agent. It splits the work, starts worker agents in their own workspaces, and brings their results back to you." The [Orca site](https://www.onorca.dev) calls it "Free and open source for macOS, Windows, and Linux." It suits you if you want Maxxwell's shape on any desktop OS. See [Orca vs Munder Difflin](/blog/orca-vs-munder-difflin/).
+Orca is the nearest swap: one desktop app, many agents, one agent directing the rest. Its [README](https://github.com/stablyai/orca), read 11 Nov 2026, says "Run Claude Code, Codex, and any other coding agent in parallel, each in its own worktree." On orchestration: "Hand a big task to one agent. It splits the work, starts worker agents in their own workspaces, and brings their results back to you." The [Orca site](https://www.onorca.dev) calls it "Free and open source for macOS, Windows, and Linux." It suits you if you want Maxxwell's shape on any desktop OS. See [Orca vs Minions](/blog/orca-vs-munder-difflin/).
 
-## 2. Munder Difflin: a team for all kinds of work
+## 2. Minions: a team for all kinds of work
 
-Munder Difflin is ours, and it aims wider than code. Like Maxxwell, it puts one agent in charge. Its [README](https://github.com/HarnessMD/munder-difflin), read 11 Nov 2026, says "Michael is your clone and the only agent you brief. He assigns the work, routes the traffic, and escalates the few things that actually need you." Agents run on engines such as Claude Code, Codex and Gemini CLI, on your computer or in its Cloud Office. Work can arrive from Slack or a webhook, and agents add tools through MCP servers, skills and plugins. The README offers a download "for macOS, Windows or Linux". The Cloud Office is always on, so work goes on with your computer off; a mobile app is coming soon. It suits you if research, writing, ops and code share one desk. Setup is in [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+Minions is ours, and it aims wider than code. Like Maxxwell, it puts one agent in charge. Its [README](https://github.com/HarnessMD/munder-difflin), read 11 Nov 2026, says "Michael is your clone and the only agent you brief. He assigns the work, routes the traffic, and escalates the few things that actually need you." Agents run on engines such as Claude Code, Codex and Gemini CLI, on your computer or in its Cloud Office. Work can arrive from Slack or a webhook, and agents add tools through MCP servers, skills and plugins. The README offers a download "for macOS, Windows or Linux". The Cloud Office is always on, so work goes on with your computer off; a mobile app is coming soon. It suits you if research, writing, ops and code share one desk. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Paradev: if you work on a Mac
 
@@ -93,7 +93,7 @@ Vibe Kanban, Conductor and Claude Squad, which last shipped v1.0.20 on 20 Aug 20
 Our view: match the tool to the job.
 
 * Pick Orca for the closest swap.
-* Pick Munder Difflin for one orchestrator running research, writing, ops and code.
+* Pick Minions for one orchestrator running research, writing, ops and code.
 * Pick Paradev for worktrees on a Mac.
 * Pick AionUi for a Leader agent and teammates.
 * Pick Agent Deck for tmux and nothing else.

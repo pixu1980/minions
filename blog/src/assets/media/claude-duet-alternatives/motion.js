@@ -195,7 +195,7 @@
       const pt = txt(paused, 42, 6, "Paused until it wakes", { "font-size": 18, "font-weight": 700, fill: MUTE });
       pr.setAttribute("width", 42 + Math.ceil(pt.getComputedTextLength()) + 18);
 
-      const TOK = [["Claude Duet", YEL, 0, 262, 0], ["Claude Cowork", BLUE, 0, 262, 0], ["Munder Difflin", MINT, 0, 508, 1], ["OpenClaw", SKY, 0, 508, 1], ["Hermes Agent", LIL, 0, 508, 1]];
+      const TOK = [["Claude Duet", YEL, 0, 262, 0], ["Claude Cowork", BLUE, 0, 262, 0], ["Minions", MINT, 0, 508, 1], ["OpenClaw", SKY, 0, 508, 1], ["Hermes Agent", LIL, 0, 508, 1]];
       const toks = TOK.map(([s, c, x, y, onDesk], i) => {
         const k = token(onDesk ? deskTok : svg, s, "#fff", c);
         return Object.assign(k, { x, y, onDesk, s0: 1.05 + i * 0.5, drop: onDesk ? 40 : 30 });
@@ -272,7 +272,7 @@
       const TOOLS = [
         ["Claude Duet:", "morning brief, then checks every few hours", YEL, 132, [8, 11, 14, 17, 20]],
         ["Claude Cowork:", "scheduled tasks", BLUE, 110, [10, 19]],
-        ["Munder Difflin:", "schedules", MINT, 88, [6, 13, 22]],
+        ["Minions:", "schedules", MINT, 88, [6, 13, 22]],
         ["Hermes Agent:", "cron scheduler", LIL, 66, [3, 16]],
       ];
       const P = (h, r) => { const a = (h / 24) * Math.PI * 2; return [C[0] + r * Math.sin(a), C[1] - r * Math.cos(a)]; };
@@ -414,7 +414,7 @@
       const hop = el("g", {}, svg);
       el("path", { d: "M-34 -18 H34 L16 14 H-16 Z", fill: YEL_SOFT, stroke: INK, "stroke-width": 2.5, "stroke-linejoin": "round" }, hop);
       /* bins */
-      const NAMES = ["Claude Cowork", "Munder Difflin", "OpenClaw", "Hermes Agent"];
+      const NAMES = ["Claude Cowork", "Minions", "OpenClaw", "Hermes Agent"];
       const bins = NAMES.map((s, i) => {
         const g = el("g", {}, svg), x = X[i];
         const halo = el("path", { d: "M-86 -38 V40 Q-86 56 -70 56 H70 Q86 56 86 40 V-38", fill: "none", stroke: MINT, "stroke-width": 10, "stroke-linejoin": "round", "stroke-linecap": "round", opacity: 0 }, g);

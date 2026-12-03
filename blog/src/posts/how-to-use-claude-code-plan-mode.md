@@ -27,7 +27,7 @@ faq:
 
 Claude Code plan mode is the permission mode where Claude reads your code, runs exploratory commands and writes a plan, but cannot edit your source until you approve it. Press Shift+Tab until the status bar shows `⏸ plan mode on`, type `/plan`, or start with `claude --permission-mode plan`.
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Its Claude Code agents can plan first too; the last section shows how. Everything below was checked against Anthropic's [permission modes docs](https://code.claude.com/docs/en/permission-modes) and changelog on 27 Oct 2026.
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Its Claude Code agents can plan first too; the last section shows how. Everything below was checked against Anthropic's [permission modes docs](https://code.claude.com/docs/en/permission-modes) and changelog on 27 Oct 2026.
 
 ## What is the Claude Code plan mode shortcut?
 
@@ -108,8 +108,8 @@ The names and defaults moved, per the changelog read 27 Oct 2026:
 | 2.1.283 | Auto start on third party providers and telemetry off sessions |
 | 2.1.284 | Auto start on every plan and provider |
 
-## Does plan mode work with Munder Difflin?
+## Does plan mode work with Minions?
 
-Yes, once you stop Munder Difflin from skipping permissions for that agent. In the app source on main, read 27 Oct 2026, Auto Mode is on by default (`autoMode: true` in `src/main/config.ts`), and with it on, Claude Code agents launch with `--permission-mode bypassPermissions` (`src/shared/agentProvider.ts`). Each agent is an interactive `claude` in its own terminal, which is exactly the case where Claude Code doesn't enforce plan mode's blocks.
+Yes, once you stop Minions from skipping permissions for that agent. In the app source on main, read 27 Oct 2026, Auto Mode is on by default (`autoMode: true` in `src/main/config.ts`), and with it on, Claude Code agents launch with `--permission-mode bypassPermissions` (`src/shared/agentProvider.ts`). Each agent is an interactive `claude` in its own terminal, which is exactly the case where Claude Code doesn't enforce plan mode's blocks.
 
 Two ways around it. In the Add Agent dialog the command field is editable, so replace the prefilled flag with `--permission-mode plan` for the agents you want planning first. Or switch Auto Mode off in Settings, start the agent again, and cycle into plan mode with Shift+Tab in its terminal. Approval happens in Claude Code's own prompt, inside the agent's terminal. For running several sessions at once, see [managing multiple Claude Code sessions](/blog/manage-multiple-claude-code-sessions/).

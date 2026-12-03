@@ -14,7 +14,7 @@ tags: ["Daily Brief", "Claude Code", "Skills", "Open Source"]
 
 Agent tools today, 29 Oct 2026, in one line: Google announced Gemini 4 Carbon for a first group of cyber defenders, GitHub put verified MCP servers into Copilot, and OpenCode 2.2.1 added a `/goal` command that keeps a session going until a reviewer agrees. It covers 28 to 29 Oct, checked 29 Oct. An earlier edition is [26 Oct](/blog/agent-tools-today-2026-10-26/).
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It is not ranked in the lists below.
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It is not ranked in the lists below.
 
 <figure class="mg" data-scene="today"><img src="/blog/assets/media/agent-tools-today-2026-10-29/today.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, three cards are pinned to a cork board one at a time. The first reads Gemini 4 Carbon with a tag Early access, the second Copilot connectors with a tag 26 services, and the third OpenCode 2.2.1 with a tag Goal mode. Tapping a card lifts it off the board or pins it back."><figcaption>The day's three lead items, from Google's launch post, GitHub's changelog and OpenCode's release notes, read 29 Oct 2026.</figcaption></figure>
 

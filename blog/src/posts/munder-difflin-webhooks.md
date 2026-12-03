@@ -1,14 +1,14 @@
 ---
-title: "Munder Difflin Webhooks: Start Work in Your Office From Any App"
-seoTitle: "Munder Difflin Webhooks: Start Work From Any App"
-description: "Munder Difflin webhooks give any app one permanent address that starts work in your office. Set one up, connect GitHub or Zapier, and test it."
+title: "Minions Webhooks: Start Work in Your Office From Any App"
+seoTitle: "Minions Webhooks: Start Work From Any App"
+description: "Minions webhooks give any app one permanent address that starts work in your office. Set one up, connect GitHub or Zapier, and test it."
 date: 2026-12-03
 checked: 2026-12-03
 category: guides
 categoryLabel: Guides
 type: Technical
-primaryKeyword: "munder difflin webhooks"
-secondaryKeywords: ["munder difflin webhook setup", "permanent webhook address", "trigger ai agents from zapier", "github webhook to ai agents", "telegram bot to ai agents"]
+primaryKeyword: "minions webhooks"
+secondaryKeywords: ["minions webhook setup", "permanent webhook address", "trigger ai agents from zapier", "github webhook to ai agents", "telegram bot to ai agents"]
 tags: ["Guides", "Webhooks", "Automations", "Pro"]
 feature: schedules
 takeaways:
@@ -22,7 +22,7 @@ takeaways:
     text: "Leave a webhook on the orchestrator, or send it straight to the agent you choose."
     source: "In the app"
 faq:
-  - q: "Does a Munder Difflin webhook address ever change?"
+  - q: "Does a Minions webhook address ever change?"
     a: "Not on Pro. Each webhook keeps one permanent address through restarts, and a new secret keeps the same address. On Free the address is a tunnel that changes at least every 12 hours."
   - q: "What happens to a call while my computer is off?"
     a: "On Pro it waits up to 7 days and arrives the moment your computer is back. With a Cloud Office you can set the webhook to land there instead, and calls land whether the app is open or not."
@@ -34,11 +34,11 @@ faq:
     a: "Not yet. The event goes to your agent, and the result shows in the Inbox after the call once its task is done."
 ---
 
-<div class="callout tldr"><span class="ic">TL;DR</span><p>A Munder Difflin webhook turns a call from another app into work for your agents. On Pro each webhook keeps one permanent address, and calls made while your computer is off wait up to 7 days.</p></div>
+<div class="callout tldr"><span class="ic">TL;DR</span><p>A Minions webhook turns a call from another app into work for your agents. On Pro each webhook keeps one permanent address, and calls made while your computer is off wait up to 7 days.</p></div>
 
-Munder Difflin webhooks let Zapier, GitHub, Linear, Telegram or your own code start work in your office with one web call. Each accepted call becomes a task for your orchestrator or for the agent you pick. Webhooks come with Pro, which gives each one a permanent address that keeps calls while your computer is off.
+Minions webhooks let Zapier, GitHub, Linear, Telegram or your own code start work in your office with one web call. Each accepted call becomes a task for your orchestrator or for the agent you pick. Webhooks come with Pro, which gives each one a permanent address that keeps calls while your computer is off.
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Webhooks with a permanent address are new in [Munder Difflin 0.6.0](/blog/munder-difflin-0-6-0/). The free plan lets you use Pro features up to a monthly allowance of work tokens. New to the app? Start with [how to install Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Webhooks with a permanent address are new in [Minions 0.6.0](/blog/munder-difflin-0-6-0/). The free plan lets you use Pro features up to a monthly allowance of work tokens. New to the app? Start with [how to install Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## What do webhooks bring to your office?
 

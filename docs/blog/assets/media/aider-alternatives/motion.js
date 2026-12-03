@@ -169,7 +169,7 @@
   SC.crosswalk = {
     dur: 9, still: 9, once: true,
     build(svg, api) {
-      const ROWS = [["Many providers", "OpenCode"], ["Team of agents", "Munder Difflin"], ["Local models", "Qwen Code"], ["Desktop app", "goose"], ["ChatGPT plan", "Codex CLI"], ["Claude plan", "Claude Code"]];
+      const ROWS = [["Many providers", "OpenCode"], ["Team of agents", "Minions"], ["Local models", "Qwen Code"], ["Desktop app", "goose"], ["ChatGPT plan", "Codex CLI"], ["Claude plan", "Claude Code"]];
       const RY = 160, RH = 378, SX = 190, SWD = 420, SH = 44, GAP = 14, Y0 = RY + (RH - 6 * SH - 5 * GAP) / 2;
       const ORDER = [5, 4, 3, 2, 1, 0], STEP = [2, 2.75, 3.5, 4.25, 5, 6];
       let user = null, cur = -1;
@@ -248,7 +248,7 @@
       }
       const hand = el("path", { d: "M0 10 V-48", stroke: INK, "stroke-width": 5, "stroke-linecap": "round" }, watch);
       el("circle", { r: 8, fill: YEL, stroke: INK, "stroke-width": 2.5 }, watch);
-      const LX = 812, NAMES = ["OpenCode", "Munder Difflin", "Qwen Code", "goose", "Codex CLI", "Claude Code"];
+      const LX = 812, NAMES = ["OpenCode", "Minions", "Qwen Code", "goose", "Codex CLI", "Claude Code"];
       el("path", { d: `M${LX} -4 V478`, stroke: INK, "stroke-width": 2.5, "stroke-linecap": "round" }, svg);
       const cards = NAMES.map((n, i) => {
         const y = 91 + i * 62, g = el("g", {}, svg);

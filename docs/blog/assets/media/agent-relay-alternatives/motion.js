@@ -110,7 +110,7 @@
   SC.trainboard = {
     dur: 7, still: 7,
     build(svg, api) {
-      const ROWS = [["People and agents", "Rowboat"], ["Team of agents", "Munder Difflin"], ["Inboxes", "Agent Mail"], ["All Claude", "agent teams"], ["Coordinator", "Orca"], ["Many tools", "Agent Relay"]];
+      const ROWS = [["People and agents", "Rowboat"], ["Team of agents", "Minions"], ["Inboxes", "Agent Mail"], ["All Claude", "agent teams"], ["Coordinator", "Orca"], ["Many tools", "Agent Relay"]];
       const CH = [YEL, BLUE, LIL, SKY, MINT, YEL];
       const board = el("g", {}, svg);
       el("rect", { x: 30, y: 28, width: 740, height: 544, rx: 34, fill: "#fff", "fill-opacity": 0, stroke: INK, "stroke-width": 2, "stroke-dasharray": "3 7", class: "mg-ring" }, board);
@@ -153,7 +153,7 @@
       fit(txt(svg, 56, 178, "Agent Relay alternatives", { "font-size": 60, "font-weight": 700 }), 848);
       el("path", { d: "M60 204 H300", stroke: YEL, "stroke-width": 12, "stroke-linecap": "round" }, svg);
       fit(txt(svg, 56, 250, "5 tools like Agent Relay for agents that talk to each other", { "font-size": 24, "font-weight": 500, fill: MUTE }), 848);
-      const NAMES = ["Rowboat", "Munder Difflin", "Agent Mail", "Claude Code agent teams", "Orca"], COL = [YEL, BLUE, LIL, SKY, MINT];
+      const NAMES = ["Rowboat", "Minions", "Agent Mail", "Claude Code agent teams", "Orca"], COL = [YEL, BLUE, LIL, SKY, MINT];
       const W = NAMES.map((s) => s.length * 9.6 + 32), GAP = 18, total = W.reduce((p, q) => p + q, 0) + GAP * 4;
       let x = 480 - total / 2;
       const kids = NAMES.map((s, i) => {

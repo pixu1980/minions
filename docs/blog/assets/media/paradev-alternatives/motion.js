@@ -183,7 +183,7 @@
       txt(svg, 64, 268, "Checked 7 Nov 2026", { "font-size": 18, "font-weight": 500, fill: MUTE });
       const tile = (x, y, label, fill) => { const g = el("g", { opacity: 0 }, svg); el("rect", { x, y, width: 250, height: 50, rx: 14, fill, stroke: INK, "stroke-width": 2.5 }, g); txt(g, x + 125, y + 32, label, { "text-anchor": "middle", "font-family": MONO, "font-size": 20, "font-weight": 700 }); return g; };
       const top = tile(330, 298, "Paradev", "#D9D0E4");
-      const names = ["Orca", "Munder Difflin", "Orchestrator.inc", "Emdash Classic", "T3 Code", "Claude Code"], cols = [SKY, YEL, LIL, MINT, BLUE, SOFT];
+      const names = ["Orca", "Minions", "Orchestrator.inc", "Emdash Classic", "T3 Code", "Claude Code"], cols = [SKY, YEL, LIL, MINT, BLUE, SOFT];
       const tiles = names.map((n, i) => tile(64 + (i % 3) * 266, 374 + Math.floor(i / 3) * 62, n, cols[i]));
       return (t) => {
         top.setAttribute("opacity", oc(seg(t, 0.2, 0.6)));

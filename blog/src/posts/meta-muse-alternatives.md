@@ -18,16 +18,16 @@ faq:
   - q: "Why can't I use Meta Muse?"
     a: "Muse launched in the US on 8 September 2026, and iPhone in Canada reported it reached Canada on 18 September. RuntimeWire reported on 23 October that a Meta executive said it was launching in Japan. Meta has not published a full country list or dates for other countries."
   - q: "Is there an open source alternative to Meta Muse?"
-    a: "Yes. OpenClaw is the closest: an open source assistant, MIT licensed, that runs on your own computer and replies in WhatsApp, iMessage, Telegram, Slack and more than 20 other channels. Munder Difflin is a free and open source desktop app for a team of agents, and Hermes Agent and OpenMausBot are open source too."
+    a: "Yes. OpenClaw is the closest: an open source assistant, MIT licensed, that runs on your own computer and replies in WhatsApp, iMessage, Telegram, Slack and more than 20 other channels. Minions is a free and open source desktop app for a team of agents, and Hermes Agent and OpenMausBot are open source too."
   - q: "Does Meta Muse train on my data?"
     a: "By default, yes. Meta's help page, read 30 Oct 2026, says the setting that lets Meta use your Muse interactions to improve its models is on when you first use Muse, and you can turn it off in Settings under Data controls. Meta says Muse does not share your conversations or VM data with its ad systems."
   - q: "What is the best free alternative to Meta Muse?"
-    a: "OpenClaw, Munder Difflin, Hermes Agent and OpenMausBot are free and open source. With OpenClaw, Hermes Agent and OpenMausBot you pay only for the AI model you connect; Munder Difflin uses engines such as Claude Code, Codex and Gemini CLI. Checked 30 Oct 2026."
+    a: "OpenClaw, Minions, Hermes Agent and OpenMausBot are free and open source. With OpenClaw, Hermes Agent and OpenMausBot you pay only for the AI model you connect; Minions uses engines such as Claude Code, Codex and Gemini CLI. Checked 30 Oct 2026."
 ---
 
-Our view: the best Meta Muse alternative depends on why you are leaving. Outside Muse's countries, start with OpenClaw, an open source assistant on your own computer. For a team of agents on your work, try Munder Difflin. For a hosted agent, Grok Bot, Gemini tasks and Claude Cowork are closest. Checked 30 Oct 2026.
+Our view: the best Meta Muse alternative depends on why you are leaving. Outside Muse's countries, start with OpenClaw, an open source assistant on your own computer. For a team of agents on your work, try Minions. For a hosted agent, Grok Bot, Gemini tasks and Claude Cowork are closest. Checked 30 Oct 2026.
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. This page sits in our [Comparisons hub](/blog/topics/comparisons/).
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. This page sits in our [Comparisons hub](/blog/topics/comparisons/).
 
 ## Why look for a Meta Muse alternative?
 
@@ -46,7 +46,7 @@ Seven, checked on 30 Oct 2026.
 | Alternative | Best for | Where it runs | Cost |
 | --- | --- | --- | --- |
 | OpenClaw | A personal assistant you own | Your computer | Free, open source |
-| Munder Difflin | A team of agents for your work | Your computer | Free, open source |
+| Minions | A team of agents for your work | Your computer | Free, open source |
 | Grok Bot | Hosted bots that keep working | One cloud computer per account | Premium, Super or Ultra on The X Subscription |
 | Gemini tasks | Gmail, Drive and Calendar users | Google's cloud and your Chrome | Google AI Pro or Ultra |
 | Claude Cowork | Documents, files and research | Anthropic's cloud, with local files on desktop | Paid Claude plan |
@@ -57,9 +57,9 @@ Seven, checked on 30 Oct 2026.
 
 [OpenClaw](https://github.com/openclaw/openclaw) is "an open-source AI assistant that runs on your own computer", MIT licensed, with more than 390,000 stars on 30 Oct 2026. It replies in Discord, iMessage, Slack, Teams, Telegram, WhatsApp "and 20+ more". The catch, per its README: tools run on the host "unless you configure sandboxing", so set that up first.
 
-## 2. Munder Difflin: a team of agents for your work
+## 2. Minions: a team of agents for your work
 
-[Munder Difflin](https://harnessmd.com/download) is what we make. It runs a team of agents for research, writing, ops and coding on engines such as Claude Code, Codex and Gemini CLI. Each agent has its own memory and inbox, and they share a task board. Work comes in from Slack and webhooks, and tools connect through MCP servers, skills and plugins. Agents run on your computer, or in its Cloud Office, always on, with your computer off. A mobile app is coming soon.
+[Minions](https://harnessmd.com/download) is what we make. It runs a team of agents for research, writing, ops and coding on engines such as Claude Code, Codex and Gemini CLI. Each agent has its own memory and inbox, and they share a task board. Work comes in from Slack and webhooks, and tools connect through MCP servers, skills and plugins. Agents run on your computer, or in its Cloud Office, always on, with your computer off. A mobile app is coming soon.
 
 ## 3. Grok Bot: hosted bots that keep working
 
@@ -91,10 +91,10 @@ Start from the reason you are leaving.
 
 - **Muse is not in your country.** OpenClaw or Hermes Agent, both open source on your own hardware.
 - **You don't want your chats used for training.** An open source pick with a model provider you choose, and read that provider's terms.
-- **You want agents for your work.** Claude Cowork if you prefer hosted, Munder Difflin for a team on your computer, or Gemini tasks if you live in Google.
+- **You want agents for your work.** Claude Cowork if you prefer hosted, Minions for a team on your computer, or Gemini tasks if you live in Google.
 
-<figure class="mg" data-scene="compass"><img src="/blog/assets/media/meta-muse-alternatives/compass.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a large compass card shows three directions: Not in my country, Keep my data, Agents for work. The needle swings to each in turn, and a small card under each names the picks: OpenClaw and Hermes Agent, open source picks, Claude Cowork and Munder Difflin. Tapping a direction points the needle there."><figcaption>Our picks by reason for leaving Muse, from the sources above, checked 30 Oct 2026.</figcaption></figure>
+<figure class="mg" data-scene="compass"><img src="/blog/assets/media/meta-muse-alternatives/compass.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a large compass card shows three directions: Not in my country, Keep my data, Agents for work. The needle swings to each in turn, and a small card under each names the picks: OpenClaw and Hermes Agent, open source picks, Claude Cowork and Minions. Tapping a direction points the needle there."><figcaption>Our picks by reason for leaving Muse, from the sources above, checked 30 Oct 2026.</figcaption></figure>
 
-Setup for Munder Difflin is in [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+Setup for Minions is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 <link rel="stylesheet" href="/blog/assets/media/meta-muse-alternatives/motion.css"><script defer src="/blog/assets/media/meta-muse-alternatives/motion.js"></script>

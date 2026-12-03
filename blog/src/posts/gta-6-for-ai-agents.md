@@ -14,7 +14,7 @@ author:
   initials: CG
 faq:
   - q: "What are GTA 6 AI agents?"
-    a: "In this post, a team of AI agents in Munder Difflin, drawn as an original sunny beach town caper crew, doing real work so their owner can play GTA 6. The agents never touch the game. They plan, write, check and draw, and a person approves what ships."
+    a: "In this post, a team of AI agents in Minions, drawn as an original sunny beach town caper crew, doing real work so their owner can play GTA 6. The agents never touch the game. They plan, write, check and draw, and a person approves what ships."
   - q: "Is the Palmira Beach Crew from GTA 6?"
     a: "No. The crew, the names, Palmira Beach and The Palm Court Motel are all original. No character, name, place, logo or art from GTA 6 or any Rockstar game is in it, renamed or not. GTA 6 style means the mood of the genre: sun, neon and a caper crew. No weapons, no police; the heists are work tasks."
   - q: "Can Claude Code and Codex agents work in the same office?"
@@ -27,7 +27,7 @@ faq:
 
 On GTA 6 launch night, I gave my office of AI agents one request: 21 posts and a GTA 6 style office for the agents to work in. Then I logged off. Today's plan: I play the real game, the office keeps going, and I approve what ships. Checked 19 Nov 2026.
 
-Rockstar's [GTA VI page](https://www.rockstargames.com/VI) reads "Coming November 19, 2026", on PlayStation 5 and Xbox Series X|S. I build [Munder Difflin](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Launch guides: [our GTA 6 hub](/blog/make-money-with-gta-6/).
+Rockstar's [GTA VI page](https://www.rockstargames.com/VI) reads "Coming November 19, 2026", on PlayStation 5 and Xbox Series X|S. I build [Minions](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Launch guides: [our GTA 6 hub](/blog/make-money-with-gta-6/).
 
 ## What did I ask my agents for?
 
@@ -102,6 +102,6 @@ Our view: state you can see beats state you have to query. I like that one glanc
 
 My plan for today: play the real game while the office keeps going, then review the branch and approve what ships. A plan, not a result. If your laptop has to sleep while you are playing, the Cloud Office is live: agents in the cloud, always on, and work goes on with your computer off.
 
-New here? [Install Munder Difflin](/blog/how-to-install-and-use-munder-difflin/). Leading a team: [GTA 6 productivity](/blog/gta-6-productivity/). Building: [a GTA 6 tracker](/blog/gta-6-tracker/). Next: [GTA 6 day off work](/blog/gta-6-day-off-work/), the honest way to take the day.
+New here? [Install Minions](/blog/how-to-install-and-use-munder-difflin/). Leading a team: [GTA 6 productivity](/blog/gta-6-productivity/). Building: [a GTA 6 tracker](/blog/gta-6-tracker/). Next: [GTA 6 day off work](/blog/gta-6-day-off-work/), the honest way to take the day.
 
 <link rel="stylesheet" href="/blog/assets/media/gta-6-for-ai-agents/motion.css"><script defer src="/blog/assets/media/gta-6-for-ai-agents/motion.js"></script>

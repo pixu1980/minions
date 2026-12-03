@@ -14,7 +14,7 @@ tags: ["Daily Brief", "Claude Code", "Codex", "Skills", "Open Source"]
 
 Agent tools today, 9 Oct 2026, in one line: Google announced one Gemini agent for all of work, Codex and Claude Code both shipped releases, and OpenAI withdrew three maths papers. Every number was checked on 9 Oct, one day after [the 8 Oct edition](/blog/agent-tools-today-2026-10-08/).
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of coding agents such as Claude Code, Codex and Gemini CLI on your own computer. It shipped no release in the last 24 hours, so it is not in the lists below.
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of coding agents such as Claude Code, Codex and Gemini CLI on your own computer. It shipped no release in the last 24 hours, so it is not in the lists below.
 
 <figure class="mg" data-scene="today"><img src="/blog/assets/media/agent-tools-today-2026-10-09/today.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. A closed blue pocket knife lies on a white background. Four tools unfold from it one after another: a magnifying glass, a pen, a paintbrush and a screwdriver. A label appears beside each tool in turn: answers questions, knowledge work, images and media, writes and runs code."><figcaption>Google's post of 9 Oct 2026 gives the Gemini agent four jobs. The drawing shows one tool per job. Tap a tool for its one line.</figcaption></figure>
 
@@ -35,7 +35,7 @@ Agent tools today, 9 Oct 2026, in one line: Google announced one Gemini agent fo
 
 ## Top 4 moves from multi agent tools
 
-1. **Cline.** cli-v3.0.70 on 8 Oct. `cline mcp add` now keeps your `--header` values when it opens the setup wizard, and `cline dashboard` becomes `cline hub dashboard`. Tasks with reasoning off no longer fail with a 400 error on four models, including GPT-6 Astra and Claude Opus 5.5. See [Cline vs Munder Difflin](/blog/cline-vs-munder-difflin/). [Source](https://github.com/cline/cline/releases/tag/cli-v3.0.70)
+1. **Cline.** cli-v3.0.70 on 8 Oct. `cline mcp add` now keeps your `--header` values when it opens the setup wizard, and `cline dashboard` becomes `cline hub dashboard`. Tasks with reasoning off no longer fail with a 400 error on four models, including GPT-6 Astra and Claude Opus 5.5. See [Cline vs Minions](/blog/cline-vs-munder-difflin/). [Source](https://github.com/cline/cline/releases/tag/cli-v3.0.70)
 2. **Herdr GPUI.** v20261008.1 on 8 Oct. You can review changes of any size with a folding file tree, workspaces indent under their host, and adding a device suggests nearby SSH hosts. Apache 2.0, 1,025 stars on 9 Oct. See [Herdr alternatives](/blog/herdr-alternatives/). [Source](https://github.com/penso/herdr-gpui/releases/tag/v20261008.1)
 3. **Pullboard.** v0.8.0 on 8 Oct adds a Roadmap tab: milestones in order, each with live status. Any agent can add a fact to an item. Only the item's holder or the coordinator can add a judgement. MIT, 68 stars on 9 Oct. [Source](https://github.com/pullboard-dev/pullboard/releases/tag/v0.8.0)
 4. **Pinrail.** v0.1.2 on 7 Oct, a small fix release. Pinrail is a desktop app where coding agents ask you before they act. It runs on macOS and Linux. Apache 2.0, 32 stars on 9 Oct. [Source](https://github.com/forgeplane/pinrail/releases/tag/v0.1.2)

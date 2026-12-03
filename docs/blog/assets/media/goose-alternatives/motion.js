@@ -151,7 +151,7 @@
     build(svg, api) {
       const CX = [230, 515, 800, 1085, 1370], CY = 680, BY = 300, LY = 930;
       const WORDS = [["General", "agent"], ["Team of", "agents"], ["Coding", "agent"], ["Control", "center"], ["ChatGPT", "plan"]];
-      const PICK = ["Hermes Agent", "Munder Difflin", "OpenCode", "OpenHands", "Codex CLI"];
+      const PICK = ["Hermes Agent", "Minions", "OpenCode", "OpenHands", "Codex CLI"];
       const ARR = [1.5, 2.7, 3.9, 5.1, 6.3];
       const cone = el("path", { fill: SOFT }, svg);
       const cards = CX.map((x, i) => {
@@ -247,7 +247,7 @@
       el("path", { d: "M1165 258 L1330 108 L1495 258 Z", fill: SKY, stroke: INK, "stroke-width": 3, "stroke-linejoin": "round" }, house);
       el("circle", { cx: 1330, cy: 345, r: 48, fill: SOFT, stroke: INK, "stroke-width": 3 }, house);
       el("circle", { cx: 1330, cy: 425, r: 12, fill: MINT, stroke: INK, "stroke-width": 3 }, house);
-      const NAMES = ["Hermes Agent", "Munder Difflin", "OpenCode", "OpenHands", "Codex CLI"], COLS = [LIL, YEL, MINT, SKY, BLUE];
+      const NAMES = ["Hermes Agent", "Minions", "OpenCode", "OpenHands", "Codex CLI"], COLS = [LIL, YEL, MINT, SKY, BLUE];
       const FAN = [[1030, 500, 8], [1005, 576, 4], [995, 652, 0], [1005, 728, -4], [1030, 804, -8]];
       const cards = NAMES.map((n, i) => {
         const g = el("g", {}, svg);

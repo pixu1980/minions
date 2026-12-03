@@ -19,13 +19,13 @@ faq:
     a: "Our view: once a morning per source is enough for a brief, and once a week for the Steam search. Send one request per source per run, a few seconds apart, with a user agent that names your tracker. If a game misbehaves in the evening, open the status pages yourself."
   - q: "Is there GTA 6 online news to track?"
     a: "Not yet. Rockstar calls Grand Theft Auto VI \"a single player experience\", and no online mode was announced on the pages read on 19 Nov 2026. A tracker watches Rockstar's Newswire so you hear about an announcement the morning after it lands."
-  - q: "Do I need Munder Difflin to run a GTA 6 tracker?"
-    a: "No. A cron job, the script in this post and a Slack webhook do the job. Munder Difflin is free and open source and adds a scheduled mission, a small agent team and a Cloud Office that keeps running with your computer off."
+  - q: "Do I need Minions to run a GTA 6 tracker?"
+    a: "No. A cron job, the script in this post and a Slack webhook do the job. Minions is free and open source and adds a scheduled mission, a small agent team and a Cloud Office that keeps running with your computer off."
 ---
 
 A GTA 6 tracker is a small script plus two AI agents that check six public pages every morning, compare them with yesterday and send you one short brief on news, servers and sales. Checked 19 Nov 2026.
 
-Grand Theft Auto VI arrives today on PlayStation 5 and Xbox Series X|S, per [Rockstar's Newswire](https://www.rockstargames.com/newswire/article/517572321a549a/watch-the-grand-theft-auto-vi-launch-trailer). You can build the tracker with cron and a Slack webhook, or use [Munder Difflin](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Other launch angles: [making money with GTA 6](/blog/make-money-with-gta-6/).
+Grand Theft Auto VI arrives today on PlayStation 5 and Xbox Series X|S, per [Rockstar's Newswire](https://www.rockstargames.com/newswire/article/517572321a549a/watch-the-grand-theft-auto-vi-launch-trailer). You can build the tracker with cron and a Slack webhook, or use [Minions](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Other launch angles: [making money with GTA 6](/blog/make-money-with-gta-6/).
 
 ## Which sources should a GTA 6 tracker watch?
 
@@ -110,9 +110,9 @@ Lead with what changed, give each status one line, link every source. **Example 
 
 Headlines only, never story content, so it cannot spoil anything. Our view: a brief that says "no change" five times is a good morning.
 
-## How does a scheduled mission run it in Munder Difflin?
+## How does a scheduled mission run it in Minions?
 
-A scheduled mission starts the tracker every morning, and Slack or a webhook delivers the brief. Munder Difflin's [README](https://github.com/HarnessMD/munder-difflin), read 19 Nov 2026, lists "Kanban tasks with dependencies, scheduled missions + heartbeat, live fleet monitoring, memory search, activity log, and a CI watcher", and: "Slack & webhooks: message a channel or POST a webhook; Michael can spawn an ephemeral worker, reply in-thread, and tear it down."
+A scheduled mission starts the tracker every morning, and Slack or a webhook delivers the brief. Minions' [README](https://github.com/HarnessMD/munder-difflin), read 19 Nov 2026, lists "Kanban tasks with dependencies, scheduled missions + heartbeat, live fleet monitoring, memory search, activity log, and a CI watcher", and: "Slack & webhooks: message a channel or POST a webhook; Michael can spawn an ephemeral worker, reply in-thread, and tear it down."
 
 1. **Fetcher**, a Claude Code or Codex agent, starts your script at 07:00. The script, not the agent, reads the Rockstar and Take-Two pages and writes their lines of the diff.
 2. **Writer** waits on that task, adds the Xbox and Steam lines, and sends the brief to your channel or webhook.

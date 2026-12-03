@@ -1,7 +1,7 @@
 ---
-title: "Your First Hour With Munder Difflin 0.6.0: Onboarding From First Sign In to a Working Office"
-seoTitle: "Munder Difflin Onboarding: Your First Hour With 0.6.0"
-description: "Your first hour with Munder Difflin 0.6.0: sign in, brief your orchestrator on Home, hire a team, set up automations, tour Pro, then the Cloud Office."
+title: "Your First Hour With Minions 0.6.0: Onboarding From First Sign In to a Working Office"
+seoTitle: "Minions Onboarding: Your First Hour With 0.6.0"
+description: "Your first hour with Minions 0.6.0: sign in, brief your orchestrator on Home, hire a team, set up automations, tour Pro, then the Cloud Office."
 date: 2026-07-03
 updated: 2026-12-03
 checked: 2026-12-03
@@ -10,8 +10,8 @@ categoryLabel: Guides
 type: Non-technical
 pinned: true
 pinOrder: 2
-primaryKeyword: "munder difflin onboarding"
-secondaryKeywords: ["getting started with munder difflin", "munder difflin tutorial", "munder difflin 0.6.0", "munder difflin pro", "munder difflin messages", "munder difflin temps", "munder difflin automations", "munder difflin webhooks", "munder difflin cloud office", "munder difflin teams"]
+primaryKeyword: "minions onboarding"
+secondaryKeywords: ["getting started with minions", "minions tutorial", "minions 0.6.0", "minions pro", "minions messages", "minions temps", "minions automations", "minions webhooks", "minions cloud office", "minions teams"]
 tags: ["Guides", "Onboarding", "Getting Started", "Multi-Agent"]
 feature: team
 author:
@@ -28,7 +28,7 @@ takeaways:
     text: "On Pro a webhook gets a permanent address, and calls made while your computer is off wait up to 7 days."
     source: "In the app"
 faq:
-  - q: "How long does it take to get Munder Difflin running?"
+  - q: "How long does it take to get Minions running?"
     a: "Setup is a few short screens once you have an email address and one AI engine: sign in, name your workspace, pick a simulation, meet your orchestrator and answer the permission questions. The rest of the hour goes on a first job, a small team and the first work that starts without you."
   - q: "Do I need Pro for this first hour?"
     a: "No. Every install opens in the Pro view, and Free covers Pro features up to a monthly token allowance. The remote office from Claude, ChatGPT, Grok or Gemini and the cloud copy of memory need a Pro licence, and the Cloud Office needs Max or the Teams add on."
@@ -46,9 +46,9 @@ startOrder: 2
 
 <div class="callout tldr"><span class="ic">TL;DR</span><p>Sign in, name your workspace and meet your orchestrator, then send it one real job from Home. Hire a small team, put one job on a schedule, and learn the Pro view. A Cloud Office on Max keeps working while your laptop sleeps, and Teams joins your team's offices.</p></div>
 
-Your first hour of Munder Difflin onboarding goes like this: sign in, give your orchestrator one real job, hire a small team, set up work that starts without you, then learn the Pro view, the Cloud Office and Teams. This guide follows the clock and matches [Munder Difflin 0.6.0](/blog/munder-difflin-0-6-0/).
+Your first hour of Minions onboarding goes like this: sign in, give your orchestrator one real job, hire a small team, set up work that starts without you, then learn the Pro view, the Cloud Office and Teams. This guide follows the clock and matches [Minions 0.6.0](/blog/munder-difflin-0-6-0/).
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The free plan lets you use Pro features up to a monthly allowance of work tokens. Not installed yet? The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers the download, the engines and every fix.
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The free plan lets you use Pro features up to a monthly allowance of work tokens. Not installed yet? The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers the download, the engines and every fix.
 
 <figure class="mg" data-scene="hour"><img src="/blog/assets/media/your-first-hour-with-munder-difflin/hour.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. A bus route map on white: one road runs left to right, bends round a hairpin past a pond and comes back, with eight stops on it. Each stop has a minute mark and a name: Minute 0, sign in; Minute 10, a first job; Minute 20, a small team; Minute 35, work that starts without you; Minute 45, temps and tokens; Minute 50, the Pro view; Minute 55, the Cloud Office; Minute 58, accounts and teams. A small yellow bus drives from stop to stop, the road turns blue behind it, and each stop lights up yellow as the bus arrives. The bus leans through the hairpin and leaves two skid marks."><figcaption>The first hour as a route: sign in, a first job, a small team, work that starts without you, temps and tokens, the Pro view, the Cloud Office, then accounts and teams. Tap a stop to send the bus there.</figcaption></figure>
 
@@ -56,7 +56,7 @@ Your first hour of Munder Difflin onboarding goes like this: sign in, give your 
 
 You need the app, one AI engine and an email address. The app can install a missing engine for you later.
 
-The first screen, **What we count**, says the app counts the tokens your agents use and anonymous app events, never your projects, your messages or your agents' work. Press **Continue**, then pick **On my own** at **How are you using Munder Difflin?**
+The first screen, **What we count**, says the app counts the tokens your agents use and anonymous app events, never your projects, your messages or your agents' work. Press **Continue**, then pick **On my own** at **How are you using Minions?**
 
 1. Press **Open browser to sign in**; the browser does not open by itself. Sign in there and the screen moves on. If it does not, paste the code into **Code from the browser** and press **Use this code**.
 2. **Name your workspace**: a name, which also names its folder (move it later in Settings), and **Technical** or **Non-technical**, which sets how much raw detail the app shows.
@@ -170,7 +170,7 @@ One window with a sidebar, and a screen for each part of the office: **Home**, *
 
 <figure class="mg" data-scene="sidebar"><img src="/blog/assets/media/your-first-hour-with-munder-difflin/sidebar.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. An app window on white with a switch in the title bar reading Classic and PRO, with PRO selected, and a sidebar of eight rows: Home, Tasks, Inbox, Automations, Memory, Capabilities, Integrations and Stapler. A yellow highlight walks down the rows, and as each one lights, its one line note writes itself into the pane beside it: the theme button opens Simulation; every card in the office; one conversation per agent; Scheduled, Context and Webhooks; Search or ask the whole office; what your agents can reach; connected apps, chat apps, webhooks and keys; a small window that floats above every app. When the highlight reaches Stapler, that row lifts off the sidebar and floats above it with a small shadow under it."><figcaption>The Pro view is one window with a sidebar of eight rows, one for each part of the office. Tap a row to see what it is for.</figcaption></figure>
 
-{% img "pro-sidebar-060", "The Pro sidebar in Munder Difflin 0.6.0, with sample data: Home, Tasks, Inbox, Automations, Memory, Capabilities, Integrations and Stapler, then the Main Office and its agents. Pam's row reads Asked you: its question waits on you." %}
+{% img "pro-sidebar-060", "The Pro sidebar in Minions 0.6.0, with sample data: Home, Tasks, Inbox, Automations, Memory, Capabilities, Integrations and Stapler, then the Main Office and its agents. Pam's row reads Asked you: its question waits on you." %}
 
 On Home, the theme button opens **Simulation**, the looks your floor can take. *Simulations do not consume tokens.* **Create your own** makes a new one.
 
@@ -178,7 +178,7 @@ On Home, the theme button opens **Simulation**, the looks your floor can take. *
 
 **Inbox** starts with **For you**: **Ask me**, then your orchestrator. **Your team** has one conversation per agent, **Everyone** holds **All routed messages**, and **Outside** has **Slack** and **Webhooks**. When an agent asks you something, the question waits in **Ask me**, and its row in the sidebar reads **Asked you**. Type a short answer and press **Answer**; it goes to the agent and unblocks the task.
 
-{% img "ask-me-060", "Ask me at the top of the Inbox, under For you, in Munder Difflin 0.6.0 with sample data: one question waits with an answer box, Answer and Dismiss." %}
+{% img "ask-me-060", "Ask me at the top of the Inbox, under For you, in Minions 0.6.0 with sample data: one question waits with an answer box, Answer and Dismiss." %}
 
 <figure class="mg" data-scene="askme"><img src="/blog/assets/media/your-first-hour-with-munder-difflin/askme.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On white, a large card with an Ask me chip and the word Inbox shows a question as grey lines with a lilac question mark, an answer field with the hint Your answer. Short is fine, and an Answer button. Beside it, three smaller question cards wait in a column under the heading Questions waiting on a person. A short answer types itself into the field and Answer is pressed; the question mark turns into a mint tick. The card slides away, the next question card grows into its place, and the queue shuffles up; the last card arrives a little too fast and bumps the one ahead. The new question gets its short answer and its tick too."><figcaption>Ask me collects the questions waiting on a person. Type a short answer and press Answer; answering unblocks the task, and the card moves on. Tap the card to ask again.</figcaption></figure>
 
@@ -198,7 +198,7 @@ Your orchestrator's screen, the top card on **Agents**, has **Budget & breaker**
 
 ### How do you reach your office from Claude, ChatGPT, Grok or Gemini?
 
-Add one MCP address as a custom connector in your AI app and sign in with your Munder Difflin account. This remote office needs a Pro licence, on trial or paid, your own or your team's; the free allowance does not cover it.
+Add one MCP address as a custom connector in your AI app and sign in with your Minions account. This remote office needs a Pro licence, on trial or paid, your own or your team's; the free allowance does not cover it.
 
 <figure class="fig"><img src="/art/posters/remote.webp" width="2080" height="1300" loading="lazy" decoding="async" alt="Pixel drawing of a house where your laptop keeps working at a desk, its notes rising to a cloud memory above the roof that an AI chat can reach."><figcaption>Your private cloud memory, open to your AI chat.</figcaption></figure>
 
@@ -224,9 +224,9 @@ Use **Run in**, or drag it, then confirm in the sheet. Nothing moves until you d
 
 The way back: drag Writer's Cloud Office row onto the **Main Office**, which reads **Drop to bring Writer back to the Main Office**. The sheet reads **Run Writer in the Main Office**, and Writer knows here what it learned there.
 
-{% img "shot-move-060", "The real screens in Munder Difflin 0.6.0, from a sample office: the Cloud Office lit up under a dragged row, and the Run in sheet the drop opens. The sample agent there is Pam; the folder and the repository are made up." %}
+{% img "shot-move-060", "The real screens in Minions 0.6.0, from a sample office: the Cloud Office lit up under a dragged row, and the Run in sheet the drop opens. The sample agent there is Pam; the folder and the repository are made up." %}
 
-<figure class="mg" data-scene="move"><img src="/blog/assets/media/your-first-hour-with-munder-difflin/move.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. A soft white sidebar shows two sections headed MAIN OFFICE and CLOUD OFFICE, with agent rows marked by lilac and sky dots. Under an ink pointer, the row reading Writer lifts out of the Main Office and its place fades. As it reaches the Cloud Office, the whole section turns soft yellow with a yellow outline and the line Drop to run Writer in Cloud Office. On the drop a white sheet slides in titled Run Writer in the Cloud Office, with a yellow tick reading Stop Writer in your Main Office, a group Comes with Writer listing Memory, skills and settings, a group Does not come listing The open conversation, Keys and Mail and tasks, and two buttons, Cancel and a yellow Move. Tapping the scene plays the way back: the Main Office lights up with Drop to bring Writer back to the Main Office, and the sheet title reads Run Writer in the Main Office."><figcaption>The drop opens the Run in sheet, and nothing moves until you press Move. Munder Difflin 0.6.0. Tap the scene to play the way back.</figcaption></figure>
+<figure class="mg" data-scene="move"><img src="/blog/assets/media/your-first-hour-with-munder-difflin/move.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. A soft white sidebar shows two sections headed MAIN OFFICE and CLOUD OFFICE, with agent rows marked by lilac and sky dots. Under an ink pointer, the row reading Writer lifts out of the Main Office and its place fades. As it reaches the Cloud Office, the whole section turns soft yellow with a yellow outline and the line Drop to run Writer in Cloud Office. On the drop a white sheet slides in titled Run Writer in the Cloud Office, with a yellow tick reading Stop Writer in your Main Office, a group Comes with Writer listing Memory, skills and settings, a group Does not come listing The open conversation, Keys and Mail and tasks, and two buttons, Cancel and a yellow Move. Tapping the scene plays the way back: the Main Office lights up with Drop to bring Writer back to the Main Office, and the sheet title reads Run Writer in the Main Office."><figcaption>The drop opens the Run in sheet, and nothing moves until you press Move. Minions 0.6.0. Tap the scene to play the way back.</figcaption></figure>
 
 ## Minute 58: what about accounts and teams?
 
@@ -234,7 +234,7 @@ On Teams, every seat gets Pro, and your team's offices talk to each other. Teamm
 
 <figure class="fig"><img src="/art/posters/teams.webp" width="2200" height="1000" loading="lazy" decoding="async" alt="Pixel drawing of three laptops on a desk, each running its own office, passing messages to each other while their owners relax on a beach."><figcaption>Teams: agents pass work between offices.</figcaption></figure>
 
-On a new install, pick **With my team** at **How are you using Munder Difflin?**, sign in, and type the code under **Invite code**. On an install already in use, choose **Switch to Teams** in the profile menu; with no code yet, **Generate invite code** opens a page in your browser. Your Pro plan keeps running until you cancel it on your account page.
+On a new install, pick **With my team** at **How are you using Minions?**, sign in, and type the code under **Invite code**. On an install already in use, choose **Switch to Teams** in the profile menu; with no code yet, **Generate invite code** opens a page in your browser. Your Pro plan keeps running until you cancel it on your account page.
 
 The gear on the **Team** row opens **Team settings**. Under **What teammates can do**, **Talk with me** keeps messages both ways while a request for work waits in **Requests** for your yes; **Ask for work** lets their requests start work here without asking. **Who answers teammates** picks the agent that takes their messages. The [Teams guide](/blog/munder-difflin-teams/) has the rest.
 

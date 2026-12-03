@@ -14,7 +14,7 @@ tags: ["Daily Brief", "Claude Code", "Skills", "Security"]
 
 Agent tools today, 1 Nov 2026, in one line: researchers showed how one shared ChatGPT link could take over an account (OpenAI has fixed it), Prospero arrived as a native coding harness, and Orkas climbed GitHub trending. It covers 29 Oct to 1 Nov, checked 1 Nov. An earlier edition is [31 Oct](/blog/agent-tools-today-2026-10-31/).
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It is not ranked in the lists below.
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It is not ranked in the lists below.
 
 <figure class="mg" data-scene="popup"><img src="/blog/assets/media/agent-tools-today-2026-11-01/popup.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a pop up book lies open and three cards rise out of it one at a time. The first reads ChatGPT share link with a tag Fixed 26 Oct. The second reads Prospero with a tag Native harness. The third reads Orkas with a tag Desktop agent team. Tapping a card folds it down or back up."><figcaption>The day's three lead items, from Parameter's write up, the Prospero announcement and the Orkas README, read 1 Nov 2026.</figcaption></figure>
 
@@ -38,7 +38,7 @@ Agent tools today, 1 Nov 2026, in one line: researchers showed how one shared Ch
 
 ## Top 3 rising repos
 
-1. **Orkas.** "An open-source team of AI agents on your desktop", for macOS and Windows. A Commander turns your goal into tasks and coordinates 16 built in specialist agents plus Claude Code, Codex, OpenCode, OpenClaw and Hermes. It competes with Munder Difflin, so weigh our mention accordingly. MIT, more than 6,500 stars, and 1,044 stars in a day on GitHub trending on 1 Nov. [Source](https://github.com/Orkas-AI/Orkas)
+1. **Orkas.** "An open-source team of AI agents on your desktop", for macOS and Windows. A Commander turns your goal into tasks and coordinates 16 built in specialist agents plus Claude Code, Codex, OpenCode, OpenClaw and Hermes. It competes with Minions, so weigh our mention accordingly. MIT, more than 6,500 stars, and 1,044 stars in a day on GitHub trending on 1 Nov. [Source](https://github.com/Orkas-AI/Orkas)
 2. **claude-mem.** "Persistent Context Across Sessions for Every Agent": it captures what your agent does, compresses that with AI and injects the relevant parts into later sessions. Apache 2.0, more than 108,000 stars, and 1,723 stars in a day on GitHub trending on 1 Nov. [Source](https://github.com/thedotmack/claude-mem)
 3. **Lightpanda.** It calls itself "the headless browser designed for AI and automation". AGPL 3.0, more than 39,000 stars, and 929 stars in a day on GitHub trending on 1 Nov. [Source](https://github.com/lightpanda-io/browser)
 

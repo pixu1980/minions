@@ -83,6 +83,6 @@ Rockstar has not published a GTA 6 headcount on any page we read. Its [careers s
 
 ## Build something while it installs
 
-If launch week makes you want to build, try a [GTA 6 tracker run by agents](/blog/gta-6-tracker/), or see [the GTA 6 style city we drew for our own agents](/blog/gta-6-for-ai-agents/). We make [Munder Difflin](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Start with [your first hour](/blog/your-first-hour-with-munder-difflin/). Next in this set: [the GTA 6 map and how big Leonida is](/blog/gta-6-map/).
+If launch week makes you want to build, try a [GTA 6 tracker run by agents](/blog/gta-6-tracker/), or see [the GTA 6 style city we drew for our own agents](/blog/gta-6-for-ai-agents/). We make [Minions](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Start with [your first hour](/blog/your-first-hour-with-munder-difflin/). Next in this set: [the GTA 6 map and how big Leonida is](/blog/gta-6-map/).
 
 <link rel="stylesheet" href="/blog/assets/media/gta-6-engine/motion.css"><script defer src="/blog/assets/media/gta-6-engine/motion.js"></script>

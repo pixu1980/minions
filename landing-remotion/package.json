@@ -2,7 +2,7 @@
   "name": "munder-difflin-landing-remotion",
   "version": "0.1.0",
   "private": true,
-  "description": "Remotion compositions for the Munder Difflin landing page. Renders looping HOW-it-works clips into ../docs/media.",
+  "description": "Remotion compositions for the Minions landing page. Renders looping HOW-it-works clips into ../docs/media.",
   "scripts": {
     "studio": "remotion studio",
     "upgrade": "remotion upgrade",

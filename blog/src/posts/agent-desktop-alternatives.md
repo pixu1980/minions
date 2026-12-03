@@ -19,12 +19,12 @@ faq:
   - q: "Is Claude Code computer use a replacement for agent-desktop?"
     a: "On a Mac with a paid Claude plan, it can be. Anthropic's docs, read 4 Nov 2026, call it a research preview on macOS for Pro, Max or Ultra, not Team or Enterprise, and say the CLI version is not on Linux or Windows."
   - q: "What is the best open source alternative to agent-desktop?"
-    a: "Our view: Playwright MCP for browser work, under Apache 2.0; Munder Difflin, free and open source too, if you want a team of agents on your computer; and Cua if you want the agent on a desktop of its own. Checked 4 Nov 2026."
+    a: "Our view: Playwright MCP for browser work, under Apache 2.0; Minions, free and open source too, if you want a team of agents on your computer; and Cua if you want the agent on a desktop of its own. Checked 4 Nov 2026."
 ---
 
 Our view: Claude Code's built in computer use is the first agent-desktop alternative to try if you work on a Mac and already pay for Claude, and Playwright MCP is the pick when the job lives in a browser. Checked 4 Nov 2026.
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Other tool comparisons sit in the [Comparisons hub](/blog/topics/comparisons/).
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Other tool comparisons sit in the [Comparisons hub](/blog/topics/comparisons/).
 
 ## What is agent-desktop?
 
@@ -47,7 +47,7 @@ Six, sorted by why you would leave. Prices are as of 4 Nov 2026.
 | Name | What it is | Where it runs | Price or licence, 4 Nov 2026 |
 |---|---|---|---|
 | Claude Code computer use | Built in MCP server, research preview | macOS (CLI) | Pro $17 a month billed annually, Max $100, Ultra $200. |
-| Munder Difflin | Desktop app that runs a team of AI agents | Your own computer | Free and open source. |
+| Minions | Desktop app that runs a team of AI agents | Your own computer | Free and open source. |
 | Codex computer use | Plugin for the ChatGPT desktop app | macOS and Windows, some regions | Plus $20 a month and up |
 | Playwright MCP | MCP server for browser automation | Any MCP client, `Node.js` 18 or newer | Apache 2.0, free |
 | Browser Use | Python browser agent, plus a cloud | Local or cloud browser | MIT; cloud browsers from $0.02 an hour |
@@ -61,9 +61,9 @@ Claude Code has computer use built in. Anthropic's [computer use docs](https://c
 
 [Anthropic's pricing page](https://claude.com/pricing), read 4 Nov 2026, lists Pro at $17 a month billed annually or $20 monthly, Max at $100 and Ultra at $200. See [what Claude Code costs](/blog/how-much-does-claude-code-cost/).
 
-## 2. Munder Difflin: if you want a team of agents, not one tool
+## 2. Minions: if you want a team of agents, not one tool
 
-[Munder Difflin](https://harnessmd.com/download) is what we make, and it is not a computer use tool. It is the desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer, and it can run Claude Code, Codex and Gemini CLI. Agents run on your computer, or in its Cloud Office, always on, with your computer off; a mobile app is coming soon. Setup is in [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+[Minions](https://harnessmd.com/download) is what we make, and it is not a computer use tool. It is the desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer, and it can run Claude Code, Codex and Gemini CLI. Agents run on your computer, or in its Cloud Office, always on, with your computer off; a mobile app is coming soon. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Codex computer use: if you are on Windows or pay for ChatGPT
 

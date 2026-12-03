@@ -25,7 +25,7 @@ OpenCode 2.0 is what Anomaly calls "a major overhaul", and it has three breaking
 
 The newer [OpenCode 2.3](/blog/opencode-2-3/), released 13 Nov 2026, makes background subagents the default and quiets the TUI transcript.
 
-For the basics, read [what is OpenCode](/blog/what-is-opencode/), and the [Concepts hub](/blog/topics/concepts/) explains the terms. [Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
+For the basics, read [what is OpenCode](/blog/what-is-opencode/), and the [Concepts hub](/blog/topics/concepts/) explains the terms. [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
 
 ## What is new in OpenCode 2.0?
 
@@ -101,8 +101,8 @@ The Migrate from V1 guide also says both versions use the `opencode` command and
 
 Two more catches in the Migrate from V1 guide: V2 "does not run language servers", and it "currently only discovers `AGENTS.md`", so move any `CLAUDE.md` guidance there. The guide says to keep your 1.x setup until V2 does what you need.
 
-## OpenCode in Munder Difflin
+## OpenCode in Minions
 
-Munder Difflin's [README](https://github.com/HarnessMD/munder-difflin), read 13 Nov 2026, names OpenCode among the agent CLIs it "Wraps". For comparisons, see [OpenCode vs Claude Code](/blog/opencode-vs-claude-code/) and [Claude Code alternatives](/blog/claude-code-alternatives/).
+Minions' [README](https://github.com/HarnessMD/munder-difflin), read 13 Nov 2026, names OpenCode among the agent CLIs it "Wraps". For comparisons, see [OpenCode vs Claude Code](/blog/opencode-vs-claude-code/) and [Claude Code alternatives](/blog/claude-code-alternatives/).
 
 <link rel="stylesheet" href="/blog/assets/media/opencode-2-0/motion.css"><script defer src="/blog/assets/media/opencode-2-0/motion.js"></script>

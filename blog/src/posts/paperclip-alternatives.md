@@ -19,12 +19,12 @@ faq:
   - q: "How does Paperclip run?"
     a: "As a server you host and open in a browser. Its README, read 9 Nov 2026, says `pnpm dev` \"starts the UI and API at http://localhost:3100\" with an embedded PostgreSQL database. For remote access it points to a private network bind such as Tailscale, or a Docker deployment."
   - q: "What is the best free Paperclip alternative?"
-    a: "Our view: AionUi, whose README, read 9 Nov 2026, lists it as \"Free & Open Source\" and whose Team Mode has a Leader agent hand subtasks to Teammate agents. Munder Difflin is free and open source too, and Omnigent and Herdr are open source under Apache 2.0."
+    a: "Our view: AionUi, whose README, read 9 Nov 2026, lists it as \"Free & Open Source\" and whose Team Mode has a Leader agent hand subtasks to Teammate agents. Minions is free and open source too, and Omnigent and Herdr are open source under Apache 2.0."
 ---
 
 Our view: AionUi is the closest Paperclip alternative, because its Team Mode also has a lead agent hand work to teammates, and Paperclip stays a strong pick if you want a full company model. Paperclip is an MIT licensed server and web UI that runs AI agents as an organisation. Checked 9 Nov 2026.
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More head to heads live in our [Comparisons hub](/blog/topics/comparisons/), and our [Omnigent alternatives](/blog/omniagent-alternatives/) pillar covers meta harnesses.
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More head to heads live in our [Comparisons hub](/blog/topics/comparisons/), and our [Omnigent alternatives](/blog/omniagent-alternatives/) pillar covers meta harnesses.
 
 ## What is Paperclip?
 
@@ -49,7 +49,7 @@ Six tools, checked on 9 Nov 2026.
 | Alternative | What it is | How it runs | Licence, latest release | Price, 9 Nov 2026 |
 | --- | --- | --- | --- | --- |
 | AionUi | A cowork app where a Leader agent delegates to Teammates | Desktop on macOS, Windows, Linux, plus a WebUI | Apache 2.0, v2.2.2 (9 Sep 2026) | Free and open source. |
-| Munder Difflin | A team of AI agents for knowledge work, coding included | Desktop app on your own computer | Open source | Free and open source. |
+| Minions | A team of AI agents for knowledge work, coding included | Desktop app on your own computer | Open source | Free and open source. |
 | LobeHub | Agents that join your team chat | Self hosted with Docker Compose, or LobeHub Cloud | LobeHub Community License, v2.3.2 (6 Nov 2026) | Free and paid plans on its pricing page. |
 | Orchestrator.inc | A main agent running a fleet of coding agents | Desktop on macOS, Windows, Linux; phone apps | Apache 2.0, v0.14.10 (6 Nov 2026) | Free locally; Starter $20 and Pro $40 a month. |
 | Omnigent | A meta harness from Databricks | Server and web UI on your machine | Apache 2.0, v0.21.0 (5 Nov 2026) | Open source. |
@@ -59,9 +59,9 @@ Six tools, checked on 9 Nov 2026.
 
 AionUi runs agents as a team, like Paperclip, but in a desktop app. Its [README](https://github.com/iOfficeAI/AionUi), read 9 Nov 2026, says in Team Mode "a Leader agent receives your instructions, breaks them into subtasks, and delegates to Teammate agents". Teammates share "an async mailbox" and "a shared task board." The latest release dates from 9 Sep 2026, and the [last commit](https://github.com/iOfficeAI/AionUi/commits) landed on 5 Nov 2026. It suits people who want that shape without hosting a server.
 
-## 2. Munder Difflin: a team for all kinds of work
+## 2. Minions: a team for all kinds of work
 
-Munder Difflin is ours, and it puts the team in a desktop app. Its [README](https://github.com/HarnessMD/munder-difflin), read 9 Nov 2026, describes "A GOD orchestrator you talk to. It routes tasks, adjudicates traffic, and escalates only what needs a human." It runs engines such as Claude Code, Codex and Gemini CLI, takes work from Slack and webhooks, and adds tools through MCP servers, skills and plugins. Its Cloud Office runs agents in the cloud, always on, so work goes on with your computer off; a mobile app is coming soon. It suits anyone who wants research, writing, ops and code from one team. Setup is in [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+Minions is ours, and it puts the team in a desktop app. Its [README](https://github.com/HarnessMD/munder-difflin), read 9 Nov 2026, describes "A GOD orchestrator you talk to. It routes tasks, adjudicates traffic, and escalates only what needs a human." It runs engines such as Claude Code, Codex and Gemini CLI, takes work from Slack and webhooks, and adds tools through MCP servers, skills and plugins. Its Cloud Office runs agents in the cloud, always on, so work goes on with your computer off; a mobile app is coming soon. It suits anyone who wants research, writing, ops and code from one team. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. LobeHub: agents in your team chat
 
@@ -69,7 +69,7 @@ LobeHub adds agents to the chats your team already uses. Its [README](https://gi
 
 ## 4. Orchestrator.inc: if pull requests are the job
 
-Orchestrator.inc runs a fleet of coding agents from task to merged pull request. Its [README](https://github.com/OrchestratorInc/agent-orchestrator), read 9 Nov 2026, says "every task gets its own agent, branch, and worktree". The [pricing page](https://orchestrator.inc/pricing/), read 9 Nov 2026, lists Free at $0 with "Unlimited local agents on your machine", then Starter at $20 a month and Pro at $40 a month for cloud agents. See [Orchestrator.inc vs Munder Difflin](/blog/orchestrator-inc-vs-munder-difflin/), or [Paradev alternatives](/blog/paradev-alternatives/) for more worktree apps.
+Orchestrator.inc runs a fleet of coding agents from task to merged pull request. Its [README](https://github.com/OrchestratorInc/agent-orchestrator), read 9 Nov 2026, says "every task gets its own agent, branch, and worktree". The [pricing page](https://orchestrator.inc/pricing/), read 9 Nov 2026, lists Free at $0 with "Unlimited local agents on your machine", then Starter at $20 a month and Pro at $40 a month for cloud agents. See [Orchestrator.inc vs Minions](/blog/orchestrator-inc-vs-munder-difflin/), or [Paradev alternatives](/blog/paradev-alternatives/) for more worktree apps.
 
 <figure class="mg" data-scene="coins"><img src="/blog/assets/media/paperclip-alternatives/coins.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, three stacks of silver coins rise one after another beside cards that read Free $0, Starter $20 a month and Pro $40 a month. A small card on the Free stack reads Unlimited local agents. Tapping a stack lets its coins drop and stack up again."><figcaption>Orchestrator.inc lists Free at $0, Starter at $20 a month and Pro at $40 a month, per its pricing page, read 9 Nov 2026.</figcaption></figure>
 
@@ -83,6 +83,6 @@ Herdr is a native app for coding agents. Its [site](https://herdr.dev), read 9 N
 
 ## How to choose
 
-Our view: pick AionUi for the closest swap. Pick Munder Difflin for a team of agents on research, writing, ops and code from one orchestrator. Pick LobeHub if your team works in chat, Orchestrator.inc if pull requests are the whole job, Omnigent for one layer over many harnesses, and Herdr for agents that outlive the window. Stay on Paperclip for org charts, budgets and a server you control.
+Our view: pick AionUi for the closest swap. Pick Minions for a team of agents on research, writing, ops and code from one orchestrator. Pick LobeHub if your team works in chat, Orchestrator.inc if pull requests are the whole job, Omnigent for one layer over many harnesses, and Herdr for agents that outlive the window. Stay on Paperclip for org charts, budgets and a server you control.
 
 <link rel="stylesheet" href="/blog/assets/media/paperclip-alternatives/motion.css"><script defer src="/blog/assets/media/paperclip-alternatives/motion.js"></script>

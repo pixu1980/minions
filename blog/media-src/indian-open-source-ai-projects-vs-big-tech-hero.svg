@@ -29,7 +29,7 @@
 <circle cx="26" cy="-4" r="6.5" fill="#9ED9B8" stroke="#1A1320" stroke-width="2.5"/>
 </g>
 <line x1="278" y1="474" x2="278" y2="646" stroke="#1A1320" stroke-width="2.5" stroke-dasharray="3 6" stroke-linecap="round"/>
-<g transform="translate(278,452) rotate(0)"><rect x="-109.39999999999999" y="-24" width="218.79999999999998" height="48" rx="12" fill="#FFCA54" stroke="#1A1320" stroke-width="3"/><text x="0" y="8" text-anchor="middle" font-family="Space Grotesk, system-ui, sans-serif" font-weight="700" font-size="22" fill="#1A1320">Munder Difflin</text><text x="-107.39999999999999" y="-30" font-family="Space Grotesk, system-ui, sans-serif" font-weight="700" font-size="15" fill="#6F6680">#3</text></g>
+<g transform="translate(278,452) rotate(0)"><rect x="-109.39999999999999" y="-24" width="218.79999999999998" height="48" rx="12" fill="#FFCA54" stroke="#1A1320" stroke-width="3"/><text x="0" y="8" text-anchor="middle" font-family="Space Grotesk, system-ui, sans-serif" font-weight="700" font-size="22" fill="#1A1320">Minions</text><text x="-107.39999999999999" y="-30" font-family="Space Grotesk, system-ui, sans-serif" font-weight="700" font-size="15" fill="#6F6680">#3</text></g>
 <g transform="translate(278,690) rotate(-10) scale(1.25)">
 <path d="M-10,28 l-4,12 M10,28 l-2,12" stroke="#1A1320" stroke-width="3.2" stroke-linecap="round"/>
 <path d="M-27,14 C-30,-22 -17,-38 0,-38 C17,-38 30,-22 27,14 C24,33 -24,33 -27,14Z" fill="#FFCA54" stroke="#1A1320" stroke-width="3"/>

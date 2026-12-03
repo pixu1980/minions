@@ -16,12 +16,12 @@ faq:
   - q: "What is the latest goose release?"
     a: "v1.60.1, published on GitHub on 18 Nov 2026, was the newest stable release on 20 Nov 2026. It is a bug fix release that follows v1.60.0 of 17 Nov 2026."
   - q: "What is the closest goose alternative?"
-    a: "Our view: Hermes Agent, an MIT licensed general agent from Nous Research that works with any model, in a desktop app, a terminal or chat apps. Munder Difflin is the pick for a team of agents, and it is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. OpenCode, OpenHands and Codex CLI follow."
+    a: "Our view: Hermes Agent, an MIT licensed general agent from Nous Research that works with any model, in a desktop app, a terminal or chat apps. Minions is the pick for a team of agents, and it is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. OpenCode, OpenHands and Codex CLI follow."
 ---
 
 Our view: Hermes Agent is the best goose alternative for most people, as it is also an open source general agent that works with any model. We think people look for goose alternatives when they want a team of agents, chat app access, or a tighter coding focus. Checked 20 Nov 2026.
 
-We make [Munder Difflin](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More lists: the [best AI coding agents](/blog/best-ai-coding-agents/) and [OpenHands alternatives](/blog/openhands-alternatives/).
+We make [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More lists: the [best AI coding agents](/blog/best-ai-coding-agents/) and [OpenHands alternatives](/blog/openhands-alternatives/).
 
 ## What is goose?
 
@@ -47,9 +47,9 @@ Its [README](https://github.com/NousResearch/hermes-agent), read 20 Nov 2026, ca
 
 <figure class="mg" data-scene="tent"><img src="/blog/assets/media/goose-alternatives/tent.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a yellow tent stands on mint pegs labelled local, Docker and SSH. A lilac pennant on top reads Runs anywhere, and the tent hops from peg to peg while a sky blue flag follows it. Tapping the tent sends it hopping round the pegs again."><figcaption>Hermes Agent runs on local, Docker, SSH and other backends, per its README, 20 Nov 2026.</figcaption></figure>
 
-## 2. Munder Difflin: a team of agents for any work
+## 2. Minions: a team of agents for any work
 
-Munder Difflin gives you a team of agents, not one agent. Its [README](https://github.com/HarnessMD/munder-difflin), read 20 Nov 2026, says you "hand them work in plain words: research, writing, analysis, planning, support, operations, and code too." It also says "Each agent runs the real CLI you already use, signed in with your own plan", with engines such as Claude Code, Codex and Gemini CLI. Agents can use MCP servers, skills and plugins, and pick up work from Slack or webhooks. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. We think it suits people who want a team of agents for any work, code included. Setup: [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+Minions gives you a team of agents, not one agent. Its [README](https://github.com/HarnessMD/munder-difflin), read 20 Nov 2026, says you "hand them work in plain words: research, writing, analysis, planning, support, operations, and code too." It also says "Each agent runs the real CLI you already use, signed in with your own plan", with engines such as Claude Code, Codex and Gemini CLI. Agents can use MCP servers, skills and plugins, and pick up work from Slack or webhooks. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. We think it suits people who want a team of agents for any work, code included. Setup: [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. OpenCode: an open source coding agent
 
@@ -68,7 +68,7 @@ Its [README](https://github.com/openai/codex), read 20 Nov 2026, says "Codex CLI
 Pick by how you want to work. Our view:
 
 - A general agent you reach from chat apps: Hermes Agent.
-- A team of agents for any knowledge work, on your computer or in the Cloud Office: Munder Difflin.
+- A team of agents for any knowledge work, on your computer or in the Cloud Office: Minions.
 - A coding agent in a terminal or a desktop app: OpenCode.
 - A control center that runs several coding agents: OpenHands.
 - OpenAI's agent on a ChatGPT plan: Codex CLI.
@@ -76,7 +76,7 @@ Pick by how you want to work. Our view:
 
 Several agents side by side: [Herdr alternatives](/blog/herdr-alternatives/).
 
-<figure class="mg" data-scene="binoculars"><img src="/blog/assets/media/goose-alternatives/binoculars.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a pair of sky blue binoculars sweeps across five lilac cards that read General agent, Team of agents, Coding agent, Control center and ChatGPT plan. Tapping a card brings it into focus, and a yellow label below shows the pick: Hermes Agent, Munder Difflin, OpenCode, OpenHands or Codex CLI. Tapping the binoculars sends them sweeping again."><figcaption>Five goose alternatives and who each one suits, from pages read 20 Nov 2026.</figcaption></figure>
+<figure class="mg" data-scene="binoculars"><img src="/blog/assets/media/goose-alternatives/binoculars.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a pair of sky blue binoculars sweeps across five lilac cards that read General agent, Team of agents, Coding agent, Control center and ChatGPT plan. Tapping a card brings it into focus, and a yellow label below shows the pick: Hermes Agent, Minions, OpenCode, OpenHands or Codex CLI. Tapping the binoculars sends them sweeping again."><figcaption>Five goose alternatives and who each one suits, from pages read 20 Nov 2026.</figcaption></figure>
 
 ## How do the goose alternatives compare?
 
@@ -85,7 +85,7 @@ Checked 20 Nov 2026: licences and releases from GitHub, prices from vendor pages
 | Tool | Licence | Latest release | Runs where | Price, 20 Nov 2026 |
 | --- | --- | --- | --- | --- |
 | Hermes Agent | MIT | v0.23.3, 20 Nov 2026 | Desktop app, terminal, chat apps | Free; Nous Portal Plus $20 a month. |
-| Munder Difflin | Free and open source | See the download page | Your computer, or the Cloud Office | Free and open source. |
+| Minions | Free and open source | See the download page | Your computer, or the Cloud Office | Free and open source. |
 | OpenCode | MIT | v2.3.2, 18 Nov 2026 (latest on npm) | Terminal, desktop app in beta | Free models; OpenCode Go from $10 a month. |
 | OpenHands | MIT | v1.42.0, 18 Nov 2026 | Local, Docker, VMs, OpenHands Cloud | Free to self host; Teams $500 a month for 10 users. |
 | Codex CLI | Apache 2.0 | 0.171.0, 20 Nov 2026 | Terminal, IDE, desktop app | In ChatGPT Plus, $20 a month, or an API key. |

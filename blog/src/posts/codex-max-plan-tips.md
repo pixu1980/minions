@@ -28,7 +28,7 @@ OpenAI has no plan called Codex Max. The plan people mean is ChatGPT Pro, which 
 
 Three things muddy the name: Anthropic's Claude Max plan, OpenAI's older GPT-5.1-Codex-Max model, and Codex's **Max** reasoning effort, one of the settings between Light and Ultra ([OpenAI, Models](https://learn.chatgpt.com/docs/models)). None is a Codex plan. Still choosing between tools? Our [Codex CLI vs Claude Code comparison](/blog/codex-cli-vs-claude-code/) covers that. The habits in [managing several Claude Code sessions](/blog/manage-multiple-claude-code-sessions/), like one scope per session, carry straight over to Codex.
 
-You can apply every tip below by hand, or use [Munder Difflin](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Our [mixed engine office guide](/blog/run-a-mixed-engine-office/) shows a layout, and the [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
+You can apply every tip below by hand, or use [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Our [mixed engine office guide](/blog/run-a-mixed-engine-office/) shows a layout, and the [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
 
 ## Is there a Codex max plan?
 

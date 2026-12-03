@@ -276,7 +276,7 @@
       txt(svg, 480, 344, "AionUi", { "text-anchor": "middle", "font-family": MONO, "font-size": 20, "font-weight": 700, fill: MUTE });
       el("path", { d: "M480 362 V390", stroke: MUTE, "stroke-width": 2.5, "stroke-linecap": "round" }, svg);
       const bar = el("path", { stroke: MUTE, "stroke-width": 2.5, "stroke-linecap": "round", fill: "none" }, svg);
-      const names = ["Orca", "Munder Difflin", "OpenWork", "Claude Cowork", "Paperclip"], fills = [SKY, YEL, MINT, LIL, BLUE];
+      const names = ["Orca", "Minions", "OpenWork", "Claude Cowork", "Paperclip"], fills = [SKY, YEL, MINT, LIL, BLUE];
       const tiles = names.map((n, i) => {
         const cx = 140 + i * 170;
         const link = el("path", { d: `M${cx} 390 V420`, stroke: MUTE, "stroke-width": 2.5, "stroke-linecap": "round" }, svg);

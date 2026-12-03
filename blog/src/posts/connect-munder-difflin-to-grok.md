@@ -1,30 +1,30 @@
 ---
-title: "How to Connect Munder Difflin to Grok With MCP"
-seoTitle: "Connect Munder Difflin to Grok: Custom MCP Connector"
-description: "Connect Munder Difflin to Grok: add a custom connector at grok.com/connectors with the MCP address, then sign in with your Munder Difflin account."
+title: "How to Connect Minions to Grok With MCP"
+seoTitle: "Connect Minions to Grok: Custom MCP Connector"
+description: "Connect Minions to Grok: add a custom connector at grok.com/connectors with the MCP address, then sign in with your Minions account."
 date: 2026-12-02
 category: guides
 categoryLabel: Guides
 type: Technical
-primaryKeyword: "connect munder difflin to grok"
-secondaryKeywords: ["grok custom connector", "grok mcp connector", "add mcp server to grok", "grok custom mcp server", "munder difflin grok"]
+primaryKeyword: "connect minions to grok"
+secondaryKeywords: ["grok custom connector", "grok mcp connector", "add mcp server to grok", "grok custom mcp server", "minions grok"]
 tags: ["Guides", "MCP", "Grok", "Integrations", "Getting Started"]
 faq:
   - q: "Which Grok plans can add a custom connector?"
     a: "xAI's page says connectors are available to all Grok users. On Grok Business and Enterprise, a team admin must add the connector in the cloud console first."
   - q: "Which email do I use to sign in?"
-    a: "Stay signed in to Grok with your own Grok account. On the harnessmd.com page that opens, sign in with your Munder Difflin account. The emails do not need to match."
-  - q: "How do I make Grok use Munder Difflin?"
-    a: "Ask about your Munder Difflin office by name. xAI's page says Grok uses a connector's tools automatically when your question relates to that service."
+    a: "Stay signed in to Grok with your own Grok account. On the harnessmd.com page that opens, sign in with your Minions account. The emails do not need to match."
+  - q: "How do I make Grok use Minions?"
+    a: "Ask about your Minions office by name. xAI's page says Grok uses a connector's tools automatically when your question relates to that service."
   - q: "Can Grok send work to my agents?"
     a: "Only if you pick Search and hand off work in Integrations, AI tools. A new install starts on Search only, and a hand off goes straight to the agent unless you turn on Ask me before each hand off."
   - q: "Is there a link that fills in the connector for me?"
     a: "Not for grok.com. xAI's connector pages describe none, so add it by hand with the three steps on this page."
 ---
 
-To connect Munder Difflin to Grok, go to [grok.com/connectors](https://grok.com/connectors), click New Connector, select Custom, enter the address `https://mcp.harnessmd.com/mcp`, and sign in with your Munder Difflin account when the sign in page opens. Then ask Grok "What is my Munder Difflin office status?" Checked 1 Dec 2026.
+To connect Minions to Grok, go to [grok.com/connectors](https://grok.com/connectors), click New Connector, select Custom, enter the address `https://mcp.harnessmd.com/mcp`, and sign in with your Minions account when the sign in page opens. Then ask Grok "What is my Minions office status?" Checked 1 Dec 2026.
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. MCP is an open standard that lets an AI app use outside tools and data; [what an MCP server is](/blog/what-is-an-mcp-server/) explains it. Once connected, Grok can search what your office knows and, if you allow it, hand work to your agents. The [overview of all four AI apps](/blog/connect-munder-difflin-to-ai-with-mcp/) compares them.
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. MCP is an open standard that lets an AI app use outside tools and data; [what an MCP server is](/blog/what-is-an-mcp-server/) explains it. Once connected, Grok can search what your office knows and, if you allow it, hand work to your agents. The [overview of all four AI apps](/blog/connect-munder-difflin-to-ai-with-mcp/) compares them.
 
 This is the address you paste:
 
@@ -36,29 +36,29 @@ https://mcp.harnessmd.com/mcp
 
 You need four things in place before the first click.
 
-* **Munder Difflin Pro**, with the app open and signed in. Without it, the AI tools tab says "No address yet. This computer needs Pro and a sign in first."
+* **Minions Pro**, with the app open and signed in. Without it, the AI tools tab says "No address yet. This computer needs Pro and a sign in first."
 * **A Grok account.** [xAI's connectors page](https://docs.x.ai/grok/connectors.md), read 1 Dec 2026, says "Connectors are available to all Grok users". On Grok Business and Enterprise, "a team admin must first provision a connector in the cloud console before it is available to members of the organization."
 * **One browser where you are signed in to Grok.** Do every step below in that browser.
-* **No other Munder Difflin account signed in there.** If harnessmd.com is signed in as a different Munder Difflin account in that browser, sign out of it first.
+* **No other Minions account signed in there.** If harnessmd.com is signed in as a different Minions account in that browser, sign out of it first.
 
 ## Which account goes where?
 
 Two accounts take part, and their emails do not need to match.
 
 * **In Grok:** your own Grok account, any email.
-* **On the harnessmd.com sign in page that opens:** your Munder Difflin account, the same one your app is signed in to.
+* **On the harnessmd.com sign in page that opens:** your Minions account, the same one your app is signed in to.
 
-The Munder Difflin account picks which office answers, so it has to be the one on your computer.
+The Minions account picks which office answers, so it has to be the one on your computer.
 
-## How do you add Munder Difflin to Grok?
+## How do you add Minions to Grok?
 
 Add it as a custom MCP connector on grok.com. These are the steps from xAI's page:
 
 1. In your signed in browser, go to [grok.com/connectors](https://grok.com/connectors).
 2. Click **New Connector**, then select **Custom**.
-3. Enter the MCP server URL (the address above) and complete any required authentication. Here that means the harnessmd.com sign in page: sign in with your Munder Difflin account. The app says "No key or token is ever pasted."
+3. Enter the MCP server URL (the address above) and complete any required authentication. Here that means the harnessmd.com sign in page: sign in with your Minions account. The app says "No key or token is ever pasted."
 
-xAI's page says Grok "will discover the tools your MCP server exposes and make them available in conversations, just like the built-in and catalog connectors." For those connectors, the same page says Grok "can use the connector's tools automatically whenever your questions relate to that service." xAI documents no menu or @ step for it, so name Munder Difflin in your question.
+xAI's page says Grok "will discover the tools your MCP server exposes and make them available in conversations, just like the built-in and catalog connectors." For those connectors, the same page says Grok "can use the connector's tools automatically whenever your questions relate to that service." xAI documents no menu or @ step for it, so name Minions in your question.
 
 **On Grok Business and Enterprise**, an admin adds it first. [xAI's connector management page](https://docs.grok.com/grok/connector-management.md) gives these steps: log in to the cloud console at [console.x.ai](https://console.x.ai), select your team, go to **Grok Business → Connectors**, click **+ Add Connector**, select **Other**, enter the MCP server URL, and complete any required authentication. Adding connectors "requires **Team Read-Write** permissions." Team members then connect their own accounts on grok.com/connectors.
 
@@ -66,7 +66,7 @@ The app names directory listings only for Claude and ChatGPT ("Find us in the Cl
 
 ## What can Grok do in your office?
 
-Grok can do only what you allow in the app. In Munder Difflin, open **Integrations**, then the **AI tools** tab, and find **What AI tools may do**. Under **AI tools may**, the app offers three choices:
+Grok can do only what you allow in the app. In Minions, open **Integrations**, then the **AI tools** tab, and find **What AI tools may do**. Under **AI tools may**, the app offers three choices:
 
 * **Nothing:** "Nothing reaches this office from an AI tool."
 * **Search only:** "They can search what your office knows and see its status. They cannot start work."
@@ -84,10 +84,10 @@ Hand offs go to your computer. If it is off, the app says "they wait up to 7 day
 
 ## How do you check it worked?
 
-Ask Grok "What is my Munder Difflin office status?" The answer reports your plan.
+Ask Grok "What is my Minions office status?" The answer reports your plan.
 
-If nothing comes back, check three things: the connector shows on grok.com/connectors, you did every step in one browser signed in to Grok, and you signed in on harnessmd.com with the same Munder Difflin account as your app. On Business or Enterprise, also check that your admin added it first.
+If nothing comes back, check three things: the connector shows on grok.com/connectors, you did every step in one browser signed in to Grok, and you signed in on harnessmd.com with the same Minions account as your app. On Business or Enterprise, also check that your admin added it first.
 
 ## Where to go next
 
-New to the app? Start with [how to install Munder Difflin](/blog/how-to-install-and-use-munder-difflin/). The same address works in [Claude](/blog/connect-munder-difflin-to-claude/), [ChatGPT](/blog/connect-munder-difflin-to-chatgpt/) and [Gemini](/blog/connect-munder-difflin-to-gemini/).
+New to the app? Start with [how to install Minions](/blog/how-to-install-and-use-munder-difflin/). The same address works in [Claude](/blog/connect-munder-difflin-to-claude/), [ChatGPT](/blog/connect-munder-difflin-to-chatgpt/) and [Gemini](/blog/connect-munder-difflin-to-gemini/).

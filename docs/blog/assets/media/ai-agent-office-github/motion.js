@@ -181,7 +181,7 @@
       hint(svg, 624, 64, "tap Sort");
       pill(svg, 640, 34, 120, "Sort", YEL, () => api.seek(0));
       BX.forEach((x) => el("path", { d: `M${x} 256 H${x + 220} L${x + 206} 524 H${x + 14} Z`, fill: "#fff", stroke: INK, "stroke-width": 3, "stroke-linejoin": "round" }, svg));
-      const CARDS = [["ChatDev", 0], ["Munder Difflin", 0], ["OpenHands", 0], ["CrewAI", 1], ["AG2", 1], ["Pixel Agents", 2]];
+      const CARDS = [["ChatDev", 0], ["Minions", 0], ["OpenHands", 0], ["CrewAI", 1], ["AG2", 1], ["Pixel Agents", 2]];
       const cnt = [0, 0, 0], ROT = [-2, 1.5, -1, 2, -1.5, 1];
       const cards = CARDS.map(([s, b], j) => {
         const g = el("g", {}, svg);

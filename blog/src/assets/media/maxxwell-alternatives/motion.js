@@ -118,7 +118,7 @@
   SC.spinningtop = {
     dur: 6, still: 6,
     build(svg, api) {
-      const T = [["Orca", "MIT", YEL], ["Munder Difflin", "Open source", BLUE], ["Paradev", "MIT", LIL], ["AionUi", "Apache 2.0", SKY], ["Agent Deck", "MIT", MINT]];
+      const T = [["Orca", "MIT", YEL], ["Minions", "Open source", BLUE], ["Paradev", "MIT", LIL], ["AionUi", "Apache 2.0", SKY], ["Agent Deck", "MIT", MINT]];
       const BODY = "M-56 -92 C -56 -54 -16 -30 0 0 C 16 -30 56 -54 56 -92 Z", FY = -242;
       const tops = T.map(([name, lic, col], i) => {
         const g = el("g", {}, svg);
@@ -184,7 +184,7 @@
       txt(svg, 770, 99, "Maxxwell", { "text-anchor": "middle", "font-family": MONO, "font-size": 24, "font-weight": 700, fill: MUTE });
       const ys = [0, 1, 2, 3, 4].map((i) => 170 + i * 64), L = ys[4] - 120;
       const trunk = el("path", { d: `M664 120 V${ys[4]}`, stroke: INK, "stroke-width": 2.5, "stroke-linecap": "round", "stroke-dasharray": `${L} ${L}` }, svg);
-      const tiles = [["Orca", YEL], ["Munder Difflin", BLUE], ["Paradev", LIL], ["AionUi", SKY], ["Agent Deck", MINT]].map(([name, col], i) => {
+      const tiles = [["Orca", YEL], ["Minions", BLUE], ["Paradev", LIL], ["AionUi", SKY], ["Agent Deck", MINT]].map(([name, col], i) => {
         const tick = el("path", { d: `M664 ${ys[i]} H692`, stroke: INK, "stroke-width": 2.5, "stroke-linecap": "round" }, svg);
         const g = el("g", {}, svg);
         el("rect", { x: 692, y: ys[i] - 24, width: 208, height: 48, rx: 12, fill: col, stroke: INK, "stroke-width": 2.5 }, g);

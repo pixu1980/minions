@@ -21,7 +21,7 @@ faq:
 
 [Firefox](https://www.firefox.com/en-US/more/faq/), a free browser, has a translator built in that turns a foreign web page into your language [on your own computer](https://www.firefox.com/en-US/firefox/118.0/releasenotes/). Click the translate button in the address bar and press "Translate". Download a language in Settings first and it works offline. [Firefox's list](https://www.firefox.com/en-US/features/translate/) names 52 languages today. Checked 27 Nov 2026.
 
-This guide is on the blog of [Munder Difflin](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
+This guide is on the blog of [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
 
 Checked on 27 Nov 2026 against Firefox's [website](https://www.firefox.com/en-US/features/translate/), [release notes](https://www.firefox.com/en-US/firefox/118.0/releasenotes/) and [source documentation](https://firefox-source-docs.mozilla.org/toolkit/components/translations/index.html), and the [interface text](https://raw.githubusercontent.com/mozilla-firefox/firefox/main/browser/locales/en-US/browser/translations.ftl) in Mozilla's repository. Names in quotes are theirs. Mozilla's help site did not open that day, so check the labels against your own Firefox.
 

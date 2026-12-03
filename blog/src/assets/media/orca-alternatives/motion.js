@@ -174,7 +174,7 @@
     dur: 8.5, still: 8.5,
     build(svg, api) {
       const C = [400, 290], RX = 246, RY = 118, V = 26, T = 1;
-      const SEATS = [["Closest match", "T3 Code"], ["Team of agents", "Munder Difflin"], ["Issue trackers", "Emdash"], ["Hosted cloud", "Paradev"], ["Shape by asking", "Herdr"], ["On a Mac", "Conductor"]];
+      const SEATS = [["Closest match", "T3 Code"], ["Team of agents", "Minions"], ["Issue trackers", "Emdash"], ["Hosted cloud", "Paradev"], ["Shape by asking", "Herdr"], ["On a Mac", "Conductor"]];
       const base = el("g", {}, svg);
       el("ellipse", { cx: 400, cy: 314, rx: 332, ry: 146, fill: LIL, stroke: INK, "stroke-width": 3 }, base);
       el("ellipse", { cx: 400, cy: 290, rx: 332, ry: 146, fill: LIL, stroke: INK, "stroke-width": 3 }, base);
@@ -252,7 +252,7 @@
       const title = txt(svg, 480, 170, "Orca alternatives", { "text-anchor": "middle", "font-size": 78, "font-weight": 700 });
       const line = txt(svg, 480, 220, "6 picks for parallel coding agents", { "text-anchor": "middle", "font-size": 28, "font-weight": 600 });
       const date = mono(svg, 480, 260, "Checked 19 Nov 2026", { "font-size": 18, "font-weight": 500, fill: MUTE });
-      const NAMES = ["T3 Code", "Munder Difflin", "Emdash", "Paradev", "Herdr", "Conductor"], COLS = [SKY, YEL, BLUE, MINT, LIL, SOFT];
+      const NAMES = ["T3 Code", "Minions", "Emdash", "Paradev", "Herdr", "Conductor"], COLS = [SKY, YEL, BLUE, MINT, LIL, SOFT];
       const ws = NAMES.map((s) => s.length * 12 + 36), gap = 14;
       let x = (960 - ws.reduce((a, b) => a + b, 0) - gap * 5) / 2;
       const xs = ws.map((w) => { const v = x; x += w + gap; return v; }), cx = xs.map((v, i) => v + ws[i] / 2);

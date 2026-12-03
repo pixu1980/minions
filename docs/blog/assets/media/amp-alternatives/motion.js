@@ -191,7 +191,7 @@
     dur: 9, still: 9,
     build(svg, api) {
       const C = [400, 214], R = 156, V = 30, T = 1, R0 = 246;
-      const CARS = [["Terminal and IDE", "Claude Code"], ["Team of agents", "Munder Difflin"], ["ChatGPT plan", "Codex CLI"], ["Open source", "OpenCode"], ["Editor", "Cursor"]];
+      const CARS = [["Terminal and IDE", "Claude Code"], ["Team of agents", "Minions"], ["ChatGPT plan", "Codex CLI"], ["Open source", "OpenCode"], ["Editor", "Cursor"]];
       const dbl = (p, d, w) => { el("path", { d, stroke: INK, "stroke-width": w + 6, "stroke-linecap": "round", fill: "none" }, p); el("path", { d, stroke: LIL, "stroke-width": w, "stroke-linecap": "round", fill: "none" }, p); };
       const legs = el("g", {}, svg);
       el("rect", { x: 200, y: 456, width: 400, height: 12, rx: 6, fill: SOFT }, legs);
@@ -280,7 +280,7 @@
       const title = txt(svg, 480, 156, "Amp alternatives", { "text-anchor": "middle", "font-size": 78, "font-weight": 700 });
       const line = txt(svg, 480, 210, "5 picks for the coding agent", { "text-anchor": "middle", "font-size": 28, "font-weight": 600 });
       const date = mono(svg, 480, 248, "Checked 19 Nov 2026", { "font-size": 18, "font-weight": 500, fill: MUTE });
-      const NAMES = ["Claude Code", "Munder Difflin", "Codex CLI", "OpenCode", "Cursor"];
+      const NAMES = ["Claude Code", "Minions", "Codex CLI", "OpenCode", "Cursor"];
       const ws = NAMES.map((s) => s.length * 12 + 40), gap = 18;
       let x = (960 - ws.reduce((a, b) => a + b, 0) - gap * 4) / 2;
       const xs = ws.map((w) => { const v = x; x += w + gap; return v; }), cx = xs.map((v, i) => v + ws[i] / 2);

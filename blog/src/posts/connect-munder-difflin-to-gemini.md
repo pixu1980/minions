@@ -1,30 +1,30 @@
 ---
-title: "How to Connect Munder Difflin to Gemini With MCP"
-seoTitle: "Connect Munder Difflin to Gemini: Custom App and CLI Steps"
-description: "Connect Munder Difflin to Gemini as a custom app with the MCP address, or use Gemini CLI if Google's US, age or account rules leave you out."
+title: "How to Connect Minions to Gemini With MCP"
+seoTitle: "Connect Minions to Gemini: Custom App and CLI Steps"
+description: "Connect Minions to Gemini as a custom app with the MCP address, or use Gemini CLI if Google's US, age or account rules leave you out."
 date: 2026-12-02
 category: guides
 categoryLabel: Guides
 type: Technical
-primaryKeyword: "connect munder difflin to gemini"
-secondaryKeywords: ["gemini custom app mcp", "gemini connected apps mcp", "add mcp server to gemini", "gemini cli mcp server", "munder difflin gemini"]
+primaryKeyword: "connect minions to gemini"
+secondaryKeywords: ["gemini custom app mcp", "gemini connected apps mcp", "add mcp server to gemini", "gemini cli mcp server", "minions gemini"]
 tags: ["Guides", "MCP", "Gemini", "Integrations", "Getting Started"]
 faq:
-  - q: "Can I connect Munder Difflin to Gemini outside the US?"
-    a: "Not in the Gemini app for now. Google's page requires you to be 18 or over and in the US. Use Gemini CLI instead; the Munder Difflin app can add it for you."
+  - q: "Can I connect Minions to Gemini outside the US?"
+    a: "Not in the Gemini app for now. Google's page requires you to be 18 or over and in the US. Use Gemini CLI instead; the Minions app can add it for you."
   - q: "Does Gemini need a paid Google plan?"
     a: "Google's help page names no paid plan. It asks for a personal Google Account, History on, English, and that you be 18 or over and in the US."
   - q: "Can I add it in the Gemini mobile app?"
     a: "No. Google's page says you connect custom apps in the Gemini web app only. Once connected, you can use it in the Gemini mobile app too."
   - q: "Which email do I use to sign in?"
-    a: "Gemini uses your personal Google Account. On the harnessmd.com page that opens, sign in with your Munder Difflin account. The emails do not need to match."
+    a: "Gemini uses your personal Google Account. On the harnessmd.com page that opens, sign in with your Minions account. The emails do not need to match."
   - q: "Why does Gemini ask me to confirm a hand off?"
     a: "Google's page says Gemini currently requires manual confirmation for any write actions. A hand off sends work to your office, so Gemini may ask before it goes."
 ---
 
-To connect Munder Difflin to Gemini, open [gemini.google.com](https://gemini.google.com), go to Settings, Connected Apps, add a custom app with `https://mcp.harnessmd.com/mcp`, and sign in with your Munder Difflin account. Then ask "What is my Munder Difflin office status?" It needs a personal Google account, 18 or over, in the US, in English; otherwise use Gemini CLI. Checked 1 Dec 2026.
+To connect Minions to Gemini, open [gemini.google.com](https://gemini.google.com), go to Settings, Connected Apps, add a custom app with `https://mcp.harnessmd.com/mcp`, and sign in with your Minions account. Then ask "What is my Minions office status?" It needs a personal Google account, 18 or over, in the US, in English; otherwise use Gemini CLI. Checked 1 Dec 2026.
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. MCP is an open standard that lets an AI app use outside tools and data; [what an MCP server is](/blog/what-is-an-mcp-server/) explains it. Once connected, Gemini can search what your office knows and, if you allow it, hand work to your agents. The [overview of all four AI apps](/blog/connect-munder-difflin-to-ai-with-mcp/) compares them.
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. MCP is an open standard that lets an AI app use outside tools and data; [what an MCP server is](/blog/what-is-an-mcp-server/) explains it. Once connected, Gemini can search what your office knows and, if you allow it, hand work to your agents. The [overview of all four AI apps](/blog/connect-munder-difflin-to-ai-with-mcp/) compares them.
 
 This is the address you paste:
 
@@ -34,23 +34,23 @@ https://mcp.harnessmd.com/mcp
 
 ## What do you need before you start?
 
-You need Munder Difflin Pro, and Google's own rules for custom apps.
+You need Minions Pro, and Google's own rules for custom apps.
 
-* **Munder Difflin Pro**, with the app open and signed in. Without it, the AI tools tab says "No address yet. This computer needs Pro and a sign in first."
+* **Minions Pro**, with the app open and signed in. Without it, the AI tools tab says "No address yet. This computer needs Pro and a sign in first."
 * **Google's requirements.** [Google's help page](https://support.google.com/gemini/answer/17209137), read 1 Dec 2026, says you must "Be 18 or over and in the US", sign in "with a personal Google Account" (work and school accounts are not supported for now), and have History on. Custom apps are "Only available in English." The page names no paid plan.
 * **One browser where you are signed in to Gemini.** Do every step below in that browser.
-* **No other Munder Difflin account signed in there.** If harnessmd.com is signed in as a different Munder Difflin account in that browser, sign out of it first.
+* **No other Minions account signed in there.** If harnessmd.com is signed in as a different Minions account in that browser, sign out of it first.
 
 ## Which account goes where?
 
 Two accounts take part, and their emails do not need to match.
 
 * **In Gemini:** your own personal Google Account.
-* **On the harnessmd.com sign in page that opens:** your Munder Difflin account, the same one your app is signed in to.
+* **On the harnessmd.com sign in page that opens:** your Minions account, the same one your app is signed in to.
 
-The Munder Difflin account picks which office answers, so it has to be the one on your computer.
+The Minions account picks which office answers, so it has to be the one on your computer.
 
-## How do you add Munder Difflin to the Gemini app?
+## How do you add Minions to the Gemini app?
 
 Add it as a custom app in the Gemini web app. Google's page says "You can only connect custom apps in the Gemini web app." These are its steps:
 
@@ -59,9 +59,9 @@ Add it as a custom app in the Gemini web app. Google's page says "You can only c
 3. Under "Custom apps," find the **"Add a custom app link to get started"** field. If you already connected a custom app, click **Add a custom app**.
 4. Enter the address above as the app's MCP server URL.
 5. Click **Next**.
-6. Follow the on screen instructions. The harnessmd.com sign in page opens: sign in with your Munder Difflin account.
+6. Follow the on screen instructions. The harnessmd.com sign in page opens: sign in with your Minions account.
 
-Google's page has an **Advanced features** step for servers that don't support Dynamic Client Registration. The Munder Difflin sign in server lists that support, so you should not need it.
+Google's page has an **Advanced features** step for servers that don't support Dynamic Client Registration. The Minions sign in server lists that support, so you should not need it.
 
 Once connected, Google says you can use it "in both the Gemini mobile app and Gemini web app." To make sure Gemini uses it for a prompt, enter **@** and select the custom app.
 
@@ -69,7 +69,7 @@ The app names directory listings only for Claude and ChatGPT ("Find us in the Cl
 
 ## What if you are outside the US or on a work account?
 
-Use Gemini CLI. [Its MCP page](https://geminicli.com/docs/tools/mcp-server) lists no country, age or account rule for remote servers. The Munder Difflin app can add it for you: in **Integrations**, the **AI tools** tab, under **Coding agents on this computer**, the app says "One click adds Munder Difflin with its own command." Then, in the app's words, "start the tool and it opens the sign in the first time it uses Munder Difflin."
+Use Gemini CLI. [Its MCP page](https://geminicli.com/docs/tools/mcp-server) lists no country, age or account rule for remote servers. The Minions app can add it for you: in **Integrations**, the **AI tools** tab, under **Coding agents on this computer**, the app says "One click adds Minions with its own command." Then, in the app's words, "start the tool and it opens the sign in the first time it uses Minions."
 
 To add it by hand, run this in a terminal:
 
@@ -77,11 +77,11 @@ To add it by hand, run this in a terminal:
 gemini mcp add --transport http --scope user munder-difflin https://mcp.harnessmd.com/mcp
 ```
 
-Start `gemini`. When a browser opens, sign in with your Munder Difflin account. If it does not open, run `/mcp auth munder-difflin` inside Gemini CLI. The Gemini CLI docs say this sign in needs a local browser and "will not work in" remote SSH sessions without X11 forwarding.
+Start `gemini`. When a browser opens, sign in with your Minions account. If it does not open, run `/mcp auth munder-difflin` inside Gemini CLI. The Gemini CLI docs say this sign in needs a local browser and "will not work in" remote SSH sessions without X11 forwarding.
 
 ## What can Gemini do in your office?
 
-Gemini can do only what you allow in the app. In Munder Difflin, open **Integrations**, then the **AI tools** tab, and find **What AI tools may do**. Under **AI tools may**, the app offers three choices:
+Gemini can do only what you allow in the app. In Minions, open **Integrations**, then the **AI tools** tab, and find **What AI tools may do**. Under **AI tools may**, the app offers three choices:
 
 * **Nothing:** "Nothing reaches this office from an AI tool."
 * **Search only:** "They can search what your office knows and see its status. They cannot start work."
@@ -93,10 +93,10 @@ The board is where your agents pick up that work. The free plan lets you use Pro
 
 ## How do you check it worked?
 
-Enter @, select Munder Difflin, and ask "What is my Munder Difflin office status?" The answer reports your plan. In Gemini CLI, ask the same question in the chat.
+Enter @, select Minions, and ask "What is my Minions office status?" The answer reports your plan. In Gemini CLI, ask the same question in the chat.
 
-If nothing comes back, check that History is on, that you did every step in one browser signed in to Gemini, and that you signed in on harnessmd.com with the same Munder Difflin account as your app.
+If nothing comes back, check that History is on, that you did every step in one browser signed in to Gemini, and that you signed in on harnessmd.com with the same Minions account as your app.
 
 ## Where to go next
 
-New to the app? Start with [how to install Munder Difflin](/blog/how-to-install-and-use-munder-difflin/). The same address works in [Claude](/blog/connect-munder-difflin-to-claude/), [ChatGPT](/blog/connect-munder-difflin-to-chatgpt/) and [Grok](/blog/connect-munder-difflin-to-grok/).
+New to the app? Start with [how to install Minions](/blog/how-to-install-and-use-munder-difflin/). The same address works in [Claude](/blog/connect-munder-difflin-to-claude/), [ChatGPT](/blog/connect-munder-difflin-to-chatgpt/) and [Grok](/blog/connect-munder-difflin-to-grok/).

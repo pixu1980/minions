@@ -1,4 +1,4 @@
-/* Bright coded scenes for "Perplexity Teammates vs Munder Difflin". Vanilla JS, no library.
+/* Bright coded scenes for "Perplexity Teammates vs Minions". Vanilla JS, no library.
    <figure class="mg" data-scene="NAME"> holds a still image; this script swaps in a live SVG.
    Plays only in view, honours reduced motion, "?mgstill" freezes each scene on its still frame. */
 (() => {
@@ -209,11 +209,11 @@
       el("rect", { x: 64, y: 44, width: 140, height: 40, rx: 20, fill: YEL, stroke: INK, "stroke-width": 2.5 }, svg);
       txt(svg, 134, 71, "Compared", { "text-anchor": "middle", "font-size": 19, "font-weight": 700 });
       txt(svg, 64, 158, "Perplexity Teammates", { "font-size": 64, "font-weight": 700 });
-      txt(svg, 64, 232, "vs Munder Difflin", { "font-size": 64, "font-weight": 700 });
+      txt(svg, 64, 232, "vs Minions", { "font-size": 64, "font-weight": 700 });
       txt(svg, 64, 286, "Hosted agents or your own computer", { "font-size": 27, "font-weight": 500, fill: MUTE });
       txt(svg, 64, 322, "Checked 7 Nov 2026", { "font-size": 18, "font-weight": 500, fill: MUTE });
       const tile = (x, label, col) => { const g = el("g", {}, svg); el("rect", { x, y: 370, width: 400, height: 112, rx: 20, fill: col, stroke: INK, "stroke-width": 3 }, g); txt(g, x + 200, 436, label, { "text-anchor": "middle", "font-family": MONO, "font-size": 26, "font-weight": 700 }); return g; };
-      const a = tile(64, "Perplexity Teammates", SKY), b = tile(496, "Munder Difflin", MINT);
+      const a = tile(64, "Perplexity Teammates", SKY), b = tile(496, "Minions", MINT);
       return (t, now) => {
         const v = Math.max(t, now || 0);
         const ka = oc(seg(v, 0.2, 1.1)), kb = oc(seg(v, 0.5, 1.4));

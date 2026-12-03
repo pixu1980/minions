@@ -1,4 +1,4 @@
-/* Bright coded scenes for "Munder Difflin 0.5.10". Vanilla JS, no library.
+/* Bright coded scenes for "Minions 0.5.10". Vanilla JS, no library.
    <figure class="mg" data-scene="NAME"> holds a still image; this script swaps in a live SVG.
    Plays only in view, honours reduced motion, "?mgstill" freezes each scene on its still frame. */
 (() => {
@@ -177,7 +177,7 @@
       el("rect", { x: 64, y: 52, width: 124, height: 42, rx: 21, fill: YEL, stroke: INK, "stroke-width": 2.5 }, svg);
       txt(svg, 126, 80, "Release", { "text-anchor": "middle", "font-size": 20, "font-weight": 700 });
       txt(svg, 896, 80, "17 Nov 2026", { "text-anchor": "end", "font-size": 20, "font-weight": 500, fill: MUTE });
-      txt(svg, 64, 214, "Munder Difflin", { "font-family": MONO, "font-size": 62, "font-weight": 700 });
+      txt(svg, 64, 214, "Minions", { "font-family": MONO, "font-size": 62, "font-weight": 700 });
       txt(svg, 64, 290, "0.5.10", { "font-family": MONO, "font-size": 62, "font-weight": 700 });
       el("path", { d: "M68 322 H250", stroke: YEL, "stroke-width": 14, "stroke-linecap": "round" }, svg);
       txt(svg, 64, 384, "Sleeping agents and the Cloud Office", { "font-size": 26, "font-weight": 500, fill: MUTE });

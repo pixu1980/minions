@@ -18,7 +18,7 @@
 
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Loop Engineering: Designing Agent Loops That Converge — Munder Difflin Blog</title>
+<title>Loop Engineering: Designing Agent Loops That Converge — Minions Blog</title>
 <meta name="description" content="Everyone engineers the prompt; almost nobody engineers the loop around it. Stop conditions, drain loops, retry with backoff, compaction cycles, breaker escalation, budgets, and human gates — the outer-loop mechanics that make an agent converge instead of run away." />
 <link rel="canonical" href="https://munderdiffl.in/blog/loop-engineering-for-ai-agents/" />
 
@@ -27,9 +27,9 @@
 <meta name="theme-color" content="#F5F2E8" />
 
 <!-- Open Graph -->
-<meta property="og:site_name" content="Munder Difflin Blog" />
+<meta property="og:site_name" content="Minions Blog" />
 <meta property="og:type" content="article" />
-<meta property="og:title" content="Loop Engineering: Designing Agent Loops That Converge — Munder Difflin Blog" />
+<meta property="og:title" content="Loop Engineering: Designing Agent Loops That Converge — Minions Blog" />
 <meta property="og:description" content="Everyone engineers the prompt; almost nobody engineers the loop around it. Stop conditions, drain loops, retry with backoff, compaction cycles, breaker escalation, budgets, and human gates — the outer-loop mechanics that make an agent converge instead of run away." />
 <meta property="og:url" content="https://munderdiffl.in/blog/loop-engineering-for-ai-agents/" />
 <meta property="og:image" content="https://munderdiffl.in/blog/assets/media/loop-engineering-for-ai-agents/hero.png" />
@@ -48,12 +48,12 @@
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Loop Engineering: Designing Agent Loops That Converge — Munder Difflin Blog" />
+<meta name="twitter:title" content="Loop Engineering: Designing Agent Loops That Converge — Minions Blog" />
 <meta name="twitter:description" content="Everyone engineers the prompt; almost nobody engineers the loop around it. Stop conditions, drain loops, retry with backoff, compaction cycles, breaker escalation, budgets, and human gates — the outer-loop mechanics that make an agent converge instead of run away." />
 <meta name="twitter:image" content="https://munderdiffl.in/blog/assets/media/loop-engineering-for-ai-agents/hero.png" />
 <meta name="twitter:image:alt" content="Illustration: Loop Engineering: Designing Agent Loops That Converge" />
 
-<link rel="alternate" type="application/atom+xml" title="Munder Difflin Blog" href="https://munderdiffl.in/blog/feed.xml" />
+<link rel="alternate" type="application/atom+xml" title="Minions Blog" href="https://munderdiffl.in/blog/feed.xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=JetBrains+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet" />
@@ -72,7 +72,7 @@
   "author": { "@type": "Person", "name": "Chaitanya Giri" },
   "publisher": {
     "@type": "Organization",
-    "name": "Munder Difflin",
+    "name": "Minions",
     "logo": { "@type": "ImageObject", "url": "https://munderdiffl.in/logo.png" }
   },
   "mainEntityOfPage": { "@type": "WebPage", "@id": "https://munderdiffl.in/blog/loop-engineering-for-ai-agents/" },
@@ -150,7 +150,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav" id="top">
   <div class="nav-in">
-    <a class="brand" href="https://munderdiffl.in/" aria-label="Munder Difflin home"><img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt=""><span>Munder Difflin</span></a>
+    <a class="brand" href="https://munderdiffl.in/" aria-label="Minions home"><img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt=""><span>Minions</span></a>
     <a class="brand-tag" href="/blog/">Blog</a>
     <nav class="nav-links" aria-label="Blog">
       <a href="/blog/">Latest</a>
@@ -267,18 +267,18 @@
         <section class="sec" aria-labelledby="the-outer-loop-toolbox">
           <p class="sec-n" aria-hidden="true" data-nosnippet><i>02</i><span class="who"><span class="pf" style="--hc:#FCE8F3"><img class="px" src="/blog/assets/corkboard/cast/pam.png" width="36" height="56" alt="" loading="lazy" decoding="async"></span>Pam</span></p>
           <h2 id="the-outer-loop-toolbox" tabindex="-1">The outer-loop toolbox <a class="anchor" href="#the-outer-loop-toolbox" aria-hidden="true">#</a></h2>
-<p>Here’s the toolbox as it actually exists in <a href="/">Munder Difflin</a>, where the design constraint is blunt: a floor of CLI agents has to run for days without a human babysitting it, and without melting.</p>
-<p><strong>Stop conditions.</strong> The naive stop condition is “the model stopped talking.” The engineered one checks state: is the task’s definition of done verified? In Munder Difflin, workers don’t self-certify — the GOD orchestrator reads results, adjudicates, and moves the board (see <a href="/blog/how-the-god-orchestrator-works/">how the GOD orchestrator works</a>).</p>
+<p>Here’s the toolbox as it actually exists in <a href="/">Minions</a>, where the design constraint is blunt: a floor of CLI agents has to run for days without a human babysitting it, and without melting.</p>
+<p><strong>Stop conditions.</strong> The naive stop condition is “the model stopped talking.” The engineered one checks state: is the task’s definition of done verified? In Minions, workers don’t self-certify — the GOD orchestrator reads results, adjudicates, and moves the board (see <a href="/blog/how-the-god-orchestrator-works/">how the GOD orchestrator works</a>).</p>
 <p><strong>Drain loops.</strong> The most useful outer-loop pattern in Claude Code is built on the Stop hook: when an agent tries to end its turn, the hook checks its mailbox — and if mail is waiting, it blocks the stop and continues the session with the next message as the prompt. The agent drains its queue instead of dying with a full inbox. Claude Code’s own hooks reference builds in the guardrail this pattern needs: a <code>stop_hook_active</code> flag, so a blocked stop can’t recurse into an infinite forced continuation. That’s loop engineering <em>inside</em> the primitive — one continuation per real stop, not a hall of mirrors.</p>
-<p><strong>Retry with backoff.</strong> Transient failures (rate limits, flaky network, a wedged terminal) deserve a retry; identical immediate retries deserve suspicion. Munder Difflin’s wake-reliability layer takes the same stance at floor scale: revive wedged terminals, catch up missed schedules, re-arm the message router — recover the <em>loop</em>, don’t just replay the failure. More in <a href="/blog/recovering-from-agent-failures/">recovering from agent failures</a>.</p>
-<p><strong>Compaction cycles.</strong> Long loops fill context windows, and a full window degrades every subsequent iteration. So compaction has to be part of the cycle, not an emergency. Munder Difflin runs a dedicated auto-compact maintenance schedule, decoupled from missions, and the floor even shows a <em>compacting</em> avatar state — because a maintenance pause that looks like a hang gets killed by nervous humans.</p>
-<p><strong>Breaker escalation: steer → constrain → stop.</strong> Binary kill switches are a bad fit for agents, because most divergence is recoverable. Munder Difflin’s circuit breaker is a ladder: first <em>steer</em> (a corrective nudge into the session), then <em>constrain</em> (tighten what the agent may do), then <em>stop</em> — triggered by looping, error storms, or a blown budget. Graduated response preserves the work that a hard kill would throw away.</p>
-<p><strong>No-progress detection.</strong> The breaker needs a tripwire, and “is it looping?” can’t be answered by asking the looper. External signals work: repeated near-identical actions, the same error N times, spend rising while verified state stays flat. There’s also a quieter failure — the <em>silent</em> stall — which Munder Difflin catches with a PTY-quiescence backstop: an agent pinned <code>working</code> but producing no output gets flipped back to idle, where the inbox-wake nudge can restart its drain loop.</p>
+<p><strong>Retry with backoff.</strong> Transient failures (rate limits, flaky network, a wedged terminal) deserve a retry; identical immediate retries deserve suspicion. Minions’s wake-reliability layer takes the same stance at floor scale: revive wedged terminals, catch up missed schedules, re-arm the message router — recover the <em>loop</em>, don’t just replay the failure. More in <a href="/blog/recovering-from-agent-failures/">recovering from agent failures</a>.</p>
+<p><strong>Compaction cycles.</strong> Long loops fill context windows, and a full window degrades every subsequent iteration. So compaction has to be part of the cycle, not an emergency. Minions runs a dedicated auto-compact maintenance schedule, decoupled from missions, and the floor even shows a <em>compacting</em> avatar state — because a maintenance pause that looks like a hang gets killed by nervous humans.</p>
+<p><strong>Breaker escalation: steer → constrain → stop.</strong> Binary kill switches are a bad fit for agents, because most divergence is recoverable. Minions’s circuit breaker is a ladder: first <em>steer</em> (a corrective nudge into the session), then <em>constrain</em> (tighten what the agent may do), then <em>stop</em> — triggered by looping, error storms, or a blown budget. Graduated response preserves the work that a hard kill would throw away.</p>
+<p><strong>No-progress detection.</strong> The breaker needs a tripwire, and “is it looping?” can’t be answered by asking the looper. External signals work: repeated near-identical actions, the same error N times, spend rising while verified state stays flat. There’s also a quieter failure — the <em>silent</em> stall — which Minions catches with a PTY-quiescence backstop: an agent pinned <code>working</code> but producing no output gets flipped back to idle, where the inbox-wake nudge can restart its drain loop.</p>
 <p><strong>Budgets as loop bounds.</strong> Per-agent token budgets, tracked live against real telemetry, are the guaranteed-termination clause. If every other signal misses, the loop still halts at a ceiling you set while calm.</p>
 <p><strong>Human gates as loop exits.</strong> The final exit isn’t a dead process; it’s a person. Spend, scope changes, and destructive operations escalate into an approvals queue rather than resolving inside the loop — the human is a designed exit condition, not an interrupt handler. That’s the heart of <a href="/blog/human-in-the-loop-approving-ai-agents/">human-in-the-loop agent design</a>.</p>
 <figure class="fig fig-inline"><img src="/blog/assets/media/loop-engineering-for-ai-agents/note-2.png" alt="Hand-drawn sketch from “Loop Engineering: Designing Agent Loops That Converge”" loading="lazy" decoding="async" /></figure>
 
-          <aside class="usecase" id="usecase" data-feature="team" data-variants="/blog/assets/corkboard/usecases.json" aria-label="Use case: Munder Difflin" data-nosnippet data-placement="inline" data-event="blog_ad_shown">
+          <aside class="usecase" id="usecase" data-feature="team" data-variants="/blog/assets/corkboard/usecases.json" aria-label="Use case: Minions" data-nosnippet data-placement="inline" data-event="blog_ad_shown">
   <span class="tape c t-ink"></span>
   <div class="uc-text">
     <p class="uc-k"><span class="chip c-guides">Use case</span><span id="ucKey">Team</span></p>
@@ -298,7 +298,7 @@
           <p class="sec-n" aria-hidden="true" data-nosnippet><i>03</i><span class="who"><span class="pf" style="--hc:#FFF3D2"><img class="px" src="/blog/assets/corkboard/cast/angela.png" width="36" height="56" alt="" loading="lazy" decoding="async"></span>Angela</span></p>
           <h2 id="the-bottom-line" tabindex="-1">The bottom line <a class="anchor" href="#the-bottom-line" aria-hidden="true">#</a></h2>
 <p>The model gives you the inner loop; the outer loop is the product. Verified stop conditions, drain loops with anti-recursion guards, backoff, scheduled compaction, a breaker ladder, progress tripwires, budget bounds, and human exits — stacked together, they’re why a floor of agents can run for days and converge on finished work instead of a bill.</p>
-<p>Munder Difflin ships this outer loop as a free, MIT-licensed, local-first desktop app for the agent CLIs you already run. <a href="https://github.com/chaitanyagiri/munder-difflin/releases/latest">Download it</a>, and if the loop-nerdery resonates, a <a href="https://github.com/chaitanyagiri/munder-difflin">GitHub star</a> helps more people find it.</p>
+<p>Minions ships this outer loop as a free, MIT-licensed, local-first desktop app for the agent CLIs you already run. <a href="https://github.com/chaitanyagiri/munder-difflin/releases/latest">Download it</a>, and if the loop-nerdery resonates, a <a href="https://github.com/chaitanyagiri/munder-difflin">GitHub star</a> helps more people find it.</p>
 
         </section>
         <section class="sec" aria-labelledby="faq">
@@ -366,13 +366,13 @@
   <div class="foot-cast" aria-hidden="true"><img class="px" src="/blog/assets/corkboard/cast/jim-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/pam-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/dwight-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/angela-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/kevin-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/oscar-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/stanley-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/phyllis-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/toby-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"></div>
   <div class="foot-in">
     <div>
-      <a class="brand" href="https://munderdiffl.in/"><img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt="" loading="lazy">Munder Difflin</a>
+      <a class="brand" href="https://munderdiffl.in/"><img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt="" loading="lazy">Minions</a>
       <p>Guides, comparisons and pricing for AI agents and coding tools such as Claude Code, Codex and Cursor, each checked and dated.</p>
     </div>
     <div><h2>Blog</h2><ul><li><a href="/blog/">Latest</a></li><li><a href="/blog/topics/">Topics</a></li><li><a href="/blog/about/">About</a></li><li><a href="https://munderdiffl.in/blog/feed.xml">RSS</a></li></ul></div>
-    <div><h2>Munder Difflin</h2><ul><li><a href="https://munderdiffl.in/">munderdiffl.in</a></li><li><a href="https://harnessmd.com/download" data-dl data-event="download_clicked" data-placement="footer">Download</a></li><li><a href="https://github.com/chaitanyagiri/munder-difflin">GitHub</a></li></ul></div>
+    <div><h2>Minions</h2><ul><li><a href="https://munderdiffl.in/">munderdiffl.in</a></li><li><a href="https://harnessmd.com/download" data-dl data-event="download_clicked" data-placement="footer">Download</a></li><li><a href="https://github.com/chaitanyagiri/munder-difflin">GitHub</a></li></ul></div>
   </div>
-  <p class="foot-meta">&copy; 2026 Munder Difflin</p>
+  <p class="foot-meta">&copy; 2026 Minions</p>
 </footer>
 
 <script>
@@ -405,18 +405,18 @@
 
 <script defer src="/blog/assets/corkboard/blog.js"></script>
 <!-- the pop up: end of body, outside the article; minimise only -->
-<aside class="mdad" id="mdad" aria-label="Munder Difflin" data-nosnippet data-state="hidden">
+<aside class="mdad" id="mdad" aria-label="Minions" data-nosnippet data-state="hidden">
   <div class="ad-card" id="adCard" data-event="blog_ad_shown" data-placement="popup" tabindex="-1">
     <span class="tape c t-pink"></span>
     <button class="ad-grab" type="button" aria-label="Minimise" data-event="blog_ad_minimised" data-placement="popup"><span></span></button>
     <div class="ad-scroll">
       <div class="ad-top">
-        <img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt=""><b>Munder Difflin</b>
+        <img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt=""><b>Minions</b>
         <button class="ad-x" type="button" id="adMin" aria-label="Minimise" data-event="blog_ad_minimised" data-placement="popup"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></button>
       </div>
       <div class="ad-body">
         <p class="ad-h">Coolest app to use agents</p>
-        <p class="ad-line">Munder Difflin is <a href="https://harnessmd.com/download" data-event="download_clicked" data-placement="popup">free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer</a>.</p>
+        <p class="ad-line">Minions is <a href="https://harnessmd.com/download" data-event="download_clicked" data-placement="popup">free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer</a>.</p>
         <div class="ad-pts" role="tablist" aria-label="What you get" aria-orientation="horizontal">
           <button class="pt" type="button" role="tab" id="adPt0" aria-selected="true" aria-controls="adPanel" data-i="0" data-id="remote" data-kind="px" data-end="21.98" data-sec="remote" data-event="blog_ad_feature" data-placement="popup"><span class="nm">Remote office</span><span class="plan" data-plan="Pro">Pro</span><i></i></button>
           <button class="pt" type="button" role="tab" id="adPt1" aria-selected="false" aria-controls="adPanel" tabindex="-1" data-i="1" data-id="phoneline" data-kind="px" data-end="12.48" data-sec="hooks" data-event="blog_ad_feature" data-placement="popup"><span class="nm">Webhooks</span><span class="plan" data-plan="Pro">Pro</span><i></i></button>
@@ -425,7 +425,7 @@
           <button class="pt" type="button" role="tab" id="adPt4" aria-selected="false" aria-controls="adPanel" tabindex="-1" data-i="4" data-id="sims" data-kind="video" data-end="19.17" data-sec="themes" data-event="blog_ad_feature" data-placement="popup"><span class="nm">Simulations</span><span class="plan" data-plan="Free">Free</span><i></i></button>
         </div>
         <div class="ad-panel" id="adPanel" role="tabpanel" aria-labelledby="adPt0">
-          <div class="ad-stage" id="adStage"><img class="pp on" data-src="/art/posters/remote.webp" width="2080" height="1300" alt="You leave your laptop working, ask Claude on your phone what you were working on, and hand the next task back to your office." decoding="async"><img class="pp" data-src="/art/posters/phoneline.webp" width="2080" height="1300" alt="Your office&#39;s phone line rings with Zapier, GitHub, your own code, Linear and Telegram, day and night, and an agent goes to work on your laptop while you watch TV." decoding="async"><img class="pp" data-src="/art/posters/cloud.webp" width="2080" height="1300" alt="Agents step out of your laptop and ride a glass lift up to Cloud Munder Difflin. Your battery dies and you close the lid, but the cloud office keeps working and replies on your phone." decoding="async"><img class="pp" data-src="/art/posters/teams.webp" width="2200" height="1000" alt="Three laptops on a desk, Your Munder Difflin, Sam’s and Alex’s, pass messages while you, Sam and Alex relax on a beach." decoding="async"><img class="pp" data-src="/media/sim-switch-poster.webp" width="1600" height="1000" alt="Recorded in the app: the Simulation menu switches the same team between Munder Difflin, the Off-white House, One Fragment, Star Hike, Hurry Porter and South of Market, then to the dark theme." decoding="async"><iframe class="pf" title="" tabindex="-1" aria-hidden="true"></iframe>
+          <div class="ad-stage" id="adStage"><img class="pp on" data-src="/art/posters/remote.webp" width="2080" height="1300" alt="You leave your laptop working, ask Claude on your phone what you were working on, and hand the next task back to your office." decoding="async"><img class="pp" data-src="/art/posters/phoneline.webp" width="2080" height="1300" alt="Your office&#39;s phone line rings with Zapier, GitHub, your own code, Linear and Telegram, day and night, and an agent goes to work on your laptop while you watch TV." decoding="async"><img class="pp" data-src="/art/posters/cloud.webp" width="2080" height="1300" alt="Agents step out of your laptop and ride a glass lift up to Cloud Minions. Your battery dies and you close the lid, but the cloud office keeps working and replies on your phone." decoding="async"><img class="pp" data-src="/art/posters/teams.webp" width="2200" height="1000" alt="Three laptops on a desk, Your Minions, Sam’s and Alex’s, pass messages while you, Sam and Alex relax on a beach." decoding="async"><img class="pp" data-src="/media/sim-switch-poster.webp" width="1600" height="1000" alt="Recorded in the app: the Simulation menu switches the same team between Minions, the Off-white House, One Fragment, Star Hike, Hurry Porter and South of Market, then to the dark theme." decoding="async"><iframe class="pf" title="" tabindex="-1" aria-hidden="true"></iframe>
             <video class="pv" muted playsinline preload="none" width="1600" height="1000" tabindex="-1" aria-hidden="true"></video>
           </div>
           <div class="ad-feats">
@@ -452,7 +452,7 @@
           <div class="ad-feat" hidden>
             <p class="ad-ft"><span class="plan" data-plan="Free">Free</span><b>Build custom simulations for your agents.</b></p>
             <p class="ad-fl">Pick a world for your team, or say what you want and an agent builds it.</p>
-            <ul class="ad-fp"><li><b>Pick a world</b>Munder Difflin, Star Hike, One Fragment, Hurry Porter, South of Market and more.</li><li><b>Create your own</b>Say what you want and an agent builds it on a copy. Nothing changes until you save.</li><li><b>Edit or import</b>Every simulation has an Edit button, and you can bring in one that someone else made.</li><li><b>No tokens to run</b>Simulations do not use tokens. Once designed, they play on their own.</li></ul>
+            <ul class="ad-fp"><li><b>Pick a world</b>Minions, Star Hike, One Fragment, Hurry Porter, South of Market and more.</li><li><b>Create your own</b>Say what you want and an agent builds it on a copy. Nothing changes until you save.</li><li><b>Edit or import</b>Every simulation has an Edit button, and you can bring in one that someone else made.</li><li><b>No tokens to run</b>Simulations do not use tokens. Once designed, they play on their own.</li></ul>
           </div>
           </div>
         </div>

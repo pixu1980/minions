@@ -221,7 +221,7 @@
     dur: 9.6, still: 9.6,
     build(svg, api) {
       const CAB = [["Claude", "plan"], ["Team of", "agents"], ["ChatGPT", "plan"], ["Any", "model"], ["Qwen", "models"]];
-      const PICK = ["Claude Code", "Munder Difflin", "Codex CLI", "OpenCode", "Qwen Code"];
+      const PICK = ["Claude Code", "Minions", "Codex CLI", "OpenCode", "Qwen Code"];
       const SCL = 1.12, CY = 448;
       const cy = (x) => 132 + 50 * (1 - ((x - 400) / 560) ** 2);
       const wrap = (x) => ((((x + 80) % 800) + 800) % 800) - 80;
@@ -371,7 +371,7 @@
       const tree = el("path", { d: `M${X} 85 H${X - 18}` + [0, 1, 2, 3, 4].map((i) => ` V${Y(i) + 21} H${X} H${X - 18}`).join(""), fill: "none", stroke: INK, "stroke-width": 2.5, "stroke-linecap": "round", "stroke-linejoin": "round", pathLength: 1, "stroke-dasharray": "1 1" }, svg);
       const cop = tile(64, "Copilot CLI", SOFT);
       const cols = [SKY, YEL, BLUE, MINT, LIL];
-      const tiles = ["Claude Code", "Munder Difflin", "Codex CLI", "OpenCode", "Qwen Code"].map((s, i) => tile(Y(i), s, cols[i]));
+      const tiles = ["Claude Code", "Minions", "Codex CLI", "OpenCode", "Qwen Code"].map((s, i) => tile(Y(i), s, cols[i]));
       return (t) => {
         const pk = ob(seg(t, 0.1, 0.55)); pill.setAttribute("transform", `translate(56 105) scale(${Math.max(0.001, pk)}) translate(-56 -105)`); op(pill, pk * 3);
         [t1, t2].forEach((n, i) => { const k = oc(seg(t, 0.25 + 0.1 * i, 0.85 + 0.1 * i)); n.setAttribute("transform", `translate(0 ${24 * (1 - k)})`); op(n, k); });

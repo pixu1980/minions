@@ -1,6 +1,6 @@
 ---
 title: "Treating a Hire Manifest as Untrusted Input"
-description: "A shareable agent-config manifest is attacker input. How Munder Difflin's import pipeline stays inert: no auto-spawn, default-deny flags, and an SSRF-safe bounded fetch."
+description: "A shareable agent-config manifest is attacker input. How Minions' import pipeline stays inert: no auto-spawn, default-deny flags, and an SSRF-safe bounded fetch."
 date: 2026-06-15
 category: internals
 categoryLabel: Internals
@@ -13,7 +13,7 @@ author:
   initials: CG
 faq:
   - q: "Why is a shareable agent-config file a security problem?"
-    a: "Because importing one is the same trust event as opening any link or downloading any file: the bytes are attacker-controlled. A 'hire' manifest is a JSON document you get by clicking a munderdifflin:// link or saving a file someone sent you. If any field in it can influence what process runs, what flags get passed, or what URL the app fetches, then a manifest is no longer data — it's an action an attacker triggers on your machine. So the import pipeline is built as a security boundary, not a convenience."
+    a: "Because importing one is the same trust event as opening any link or downloading any file: the bytes are attacker-controlled. A 'hire' manifest is a JSON document you get by clicking a minions:// link or saving a file someone sent you. If any field in it can influence what process runs, what flags get passed, or what URL the app fetches, then a manifest is no longer data — it's an action an attacker triggers on your machine. So the import pipeline is built as a security boundary, not a convenience."
   - q: "Can importing a hire manifest spawn an agent on its own?"
     a: "No. Import only pre-fills the Add-Agent modal behind an 'imported' banner. The agent spawns solely when the human clicks submit in that modal. There is no code path that spawns on import — the manifest is data that proposes a configuration; the human is always the spawn gate."
   - q: "Can a manifest choose what program runs?"
@@ -28,7 +28,7 @@ faq:
 
 <div class="callout tldr"><span class="ic">TL;DR</span><p>In v0.2.8 we shipped <strong>shareable hires</strong> — JSON manifests that configure an agent role and travel by link. A manifest is <strong>attacker-controlled input</strong> (you click a link, you download a file), so the import pipeline is a <strong>security boundary</strong>. The defenses: <strong>import never spawns</strong> (it only pre-fills a modal the human submits); <strong>no executable field</strong> (the binary comes from your own provider presets, <code>custom</code> is rejected); a <strong>default-deny flag allowlist</strong> (allowlist &gt; denylist for hostile input); strict charset validation on every stringly-typed field <em>plus</em> a hardened <code>cmd.exe</code> quoter at the sink; and an <strong>SSRF-safe, bounded fetch</strong> that re-validates every redirect hop and caps the body at 64 KB. Validate at the boundary <em>and</em> quote at the sink — defense in depth, both layers.</p></div>
 
-A shareable hire is a nice feature with a sharp edge. You see a link — `munderdifflin://hire?src=https://gallery.example/pr-reviewer.json` — you click it, and the Add-Agent modal opens pre-filled with a tidy "PR Reviewer" role: a sprite, a model, a goal, a couple of flags. One more click and it's on your office floor. The convenience is the whole point. The problem is that everything in that manifest came from *someone else*.
+A shareable hire is a nice feature with a sharp edge. You see a link — `minions://hire?src=https://gallery.example/pr-reviewer.json` — you click it, and the Add-Agent modal opens pre-filled with a tidy "PR Reviewer" role: a sprite, a model, a goal, a couple of flags. One more click and it's on your office floor. The convenience is the whole point. The problem is that everything in that manifest came from *someone else*.
 
 That makes a hire manifest the same category of thing as a downloaded file or a clicked URL: **attacker-controlled input**. Nobody audits a JSON file before importing it any more than they read a `.dmg` before opening it. So the import pipeline can't treat the manifest as a trusted config object. It has to treat it as hostile bytes and prove, field by field, that nothing in it can turn into an *action* on your machine. This post is the threat model and the defense-in-depth that came out of a two-round security review — including one HIGH-severity bug that turned a clicked link into arbitrary code execution on Windows.
 
@@ -51,7 +51,7 @@ A "hire" is a JSON manifest tagged `munder-difflin/hire@1`. The interesting fiel
 }
 ```
 
-`provider` must be one of `claude` | `antigravity` | `codex`. There are two ways a manifest gets in: a `munderdifflin://hire?src=<https-url>` deep link, which the Electron **main** process fetches and validates, and a plain local-file import. Both paths funnel into **one** validator (`src/shared/hire.ts`) and end at the same place: the Add-Agent modal, pre-filled.
+`provider` must be one of `claude` | `antigravity` | `codex`. There are two ways a manifest gets in: a `minions://hire?src=<https-url>` deep link, which the Electron **main** process fetches and validates, and a plain local-file import. Both paths funnel into **one** validator (`src/shared/hire.ts`) and end at the same place: the Add-Agent modal, pre-filled.
 
 The single most important property of the whole design falls out of that last sentence.
 
@@ -85,7 +85,7 @@ No whitespace, so the spawn logic passed it through unquoted. On macOS and Linux
 claude --model x & calc
 ```
 
-`cmd.exe` reads `&` as a command separator. It runs `claude --model x`, then runs `calc`. One clicked `munderdifflin://hire` link → arbitrary code execution.
+`cmd.exe` reads `&` as a command separator. It runs `claude --model x`, then runs `calc`. One clicked `minions://hire` link → arbitrary code execution.
 
 This is the classic failure mode for untrusted input, and worth naming precisely: **untrusted JSON is supposed to stay inert, but a stringly-typed field leaked out of the data plane and into a shell.** `commandFlags` got the scrutiny because it *looked* dangerous; `model` looked like a harmless label, so it was only length-checked — and a label that reaches a command line is not a label, it's an argument, and on Windows an argument that reaches `cmd.exe` is potentially a command.
 
@@ -126,7 +126,7 @@ The general principle is worth stating plainly: **for attacker-controlled input,
 
 ## SSRF-safe, bounded fetch
 
-The deep link `munderdifflin://hire?src=<url>` hands the app a URL it will fetch from the **main** process — which has the network and the OS at its disposal. A naive fetch here is a classic server-side request forgery (SSRF) primitive: a remote page tells *your* app to make a request *you* didn't intend. The transport (`src/main/hire.ts`) is hardened on three axes, each of which started out wrong in the first cut.
+The deep link `minions://hire?src=<url>` hands the app a URL it will fetch from the **main** process — which has the network and the OS at its disposal. A naive fetch here is a classic server-side request forgery (SSRF) primitive: a remote page tells *your* app to make a request *you* didn't intend. The transport (`src/main/hire.ts`) is hardened on three axes, each of which started out wrong in the first cut.
 
 ### https-only, with a loopback carve-out
 

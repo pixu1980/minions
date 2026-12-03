@@ -125,8 +125,8 @@ Both use events such as `PreToolUse` and `Stop`, three levels of event, matcher 
 
 Our [Claude Code hooks guide](/blog/claude-code-hooks-explained/) covers the other side, and [how to install Codex CLI](/blog/how-to-install-codex-cli/) gets Codex ready.
 
-## Where does Munder Difflin fit?
+## Where does Minions fit?
 
-We think it fits if you run Codex next to Claude Code or Gemini CLI. [Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Its [README](https://github.com/HarnessMD/munder-difflin), read 2 Dec 2026, says of engines: "Each agent picks its own, so one office can mix them." The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
+We think it fits if you run Codex next to Claude Code or Gemini CLI. [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Its [README](https://github.com/HarnessMD/munder-difflin), read 2 Dec 2026, says of engines: "Each agent picks its own, so one office can mix them." The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
 
 <link rel="stylesheet" href="/blog/assets/media/codex-hooks/motion.css"><script defer src="/blog/assets/media/codex-hooks/motion.js"></script>

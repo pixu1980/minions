@@ -128,6 +128,6 @@ the same progression with the orchestration layer in view.
 
 ---
 
-When the checklist starts feeling like a second job, that's what a [multi-agent harness](https://munderdiffl.in/#what) like Munder Difflin automates: roles,
+When the checklist starts feeling like a second job, that's what a [multi-agent harness](https://munderdiffl.in/#what) like Minions automates: roles,
 isolated agents, shared memory, and a single committer, all on your own machine.
-[Download Munder Difflin](https://munderdiffl.in/#install) — it's free and open source.
+[Download Minions](https://munderdiffl.in/#install) — it's free and open source.

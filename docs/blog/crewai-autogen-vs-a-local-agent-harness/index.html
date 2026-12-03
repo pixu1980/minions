@@ -18,7 +18,7 @@
 
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>CrewAI and AutoGen vs a Local Agent Harness: Framework or App? — Munder Difflin Blog</title>
+<title>CrewAI and AutoGen vs a Local Agent Harness: Framework or App? — Minions Blog</title>
 <meta name="description" content="CrewAI, AutoGen (now Microsoft Agent Framework), and LangGraph are frameworks — Python you write to build your own agent system. A multi-agent harness is an app you download that runs a team on your repos today. Here&#39;s how to tell which one you actually need." />
 <link rel="canonical" href="https://munderdiffl.in/blog/crewai-autogen-vs-a-local-agent-harness/" />
 
@@ -27,9 +27,9 @@
 <meta name="theme-color" content="#F5F2E8" />
 
 <!-- Open Graph -->
-<meta property="og:site_name" content="Munder Difflin Blog" />
+<meta property="og:site_name" content="Minions Blog" />
 <meta property="og:type" content="article" />
-<meta property="og:title" content="CrewAI and AutoGen vs a Local Agent Harness: Framework or App? — Munder Difflin Blog" />
+<meta property="og:title" content="CrewAI and AutoGen vs a Local Agent Harness: Framework or App? — Minions Blog" />
 <meta property="og:description" content="CrewAI, AutoGen (now Microsoft Agent Framework), and LangGraph are frameworks — Python you write to build your own agent system. A multi-agent harness is an app you download that runs a team on your repos today. Here&#39;s how to tell which one you actually need." />
 <meta property="og:url" content="https://munderdiffl.in/blog/crewai-autogen-vs-a-local-agent-harness/" />
 <meta property="og:image" content="https://munderdiffl.in/blog/assets/media/crewai-autogen-vs-a-local-agent-harness/hero.png" />
@@ -48,12 +48,12 @@
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="CrewAI and AutoGen vs a Local Agent Harness: Framework or App? — Munder Difflin Blog" />
+<meta name="twitter:title" content="CrewAI and AutoGen vs a Local Agent Harness: Framework or App? — Minions Blog" />
 <meta name="twitter:description" content="CrewAI, AutoGen (now Microsoft Agent Framework), and LangGraph are frameworks — Python you write to build your own agent system. A multi-agent harness is an app you download that runs a team on your repos today. Here&#39;s how to tell which one you actually need." />
 <meta name="twitter:image" content="https://munderdiffl.in/blog/assets/media/crewai-autogen-vs-a-local-agent-harness/hero.png" />
 <meta name="twitter:image:alt" content="Illustration: CrewAI and AutoGen vs a Local Agent Harness: Framework or App?" />
 
-<link rel="alternate" type="application/atom+xml" title="Munder Difflin Blog" href="https://munderdiffl.in/blog/feed.xml" />
+<link rel="alternate" type="application/atom+xml" title="Minions Blog" href="https://munderdiffl.in/blog/feed.xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=JetBrains+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet" />
@@ -72,7 +72,7 @@
   "author": { "@type": "Person", "name": "Chaitanya Giri" },
   "publisher": {
     "@type": "Organization",
-    "name": "Munder Difflin",
+    "name": "Minions",
     "logo": { "@type": "ImageObject", "url": "https://munderdiffl.in/logo.png" }
   },
   "mainEntityOfPage": { "@type": "WebPage", "@id": "https://munderdiffl.in/blog/crewai-autogen-vs-a-local-agent-harness/" },
@@ -102,9 +102,9 @@
     { "@type": "Question", "name": "What's the difference between a multi-agent framework and a multi-agent harness?", "acceptedAnswer": { "@type": "Answer", "text": "A framework is a library — CrewAI, Microsoft Agent Framework, and LangGraph are Python (and .NET/JS) packages you import to build your own agent system, which means you also build the UI, guardrails, memory, and triggers around it. A harness is a finished application: you download it, point it at your repos, and a coordinated team of agents runs with orchestration, approvals, budgets, and memory already built in. Same underlying idea, opposite division of labor." } },
     { "@type": "Question", "name": "Is CrewAI free and open source?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The CrewAI Python framework is MIT-licensed and open source, with agents organized into Crews (autonomous role-based teams) and Flows (event-driven workflows with precise control). You bring an LLM API key — OpenAI by default, with local models via Ollama supported — and CrewAI also sells an enterprise platform (AMP) for managed deployment, observability, and governance." } },
     { "@type": "Question", "name": "What happened to Microsoft AutoGen?", "acceptedAnswer": { "@type": "Answer", "text": "Microsoft merged AutoGen with Semantic Kernel into the Microsoft Agent Framework, which reached its production-ready 1.0 release in April 2026 for Python and .NET. AutoGen and Semantic Kernel are now in maintenance mode — bug fixes and security patches, but new feature work happens in Agent Framework. It combines AutoGen's agent abstractions with Semantic Kernel's enterprise features plus graph-based workflows." } },
-    { "@type": "Question", "name": "Do frameworks like CrewAI or LangGraph require API keys?", "acceptedAnswer": { "@type": "Answer", "text": "Generally yes — they call model provider APIs directly, so you supply keys (or point at a local model server). A harness like Munder Difflin instead drives the agent CLIs you already run — Claude Code, Codex, Copilot CLI and others — so it can ride the subscriptions you already pay for, with BYO keys and local LLMs as options rather than requirements." } },
+    { "@type": "Question", "name": "Do frameworks like CrewAI or LangGraph require API keys?", "acceptedAnswer": { "@type": "Answer", "text": "Generally yes — they call model provider APIs directly, so you supply keys (or point at a local model server). A harness like Minions instead drives the agent CLIs you already run — Claude Code, Codex, Copilot CLI and others — so it can ride the subscriptions you already pay for, with BYO keys and local LLMs as options rather than requirements." } },
     { "@type": "Question", "name": "When should I pick a framework instead of a harness?", "acceptedAnswer": { "@type": "Answer", "text": "Pick a framework when the agent system is a component of your product: a support pipeline inside your SaaS, a document-processing workflow, anything that needs custom logic, your own deployment, and tight integration with your stack. CrewAI, Agent Framework, and LangGraph are excellent at exactly that. Pick a harness when the goal is a team of coding agents working your repos today, with no code to write." } },
-    { "@type": "Question", "name": "Is Munder Difflin a framework I can import into my own app?", "acceptedAnswer": { "@type": "Answer", "text": "No. It's a local-first, MIT-licensed Electron desktop app for macOS, Windows, and Linux — the harness itself is the product. You download it, spawn agents that run as real CLI processes in isolated git worktrees, and a GOD orchestrator routes work between them while you watch, with approvals, budgets, a circuit breaker, and shared memory already wired in." } }
+    { "@type": "Question", "name": "Is Minions a framework I can import into my own app?", "acceptedAnswer": { "@type": "Answer", "text": "No. It's a local-first, MIT-licensed Electron desktop app for macOS, Windows, and Linux — the harness itself is the product. You download it, spawn agents that run as real CLI processes in isolated git worktrees, and a GOD orchestrator routes work between them while you watch, with approvals, budgets, a circuit breaker, and shared memory already wired in." } }
     
   ]
 }
@@ -150,7 +150,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav" id="top">
   <div class="nav-in">
-    <a class="brand" href="https://munderdiffl.in/" aria-label="Munder Difflin home"><img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt=""><span>Munder Difflin</span></a>
+    <a class="brand" href="https://munderdiffl.in/" aria-label="Minions home"><img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt=""><span>Minions</span></a>
     <a class="brand-tag" href="/blog/">Blog</a>
     <nav class="nav-links" aria-label="Blog">
       <a href="/blog/">Latest</a>
@@ -202,7 +202,7 @@
     <div class="band-in">
       <div class="answer">
         <p class="lbl">The short answer</p>
-        <div class="a long"><p><strong>CrewAI, AutoGen (now Microsoft Agent Framework), and LangGraph are frameworks</strong> — Python you import to <em>build</em> a multi-agent system, which means you also build the UI, guardrails, memory, and triggers yourself. <strong>A multi-agent harness is the finished app</strong>: Munder Difflin is a free, local-first desktop app that drives the agent CLIs you already have — Claude Code, Codex, Copilot CLI — as a coordinated team, with an orchestrator, approval gates, budgets, and shared memory built in. <strong>Frameworks win when agents are a component of your product. A harness wins when you want a team working your repos today, with no code.</strong></p></div>
+        <div class="a long"><p><strong>CrewAI, AutoGen (now Microsoft Agent Framework), and LangGraph are frameworks</strong> — Python you import to <em>build</em> a multi-agent system, which means you also build the UI, guardrails, memory, and triggers yourself. <strong>A multi-agent harness is the finished app</strong>: Minions is a free, local-first desktop app that drives the agent CLIs you already have — Claude Code, Codex, Copilot CLI — as a coordinated team, with an orchestrator, approval gates, budgets, and shared memory built in. <strong>Frameworks win when agents are a component of your product. A harness wins when you want a team working your repos today, with no code.</strong></p></div>
         <p class="checked"><span class="dot" aria-hidden="true"></span>Published <time datetime="2026-07-03">3 Jul 2026</time></p>
       </div>
     </div>
@@ -249,7 +249,7 @@
 
         
 <p>“Which multi-agent framework should I use?” is usually the wrong first question. The right first question is: <strong>are you building an agent system, or do you want to use one?</strong></p>
-<p>Those are different jobs, and the tools for them belong to different categories. CrewAI, Microsoft’s Agent Framework, and LangGraph sit in one; a multi-agent harness like Munder Difflin sits in the other. This post draws the line honestly, because both sides of it are good at what they’re for.</p>
+<p>Those are different jobs, and the tools for them belong to different categories. CrewAI, Microsoft’s Agent Framework, and LangGraph sit in one; a multi-agent harness like Minions sits in the other. This post draws the line honestly, because both sides of it are good at what they’re for.</p>
 
         <section class="sec" aria-labelledby="what-the-frameworks-actually-are">
           <p class="sec-n" aria-hidden="true" data-nosnippet><i>01</i><span class="who"><span class="pf" style="--hc:#E7F1FA"><img class="px" src="/blog/assets/corkboard/cast/oscar.png" width="36" height="56" alt="" loading="lazy" decoding="async"></span>Oscar</span></p>
@@ -274,7 +274,7 @@
 </ul>
 <p>Frameworks are adding pieces of this (LangGraph’s interrupts, CrewAI’s memory and tracing, Agent Framework’s telemetry), and their commercial platforms sell more of it. But the assembled, running system is still your project. That’s a great deal if the agent system <em>is</em> your product. It’s a terrible deal if what you wanted was help with your repos this afternoon.</p>
 
-          <aside class="usecase" id="usecase" data-feature="subscriptions" data-variants="/blog/assets/corkboard/usecases.json" aria-label="Use case: Munder Difflin" data-nosnippet data-placement="inline" data-event="blog_ad_shown">
+          <aside class="usecase" id="usecase" data-feature="subscriptions" data-variants="/blog/assets/corkboard/usecases.json" aria-label="Use case: Minions" data-nosnippet data-placement="inline" data-event="blog_ad_shown">
   <span class="tape c t-ink"></span>
   <div class="uc-text">
     <p class="uc-k"><span class="chip c-guides">Use case</span><span id="ucKey">Subscriptions</span></p>
@@ -293,9 +293,9 @@
         <section class="sec" aria-labelledby="what-a-harness-is-instead">
           <p class="sec-n" aria-hidden="true" data-nosnippet><i>03</i><span class="who"><span class="pf" style="--hc:#FFF3D2"><img class="px" src="/blog/assets/corkboard/cast/angela.png" width="36" height="56" alt="" loading="lazy" decoding="async"></span>Angela</span></p>
           <h2 id="what-a-harness-is-instead" tabindex="-1">What a harness is instead <a class="anchor" href="#what-a-harness-is-instead" aria-hidden="true">#</a></h2>
-<p>A <a href="/blog/what-is-a-multi-agent-harness/">multi-agent harness</a> is the other answer: the system, already assembled, as an app. Munder Difflin is a free, MIT-licensed, local-first desktop app (macOS/Windows/Linux) where every agent is a <strong>real CLI process</strong> — Claude Code, OpenAI Codex, Antigravity, OpenCode, Crush, pi.dev, GitHub Copilot CLI — running in its own pseudo-terminal and its own isolated git worktree. A <a href="/blog/how-the-god-orchestrator-works/">GOD orchestrator</a> routes work between them; agents share long-term memory; triggers include typing, Slack, webhooks, schedules, and voice.</p>
+<p>A <a href="/blog/what-is-a-multi-agent-harness/">multi-agent harness</a> is the other answer: the system, already assembled, as an app. Minions is a free, MIT-licensed, local-first desktop app (macOS/Windows/Linux) where every agent is a <strong>real CLI process</strong> — Claude Code, OpenAI Codex, Antigravity, OpenCode, Crush, pi.dev, GitHub Copilot CLI — running in its own pseudo-terminal and its own isolated git worktree. A <a href="/blog/how-the-god-orchestrator-works/">GOD orchestrator</a> routes work between them; agents share long-term memory; triggers include typing, Slack, webhooks, schedules, and voice.</p>
 <p>The pieces you’d have built around a framework are already there: <a href="/blog/human-in-the-loop-approving-ai-agents/">human approval gates</a> on spend, scope, and destructive ops; a circuit breaker with a steer → constrain → stop ladder; per-agent token budgets; OpenTelemetry observability; a Command Center with a kanban board and live fleet monitoring. And because it drives CLIs rather than calling model APIs, it rides the <strong>subscriptions you already pay for</strong> — no mandatory API key, with BYO keys and local LLMs as options.</p>
-<p>The honest flip side: you can’t <code>import</code> Munder Difflin into your SaaS. It won’t run your custom document pipeline inside your product. It’s an app for a specific job — a team of agents working your repositories, visible on one screen — not a toolkit for arbitrary agent systems. Server based meta harnesses such as Databricks’ Omnigent sit in between, which our <a href="/blog/omniagent-alternatives/">OmniAgent alternatives</a> post covers.</p>
+<p>The honest flip side: you can’t <code>import</code> Minions into your SaaS. It won’t run your custom document pipeline inside your product. It’s an app for a specific job — a team of agents working your repositories, visible on one screen — not a toolkit for arbitrary agent systems. Server based meta harnesses such as Databricks’ Omnigent sit in between, which our <a href="/blog/omniagent-alternatives/">OmniAgent alternatives</a> post covers.</p>
 <figure class="fig fig-inline"><img src="/blog/assets/media/crewai-autogen-vs-a-local-agent-harness/note-2.png" alt="Hand-drawn sketch from “CrewAI and AutoGen vs a Local Agent Harness: Framework or App?”" loading="lazy" decoding="async" /></figure>
 
         </section>
@@ -308,7 +308,7 @@
 <li>You need custom orchestration logic, your own deployment story, or deep integration with your stack (Azure, LangSmith, your data layer).</li>
 <li>You have engineering time to build and maintain the surrounding harness, and that investment pays off because the system is core to your business.</li>
 </ul>
-<p><strong>Choose a harness (Munder Difflin) when:</strong></p>
+<p><strong>Choose a harness (Minions) when:</strong></p>
 <ul>
 <li>The goal is “a team working my repos today” — coding, reviewing, fixing issues — with zero glue code.</li>
 <li>You want guardrails, memory, isolation, and a UI on day one, not as a Q3 project.</li>
@@ -320,7 +320,7 @@
         <section class="sec" aria-labelledby="try-the-harness-side-in-five-minutes">
           <p class="sec-n" aria-hidden="true" data-nosnippet><i>05</i><span class="who"><span class="pf" style="--hc:#ECE7F8"><img class="px" src="/blog/assets/corkboard/cast/jim.png" width="36" height="56" alt="" loading="lazy" decoding="async"></span>Jim</span></p>
           <h2 id="try-the-harness-side-in-five-minutes" tabindex="-1">Try the harness side in five minutes <a class="anchor" href="#try-the-harness-side-in-five-minutes" aria-hidden="true">#</a></h2>
-<p>If your answer was “I just want the team,” that’s the job Munder Difflin exists for. <a href="https://github.com/chaitanyagiri/munder-difflin/releases/latest">Download the latest release</a> — free, open source, local-first — and if it earns it, <a href="https://github.com/chaitanyagiri/munder-difflin">a GitHub star</a> helps more people find it.</p>
+<p>If your answer was “I just want the team,” that’s the job Minions exists for. <a href="https://github.com/chaitanyagiri/munder-difflin/releases/latest">Download the latest release</a> — free, open source, local-first — and if it earns it, <a href="https://github.com/chaitanyagiri/munder-difflin">a GitHub star</a> helps more people find it.</p>
 <p>Sources: <a href="https://github.com/crewAIInc/crewAI">CrewAI on GitHub</a>; <a href="https://learn.microsoft.com/en-us/agent-framework/overview/">Microsoft Agent Framework overview</a>; <a href="https://devblogs.microsoft.com/agent-framework/migrate-your-semantic-kernel-and-autogen-projects-to-microsoft-agent-framework-release-candidate/">Migrating Semantic Kernel and AutoGen to Agent Framework</a>; <a href="https://www.langchain.com/langgraph">LangGraph</a>.</p>
 
         </section>
@@ -330,9 +330,9 @@
           <details open><summary>What&#39;s the difference between a multi-agent framework and a multi-agent harness?<span class="pm" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span></summary><p>A framework is a library — CrewAI, Microsoft Agent Framework, and LangGraph are Python (and .NET/JS) packages you import to build your own agent system, which means you also build the UI, guardrails, memory, and triggers around it. A harness is a finished application: you download it, point it at your repos, and a coordinated team of agents runs with orchestration, approvals, budgets, and memory already built in. Same underlying idea, opposite division of labor.</p></details>
           <details><summary>Is CrewAI free and open source?<span class="pm" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span></summary><p>Yes. The CrewAI Python framework is MIT-licensed and open source, with agents organized into Crews (autonomous role-based teams) and Flows (event-driven workflows with precise control). You bring an LLM API key — OpenAI by default, with local models via Ollama supported — and CrewAI also sells an enterprise platform (AMP) for managed deployment, observability, and governance.</p></details>
           <details><summary>What happened to Microsoft AutoGen?<span class="pm" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span></summary><p>Microsoft merged AutoGen with Semantic Kernel into the Microsoft Agent Framework, which reached its production-ready 1.0 release in April 2026 for Python and .NET. AutoGen and Semantic Kernel are now in maintenance mode — bug fixes and security patches, but new feature work happens in Agent Framework. It combines AutoGen&#39;s agent abstractions with Semantic Kernel&#39;s enterprise features plus graph-based workflows.</p></details>
-          <details><summary>Do frameworks like CrewAI or LangGraph require API keys?<span class="pm" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span></summary><p>Generally yes — they call model provider APIs directly, so you supply keys (or point at a local model server). A harness like Munder Difflin instead drives the agent CLIs you already run — Claude Code, Codex, Copilot CLI and others — so it can ride the subscriptions you already pay for, with BYO keys and local LLMs as options rather than requirements.</p></details>
+          <details><summary>Do frameworks like CrewAI or LangGraph require API keys?<span class="pm" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span></summary><p>Generally yes — they call model provider APIs directly, so you supply keys (or point at a local model server). A harness like Minions instead drives the agent CLIs you already run — Claude Code, Codex, Copilot CLI and others — so it can ride the subscriptions you already pay for, with BYO keys and local LLMs as options rather than requirements.</p></details>
           <details><summary>When should I pick a framework instead of a harness?<span class="pm" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span></summary><p>Pick a framework when the agent system is a component of your product: a support pipeline inside your SaaS, a document-processing workflow, anything that needs custom logic, your own deployment, and tight integration with your stack. CrewAI, Agent Framework, and LangGraph are excellent at exactly that. Pick a harness when the goal is a team of coding agents working your repos today, with no code to write.</p></details>
-          <details><summary>Is Munder Difflin a framework I can import into my own app?<span class="pm" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span></summary><p>No. It&#39;s a local-first, MIT-licensed Electron desktop app for macOS, Windows, and Linux — the harness itself is the product. You download it, spawn agents that run as real CLI processes in isolated git worktrees, and a GOD orchestrator routes work between them while you watch, with approvals, budgets, a circuit breaker, and shared memory already wired in.</p></details>
+          <details><summary>Is Minions a framework I can import into my own app?<span class="pm" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span></summary><p>No. It&#39;s a local-first, MIT-licensed Electron desktop app for macOS, Windows, and Linux — the harness itself is the product. You download it, spawn agents that run as real CLI processes in isolated git worktrees, and a GOD orchestrator routes work between them while you watch, with approvals, budgets, a circuit breaker, and shared memory already wired in.</p></details>
         </section>
 
         <p class="filed"><span>Filed under</span><a class="chip c-comparisons" href="/blog/topics/comparisons/">Comparisons</a><a class="chip c-plain" href="/blog/tags/multi-agent/">Multi-Agent</a><a class="chip c-plain" href="/blog/tags/crewai/">CrewAI</a><a class="chip c-plain" href="/blog/tags/autogen/">AutoGen</a><a class="chip c-plain" href="/blog/tags/langgraph/">LangGraph</a></p>
@@ -347,7 +347,7 @@
   <div class="body">
     <p class="meta"><span class="chip c-comparisons">Comparisons</span><time datetime="2026-11-30">30 Nov 2026</time></p>
     <h3><a href="/blog/aws-quick-alternatives/">AWS Quick Alternatives: 5 AI Workspaces for Work (2026)</a></h3>
-    <p>The best AWS Quick alternatives are Microsoft 365 Copilot, Munder Difflin, Gemini in Google Workspace, ChatGPT Business and Notion AI. Checked 30 Nov 2026.</p>
+    <p>The best AWS Quick alternatives are Microsoft 365 Copilot, Minions, Gemini in Google Workspace, ChatGPT Business and Notion AI. Checked 30 Nov 2026.</p>
   </div>
 </div>
 <div class="pcard">
@@ -377,13 +377,13 @@
   <div class="foot-cast" aria-hidden="true"><img class="px" src="/blog/assets/corkboard/cast/jim-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/pam-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/dwight-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/angela-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/kevin-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/oscar-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/stanley-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/phyllis-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/toby-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"></div>
   <div class="foot-in">
     <div>
-      <a class="brand" href="https://munderdiffl.in/"><img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt="" loading="lazy">Munder Difflin</a>
+      <a class="brand" href="https://munderdiffl.in/"><img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt="" loading="lazy">Minions</a>
       <p>Guides, comparisons and pricing for AI agents and coding tools such as Claude Code, Codex and Cursor, each checked and dated.</p>
     </div>
     <div><h2>Blog</h2><ul><li><a href="/blog/">Latest</a></li><li><a href="/blog/topics/">Topics</a></li><li><a href="/blog/about/">About</a></li><li><a href="https://munderdiffl.in/blog/feed.xml">RSS</a></li></ul></div>
-    <div><h2>Munder Difflin</h2><ul><li><a href="https://munderdiffl.in/">munderdiffl.in</a></li><li><a href="https://harnessmd.com/download" data-dl data-event="download_clicked" data-placement="footer">Download</a></li><li><a href="https://github.com/chaitanyagiri/munder-difflin">GitHub</a></li></ul></div>
+    <div><h2>Minions</h2><ul><li><a href="https://munderdiffl.in/">munderdiffl.in</a></li><li><a href="https://harnessmd.com/download" data-dl data-event="download_clicked" data-placement="footer">Download</a></li><li><a href="https://github.com/chaitanyagiri/munder-difflin">GitHub</a></li></ul></div>
   </div>
-  <p class="foot-meta">&copy; 2026 Munder Difflin</p>
+  <p class="foot-meta">&copy; 2026 Minions</p>
 </footer>
 
 <script>
@@ -416,18 +416,18 @@
 
 <script defer src="/blog/assets/corkboard/blog.js"></script>
 <!-- the pop up: end of body, outside the article; minimise only -->
-<aside class="mdad" id="mdad" aria-label="Munder Difflin" data-nosnippet data-state="hidden">
+<aside class="mdad" id="mdad" aria-label="Minions" data-nosnippet data-state="hidden">
   <div class="ad-card" id="adCard" data-event="blog_ad_shown" data-placement="popup" tabindex="-1">
     <span class="tape c t-pink"></span>
     <button class="ad-grab" type="button" aria-label="Minimise" data-event="blog_ad_minimised" data-placement="popup"><span></span></button>
     <div class="ad-scroll">
       <div class="ad-top">
-        <img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt=""><b>Munder Difflin</b>
+        <img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt=""><b>Minions</b>
         <button class="ad-x" type="button" id="adMin" aria-label="Minimise" data-event="blog_ad_minimised" data-placement="popup"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></button>
       </div>
       <div class="ad-body">
         <p class="ad-h">Coolest app to use agents</p>
-        <p class="ad-line">Munder Difflin is <a href="https://harnessmd.com/download" data-event="download_clicked" data-placement="popup">free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer</a>.</p>
+        <p class="ad-line">Minions is <a href="https://harnessmd.com/download" data-event="download_clicked" data-placement="popup">free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer</a>.</p>
         <div class="ad-pts" role="tablist" aria-label="What you get" aria-orientation="horizontal">
           <button class="pt" type="button" role="tab" id="adPt0" aria-selected="true" aria-controls="adPanel" data-i="0" data-id="remote" data-kind="px" data-end="21.98" data-sec="remote" data-event="blog_ad_feature" data-placement="popup"><span class="nm">Remote office</span><span class="plan" data-plan="Pro">Pro</span><i></i></button>
           <button class="pt" type="button" role="tab" id="adPt1" aria-selected="false" aria-controls="adPanel" tabindex="-1" data-i="1" data-id="phoneline" data-kind="px" data-end="12.48" data-sec="hooks" data-event="blog_ad_feature" data-placement="popup"><span class="nm">Webhooks</span><span class="plan" data-plan="Pro">Pro</span><i></i></button>
@@ -436,7 +436,7 @@
           <button class="pt" type="button" role="tab" id="adPt4" aria-selected="false" aria-controls="adPanel" tabindex="-1" data-i="4" data-id="sims" data-kind="video" data-end="19.17" data-sec="themes" data-event="blog_ad_feature" data-placement="popup"><span class="nm">Simulations</span><span class="plan" data-plan="Free">Free</span><i></i></button>
         </div>
         <div class="ad-panel" id="adPanel" role="tabpanel" aria-labelledby="adPt0">
-          <div class="ad-stage" id="adStage"><img class="pp on" data-src="/art/posters/remote.webp" width="2080" height="1300" alt="You leave your laptop working, ask Claude on your phone what you were working on, and hand the next task back to your office." decoding="async"><img class="pp" data-src="/art/posters/phoneline.webp" width="2080" height="1300" alt="Your office&#39;s phone line rings with Zapier, GitHub, your own code, Linear and Telegram, day and night, and an agent goes to work on your laptop while you watch TV." decoding="async"><img class="pp" data-src="/art/posters/cloud.webp" width="2080" height="1300" alt="Agents step out of your laptop and ride a glass lift up to Cloud Munder Difflin. Your battery dies and you close the lid, but the cloud office keeps working and replies on your phone." decoding="async"><img class="pp" data-src="/art/posters/teams.webp" width="2200" height="1000" alt="Three laptops on a desk, Your Munder Difflin, Sam’s and Alex’s, pass messages while you, Sam and Alex relax on a beach." decoding="async"><img class="pp" data-src="/media/sim-switch-poster.webp" width="1600" height="1000" alt="Recorded in the app: the Simulation menu switches the same team between Munder Difflin, the Off-white House, One Fragment, Star Hike, Hurry Porter and South of Market, then to the dark theme." decoding="async"><iframe class="pf" title="" tabindex="-1" aria-hidden="true"></iframe>
+          <div class="ad-stage" id="adStage"><img class="pp on" data-src="/art/posters/remote.webp" width="2080" height="1300" alt="You leave your laptop working, ask Claude on your phone what you were working on, and hand the next task back to your office." decoding="async"><img class="pp" data-src="/art/posters/phoneline.webp" width="2080" height="1300" alt="Your office&#39;s phone line rings with Zapier, GitHub, your own code, Linear and Telegram, day and night, and an agent goes to work on your laptop while you watch TV." decoding="async"><img class="pp" data-src="/art/posters/cloud.webp" width="2080" height="1300" alt="Agents step out of your laptop and ride a glass lift up to Cloud Minions. Your battery dies and you close the lid, but the cloud office keeps working and replies on your phone." decoding="async"><img class="pp" data-src="/art/posters/teams.webp" width="2200" height="1000" alt="Three laptops on a desk, Your Minions, Sam’s and Alex’s, pass messages while you, Sam and Alex relax on a beach." decoding="async"><img class="pp" data-src="/media/sim-switch-poster.webp" width="1600" height="1000" alt="Recorded in the app: the Simulation menu switches the same team between Minions, the Off-white House, One Fragment, Star Hike, Hurry Porter and South of Market, then to the dark theme." decoding="async"><iframe class="pf" title="" tabindex="-1" aria-hidden="true"></iframe>
             <video class="pv" muted playsinline preload="none" width="1600" height="1000" tabindex="-1" aria-hidden="true"></video>
           </div>
           <div class="ad-feats">
@@ -463,7 +463,7 @@
           <div class="ad-feat" hidden>
             <p class="ad-ft"><span class="plan" data-plan="Free">Free</span><b>Build custom simulations for your agents.</b></p>
             <p class="ad-fl">Pick a world for your team, or say what you want and an agent builds it.</p>
-            <ul class="ad-fp"><li><b>Pick a world</b>Munder Difflin, Star Hike, One Fragment, Hurry Porter, South of Market and more.</li><li><b>Create your own</b>Say what you want and an agent builds it on a copy. Nothing changes until you save.</li><li><b>Edit or import</b>Every simulation has an Edit button, and you can bring in one that someone else made.</li><li><b>No tokens to run</b>Simulations do not use tokens. Once designed, they play on their own.</li></ul>
+            <ul class="ad-fp"><li><b>Pick a world</b>Minions, Star Hike, One Fragment, Hurry Porter, South of Market and more.</li><li><b>Create your own</b>Say what you want and an agent builds it on a copy. Nothing changes until you save.</li><li><b>Edit or import</b>Every simulation has an Edit button, and you can bring in one that someone else made.</li><li><b>No tokens to run</b>Simulations do not use tokens. Once designed, they play on their own.</li></ul>
           </div>
           </div>
         </div>

@@ -70,7 +70,7 @@
   SC.lineup = {
     dur: 7, still: 7,
     build(svg, api) {
-      const NAMES = ["Hob", "Munder Difflin", "ChatGPT Work", "Goose", "OpenClaw", "Hermes Agent"];
+      const NAMES = ["Hob", "Minions", "ChatGPT Work", "Goose", "OpenClaw", "Hermes Agent"];
       const DRAW = [ART.laptop, ART.desks, ART.cloud, ART.terminal, ART.bubble, ART.server];
       const CW = 90, CH = 196, GAP = 7, X0 = 194, SY = 386, TOP = SY - CH;
       el("rect", { x: 28, y: SY, width: 128, height: 16, rx: 8, fill: SOFT, stroke: INK, "stroke-width": 3 }, svg);
@@ -134,7 +134,7 @@
       el("path", { d: "M-76 0 H76 L68 16 H-68 Z", fill: "#fff", stroke: INK, "stroke-width": 3, "stroke-linejoin": "round" }, lap);
       const hx = 252, wa = slide(svg, hx, 352, "Hob", YEL, 1.1, 36), wb = slide(svg, hx, 406, "Goose", YEL, 1.6, 36);
       const c2 = hx + Math.max(wa, wb) + 16;
-      slide(svg, c2, 352, "Munder Difflin", YEL, 1.35, 36); slide(svg, c2 + 0, 406, "OpenClaw", YEL, 1.85, 36);
+      slide(svg, c2, 352, "Minions", YEL, 1.35, 36); slide(svg, c2 + 0, 406, "OpenClaw", YEL, 1.85, 36);
       const srv = el("g", {}, svg); ART.server(srv); tf(srv, 652, 372, 1.25);
       const hm = el("g", {}, svg); const hw = pill(hm, 0, 0, "Hermes Agent", YEL).w; hm.remove();
       slide(svg, 652 - hw / 2, 420, "Hermes Agent", YEL, 2.2, 36);
@@ -185,7 +185,7 @@
         el("path", { d: `M${cx - 48} ${y + 140} H${cx + 48}`, stroke: INK, "stroke-width": 2, "stroke-dasharray": "2 8", "stroke-linecap": "round" }, g);
         fit(name(g, cx, y + 184, "$20 a month", { "text-anchor": "middle", "font-size": 17 }), BIG - 16);
       }, 0.15, 12));
-      const FREE = ["Hob", "Munder Difflin", "Goose", "OpenClaw", "Hermes Agent"], FX = 346;
+      const FREE = ["Hob", "Minions", "Goose", "OpenClaw", "Hermes Agent"], FX = 346;
       FREE.forEach((n, i) => tag(FX + i * (SM + 7), SM, 160, YEL, `${n}, Free`, (g, cx, y) => {
         lines(g, cx, y + 66, n, 14, SM - 10, 19);
         name(g, cx, y + 132, "Free", { "text-anchor": "middle", "font-size": 22 });

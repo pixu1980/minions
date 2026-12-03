@@ -151,24 +151,24 @@
     "youtube": []
   },
   "architecture-two-planes-one-renderer": {
-    "title": "Munder Difflin's Architecture: Two Data Planes, One Renderer",
+    "title": "Minions' Architecture: Two Data Planes, One Renderer",
     "category": "internals",
     "hero": {
       "file": "assets/media/architecture-two-planes-one-renderer/hero.png",
-      "alt": "Illustration: Munder Difflin's Architecture: Two Data Planes, One Renderer",
-      "prompt": "Hero image for a blog post titled \"Munder Difflin's Architecture: Two Data Planes, One Renderer\". The post is about: A walkthrough of the multi-agent harness architecture: a node-pty terminal plane and a hooks/hive event plane feeding one React + Pixi.js renderer.",
+      "alt": "Illustration: Minions' Architecture: Two Data Planes, One Renderer",
+      "prompt": "Hero image for a blog post titled \"Minions' Architecture: Two Data Planes, One Renderer\". The post is about: A walkthrough of the multi-agent harness architecture: a node-pty terminal plane and a hooks/hive event plane feeding one React + Pixi.js renderer.",
       "status": "ready"
     },
     "inline": {
       "note-1": {
         "file": "assets/media/architecture-two-planes-one-renderer/note-1.png",
-        "alt": "Hand-drawn sketch from “Munder Difflin's Architecture: Two Data Planes, One Renderer”",
+        "alt": "Hand-drawn sketch from “Minions' Architecture: Two Data Planes, One Renderer”",
         "prompt": "",
         "status": "ready"
       },
       "note-2": {
         "file": "assets/media/architecture-two-planes-one-renderer/note-2.png",
-        "alt": "Hand-drawn sketch from “Munder Difflin's Architecture: Two Data Planes, One Renderer”",
+        "alt": "Hand-drawn sketch from “Minions' Architecture: Two Data Planes, One Renderer”",
         "prompt": "",
         "status": "ready"
       }
@@ -231,7 +231,7 @@
     "hero": {
       "file": "assets/media/best-claude-code-multi-agent-tools/hero.png",
       "alt": "Illustration: The Best Tools to Run Multiple Claude Code Agents (2026)",
-      "prompt": "Hero image for a blog post titled \"The Best Tools to Run Multiple Claude Code Agents (2026)\". The post is about: An honest 2026 roundup of tools to run multiple Claude Code agents — Claude Squad, Conductor, Crystal, vibe-kanban, and Munder Difflin — compared.",
+      "prompt": "Hero image for a blog post titled \"The Best Tools to Run Multiple Claude Code Agents (2026)\". The post is about: An honest 2026 roundup of tools to run multiple Claude Code agents — Claude Squad, Conductor, Crystal, vibe-kanban, and Minions — compared.",
       "status": "ready"
     },
     "inline": {
@@ -456,7 +456,7 @@
     "hero": {
       "file": "assets/media/claude-code-multi-agent-setup-tutorial/hero.png",
       "alt": "Illustration: Set Up a Claude Code Multi-Agent Workflow in 10 Minutes",
-      "prompt": "Hero image for a blog post titled \"Set Up a Claude Code Multi-Agent Workflow in 10 Minutes\". The post is about: A from-zero Claude Code multi-agent setup: install Munder Difflin, onboard, spawn a few agents, and watch the GOD orchestrator route your first task.",
+      "prompt": "Hero image for a blog post titled \"Set Up a Claude Code Multi-Agent Workflow in 10 Minutes\". The post is about: A from-zero Claude Code multi-agent setup: install Minions, onboard, spawn a few agents, and watch the GOD orchestrator route your first task.",
       "status": "ready"
     },
     "inline": {
@@ -626,24 +626,24 @@
     "youtube": []
   },
   "claude-squad-vs-munder-difflin": {
-    "title": "Claude Squad vs Munder Difflin: Which Should You Use?",
+    "title": "Claude Squad vs Minions: Which Should You Use?",
     "category": "comparisons",
     "hero": {
       "file": "assets/media/claude-squad-vs-munder-difflin/hero.png",
-      "alt": "Illustration: Claude Squad vs Munder Difflin: Which Should You Use?",
-      "prompt": "Hero image for a blog post titled \"Claude Squad vs Munder Difflin: Which Should You Use?\". The post is about: Claude Squad vs Munder Difflin: a lean terminal session manager against a memory-backed, orchestrated, visual hive. Feature table and an honest verdict.",
+      "alt": "Illustration: Claude Squad vs Minions: Which Should You Use?",
+      "prompt": "Hero image for a blog post titled \"Claude Squad vs Minions: Which Should You Use?\". The post is about: Claude Squad vs Minions: a lean terminal session manager against a memory-backed, orchestrated, visual hive. Feature table and an honest verdict.",
       "status": "ready"
     },
     "inline": {
       "note-1": {
         "file": "assets/media/claude-squad-vs-munder-difflin/note-1.png",
-        "alt": "Hand-drawn sketch from “Claude Squad vs Munder Difflin: Which Should You Use?”",
+        "alt": "Hand-drawn sketch from “Claude Squad vs Minions: Which Should You Use?”",
         "prompt": "",
         "status": "ready"
       },
       "note-2": {
         "file": "assets/media/claude-squad-vs-munder-difflin/note-2.png",
-        "alt": "Hand-drawn sketch from “Claude Squad vs Munder Difflin: Which Should You Use?”",
+        "alt": "Hand-drawn sketch from “Claude Squad vs Minions: Which Should You Use?”",
         "prompt": "",
         "status": "ready"
       }
@@ -651,11 +651,11 @@
     "youtube": []
   },
   "cline-vs-munder-difflin": {
-    "title": "Cline vs Munder Difflin: One Agent Everywhere, or a Team of Agents?",
+    "title": "Cline vs Minions: One Agent Everywhere, or a Team of Agents?",
     "category": "comparisons",
     "hero": {
       "file": "assets/media/cline-vs-munder-difflin/hero.png",
-      "alt": "Cline vs Munder Difflin on white: a yellow Cline block wired to four tiles labelled VS Code, Terminal, Desktop and SDK, captioned one agent, many places, beside a lilac Munder Difflin block wired to three tiles labelled Claude Code, Codex and Gemini CLI, captioned many agents, one job.",
+      "alt": "Cline vs Minions on white: a yellow Cline block wired to four tiles labelled VS Code, Terminal, Desktop and SDK, captioned one agent, many places, beside a lilac Minions block wired to three tiles labelled Claude Code, Codex and Gemini CLI, captioned many agents, one job.",
       "prompt": "Still of the hero scene in assets/media/cline-vs-munder-difflin/motion.js.",
       "status": "ready"
     },
@@ -718,7 +718,7 @@
     "hero": {
       "file": "assets/media/command-center-guide/hero.png",
       "alt": "Illustration: The Command Center: Kanban, Fleet, and Budgets in One Place",
-      "prompt": "Hero image for a blog post titled \"The Command Center: Kanban, Fleet, and Budgets in One Place\". The post is about: A guide to Munder Difflin's Command Center — the task kanban, live fleet monitoring, per-agent budgets and cost telemetry — and when to watch the board instead of the floor.",
+      "prompt": "Hero image for a blog post titled \"The Command Center: Kanban, Fleet, and Budgets in One Place\". The post is about: A guide to Minions' Command Center — the task kanban, live fleet monitoring, per-agent budgets and cost telemetry — and when to watch the board instead of the floor.",
       "status": "ready"
     },
     "inline": {
@@ -918,7 +918,7 @@
     "hero": {
       "file": "assets/media/deploy-a-blog-writer-agent/hero.png",
       "alt": "Illustration: Deploy a Blog-Writer Agent: The One That Wrote This Post",
-      "prompt": "Hero image for a blog post titled \"Deploy a Blog-Writer Agent: The One That Wrote This Post\". The post is about: How Munder Difflin's blog is written by an automated writer agent in the hive — drafts in a worktree, single-committer integration, Eleventy build, human-gated deploy. Build your own.",
+      "prompt": "Hero image for a blog post titled \"Deploy a Blog-Writer Agent: The One That Wrote This Post\". The post is about: How Minions' blog is written by an automated writer agent in the hive — drafts in a worktree, single-committer integration, Eleventy build, human-gated deploy. Build your own.",
       "status": "ready"
     },
     "inline": {
@@ -943,7 +943,7 @@
     "hero": {
       "file": "assets/media/deploy-automated-pr-reviewer-agent/hero.png",
       "alt": "Illustration: Deploy a PR Reviewer That Never Sleeps — In About One Prompt",
-      "prompt": "Hero image for a blog post titled \"Deploy a PR Reviewer That Never Sleeps — In About One Prompt\". The post is about: A how-to for standing up a fully automated PR-reviewing agent in Munder Difflin — one that reads your real source (not just the PR description), de-dupes noise, and only escalates what matters. With a real triage run that turned 22 duplicate firings into a clean v0.2.5 patch queue.",
+      "prompt": "Hero image for a blog post titled \"Deploy a PR Reviewer That Never Sleeps — In About One Prompt\". The post is about: A how-to for standing up a fully automated PR-reviewing agent in Minions — one that reads your real source (not just the PR description), de-dupes noise, and only escalates what matters. With a real triage run that turned 22 duplicate firings into a clean v0.2.5 patch queue.",
       "status": "ready"
     },
     "inline": {
@@ -988,24 +988,24 @@
     "youtube": []
   },
   "does-the-june-2026-agent-sdk-change-affect-munder-difflin": {
-    "title": "Does the June 2026 Agent SDK Change Affect Munder Difflin?",
+    "title": "Does the June 2026 Agent SDK Change Affect Minions?",
     "category": "guides",
     "hero": {
       "file": "assets/media/does-the-june-2026-agent-sdk-change-affect-munder-difflin/hero.png",
-      "alt": "Illustration: Does the June 2026 Agent SDK Change Affect Munder Difflin?",
-      "prompt": "Hero image for a blog post titled \"Does the June 2026 Agent SDK Change Affect Munder Difflin?\". The post is about: From June 15, 2026 the Claude Agent SDK gets a separate credit. Munder Difflin drives the native Claude Code CLI, so your hive runs on your plan as before.",
+      "alt": "Illustration: Does the June 2026 Agent SDK Change Affect Minions?",
+      "prompt": "Hero image for a blog post titled \"Does the June 2026 Agent SDK Change Affect Minions?\". The post is about: From June 15, 2026 the Claude Agent SDK gets a separate credit. Minions drives the native Claude Code CLI, so your hive runs on your plan as before.",
       "status": "ready"
     },
     "inline": {
       "note-1": {
         "file": "assets/media/does-the-june-2026-agent-sdk-change-affect-munder-difflin/note-1.png",
-        "alt": "Hand-drawn sketch from “Does the June 2026 Agent SDK Change Affect Munder Difflin?”",
+        "alt": "Hand-drawn sketch from “Does the June 2026 Agent SDK Change Affect Minions?”",
         "prompt": "",
         "status": "ready"
       },
       "note-2": {
         "file": "assets/media/does-the-june-2026-agent-sdk-change-affect-munder-difflin/note-2.png",
-        "alt": "Hand-drawn sketch from “Does the June 2026 Agent SDK Change Affect Munder Difflin?”",
+        "alt": "Hand-drawn sketch from “Does the June 2026 Agent SDK Change Affect Minions?”",
         "prompt": "",
         "status": "ready"
       }
@@ -1218,7 +1218,7 @@
     "hero": {
       "file": "assets/media/hire-manifest-untrusted-input/hero.png",
       "alt": "Illustration: Treating a Hire Manifest as Untrusted Input",
-      "prompt": "Hero image for a blog post titled \"Treating a Hire Manifest as Untrusted Input\". The post is about: A shareable agent-config manifest is attacker input. How Munder Difflin's import pipeline stays inert: no auto-spawn, default-deny flags, and an SSRF-safe bounded fetch.",
+      "prompt": "Hero image for a blog post titled \"Treating a Hire Manifest as Untrusted Input\". The post is about: A shareable agent-config manifest is attacker input. How Minions' import pipeline stays inert: no auto-spawn, default-deny flags, and an SSRF-safe bounded fetch.",
       "status": "ready"
     },
     "inline": {
@@ -1393,7 +1393,7 @@
     "hero": {
       "file": "assets/media/how-to-add-an-mcp-server-to-claude-code/hero.png",
       "alt": "Illustration: How to Add an MCP Server to Claude Code",
-      "prompt": "Hero image for a blog post titled \"How to Add an MCP Server to Claude Code\". The post is about: The claude mcp add command, its scope flag, editing .mcp.json by hand, and how Munder Difflin's Capabilities screen grants an MCP server to one agent at a time.",
+      "prompt": "Hero image for a blog post titled \"How to Add an MCP Server to Claude Code\". The post is about: The claude mcp add command, its scope flag, editing .mcp.json by hand, and how Minions' Capabilities screen grants an MCP server to one agent at a time.",
       "status": "ready"
     },
     "inline": {
@@ -1468,7 +1468,7 @@
     "hero": {
       "file": "assets/media/how-to-hire-from-the-agent-gallery/hero.png",
       "alt": "Illustration: How to Hire From the Agent Gallery",
-      "prompt": "Hero image for a blog post titled \"How to Hire From the Agent Gallery\". The post is about: A practical guide to Munder Difflin's Agent Gallery: browse six off-the-shelf hires, import one from a link or file, review the pre-filled manifest, customize identity, workspace, engine, and briefing — then spawn it yourself.",
+      "prompt": "Hero image for a blog post titled \"How to Hire From the Agent Gallery\". The post is about: A practical guide to Minions' Agent Gallery: browse six off-the-shelf hires, import one from a link or file, review the pre-filled manifest, customize identity, workspace, engine, and briefing — then spawn it yourself.",
       "status": "ready"
     },
     "inline": {
@@ -1488,24 +1488,24 @@
     "youtube": []
   },
   "how-to-install-and-use-munder-difflin": {
-    "title": "How to Install Munder Difflin 0.6.0: A Beginner's Guide From Zero to a Working Office",
+    "title": "How to Install Minions 0.6.0: A Beginner's Guide From Zero to a Working Office",
     "category": "guides",
     "hero": {
       "file": "assets/media/how-to-install-and-use-munder-difflin/hero.png",
-      "alt": "Pixel drawing under the title Install Munder Difflin 0.6.0, in three numbered cards joined by dotted lines. One: a laptop downloading, Mac, Windows or Linux, free. Two: Pick an engine, with Claude Code ticked green above Codex and Gemini CLI, your own subscription. Three: the orchestrator at its desk in the office, first job to the orchestrator.",
+      "alt": "Pixel drawing under the title Install Minions 0.6.0, in three numbered cards joined by dotted lines. One: a laptop downloading, Mac, Windows or Linux, free. Two: Pick an engine, with Claude Code ticked green above Codex and Gemini CLI, your own subscription. Three: the orchestrator at its desk in the office, first job to the orchestrator.",
       "prompt": "",
       "status": "ready"
     },
     "inline": {
       "note-1": {
         "file": "assets/media/how-to-install-and-use-munder-difflin/note-1.png",
-        "alt": "Hand-drawn sketch from “How to Install and Use Munder Difflin”",
+        "alt": "Hand-drawn sketch from “How to Install and Use Minions”",
         "prompt": "",
         "status": "ready"
       },
       "note-2": {
         "file": "assets/media/how-to-install-and-use-munder-difflin/note-2.png",
-        "alt": "Hand-drawn sketch from “How to Install and Use Munder Difflin”",
+        "alt": "Hand-drawn sketch from “How to Install and Use Minions”",
         "prompt": "",
         "status": "ready"
       },
@@ -1517,7 +1517,7 @@
       },
       "shot-download": {
         "file": "assets/media/how-to-install-and-use-munder-difflin/shot-download.png",
-        "alt": "The Munder Difflin download page showing builds for macOS, Windows and Linux",
+        "alt": "The Minions download page showing builds for macOS, Windows and Linux",
         "prompt": "",
         "status": "ready"
       },
@@ -1559,7 +1559,7 @@
       },
       "shot-floor": {
         "file": "assets/media/how-to-install-and-use-munder-difflin/shot-floor.png",
-        "alt": "The Munder Difflin office floor on a fresh setup, with Michael the orchestrator at his desk and the Command Center panel on the right",
+        "alt": "The Minions office floor on a fresh setup, with Michael the orchestrator at his desk and the Command Center panel on the right",
         "prompt": "",
         "status": "ready"
       },
@@ -1583,43 +1583,43 @@
       },
       "shot-settings": {
         "file": "assets/media/how-to-install-and-use-munder-difflin/shot-settings.png",
-        "alt": "The Munder Difflin settings panel with the Prerequisites section open, listing uv, git and Node.js as ready",
+        "alt": "The Minions settings panel with the Prerequisites section open, listing uv, git and Node.js as ready",
         "prompt": "",
         "status": "ready"
       },
       "shot-focus": {
         "file": "assets/media/how-to-install-and-use-munder-difflin/shot-focus.png",
-        "alt": "Munder Difflin in focus mode, showing a single agent's terminal at full width with the agent list on the left",
+        "alt": "Minions in focus mode, showing a single agent's terminal at full width with the agent list on the left",
         "prompt": "",
         "status": "ready"
       },
       "autonomy-056": {
         "file": "assets/media/how-to-install-and-use-munder-difflin/autonomy-056.png",
-        "alt": "Screenshot of Munder Difflin Settings, Autonomy & Budgets, in light mode: Autonomous set to autonomous, Who can add agents set to me and the orchestrator, the circuit breaker switched on with fields for a floor token budget and token velocity, and archiving settings.",
+        "alt": "Screenshot of Minions Settings, Autonomy & Budgets, in light mode: Autonomous set to autonomous, Who can add agents set to me and the orchestrator, the circuit breaker switched on with fields for a floor token budget and token velocity, and archiving settings.",
         "prompt": "",
         "status": "ready"
       },
       "prerequisites-056": {
         "file": "assets/media/how-to-install-and-use-munder-difflin/prerequisites-056.png",
-        "alt": "Screenshot of Munder Difflin Settings, Prerequisites, in light mode: uv, git and Node.js marked Found with their paths, and MemPalace marked Not found with its install command and a copy button.",
+        "alt": "Screenshot of Minions Settings, Prerequisites, in light mode: uv, git and Node.js marked Found with their paths, and MemPalace marked Not found with its install command and a copy button.",
         "prompt": "",
         "status": "ready"
       },
       "shot-move-060": {
         "file": "assets/media/how-to-install-and-use-munder-difflin/shot-move-060.webp",
-        "alt": "Two screenshots of Munder Difflin 0.6.0 side by side. Left: the Pro sidebar with the Main Office agents and a faded Pam row, and the Cloud Office section lit up yellow under the line Drop to run Pam in Cloud Office. Right: the sheet Run Pam in the Cloud Office, with Stop Pam in your Main Office ticked, the groups Comes with Pam, Does not come and Good to know, and the buttons Cancel and Move.",
+        "alt": "Two screenshots of Minions 0.6.0 side by side. Left: the Pro sidebar with the Main Office agents and a faded Pam row, and the Cloud Office section lit up yellow under the line Drop to run Pam in Cloud Office. Right: the sheet Run Pam in the Cloud Office, with Stop Pam in your Main Office ticked, the groups Comes with Pam, Does not come and Good to know, and the buttons Cancel and Move.",
         "prompt": "",
         "status": "ready"
       },
       "autonomy-060": {
         "file": "assets/media/how-to-install-and-use-munder-difflin/autonomy-060.webp",
-        "alt": "Settings, Autonomy & Budgets in Munder Difflin 0.6.0, with sample data: Autonomy set to autonomous, Who can add agents set to me and Michael, Michael may add lasting agents set to me and Michael, and the circuit breaker on, with its three limit fields and Hard stop set to steer first.",
+        "alt": "Settings, Autonomy & Budgets in Minions 0.6.0, with sample data: Autonomy set to autonomous, Who can add agents set to me and Michael, Michael may add lasting agents set to me and Michael, and the circuit breaker on, with its three limit fields and Hard stop set to steer first.",
         "prompt": "",
         "status": "ready"
       },
       "prerequisites-060": {
         "file": "assets/media/how-to-install-and-use-munder-difflin/prerequisites-060.webp",
-        "alt": "Settings, Prerequisites in Munder Difflin 0.6.0, with sample data: under Agent engines, Claude Code and Codex are marked Found with their paths, Grok is marked Not found with its install command and a copy button, and Kimi Code is marked Found.",
+        "alt": "Settings, Prerequisites in Minions 0.6.0, with sample data: under Agent engines, Claude Code and Codex are marked Found with their paths, Grok is marked Not found with its install command and a copy button, and Kimi Code is marked Found.",
         "prompt": "",
         "status": "ready"
       }
@@ -1682,7 +1682,7 @@
     "hero": {
       "file": "assets/media/how-to-talk-to-your-orchestrator/hero.png",
       "alt": "Illustration: How to Brief Your Orchestrator (So the Floor Actually Ships)",
-      "prompt": "Hero image for a blog post titled \"How to Brief Your Orchestrator (So the Floor Actually Ships)\". The post is about: A practical guide to briefing Munder Difflin's GOD orchestrator: state the goal not the steps, set constraints and budgets, name the deliverable, and let Michael staff the floor. With bad-vs-good brief examples, mid-run steering, and Talk mode.",
+      "prompt": "Hero image for a blog post titled \"How to Brief Your Orchestrator (So the Floor Actually Ships)\". The post is about: A practical guide to briefing Minions' GOD orchestrator: state the goal not the steps, set constraints and budgets, name the deliverable, and let Michael staff the floor. With bad-vs-good brief examples, mid-run steering, and Talk mode.",
       "status": "ready"
     },
     "inline": {
@@ -1732,7 +1732,7 @@
     "hero": {
       "file": "assets/media/how-to-use-the-built-in-monaco-ide/hero.png",
       "alt": "Illustration: How to Use the Built-in Monaco IDE",
-      "prompt": "Hero image for a blog post titled \"How to Use the Built-in Monaco IDE\". The post is about: A practical walkthrough of Munder Difflin v0.3.3's built-in Monaco IDE: the title-bar IDE button, the git CHANGES rail with side-by-side diffs vs HEAD, the file tree, tabs, Cmd/Ctrl+S save — and the agent review workflow it enables.",
+      "prompt": "Hero image for a blog post titled \"How to Use the Built-in Monaco IDE\". The post is about: A practical walkthrough of Minions v0.3.3's built-in Monaco IDE: the title-bar IDE button, the git CHANGES rail with side-by-side diffs vs HEAD, the file tree, tabs, Cmd/Ctrl+S save — and the agent review workflow it enables.",
       "status": "ready"
     },
     "inline": {
@@ -1877,24 +1877,24 @@
     "youtube": []
   },
   "launching-munder-difflin-v0-2-0": {
-    "title": "Launching Munder Difflin v0.2.0",
+    "title": "Launching Minions v0.2.0",
     "category": "story",
     "hero": {
       "file": "assets/media/launching-munder-difflin-v0-2-0/hero.png",
-      "alt": "Illustration: Launching Munder Difflin v0.2.0",
-      "prompt": "Hero image for a blog post titled \"Launching Munder Difflin v0.2.0\". The post is about: Munder Difflin v0.2.0 is here: a Command Center overhaul, per-agent token budgets, live OpenTelemetry observability, a circuit breaker, durable SQLite persistence, and a big round of community fixes.",
+      "alt": "Illustration: Launching Minions v0.2.0",
+      "prompt": "Hero image for a blog post titled \"Launching Minions v0.2.0\". The post is about: Minions v0.2.0 is here: a Command Center overhaul, per-agent token budgets, live OpenTelemetry observability, a circuit breaker, durable SQLite persistence, and a big round of community fixes.",
       "status": "ready"
     },
     "inline": {
       "note-1": {
         "file": "assets/media/launching-munder-difflin-v0-2-0/note-1.png",
-        "alt": "Hand-drawn sketch from “Launching Munder Difflin v0.2.0”",
+        "alt": "Hand-drawn sketch from “Launching Minions v0.2.0”",
         "prompt": "",
         "status": "ready"
       },
       "note-2": {
         "file": "assets/media/launching-munder-difflin-v0-2-0/note-2.png",
-        "alt": "Hand-drawn sketch from “Launching Munder Difflin v0.2.0”",
+        "alt": "Hand-drawn sketch from “Launching Minions v0.2.0”",
         "prompt": "",
         "status": "ready"
       }
@@ -1902,24 +1902,24 @@
     "youtube": []
   },
   "launching-munder-difflin-v0-2-4": {
-    "title": "Launching Munder Difflin v0.2.4",
+    "title": "Launching Minions v0.2.4",
     "category": "story",
     "hero": {
       "file": "assets/media/launching-munder-difflin-v0-2-4/hero.png",
-      "alt": "Illustration: Launching Munder Difflin v0.2.4",
-      "prompt": "Hero image for a blog post titled \"Launching Munder Difflin v0.2.4\". The post is about: Munder Difflin v0.2.4 is here: Claude Code, OpenAI Codex, and Antigravity (Gemini) agents now run as one hive with full parity — no API keys, no setup. Brief a GOD orchestrator, automate basically anything in one prompt, and close the lid while it keeps working.",
+      "alt": "Illustration: Launching Minions v0.2.4",
+      "prompt": "Hero image for a blog post titled \"Launching Minions v0.2.4\". The post is about: Minions v0.2.4 is here: Claude Code, OpenAI Codex, and Antigravity (Gemini) agents now run as one hive with full parity — no API keys, no setup. Brief a GOD orchestrator, automate basically anything in one prompt, and close the lid while it keeps working.",
       "status": "ready"
     },
     "inline": {
       "note-1": {
         "file": "assets/media/launching-munder-difflin-v0-2-4/note-1.png",
-        "alt": "Hand-drawn sketch from “Launching Munder Difflin v0.2.4”",
+        "alt": "Hand-drawn sketch from “Launching Minions v0.2.4”",
         "prompt": "",
         "status": "ready"
       },
       "note-2": {
         "file": "assets/media/launching-munder-difflin-v0-2-4/note-2.png",
-        "alt": "Hand-drawn sketch from “Launching Munder Difflin v0.2.4”",
+        "alt": "Hand-drawn sketch from “Launching Minions v0.2.4”",
         "prompt": "",
         "status": "ready"
       }
@@ -1927,24 +1927,24 @@
     "youtube": []
   },
   "launching-munder-difflin-v0-2-8": {
-    "title": "Launching Munder Difflin v0.2.8: Shareable Hires",
+    "title": "Launching Minions v0.2.8: Shareable Hires",
     "category": "story",
     "hero": {
       "file": "assets/media/launching-munder-difflin-v0-2-8/hero.png",
-      "alt": "Illustration: Launching Munder Difflin v0.2.8: Shareable Hires",
-      "prompt": "Hero image for a blog post titled \"Launching Munder Difflin v0.2.8: Shareable Hires\". The post is about: Munder Difflin v0.2.8 ships Shareable Hires: a one-click, portable agent role manifest + The Hiring Fair gallery. Click a hire link, review every field, then spawn it yourself.",
+      "alt": "Illustration: Launching Minions v0.2.8: Shareable Hires",
+      "prompt": "Hero image for a blog post titled \"Launching Minions v0.2.8: Shareable Hires\". The post is about: Minions v0.2.8 ships Shareable Hires: a one-click, portable agent role manifest + The Hiring Fair gallery. Click a hire link, review every field, then spawn it yourself.",
       "status": "ready"
     },
     "inline": {
       "note-1": {
         "file": "assets/media/launching-munder-difflin-v0-2-8/note-1.png",
-        "alt": "Hand-drawn sketch from “Launching Munder Difflin v0.2.8: Shareable Hires”",
+        "alt": "Hand-drawn sketch from “Launching Minions v0.2.8: Shareable Hires”",
         "prompt": "",
         "status": "ready"
       },
       "note-2": {
         "file": "assets/media/launching-munder-difflin-v0-2-8/note-2.png",
-        "alt": "Hand-drawn sketch from “Launching Munder Difflin v0.2.8: Shareable Hires”",
+        "alt": "Hand-drawn sketch from “Launching Minions v0.2.8: Shareable Hires”",
         "prompt": "",
         "status": "ready"
       }
@@ -1952,24 +1952,24 @@
     "youtube": []
   },
   "launching-munder-difflin-v0-3-0": {
-    "title": "Launching Munder Difflin v0.3.0: Selectable Engines, Integrations & Slack-Spawned Workers",
+    "title": "Launching Minions v0.3.0: Selectable Engines, Integrations & Slack-Spawned Workers",
     "category": "story",
     "hero": {
       "file": "assets/media/launching-munder-difflin-v0-3-0/hero.png",
-      "alt": "Illustration: Launching Munder Difflin v0.3.0: Selectable Engines, Integrations & Slack-Spawned Workers",
-      "prompt": "Hero image for a blog post titled \"Launching Munder Difflin v0.3.0: Selectable Engines, Integrations & Slack-Spawned Workers\". The post is about: Munder Difflin v0.3.0 makes every hire — and Michael himself — a pluggable engine, adds an integrations registry with a write-only secret broker, and lets the god orchestrator spawn an ephemeral worker straight from Slack.",
+      "alt": "Illustration: Launching Minions v0.3.0: Selectable Engines, Integrations & Slack-Spawned Workers",
+      "prompt": "Hero image for a blog post titled \"Launching Minions v0.3.0: Selectable Engines, Integrations & Slack-Spawned Workers\". The post is about: Minions v0.3.0 makes every hire — and Michael himself — a pluggable engine, adds an integrations registry with a write-only secret broker, and lets the god orchestrator spawn an ephemeral worker straight from Slack.",
       "status": "ready"
     },
     "inline": {
       "note-1": {
         "file": "assets/media/launching-munder-difflin-v0-3-0/note-1.png",
-        "alt": "Hand-drawn sketch from “Launching Munder Difflin v0.3.0: Selectable Engines, Integrations & Slack-Spawned Workers”",
+        "alt": "Hand-drawn sketch from “Launching Minions v0.3.0: Selectable Engines, Integrations & Slack-Spawned Workers”",
         "prompt": "",
         "status": "ready"
       },
       "note-2": {
         "file": "assets/media/launching-munder-difflin-v0-3-0/note-2.png",
-        "alt": "Hand-drawn sketch from “Launching Munder Difflin v0.3.0: Selectable Engines, Integrations & Slack-Spawned Workers”",
+        "alt": "Hand-drawn sketch from “Launching Minions v0.3.0: Selectable Engines, Integrations & Slack-Spawned Workers”",
         "prompt": "",
         "status": "ready"
       }
@@ -1977,24 +1977,24 @@
     "youtube": []
   },
   "launching-munder-difflin-v0-3-2": {
-    "title": "Launching Munder Difflin v0.3.2: Talk to Michael, a Realtime Voice Orchestrator",
+    "title": "Launching Minions v0.3.2: Talk to Michael, a Realtime Voice Orchestrator",
     "category": "story",
     "hero": {
       "file": "assets/media/launching-munder-difflin-v0-3-2/hero.png",
-      "alt": "Illustration: Launching Munder Difflin v0.3.2: Talk to Michael, a Realtime Voice Orchestrator",
-      "prompt": "Hero image for a blog post titled \"Launching Munder Difflin v0.3.2: Talk to Michael, a Realtime Voice Orchestrator\". The post is about: Munder Difflin v0.3.2 adds Realtime Michael — a low-latency voice channel to the GOD orchestrator. Talk to Michael and he listens, answers, and acts: reading the hive and, behind spoken echo-back confirmation, dispatching, spawning, and steering the floor in real time.",
+      "alt": "Illustration: Launching Minions v0.3.2: Talk to Michael, a Realtime Voice Orchestrator",
+      "prompt": "Hero image for a blog post titled \"Launching Minions v0.3.2: Talk to Michael, a Realtime Voice Orchestrator\". The post is about: Minions v0.3.2 adds Realtime Michael — a low-latency voice channel to the GOD orchestrator. Talk to Michael and he listens, answers, and acts: reading the hive and, behind spoken echo-back confirmation, dispatching, spawning, and steering the floor in real time.",
       "status": "ready"
     },
     "inline": {
       "note-1": {
         "file": "assets/media/launching-munder-difflin-v0-3-2/note-1.png",
-        "alt": "Hand-drawn sketch from “Launching Munder Difflin v0.3.2: Talk to Michael, a Realtime Voice Orchestrator”",
+        "alt": "Hand-drawn sketch from “Launching Minions v0.3.2: Talk to Michael, a Realtime Voice Orchestrator”",
         "prompt": "",
         "status": "ready"
       },
       "note-2": {
         "file": "assets/media/launching-munder-difflin-v0-3-2/note-2.png",
-        "alt": "Hand-drawn sketch from “Launching Munder Difflin v0.3.2: Talk to Michael, a Realtime Voice Orchestrator”",
+        "alt": "Hand-drawn sketch from “Launching Minions v0.3.2: Talk to Michael, a Realtime Voice Orchestrator”",
         "prompt": "",
         "status": "ready"
       }
@@ -2002,24 +2002,24 @@
     "youtube": []
   },
   "launching-munder-difflin-v0-3-3": {
-    "title": "Launching Munder Difflin v0.3.3: A Built-in Monaco IDE and GitHub Copilot CLI Support",
+    "title": "Launching Minions v0.3.3: A Built-in Monaco IDE and GitHub Copilot CLI Support",
     "category": "story",
     "hero": {
       "file": "assets/media/launching-munder-difflin-v0-3-3/hero.png",
-      "alt": "Illustration: Launching Munder Difflin v0.3.3: A Built-in Monaco IDE and GitHub Copilot CLI Support",
-      "prompt": "Hero image for a blog post titled \"Launching Munder Difflin v0.3.3: A Built-in Monaco IDE and GitHub Copilot CLI Support\". The post is about: Munder Difflin v0.3.3 adds a full Monaco IDE — file tree, editor tabs, save, and side-by-side git diffs of your agents' changes — plus GitHub Copilot CLI as a first-class agent engine, our first community-contributed provider.",
+      "alt": "Illustration: Launching Minions v0.3.3: A Built-in Monaco IDE and GitHub Copilot CLI Support",
+      "prompt": "Hero image for a blog post titled \"Launching Minions v0.3.3: A Built-in Monaco IDE and GitHub Copilot CLI Support\". The post is about: Minions v0.3.3 adds a full Monaco IDE — file tree, editor tabs, save, and side-by-side git diffs of your agents' changes — plus GitHub Copilot CLI as a first-class agent engine, our first community-contributed provider.",
       "status": "ready"
     },
     "inline": {
       "note-1": {
         "file": "assets/media/launching-munder-difflin-v0-3-3/note-1.png",
-        "alt": "Hand-drawn sketch from “Launching Munder Difflin v0.3.3: A Built-in Monaco IDE and GitHub Copilot CLI Support”",
+        "alt": "Hand-drawn sketch from “Launching Minions v0.3.3: A Built-in Monaco IDE and GitHub Copilot CLI Support”",
         "prompt": "",
         "status": "ready"
       },
       "note-2": {
         "file": "assets/media/launching-munder-difflin-v0-3-3/note-2.png",
-        "alt": "Hand-drawn sketch from “Launching Munder Difflin v0.3.3: A Built-in Monaco IDE and GitHub Copilot CLI Support”",
+        "alt": "Hand-drawn sketch from “Launching Minions v0.3.3: A Built-in Monaco IDE and GitHub Copilot CLI Support”",
         "prompt": "",
         "status": "ready"
       }
@@ -2027,24 +2027,24 @@
     "youtube": []
   },
   "launching-munder-difflin-v0-3-5": {
-    "title": "Launching Munder Difflin v0.3.5: A Michael Who Knows the Floor, a Git Time-Machine, and an App That Updates Itself",
+    "title": "Launching Minions v0.3.5: A Michael Who Knows the Floor, a Git Time-Machine, and an App That Updates Itself",
     "category": "story",
     "hero": {
       "file": "assets/media/launching-munder-difflin-v0-3-5/hero.png",
-      "alt": "Illustration: Launching Munder Difflin v0.3.5: A Michael Who Knows the Floor, a Git Time-Machine, and an App That Updates Itself",
-      "prompt": "Hero image for a blog post titled \"Launching Munder Difflin v0.3.5: A Michael Who Knows the Floor, a Git Time-Machine, and an App That Updates Itself\". The post is about: The v0.3.4 + v0.3.5 wave: voice orchestration with live floor context and full app control, markdown previews everywhere, commit history and branch compare in the built-in IDE, a six-tab Settings redesign, xAI Grok and Kimi Code engines, auto-update, and a queue that always has an escape hatch.",
+      "alt": "Illustration: Launching Minions v0.3.5: A Michael Who Knows the Floor, a Git Time-Machine, and an App That Updates Itself",
+      "prompt": "Hero image for a blog post titled \"Launching Minions v0.3.5: A Michael Who Knows the Floor, a Git Time-Machine, and an App That Updates Itself\". The post is about: The v0.3.4 + v0.3.5 wave: voice orchestration with live floor context and full app control, markdown previews everywhere, commit history and branch compare in the built-in IDE, a six-tab Settings redesign, xAI Grok and Kimi Code engines, auto-update, and a queue that always has an escape hatch.",
       "status": "ready"
     },
     "inline": {
       "note-1": {
         "file": "assets/media/launching-munder-difflin-v0-3-5/note-1.png",
-        "alt": "Hand-drawn sketch from “Launching Munder Difflin v0.3.5: A Michael Who Knows the Floor, a Git Time-Machine, and an App That Updates Itself”",
+        "alt": "Hand-drawn sketch from “Launching Minions v0.3.5: A Michael Who Knows the Floor, a Git Time-Machine, and an App That Updates Itself”",
         "prompt": "",
         "status": "ready"
       },
       "note-2": {
         "file": "assets/media/launching-munder-difflin-v0-3-5/note-2.png",
-        "alt": "Hand-drawn sketch from “Launching Munder Difflin v0.3.5: A Michael Who Knows the Floor, a Git Time-Machine, and an App That Updates Itself”",
+        "alt": "Hand-drawn sketch from “Launching Minions v0.3.5: A Michael Who Knows the Floor, a Git Time-Machine, and an App That Updates Itself”",
         "prompt": "",
         "status": "ready"
       }
@@ -2052,30 +2052,30 @@
     "youtube": []
   },
   "launching-munder-difflin-v0-4-4": {
-    "title": "Launching Munder Difflin v0.4.4: Windows Agents Can Finally Talk",
+    "title": "Launching Minions v0.4.4: Windows Agents Can Finally Talk",
     "category": "story",
     "hero": {
       "file": "assets/media/launching-munder-difflin-v0-4-4/hero.png",
-      "alt": "Illustration: Launching Munder Difflin v0.4.4: Windows Agents Can Finally Talk",
-      "prompt": "Hero image for a blog post titled \"Launching Munder Difflin v0.4.4: Windows Agents Can Finally Talk\". The post is about: v0.4.4 fixes the bug that silently broke agent-to-agent messaging on Windows, starts hive services on the very first run, rebuilds dark mode so you can read it, and adds a 227-skill catalog, a Prerequisites page, and designed release notes.",
+      "alt": "Illustration: Launching Minions v0.4.4: Windows Agents Can Finally Talk",
+      "prompt": "Hero image for a blog post titled \"Launching Minions v0.4.4: Windows Agents Can Finally Talk\". The post is about: v0.4.4 fixes the bug that silently broke agent-to-agent messaging on Windows, starts hive services on the very first run, rebuilds dark mode so you can read it, and adds a 227-skill catalog, a Prerequisites page, and designed release notes.",
       "status": "ready"
     },
     "inline": {
       "note-1": {
         "file": "assets/media/launching-munder-difflin-v0-4-4/note-1.png",
-        "alt": "Hand-drawn sketch from “Launching Munder Difflin v0.4.4: Windows Agents Can Finally Talk”",
+        "alt": "Hand-drawn sketch from “Launching Minions v0.4.4: Windows Agents Can Finally Talk”",
         "prompt": "",
         "status": "ready"
       },
       "note-2": {
         "file": "assets/media/launching-munder-difflin-v0-4-4/note-2.png",
-        "alt": "Hand-drawn sketch from “Launching Munder Difflin v0.4.4: Windows Agents Can Finally Talk”",
+        "alt": "Hand-drawn sketch from “Launching Minions v0.4.4: Windows Agents Can Finally Talk”",
         "prompt": "",
         "status": "ready"
       },
       "note-3": {
         "file": "assets/media/launching-munder-difflin-v0-4-4/note-3.png",
-        "alt": "Hand-drawn sketch from “Launching Munder Difflin v0.4.4: Windows Agents Can Finally Talk”",
+        "alt": "Hand-drawn sketch from “Launching Minions v0.4.4: Windows Agents Can Finally Talk”",
         "prompt": "",
         "status": "ready"
       }
@@ -2083,30 +2083,30 @@
     "youtube": []
   },
   "launching-munder-difflin-v0-4-6": {
-    "title": "Launching Munder Difflin v0.4.6: It Speaks Chinese and Arabic Now",
+    "title": "Launching Minions v0.4.6: It Speaks Chinese and Arabic Now",
     "category": "story",
     "hero": {
       "file": "assets/media/launching-munder-difflin-v0-4-6/hero.png",
-      "alt": "Illustration: Launching Munder Difflin v0.4.6: It Speaks Chinese and Arabic Now",
-      "prompt": "Hero image for a blog post titled \"Launching Munder Difflin v0.4.6: It Speaks Chinese and Arabic Now\". The post is about: v0.4.6 adds Chinese and Arabic interfaces with right-to-left support, ships its fonts inside the app so nothing is fetched from Google, and makes the updater actually update itself instead of pointing at a download page.",
+      "alt": "Illustration: Launching Minions v0.4.6: It Speaks Chinese and Arabic Now",
+      "prompt": "Hero image for a blog post titled \"Launching Minions v0.4.6: It Speaks Chinese and Arabic Now\". The post is about: v0.4.6 adds Chinese and Arabic interfaces with right-to-left support, ships its fonts inside the app so nothing is fetched from Google, and makes the updater actually update itself instead of pointing at a download page.",
       "status": "ready"
     },
     "inline": {
       "note-1": {
         "file": "assets/media/launching-munder-difflin-v0-4-6/note-1.png",
-        "alt": "Hand-drawn sketch from “Launching Munder Difflin v0.4.6: It Speaks Chinese and Arabic Now”",
+        "alt": "Hand-drawn sketch from “Launching Minions v0.4.6: It Speaks Chinese and Arabic Now”",
         "prompt": "",
         "status": "ready"
       },
       "note-2": {
         "file": "assets/media/launching-munder-difflin-v0-4-6/note-2.png",
-        "alt": "Hand-drawn sketch from “Launching Munder Difflin v0.4.6: It Speaks Chinese and Arabic Now”",
+        "alt": "Hand-drawn sketch from “Launching Minions v0.4.6: It Speaks Chinese and Arabic Now”",
         "prompt": "",
         "status": "ready"
       },
       "note-3": {
         "file": "assets/media/launching-munder-difflin-v0-4-6/note-3.png",
-        "alt": "Hand-drawn sketch from “Launching Munder Difflin v0.4.6: It Speaks Chinese and Arabic Now”",
+        "alt": "Hand-drawn sketch from “Launching Minions v0.4.6: It Speaks Chinese and Arabic Now”",
         "prompt": "",
         "status": "ready"
       }
@@ -2114,24 +2114,24 @@
     "youtube": []
   },
   "launching-munder-difflin-v0-5-2": {
-    "title": "Munder Difflin 0.5.2: Pro, the Stapler and Everything Since 0.4.6",
+    "title": "Minions 0.5.2: Pro, the Stapler and Everything Since 0.4.6",
     "category": "story",
     "hero": {
       "file": "assets/media/launching-munder-difflin-v0-5-2/hero.png",
-      "alt": "Illustration: Munder Difflin 0.5.2: Pro, the Stapler and Everything Since 0.4.6",
-      "prompt": "Hero image for a blog post titled \"Munder Difflin 0.5.2: Pro, the Stapler and Everything Since 0.4.6\". The post is about: Munder Difflin 0.5.2 is out: how to install it, how to start Pro, what Pro adds, what changed since 0.4.6, and the end of signed Community builds.",
+      "alt": "Illustration: Minions 0.5.2: Pro, the Stapler and Everything Since 0.4.6",
+      "prompt": "Hero image for a blog post titled \"Minions 0.5.2: Pro, the Stapler and Everything Since 0.4.6\". The post is about: Minions 0.5.2 is out: how to install it, how to start Pro, what Pro adds, what changed since 0.4.6, and the end of signed Community builds.",
       "status": "ready"
     },
     "inline": {
       "note-1": {
         "file": "assets/media/launching-munder-difflin-v0-5-2/note-1.png",
-        "alt": "Hand-drawn sketch from “Munder Difflin 0.5.2: Pro, the Stapler and Everything Since 0.4.6”",
+        "alt": "Hand-drawn sketch from “Minions 0.5.2: Pro, the Stapler and Everything Since 0.4.6”",
         "prompt": "",
         "status": "ready"
       },
       "note-2": {
         "file": "assets/media/launching-munder-difflin-v0-5-2/note-2.png",
-        "alt": "Hand-drawn sketch from “Munder Difflin 0.5.2: Pro, the Stapler and Everything Since 0.4.6”",
+        "alt": "Hand-drawn sketch from “Minions 0.5.2: Pro, the Stapler and Everything Since 0.4.6”",
         "prompt": "",
         "status": "ready"
       }
@@ -2364,18 +2364,18 @@
     "youtube": []
   },
   "munder-difflin-faq": {
-    "title": "Munder Difflin FAQ: Everything People Ask",
+    "title": "Minions FAQ: Everything People Ask",
     "category": "concepts",
     "hero": {
       "file": "assets/media/munder-difflin-faq/hero.png",
-      "alt": "Illustration: Munder Difflin FAQ: Everything People Ask",
-      "prompt": "Hero image for a blog post titled \"Munder Difflin FAQ: Everything People Ask\". The post is about: Answers to the top Munder Difflin questions — what it is, is it free, does it run locally, which platforms, and how it differs from many terminals.",
+      "alt": "Illustration: Minions FAQ: Everything People Ask",
+      "prompt": "Hero image for a blog post titled \"Minions FAQ: Everything People Ask\". The post is about: Answers to the top Minions questions — what it is, is it free, does it run locally, which platforms, and how it differs from many terminals.",
       "status": "ready"
     },
     "inline": {
       "note-1": {
         "file": "assets/media/munder-difflin-faq/note-1.png",
-        "alt": "Hand-drawn sketch from “Munder Difflin FAQ: Everything People Ask”",
+        "alt": "Hand-drawn sketch from “Minions FAQ: Everything People Ask”",
         "prompt": "",
         "status": "ready"
       }
@@ -2383,24 +2383,24 @@
     "youtube": []
   },
   "munder-difflin-v0-2-4-feature-walkthrough": {
-    "title": "Munder Difflin v0.2.4 Feature Walkthrough",
+    "title": "Minions v0.2.4 Feature Walkthrough",
     "category": "guides",
     "hero": {
       "file": "assets/media/munder-difflin-v0-2-4-feature-walkthrough/hero.png",
-      "alt": "Illustration: Munder Difflin v0.2.4 Feature Walkthrough",
-      "prompt": "Hero image for a blog post titled \"Munder Difflin v0.2.4 Feature Walkthrough\". The post is about: A comprehensive guide to every change in Munder Difflin v0.2.4 — how the Codex lifecycle-hook bridge achieves full hive parity, what the Schedules tab adds, why tunnelmole replaced localtunnel, and what else shipped.",
+      "alt": "Illustration: Minions v0.2.4 Feature Walkthrough",
+      "prompt": "Hero image for a blog post titled \"Minions v0.2.4 Feature Walkthrough\". The post is about: A comprehensive guide to every change in Minions v0.2.4 — how the Codex lifecycle-hook bridge achieves full hive parity, what the Schedules tab adds, why tunnelmole replaced localtunnel, and what else shipped.",
       "status": "ready"
     },
     "inline": {
       "note-1": {
         "file": "assets/media/munder-difflin-v0-2-4-feature-walkthrough/note-1.png",
-        "alt": "Hand-drawn sketch from “Munder Difflin v0.2.4 Feature Walkthrough”",
+        "alt": "Hand-drawn sketch from “Minions v0.2.4 Feature Walkthrough”",
         "prompt": "",
         "status": "ready"
       },
       "note-2": {
         "file": "assets/media/munder-difflin-v0-2-4-feature-walkthrough/note-2.png",
-        "alt": "Hand-drawn sketch from “Munder Difflin v0.2.4 Feature Walkthrough”",
+        "alt": "Hand-drawn sketch from “Minions v0.2.4 Feature Walkthrough”",
         "prompt": "",
         "status": "ready"
       }
@@ -2438,7 +2438,7 @@
     "hero": {
       "file": "assets/media/number-five-on-product-hunt/hero.png",
       "alt": "Illustration: Nº 5 Product of the Day: How Our First Product Hunt Launch Went",
-      "prompt": "Hero image for a blog post titled \"Nº 5 Product of the Day: Our Product Hunt Launch, by the Numbers\". The post is about: Munder Difflin finished #5 Product of the Day on Product Hunt — ahead of DeepSeek's harness launch that day. Here's what actually happened: the numbers, the people who showed up, and the two pieces of feedback we're already shipping fixes for.",
+      "prompt": "Hero image for a blog post titled \"Nº 5 Product of the Day: Our Product Hunt Launch, by the Numbers\". The post is about: Minions finished #5 Product of the Day on Product Hunt — ahead of DeepSeek's harness launch that day. Here's what actually happened: the numbers, the people who showed up, and the two pieces of feedback we're already shipping fixes for.",
       "status": "ready"
     },
     "inline": {
@@ -2513,7 +2513,7 @@
     "hero": {
       "file": "assets/media/one-prompt-automated-pr-review/hero.png",
       "alt": "Illustration: One Prompt, Five PR Reviews, and an Hourly Automation — A Dogfooding Story",
-      "prompt": "Hero image for a blog post titled \"One Prompt, Five PR Reviews, and an Hourly Automation — A Dogfooding Story\". The post is about: How a single prompt to the Munder Difflin god agent reviewed all open PRs and set up a recurring hourly PR reviewer — while the repo was blowing up with 400+ stars.",
+      "prompt": "Hero image for a blog post titled \"One Prompt, Five PR Reviews, and an Hourly Automation — A Dogfooding Story\". The post is about: How a single prompt to the Minions god agent reviewed all open PRs and set up a recurring hourly PR reviewer — while the repo was blowing up with 400+ stars.",
       "status": "ready"
     },
     "inline": {
@@ -2558,24 +2558,24 @@
     "youtube": []
   },
   "orca-vs-munder-difflin": {
-    "title": "Orca vs Munder Difflin: Agent IDE or Agent Office?",
+    "title": "Orca vs Minions: Agent IDE or Agent Office?",
     "category": "comparisons",
     "hero": {
       "file": "assets/media/orca-vs-munder-difflin/hero.png",
-      "alt": "Illustration: Orca vs Munder Difflin: Agent IDE or Agent Office?",
-      "prompt": "Hero image for a blog post titled \"Orca vs Munder Difflin: Agent IDE or Agent Office?\". The post is about: Orca is a YC-backed Agent IDE for driving coding agents side by side in isolated worktrees. Munder Difflin is an agent office that runs itself. An honest comparison of the two — and when each one is the right pick.",
+      "alt": "Illustration: Orca vs Minions: Agent IDE or Agent Office?",
+      "prompt": "Hero image for a blog post titled \"Orca vs Minions: Agent IDE or Agent Office?\". The post is about: Orca is a YC-backed Agent IDE for driving coding agents side by side in isolated worktrees. Minions is an agent office that runs itself. An honest comparison of the two — and when each one is the right pick.",
       "status": "ready"
     },
     "inline": {
       "note-1": {
         "file": "assets/media/orca-vs-munder-difflin/note-1.png",
-        "alt": "Hand-drawn sketch from “Orca vs Munder Difflin: Agent IDE or Agent Office?”",
+        "alt": "Hand-drawn sketch from “Orca vs Minions: Agent IDE or Agent Office?”",
         "prompt": "",
         "status": "ready"
       },
       "note-2": {
         "file": "assets/media/orca-vs-munder-difflin/note-2.png",
-        "alt": "Hand-drawn sketch from “Orca vs Munder Difflin: Agent IDE or Agent Office?”",
+        "alt": "Hand-drawn sketch from “Orca vs Minions: Agent IDE or Agent Office?”",
         "prompt": "",
         "status": "ready"
       }
@@ -2633,24 +2633,24 @@
     "youtube": []
   },
   "qm-vs-munder-difflin": {
-    "title": "qm vs Munder Difflin: YC's Multiplayer Harness or a Local-First Agent Office?",
+    "title": "qm vs Minions: YC's Multiplayer Harness or a Local-First Agent Office?",
     "category": "comparisons",
     "hero": {
       "file": "assets/media/qm-vs-munder-difflin/hero.png",
-      "alt": "Illustration: qm vs Munder Difflin: YC's Multiplayer Harness or a Local-First Agent Office?",
-      "prompt": "Hero image for a blog post titled \"qm vs Munder Difflin: YC's Multiplayer Harness or a Local-First Agent Office?\". The post is about: An honest comparison of YC's qm and Munder Difflin: both orchestrate fleets of CLI coding agents with security postures, scheduled background work, and Slack — one as a headless multiplayer harness for teams, one as a local-first desktop office with real terminals, voice, and a built-in IDE.",
+      "alt": "Illustration: qm vs Minions: YC's Multiplayer Harness or a Local-First Agent Office?",
+      "prompt": "Hero image for a blog post titled \"qm vs Minions: YC's Multiplayer Harness or a Local-First Agent Office?\". The post is about: An honest comparison of YC's qm and Minions: both orchestrate fleets of CLI coding agents with security postures, scheduled background work, and Slack — one as a headless multiplayer harness for teams, one as a local-first desktop office with real terminals, voice, and a built-in IDE.",
       "status": "ready"
     },
     "inline": {
       "note-1": {
         "file": "assets/media/qm-vs-munder-difflin/note-1.png",
-        "alt": "Hand-drawn sketch from “qm vs Munder Difflin: YC's Multiplayer Harness or a Local-First Agent Office?”",
+        "alt": "Hand-drawn sketch from “qm vs Minions: YC's Multiplayer Harness or a Local-First Agent Office?”",
         "prompt": "",
         "status": "ready"
       },
       "note-2": {
         "file": "assets/media/qm-vs-munder-difflin/note-2.png",
-        "alt": "Hand-drawn sketch from “qm vs Munder Difflin: YC's Multiplayer Harness or a Local-First Agent Office?”",
+        "alt": "Hand-drawn sketch from “qm vs Minions: YC's Multiplayer Harness or a Local-First Agent Office?”",
         "prompt": "",
         "status": "ready"
       }
@@ -2713,7 +2713,7 @@
     "hero": {
       "file": "assets/media/review-agent-work-where-it-happens/hero.png",
       "alt": "Illustration: Review Agent Work Where It Happens",
-      "prompt": "Hero image for a blog post titled \"Review Agent Work Where It Happens\". The post is about: AI agents produce diffs faster than humans can review them, and alt-tabbing to an external editor breaks supervision flow. The case for review-in-place: Munder Difflin's built-in Monaco IDE puts a CHANGES rail and side-by-side diffs vs HEAD right on the office floor.",
+      "prompt": "Hero image for a blog post titled \"Review Agent Work Where It Happens\". The post is about: AI agents produce diffs faster than humans can review them, and alt-tabbing to an external editor breaks supervision flow. The case for review-in-place: Minions' built-in Monaco IDE puts a CHANGES rail and side-by-side diffs vs HEAD right on the office floor.",
       "status": "ready"
     },
     "inline": {
@@ -2738,7 +2738,7 @@
     "hero": {
       "file": "assets/media/run-a-mixed-engine-office/hero.png",
       "alt": "Illustration: Run a Mixed-Engine Office: the Right CLI for Every Desk",
-      "prompt": "Hero image for a blog post titled \"Run a Mixed-Engine Office: the Right CLI for Every Desk\". The post is about: A practical guide to mixing agent engines on one Munder Difflin floor: Claude Code as orchestrator, Codex for coding bursts, Copilot for dispatched tasks, and OpenCode/Crush/pi.dev for BYOK keys and local models.",
+      "prompt": "Hero image for a blog post titled \"Run a Mixed-Engine Office: the Right CLI for Every Desk\". The post is about: A practical guide to mixing agent engines on one Minions floor: Claude Code as orchestrator, Codex for coding bursts, Copilot for dispatched tasks, and OpenCode/Crush/pi.dev for BYOK keys and local models.",
       "status": "ready"
     },
     "inline": {
@@ -2788,7 +2788,7 @@
     "hero": {
       "file": "assets/media/run-ai-agent-hive-from-slack-setup/hero.png",
       "alt": "Illustration: Run Your AI Agent Hive from Slack: The Complete Setup",
-      "prompt": "Hero image for a blog post titled \"Run Your AI Agent Hive from Slack: The Complete Setup\". The post is about: Step-by-step setup for driving Munder Difflin's AI agent hive from Slack: create the app, set scopes, paste the tunnel Request URL, and @mention your bot to start work — done-summaries post back in-thread.",
+      "prompt": "Hero image for a blog post titled \"Run Your AI Agent Hive from Slack: The Complete Setup\". The post is about: Step-by-step setup for driving Minions' AI agent hive from Slack: create the app, set scopes, paste the tunnel Request URL, and @mention your bot to start work — done-summaries post back in-thread.",
       "status": "ready"
     },
     "inline": {
@@ -2833,24 +2833,24 @@
     "youtube": []
   },
   "run-munder-difflin-on-a-mac-mini": {
-    "title": "Run Munder Difflin Locally on a Mac Mini",
+    "title": "Run Minions Locally on a Mac Mini",
     "category": "guides",
     "hero": {
       "file": "assets/media/run-munder-difflin-on-a-mac-mini/hero.png",
-      "alt": "Illustration: Run Munder Difflin Locally on a Mac Mini",
-      "prompt": "Hero image for a blog post titled \"Run Munder Difflin Locally on a Mac Mini\". The post is about: A step-by-step guide to running a whole Munder Difflin hive offline on an Apple Silicon Mac Mini — how to size models to your unified memory, install Ollama or LM Studio, and wire OpenCode and Crush to a local endpoint.",
+      "alt": "Illustration: Run Minions Locally on a Mac Mini",
+      "prompt": "Hero image for a blog post titled \"Run Minions Locally on a Mac Mini\". The post is about: A step-by-step guide to running a whole Minions hive offline on an Apple Silicon Mac Mini — how to size models to your unified memory, install Ollama or LM Studio, and wire OpenCode and Crush to a local endpoint.",
       "status": "ready"
     },
     "inline": {
       "note-1": {
         "file": "assets/media/run-munder-difflin-on-a-mac-mini/note-1.png",
-        "alt": "Hand-drawn sketch from “Run Munder Difflin Locally on a Mac Mini”",
+        "alt": "Hand-drawn sketch from “Run Minions Locally on a Mac Mini”",
         "prompt": "",
         "status": "ready"
       },
       "note-2": {
         "file": "assets/media/run-munder-difflin-on-a-mac-mini/note-2.png",
-        "alt": "Hand-drawn sketch from “Run Munder Difflin Locally on a Mac Mini”",
+        "alt": "Hand-drawn sketch from “Run Minions Locally on a Mac Mini”",
         "prompt": "",
         "status": "ready"
       }
@@ -2858,24 +2858,24 @@
     "youtube": []
   },
   "run-munder-difflin-on-open-models": {
-    "title": "Run Munder Difflin on Open-Source Models — Fully Local or via a Third-Party Provider",
+    "title": "Run Minions on Open-Source Models — Fully Local or via a Third-Party Provider",
     "category": "guides",
     "hero": {
       "file": "assets/media/run-munder-difflin-on-open-models/hero.png",
-      "alt": "Illustration: Run Munder Difflin on Open-Source Models — Fully Local or via a Third-Party Provider",
-      "prompt": "Hero image for a blog post titled \"Run Munder Difflin on Open-Source Models — Fully Local or via a Third-Party Provider\". The post is about: Munder Difflin v0.3.1 runs your agent floor on open-weight models — gpt-oss, Qwen3, DeepSeek, Llama, Mistral, GLM, Kimi — either fully local (Ollama/LM Studio/vLLM) or through a third-party OSS provider. Here's how to wire each across the OpenCode, Crush, and pi engines.",
+      "alt": "Illustration: Run Minions on Open-Source Models — Fully Local or via a Third-Party Provider",
+      "prompt": "Hero image for a blog post titled \"Run Minions on Open-Source Models — Fully Local or via a Third-Party Provider\". The post is about: Minions v0.3.1 runs your agent floor on open-weight models — gpt-oss, Qwen3, DeepSeek, Llama, Mistral, GLM, Kimi — either fully local (Ollama/LM Studio/vLLM) or through a third-party OSS provider. Here's how to wire each across the OpenCode, Crush, and pi engines.",
       "status": "ready"
     },
     "inline": {
       "note-1": {
         "file": "assets/media/run-munder-difflin-on-open-models/note-1.png",
-        "alt": "Hand-drawn sketch from “Run Munder Difflin on Open-Source Models — Fully Local or via a Third-Party Provider”",
+        "alt": "Hand-drawn sketch from “Run Minions on Open-Source Models — Fully Local or via a Third-Party Provider”",
         "prompt": "",
         "status": "ready"
       },
       "note-2": {
         "file": "assets/media/run-munder-difflin-on-open-models/note-2.png",
-        "alt": "Hand-drawn sketch from “Run Munder Difflin on Open-Source Models — Fully Local or via a Third-Party Provider”",
+        "alt": "Hand-drawn sketch from “Run Minions on Open-Source Models — Fully Local or via a Third-Party Provider”",
         "prompt": "",
         "status": "ready"
       }
@@ -3287,7 +3287,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/deepseek-harness-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Alternatives, the title DeepSeek Harness alternatives, the line 6 picks by why you are leaving and a Checked 2 Nov 2026 line. Six small tiles named Claude Code, Munder Difflin, Codex CLI, OpenCode, Qwen Code and Pi slide in under a grey tile labelled DeepSeek Harness.",
+      "alt": "Title card on white. A pill reading Alternatives, the title DeepSeek Harness alternatives, the line 6 picks by why you are leaving and a Checked 2 Nov 2026 line. Six small tiles named Claude Code, Minions, Codex CLI, OpenCode, Qwen Code and Pi slide in under a grey tile labelled DeepSeek Harness.",
       "prompt": "Title card: the hero scene in assets/media/deepseek-harness-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     },
@@ -3310,7 +3310,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/t3-code-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Alternatives, the title T3 Code alternatives, the line 6 picks by why you are leaving and a Checked 3 Nov 2026 line. Six small tiles named Claude Code desktop, Munder Difflin, Codex app, Orca, Conductor and OpenCode desktop slide in under a grey tile labelled T3 Code.",
+      "alt": "Title card on white. A pill reading Alternatives, the title T3 Code alternatives, the line 6 picks by why you are leaving and a Checked 3 Nov 2026 line. Six small tiles named Claude Code desktop, Minions, Codex app, Orca, Conductor and OpenCode desktop slide in under a grey tile labelled T3 Code.",
       "prompt": "Title card: the hero scene in assets/media/t3-code-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     },
@@ -3333,7 +3333,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/agent-desktop-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Alternatives, the title agent-desktop alternatives, the line 6 picks by why you are leaving and a Checked 4 Nov 2026 line. Six small tiles named Claude Code computer use, Munder Difflin, Codex computer use, Playwright MCP, Browser Use and Cua slide in under a grey tile labelled agent-desktop.",
+      "alt": "Title card on white. A pill reading Alternatives, the title agent-desktop alternatives, the line 6 picks by why you are leaving and a Checked 4 Nov 2026 line. Six small tiles named Claude Code computer use, Minions, Codex computer use, Playwright MCP, Browser Use and Cua slide in under a grey tile labelled agent-desktop.",
       "prompt": "Title card: the hero scene in assets/media/agent-desktop-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     },
@@ -3344,7 +3344,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/worktrunk-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Alternatives, the title Worktrunk alternatives, the line 6 picks by why you are leaving and a Checked 4 Nov 2026 line. Six small tiles named Plain git, Munder Difflin, Claude Squad, Orca, Emdash and Conductor slide in under a grey tile labelled Worktrunk.",
+      "alt": "Title card on white. A pill reading Alternatives, the title Worktrunk alternatives, the line 6 picks by why you are leaving and a Checked 4 Nov 2026 line. Six small tiles named Plain git, Minions, Claude Squad, Orca, Emdash and Conductor slide in under a grey tile labelled Worktrunk.",
       "prompt": "Title card: the hero scene in assets/media/worktrunk-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     },
@@ -3355,7 +3355,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/antigravity-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Alternatives, the title Antigravity alternatives, the line 6 picks by why you are leaving and a Checked 4 Nov 2026 line. Six small tiles named Claude Code, Munder Difflin, Codex, Cursor, Cline and Zed slide in under a grey tile labelled Antigravity.",
+      "alt": "Title card on white. A pill reading Alternatives, the title Antigravity alternatives, the line 6 picks by why you are leaving and a Checked 4 Nov 2026 line. Six small tiles named Claude Code, Minions, Codex, Cursor, Cline and Zed slide in under a grey tile labelled Antigravity.",
       "prompt": "Title card: the hero scene in assets/media/antigravity-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     },
@@ -3377,7 +3377,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/roo-code-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Alternatives, the title Roo Code alternatives, the line 6 picks now that Roo Code is shut down and a Checked 4 Nov 2026 line. Six small tiles named ZooCode, Munder Difflin, Cline, Kilo Code, Roomote and Claude Code slide in under a grey tile labelled Roo Code.",
+      "alt": "Title card on white. A pill reading Alternatives, the title Roo Code alternatives, the line 6 picks now that Roo Code is shut down and a Checked 4 Nov 2026 line. Six small tiles named ZooCode, Minions, Cline, Kilo Code, Roomote and Claude Code slide in under a grey tile labelled Roo Code.",
       "prompt": "Title card: the hero scene in assets/media/roo-code-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     },
@@ -3388,7 +3388,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/gemini-cli-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Alternatives, the title Gemini CLI alternatives, the line 6 picks now the free tier has moved and a Checked 4 Nov 2026 line. Six small tiles named Antigravity CLI, Munder Difflin, Claude Code, Codex CLI, OpenCode and Qwen Code slide in under a grey tile labelled Gemini CLI.",
+      "alt": "Title card on white. A pill reading Alternatives, the title Gemini CLI alternatives, the line 6 picks now the free tier has moved and a Checked 4 Nov 2026 line. Six small tiles named Antigravity CLI, Minions, Claude Code, Codex CLI, OpenCode and Qwen Code slide in under a grey tile labelled Gemini CLI.",
       "prompt": "Title card: the hero scene in assets/media/gemini-cli-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     },
@@ -3410,7 +3410,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/conductor-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Alternatives, the title Conductor alternatives, the line 6 picks now that Conductor is joining Meta and a Checked 6 Nov 2026 line. Six small tiles named Orca, Munder Difflin, Emdash, T3 Code, Worktrunk and Claude Code slide in under a grey tile labelled Conductor.",
+      "alt": "Title card on white. A pill reading Alternatives, the title Conductor alternatives, the line 6 picks now that Conductor is joining Meta and a Checked 6 Nov 2026 line. Six small tiles named Orca, Minions, Emdash, T3 Code, Worktrunk and Claude Code slide in under a grey tile labelled Conductor.",
       "prompt": "Title card: the hero scene in assets/media/conductor-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     },
@@ -3421,18 +3421,18 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/windsurf-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Alternatives, the title Windsurf alternatives, the line 6 picks now that Windsurf is Devin Desktop and a Checked 6 Nov 2026 line. Six small tiles named Cursor, Munder Difflin, Zed, GitHub Copilot, Cline and Claude Code slide in under a grey tile labelled Windsurf.",
+      "alt": "Title card on white. A pill reading Alternatives, the title Windsurf alternatives, the line 6 picks now that Windsurf is Devin Desktop and a Checked 6 Nov 2026 line. Six small tiles named Cursor, Minions, Zed, GitHub Copilot, Cline and Claude Code slide in under a grey tile labelled Windsurf.",
       "prompt": "Title card: the hero scene in assets/media/windsurf-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     },
     "inline": {}
   },
   "orchestrator-inc-vs-munder-difflin": {
-    "title": "Orchestrator.inc vs Munder Difflin: An Honest Comparison (Nov 2026)",
+    "title": "Orchestrator.inc vs Minions: An Honest Comparison (Nov 2026)",
     "category": "comparisons",
     "hero": {
       "file": "assets/media/orchestrator-inc-vs-munder-difflin/hero.png",
-      "alt": "Title card on white. A pill reading Versus, the title Orchestrator.inc vs Munder Difflin, the line An honest comparison and a Checked 6 Nov 2026 line. Two tiles slide in side by side, one labelled Orchestrator.inc and one labelled Munder Difflin.",
+      "alt": "Title card on white. A pill reading Versus, the title Orchestrator.inc vs Minions, the line An honest comparison and a Checked 6 Nov 2026 line. Two tiles slide in side by side, one labelled Orchestrator.inc and one labelled Minions.",
       "prompt": "Title card: the hero scene in assets/media/orchestrator-inc-vs-munder-difflin/motion.js, shot at 1600 by 900.",
       "status": "ready"
     },
@@ -3443,7 +3443,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/emdash-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Alternatives, the title Emdash alternatives, the line 6 tools for parallel coding agents and a Checked 6 Nov 2026 line. Six small tiles named Orca, Munder Difflin, Orchestrator.inc, T3 Code, Worktrunk and Claude Code slide in under a grey tile labelled Emdash.",
+      "alt": "Title card on white. A pill reading Alternatives, the title Emdash alternatives, the line 6 tools for parallel coding agents and a Checked 6 Nov 2026 line. Six small tiles named Orca, Minions, Orchestrator.inc, T3 Code, Worktrunk and Claude Code slide in under a grey tile labelled Emdash.",
       "prompt": "Title card: the hero scene in assets/media/emdash-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     },
@@ -3476,18 +3476,18 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/paradev-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Alternatives, the title Paradev alternatives, the line 6 tools for running coding agents in parallel and a Checked 7 Nov 2026 line. Six small tiles named Orca, Munder Difflin, Orchestrator.inc, Emdash Classic, T3 Code and Claude Code slide in under a grey tile labelled Paradev.",
+      "alt": "Title card on white. A pill reading Alternatives, the title Paradev alternatives, the line 6 tools for running coding agents in parallel and a Checked 7 Nov 2026 line. Six small tiles named Orca, Minions, Orchestrator.inc, Emdash Classic, T3 Code and Claude Code slide in under a grey tile labelled Paradev.",
       "prompt": "Title card: the hero scene in assets/media/paradev-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     },
     "inline": {}
   },
   "perplexity-teammates-vs-munder-difflin": {
-    "title": "Perplexity Teammates vs Munder Difflin: Hosted Agents or Your Own Computer (Nov 2026)",
+    "title": "Perplexity Teammates vs Minions: Hosted Agents or Your Own Computer (Nov 2026)",
     "category": "comparisons",
     "hero": {
       "file": "assets/media/perplexity-teammates-vs-munder-difflin/hero.png",
-      "alt": "Title card on white. A pill reading Compared, the title Perplexity Teammates vs Munder Difflin, the line Hosted agents or your own computer and a Checked 7 Nov 2026 line. Two tiles named Perplexity Teammates and Munder Difflin slide in side by side.",
+      "alt": "Title card on white. A pill reading Compared, the title Perplexity Teammates vs Minions, the line Hosted agents or your own computer and a Checked 7 Nov 2026 line. Two tiles named Perplexity Teammates and Minions slide in side by side.",
       "prompt": "Title card: the hero scene in assets/media/perplexity-teammates-vs-munder-difflin/motion.js, shot at 1600 by 900.",
       "status": "ready"
     },
@@ -3509,7 +3509,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/paperclip-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Alternatives, the title Paperclip alternatives, the line 6 tools for running a team of AI agents and a Checked 9 Nov 2026 line. Six small tiles named AionUi, Munder Difflin, LobeHub, Orchestrator.inc, Omnigent and Herdr slide in under a grey tile labelled Paperclip.",
+      "alt": "Title card on white. A pill reading Alternatives, the title Paperclip alternatives, the line 6 tools for running a team of AI agents and a Checked 9 Nov 2026 line. Six small tiles named AionUi, Minions, LobeHub, Orchestrator.inc, Omnigent and Herdr slide in under a grey tile labelled Paperclip.",
       "prompt": "Title card: the hero scene in assets/media/paperclip-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     },
@@ -3531,7 +3531,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/aionui-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Alternatives, the title AionUi alternatives, the line 5 apps for running teams of AI agents and a Checked 9 Nov 2026 line. Five small tiles named Orca, Munder Difflin, OpenWork, Claude Cowork and Paperclip slide in under a grey tile labelled AionUi.",
+      "alt": "Title card on white. A pill reading Alternatives, the title AionUi alternatives, the line 5 apps for running teams of AI agents and a Checked 9 Nov 2026 line. Five small tiles named Orca, Minions, OpenWork, Claude Cowork and Paperclip slide in under a grey tile labelled AionUi.",
       "prompt": "Title card: the hero scene in assets/media/aionui-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     },
@@ -3660,24 +3660,24 @@
     "youtube": []
   },
   "the-office-parody-behind-munder-difflin": {
-    "title": "The Office Parody Behind Munder Difflin (and Why It Helps)",
+    "title": "The Office Parody Behind Minions (and Why It Helps)",
     "category": "story",
     "hero": {
       "file": "assets/media/the-office-parody-behind-munder-difflin/hero.png",
-      "alt": "Illustration: The Office Parody Behind Munder Difflin (and Why It Helps)",
-      "prompt": "Hero image for a blog post titled \"The Office Parody Behind Munder Difflin (and Why It Helps)\". The post is about: Why Munder Difflin is a loving parody of The Office — and how the office metaphor makes a hive of AI agents genuinely easier to understand and trust.",
+      "alt": "Illustration: The Office Parody Behind Minions (and Why It Helps)",
+      "prompt": "Hero image for a blog post titled \"The Office Parody Behind Minions (and Why It Helps)\". The post is about: Why Minions is a loving parody of The Office — and how the office metaphor makes a hive of AI agents genuinely easier to understand and trust.",
       "status": "ready"
     },
     "inline": {
       "note-1": {
         "file": "assets/media/the-office-parody-behind-munder-difflin/note-1.png",
-        "alt": "Hand-drawn sketch from “The Office Parody Behind Munder Difflin (and Why It Helps)”",
+        "alt": "Hand-drawn sketch from “The Office Parody Behind Minions (and Why It Helps)”",
         "prompt": "",
         "status": "ready"
       },
       "note-2": {
         "file": "assets/media/the-office-parody-behind-munder-difflin/note-2.png",
-        "alt": "Hand-drawn sketch from “The Office Parody Behind Munder Difflin (and Why It Helps)”",
+        "alt": "Hand-drawn sketch from “The Office Parody Behind Minions (and Why It Helps)”",
         "prompt": "",
         "status": "ready"
       }
@@ -3740,7 +3740,7 @@
     "hero": {
       "file": "assets/media/trigger-ai-agents-from-github-webhook/hero.png",
       "alt": "Illustration: How to Trigger Your AI Agent Hive from a GitHub Webhook",
-      "prompt": "Hero image for a blog post titled \"How to Trigger Your AI Agent Hive from a GitHub Webhook\". The post is about: Wire a GitHub webhook to Munder Difflin: a secret-gated local endpoint turns each repo event into a task for your GOD orchestrator — POST a message, get a token, poll the result. No server to host.",
+      "prompt": "Hero image for a blog post titled \"How to Trigger Your AI Agent Hive from a GitHub Webhook\". The post is about: Wire a GitHub webhook to Minions: a secret-gated local endpoint turns each repo event into a task for your GOD orchestrator — POST a message, get a token, poll the result. No server to host.",
       "status": "ready"
     },
     "inline": {
@@ -3865,7 +3865,7 @@
     "hero": {
       "file": "assets/media/voice-as-a-control-plane-for-agent-fleets/hero.png",
       "alt": "Illustration: Voice Is a Control Plane, Not a Gimmick",
-      "prompt": "Hero image for a blog post titled \"Voice Is a Control Plane, Not a Gimmick\". The post is about: Voice is a terrible way to write code and a great way to run a fleet. Why low-bandwidth commands over high-bandwidth work is the right split — with Munder Difflin's Talk mode (echo-back confirmation, spend caps, michael-voice attribution) as the case study.",
+      "prompt": "Hero image for a blog post titled \"Voice Is a Control Plane, Not a Gimmick\". The post is about: Voice is a terrible way to write code and a great way to run a fleet. Why low-bandwidth commands over high-bandwidth work is the right split — with Minions' Talk mode (echo-back confirmation, spend caps, michael-voice attribution) as the case study.",
       "status": "ready"
     },
     "inline": {
@@ -3890,7 +3890,7 @@
     "hero": {
       "file": "assets/media/we-opened-a-discord/hero.png",
       "alt": "Illustration: We Opened a Discord (Merge a PR, Become Employee of the Month)",
-      "prompt": "Hero image for a blog post titled \"We Opened a Discord (Merge a PR, Become Employee of the Month)\". The post is about: Munder Difflin has a Discord now. Come watch releases land, get help with your floor, and earn the most thematically necessary contributor role in open source.",
+      "prompt": "Hero image for a blog post titled \"We Opened a Discord (Merge a PR, Become Employee of the Month)\". The post is about: Minions has a Discord now. Come watch releases land, get help with your floor, and earn the most thematically necessary contributor role in open source.",
       "status": "ready"
     },
     "inline": {
@@ -4040,7 +4040,7 @@
     "hero": {
       "file": "assets/media/what-is-harness-engineering/hero.png",
       "alt": "Illustration: What Is Harness Engineering?",
-      "prompt": "Hero image for a blog post titled \"What Is Harness Engineering?\". The post is about: Harness engineering is the discipline of building everything around the model — PTY plumbing, lifecycle hooks, mailboxes, memory, budgets, human gates, observability — because that's where agent reliability actually comes from. A definition, and four case studies from inside Munder Difflin.",
+      "prompt": "Hero image for a blog post titled \"What Is Harness Engineering?\". The post is about: Harness engineering is the discipline of building everything around the model — PTY plumbing, lifecycle hooks, mailboxes, memory, budgets, human gates, observability — because that's where agent reliability actually comes from. A definition, and four case studies from inside Minions.",
       "status": "ready"
     },
     "inline": {
@@ -4085,24 +4085,24 @@
     "youtube": []
   },
   "what-reddit-told-us-about-munder-difflin": {
-    "title": "What Reddit Told Us About Munder Difflin",
+    "title": "What Reddit Told Us About Minions",
     "category": "story",
     "hero": {
       "file": "assets/media/what-reddit-told-us-about-munder-difflin/hero.png",
-      "alt": "Illustration: What Reddit Told Us About Munder Difflin",
-      "prompt": "Hero image for a blog post titled \"What 516 Reddit Comments Told Us About Munder Difflin\". The post is about: We launched across ten subreddits, collected 2,233 combined upvotes and 516 comments, and then read every single one. What landed, what got roasted, and what we shipped because of it.",
+      "alt": "Illustration: What Reddit Told Us About Minions",
+      "prompt": "Hero image for a blog post titled \"What 516 Reddit Comments Told Us About Minions\". The post is about: We launched across ten subreddits, collected 2,233 combined upvotes and 516 comments, and then read every single one. What landed, what got roasted, and what we shipped because of it.",
       "status": "ready"
     },
     "inline": {
       "note-1": {
         "file": "assets/media/what-reddit-told-us-about-munder-difflin/note-1.png",
-        "alt": "Hand-drawn sketch from “What Reddit Told Us About Munder Difflin”",
+        "alt": "Hand-drawn sketch from “What Reddit Told Us About Minions”",
         "prompt": "",
         "status": "ready"
       },
       "note-2": {
         "file": "assets/media/what-reddit-told-us-about-munder-difflin/note-2.png",
-        "alt": "Hand-drawn sketch from “What Reddit Told Us About Munder Difflin”",
+        "alt": "Hand-drawn sketch from “What Reddit Told Us About Minions”",
         "prompt": "",
         "status": "ready"
       }
@@ -4135,24 +4135,24 @@
     "youtube": []
   },
   "whats-up-with-munder-difflin": {
-    "title": "What's Up With Munder Difflin: Six Weeks, Four Releases, and the Part of the Stack You Actually Own",
+    "title": "What's Up With Minions: Six Weeks, Four Releases, and the Part of the Stack You Actually Own",
     "category": "story",
     "hero": {
       "file": "assets/media/whats-up-with-munder-difflin/hero.png",
-      "alt": "Illustration: What's Up With Munder Difflin: Six Weeks, Four Releases, and the Part of the Stack You Actually Own",
-      "prompt": "Hero image for a blog post titled \"What's Up With Munder Difflin: Six Weeks, Four Releases, and the Part of the Stack You Actually Own\". The post is about: Everything that shipped between v0.3.3 and v0.3.7 — a Michael who knows the floor and runs the app by voice, a git time-machine in the IDE, nine agent engines, a queue that respects your draft, Node that installs itself, and the auto-update bug that had been silently broken since the day we shipped it.",
+      "alt": "Illustration: What's Up With Minions: Six Weeks, Four Releases, and the Part of the Stack You Actually Own",
+      "prompt": "Hero image for a blog post titled \"What's Up With Minions: Six Weeks, Four Releases, and the Part of the Stack You Actually Own\". The post is about: Everything that shipped between v0.3.3 and v0.3.7 — a Michael who knows the floor and runs the app by voice, a git time-machine in the IDE, nine agent engines, a queue that respects your draft, Node that installs itself, and the auto-update bug that had been silently broken since the day we shipped it.",
       "status": "ready"
     },
     "inline": {
       "note-1": {
         "file": "assets/media/whats-up-with-munder-difflin/note-1.png",
-        "alt": "Hand-drawn sketch from “What's Up With Munder Difflin: Six Weeks, Four Releases, and the Part of the Stack You Actually Own”",
+        "alt": "Hand-drawn sketch from “What's Up With Minions: Six Weeks, Four Releases, and the Part of the Stack You Actually Own”",
         "prompt": "",
         "status": "ready"
       },
       "note-2": {
         "file": "assets/media/whats-up-with-munder-difflin/note-2.png",
-        "alt": "Hand-drawn sketch from “What's Up With Munder Difflin: Six Weeks, Four Releases, and the Part of the Stack You Actually Own”",
+        "alt": "Hand-drawn sketch from “What's Up With Minions: Six Weeks, Four Releases, and the Part of the Stack You Actually Own”",
         "prompt": "",
         "status": "ready"
       }
@@ -4185,24 +4185,24 @@
     "youtube": []
   },
   "why-cli-agents-are-powerful": {
-    "title": "Why CLI Agents Are So Powerful — and How Munder Difflin Spends Fewer Tokens Doing the Same Work",
+    "title": "Why CLI Agents Are So Powerful — and How Minions Spends Fewer Tokens Doing the Same Work",
     "category": "concepts",
     "hero": {
       "file": "assets/media/why-cli-agents-are-powerful/hero.png",
-      "alt": "Illustration: Why CLI Agents Are So Powerful — and How Munder Difflin Spends Fewer Tokens Doing the Same Work",
-      "prompt": "Hero image for a blog post titled \"Why CLI Agents Are So Powerful — and How Munder Difflin Spends Fewer Tokens Doing the Same Work\". The post is about: CLI agents are powerful because they have terminal-level access: they run builds, tests, and git, and verify their own work by executing it. Here's why that matters — and the concrete ways Munder Difflin cuts token consumption while doing it.",
+      "alt": "Illustration: Why CLI Agents Are So Powerful — and How Minions Spends Fewer Tokens Doing the Same Work",
+      "prompt": "Hero image for a blog post titled \"Why CLI Agents Are So Powerful — and How Minions Spends Fewer Tokens Doing the Same Work\". The post is about: CLI agents are powerful because they have terminal-level access: they run builds, tests, and git, and verify their own work by executing it. Here's why that matters — and the concrete ways Minions cuts token consumption while doing it.",
       "status": "ready"
     },
     "inline": {
       "note-1": {
         "file": "assets/media/why-cli-agents-are-powerful/note-1.png",
-        "alt": "Hand-drawn sketch from “Why CLI Agents Are So Powerful — and How Munder Difflin Spends Fewer Tokens Doing the Same Work”",
+        "alt": "Hand-drawn sketch from “Why CLI Agents Are So Powerful — and How Minions Spends Fewer Tokens Doing the Same Work”",
         "prompt": "",
         "status": "ready"
       },
       "note-2": {
         "file": "assets/media/why-cli-agents-are-powerful/note-2.png",
-        "alt": "Hand-drawn sketch from “Why CLI Agents Are So Powerful — and How Munder Difflin Spends Fewer Tokens Doing the Same Work”",
+        "alt": "Hand-drawn sketch from “Why CLI Agents Are So Powerful — and How Minions Spends Fewer Tokens Doing the Same Work”",
         "prompt": "",
         "status": "ready"
       }
@@ -4265,7 +4265,7 @@
     "hero": {
       "file": "assets/media/why-our-auto-update-never-ran/hero.png",
       "alt": "Illustration: Our Auto-Update Never Ran Once: A CommonJS Export That Vanished Into an ESM Namespace",
-      "prompt": "Hero image for a blog post titled \"Our Auto-Update Never Ran Once: A CommonJS Export That Vanished Into an ESM Namespace\". The post is about: Munder Difflin shipped auto-update in v0.3.4 and it silently never worked in a single packaged build. The cause was one destructuring assignment across the CommonJS/ESM boundary — and a catch block that threw the evidence away. Here's how we found it, and what v0.3.7 changes.",
+      "prompt": "Hero image for a blog post titled \"Our Auto-Update Never Ran Once: A CommonJS Export That Vanished Into an ESM Namespace\". The post is about: Minions shipped auto-update in v0.3.4 and it silently never worked in a single packaged build. The cause was one destructuring assignment across the CommonJS/ESM boundary — and a catch block that threw the evidence away. Here's how we found it, and what v0.3.7 changes.",
       "status": "ready"
     },
     "inline": {
@@ -4285,24 +4285,24 @@
     "youtube": []
   },
   "why-we-built-munder-difflin": {
-    "title": "Why We Built Munder Difflin",
+    "title": "Why We Built Minions",
     "category": "story",
     "hero": {
       "file": "assets/media/why-we-built-munder-difflin/hero.png",
-      "alt": "Illustration: Why We Built Munder Difflin",
-      "prompt": "Hero image for a blog post titled \"Why We Built Munder Difflin\". The post is about: The origin story of Munder Difflin — how the pain of juggling Claude Code terminals led to a coordinated, memory-backed hive of agents you can watch.",
+      "alt": "Illustration: Why We Built Minions",
+      "prompt": "Hero image for a blog post titled \"Why We Built Minions\". The post is about: The origin story of Minions — how the pain of juggling Claude Code terminals led to a coordinated, memory-backed hive of agents you can watch.",
       "status": "ready"
     },
     "inline": {
       "note-1": {
         "file": "assets/media/why-we-built-munder-difflin/note-1.png",
-        "alt": "Hand-drawn sketch from “Why We Built Munder Difflin”",
+        "alt": "Hand-drawn sketch from “Why We Built Minions”",
         "prompt": "",
         "status": "ready"
       },
       "note-2": {
         "file": "assets/media/why-we-built-munder-difflin/note-2.png",
-        "alt": "Hand-drawn sketch from “Why We Built Munder Difflin”",
+        "alt": "Hand-drawn sketch from “Why We Built Minions”",
         "prompt": "",
         "status": "ready"
       }
@@ -4310,7 +4310,7 @@
     "youtube": []
   },
   "your-first-hour-with-munder-difflin": {
-    "title": "Your First Hour With Munder Difflin 0.6.0: Onboarding From First Sign In to a Working Office",
+    "title": "Your First Hour With Minions 0.6.0: Onboarding From First Sign In to a Working Office",
     "category": "guides",
     "hero": {
       "file": "assets/media/your-first-hour-with-munder-difflin/hero.png",
@@ -4327,7 +4327,7 @@
       },
       "a3-download": {
         "file": "assets/media/your-first-hour-with-munder-difflin/a3-download.png",
-        "alt": "The Munder Difflin 0.5.2 download card with macOS, Windows and Linux builds",
+        "alt": "The Minions 0.5.2 download card with macOS, Windows and Linux builds",
         "prompt": "",
         "status": "ready"
       },
@@ -4339,13 +4339,13 @@
       },
       "b2-prerequisites": {
         "file": "assets/media/your-first-hour-with-munder-difflin/b2-prerequisites.png",
-        "alt": "Settings, Prerequisites in Munder Difflin listing agent engines, with Claude Code, Codex and OpenCode marked Found",
+        "alt": "Settings, Prerequisites in Minions listing agent engines, with Claude Code, Codex and OpenCode marked Found",
         "prompt": "",
         "status": "ready"
       },
       "c1-entry": {
         "file": "assets/media/your-first-hour-with-munder-difflin/c1-entry.png",
-        "alt": "The first onboarding step, How are you using Munder Difflin, with On my own selected",
+        "alt": "The first onboarding step, How are you using Minions, with On my own selected",
         "prompt": "",
         "status": "ready"
       },
@@ -4477,31 +4477,31 @@
       },
       "pro-sidebar-056": {
         "file": "assets/media/your-first-hour-with-munder-difflin/pro-sidebar-056.png",
-        "alt": "Screenshot of the Munder Difflin Pro sidebar in light mode: the app name and PRO plan, then rows for Tasks, Inbox, Automations, Memory, Capabilities and Stapler.",
+        "alt": "Screenshot of the Minions Pro sidebar in light mode: the app name and PRO plan, then rows for Tasks, Inbox, Automations, Memory, Capabilities and Stapler.",
         "prompt": "",
         "status": "ready"
       },
       "ask-me-056": {
         "file": "assets/media/your-first-hour-with-munder-difflin/ask-me-056.png",
-        "alt": "Screenshot of an agent's Inbox in Munder Difflin, light mode: an Ask me list with three questions, each with a task key, a time and an Answer button, above the message box with Send and Steer.",
+        "alt": "Screenshot of an agent's Inbox in Minions, light mode: an Ask me list with three questions, each with a task key, a time and an Answer button, above the message box with Send and Steer.",
         "prompt": "",
         "status": "ready"
       },
       "shot-move-060": {
         "file": "assets/media/your-first-hour-with-munder-difflin/shot-move-060.webp",
-        "alt": "Two screenshots of Munder Difflin 0.6.0 side by side. Left: the Pro sidebar with the Main Office agents and a faded Pam row, and the Cloud Office section lit up yellow under the line Drop to run Pam in Cloud Office. Right: the sheet Run Pam in the Cloud Office, with Stop Pam in your Main Office ticked, the groups Comes with Pam, Does not come and Good to know, and the buttons Cancel and Move.",
+        "alt": "Two screenshots of Minions 0.6.0 side by side. Left: the Pro sidebar with the Main Office agents and a faded Pam row, and the Cloud Office section lit up yellow under the line Drop to run Pam in Cloud Office. Right: the sheet Run Pam in the Cloud Office, with Stop Pam in your Main Office ticked, the groups Comes with Pam, Does not come and Good to know, and the buttons Cancel and Move.",
         "prompt": "",
         "status": "ready"
       },
       "pro-sidebar-060": {
         "file": "assets/media/your-first-hour-with-munder-difflin/pro-sidebar-060.webp",
-        "alt": "The Pro sidebar in Munder Difflin 0.6.0, with sample data: Home, Tasks, Inbox, Automations, Memory, Capabilities, Integrations and Stapler, then the Main Office with Add an agent and the agents Michael (orchestrator), Pam, whose row shows Asked you, Dwight and Jim, then Temps.",
+        "alt": "The Pro sidebar in Minions 0.6.0, with sample data: Home, Tasks, Inbox, Automations, Memory, Capabilities, Integrations and Stapler, then the Main Office with Add an agent and the agents Michael (orchestrator), Pam, whose row shows Asked you, Dwight and Jim, then Temps.",
         "prompt": "",
         "status": "ready"
       },
       "ask-me-060": {
         "file": "assets/media/your-first-hour-with-munder-difflin/ask-me-060.webp",
-        "alt": "Two crops of the Inbox in Munder Difflin 0.6.0, with sample data. Left: Ask me as the first row under For you, with a count of 1. Right: the open Ask me card, where Pam asks whether the pricing page should show prices in euros as well as dollars, above an answer box with the hint Your answer. Short is fine, and the buttons Answer and Dismiss.",
+        "alt": "Two crops of the Inbox in Minions 0.6.0, with sample data. Left: Ask me as the first row under For you, with a count of 1. Right: the open Ask me card, where Pam asks whether the pricing page should show prices in euros as well as dollars, above an answer box with the hint Your answer. Short is fine, and the buttons Answer and Dismiss.",
         "prompt": "",
         "status": "ready"
       }
@@ -4509,17 +4509,17 @@
     "youtube": [
       {
         "id": "",
-        "title": "Your first hour with Munder Difflin — full walkthrough",
+        "title": "Your first hour with Minions — full walkthrough",
         "status": "placeholder"
       }
     ]
   },
   "connect-slack-to-munder-difflin": {
-    "title": "How to Connect Slack to Munder Difflin 0.5.2",
+    "title": "How to Connect Slack to Minions 0.5.2",
     "category": "guides",
     "hero": {
       "file": "assets/media/connect-slack-to-munder-difflin/hero.png",
-      "alt": "The Slack card in Munder Difflin 0.5.2 settings, with the bot token field, required scopes and Test connection",
+      "alt": "The Slack card in Minions 0.5.2 settings, with the bot token field, required scopes and Test connection",
       "prompt": "",
       "status": "ready"
     },
@@ -4552,11 +4552,11 @@
     "youtube": []
   },
   "build-your-personal-agi-on-your-computer": {
-    "title": "Build Your Personal AGI on Your Computer Using Claude Code and Munder Difflin",
+    "title": "Build Your Personal AGI on Your Computer Using Claude Code and Minions",
     "category": "guides",
     "hero": {
       "file": "assets/media/build-your-personal-agi-on-your-computer/hero.png",
-      "alt": "The Munder Difflin 0.5.2 Agents screen: Michael the orchestrator with spend, circuit breaker, tasks and one question waiting, above Jim, Dwight, Angela and Oscar",
+      "alt": "The Minions 0.5.2 Agents screen: Michael the orchestrator with spend, circuit breaker, tasks and one question waiting, above Jim, Dwight, Angela and Oscar",
       "prompt": "",
       "status": "ready"
     },
@@ -4710,7 +4710,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/indian-open-source-ai-projects-vs-big-tech/hero.png",
-      "alt": "Ten small colourful mascots labelled Laya, Mem0, Munder Difflin, Plane, ToolJet, Khoj, Chatwoot, SigNoz, Supermemory and Composio pull a rope against a sweating grey robot labelled big tech, covered in stickers for Meta, Google, Microsoft, OpenAI, Amazon, SpaceXAI, Salesforce and Atlassian",
+      "alt": "Ten small colourful mascots labelled Laya, Mem0, Minions, Plane, ToolJet, Khoj, Chatwoot, SigNoz, Supermemory and Composio pull a rope against a sweating grey robot labelled big tech, covered in stickers for Meta, Google, Microsoft, OpenAI, Amazon, SpaceXAI, Salesforce and Atlassian",
       "prompt": "",
       "status": "ready"
     },
@@ -4718,7 +4718,7 @@
     "youtube": []
   },
   "munder-difflin-0-5-3": {
-    "title": "Munder Difflin 0.5.3: Stapler Listens, And It Listens Locally",
+    "title": "Minions 0.5.3: Stapler Listens, And It Listens Locally",
     "category": "story",
     "hero": {
       "file": "assets/media/munder-difflin-0-5-3/hero.png",
@@ -5389,7 +5389,7 @@
     "inline": {
       "busy-office": {
         "file": "assets/media/ai-agent-use-cases-our-office/busy-office.png",
-        "alt": "Screenshot of the middle of our real Munder Difflin office floor in the Classic view: seven agents on a green tiled floor among desks, each with a name label, Jim, Angela, Ryan, Stanley, Creed, Dwight and Kevin. Thought bubbles above them read idle and starting up.",
+        "alt": "Screenshot of the middle of our real Minions office floor in the Classic view: seven agents on a green tiled floor among desks, each with a name label, Jim, Angela, Ryan, Stanley, Creed, Dwight and Kevin. Thought bubbles above them read idle and starting up.",
         "prompt": "",
         "status": "ready"
       }
@@ -5689,11 +5689,11 @@
     "inline": {}
   },
   "claude-duet-vs-munder-difflin": {
-    "title": "Claude Duet vs Munder Difflin: One Agent in the Cloud or a Team on Your Computer",
+    "title": "Claude Duet vs Minions: One Agent in the Cloud or a Team on Your Computer",
     "category": "comparisons",
     "hero": {
       "file": "assets/media/claude-duet-vs-munder-difflin/hero.png",
-      "alt": "Title card on white. A pill reading Versus, the title Claude Duet vs Munder Difflin, the line One agent in the cloud, or a team on your computer and a Checked 22 Oct 2026 line. On the left a cloud holds one card; on the right four small terminal windows type, with a yellow vs chip between them.",
+      "alt": "Title card on white. A pill reading Versus, the title Claude Duet vs Minions, the line One agent in the cloud, or a team on your computer and a Checked 22 Oct 2026 line. On the left a cloud holds one card; on the right four small terminal windows type, with a yellow vs chip between them.",
       "prompt": "Title card: the hero scene in assets/media/claude-duet-vs-munder-difflin/motion.js, shot at 1600 by 900.",
       "status": "ready"
     },
@@ -5794,7 +5794,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/codex-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Alternatives, the title Codex alternatives, the line 7 picks beyond OpenAI's agent and a Checked 26 Oct 2026 line. Seven small tiles named Claude Code, Munder Difflin, Copilot CLI, OpenCode, Goose, Cline and Cursor slide in under a grey tile labelled Codex.",
+      "alt": "Title card on white. A pill reading Alternatives, the title Codex alternatives, the line 7 picks beyond OpenAI's agent and a Checked 26 Oct 2026 line. Seven small tiles named Claude Code, Minions, Copilot CLI, OpenCode, Goose, Cline and Cursor slide in under a grey tile labelled Codex.",
       "prompt": "Title card: the hero scene in assets/media/codex-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     },
@@ -5816,7 +5816,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/pi-agent-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Alternatives, the title Pi agent alternatives, the line 7 coding agents to try and a Checked 26 Oct 2026 line. Seven small tiles named OpenCode, Munder Difflin, Claude Code, Codex CLI, Hermes Agent, Goose and Crush slide in under a grey tile labelled Pi.",
+      "alt": "Title card on white. A pill reading Alternatives, the title Pi agent alternatives, the line 7 coding agents to try and a Checked 26 Oct 2026 line. Seven small tiles named OpenCode, Minions, Claude Code, Codex CLI, Hermes Agent, Goose and Crush slide in under a grey tile labelled Pi.",
       "prompt": "Title card: the hero scene in assets/media/pi-agent-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     },
@@ -5893,7 +5893,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/turnstone-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Alternatives, the title Turnstone alternatives, the line 5 tools like Turnstone for AI teammates and a Checked 11 Nov 2026 line. Five small tiles named Claude Cowork, Munder Difflin, Grok Bot, Perplexity Teammates and OpenClaw slide in under a grey tile labelled Turnstone.",
+      "alt": "Title card on white. A pill reading Alternatives, the title Turnstone alternatives, the line 5 tools like Turnstone for AI teammates and a Checked 11 Nov 2026 line. Five small tiles named Claude Cowork, Minions, Grok Bot, Perplexity Teammates and OpenClaw slide in under a grey tile labelled Turnstone.",
       "prompt": "Title card: the hero scene in assets/media/turnstone-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     },
@@ -5904,7 +5904,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/reason-machines-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Alternatives, the title Reason Machines alternatives, the line 5 tools like Reason for team coding agents and a Checked 11 Nov 2026 line. Five small tiles named Devin, Munder Difflin, OpenAI Codex cloud, Claude Code on the web and Cursor Cloud Agents slide in under a grey tile labelled Reason Machines.",
+      "alt": "Title card on white. A pill reading Alternatives, the title Reason Machines alternatives, the line 5 tools like Reason for team coding agents and a Checked 11 Nov 2026 line. Five small tiles named Devin, Minions, OpenAI Codex cloud, Claude Code on the web and Cursor Cloud Agents slide in under a grey tile labelled Reason Machines.",
       "prompt": "Title card: the hero scene in assets/media/reason-machines-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     },
@@ -5915,7 +5915,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/maxxwell-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Alternatives, the title Maxxwell alternatives, the line 5 tools for running many coding agents at once and a Checked 11 Nov 2026 line. Five small tiles named Orca, Munder Difflin, Paradev, AionUi and Agent Deck slide in under a grey tile labelled Maxxwell.",
+      "alt": "Title card on white. A pill reading Alternatives, the title Maxxwell alternatives, the line 5 tools for running many coding agents at once and a Checked 11 Nov 2026 line. Five small tiles named Orca, Minions, Paradev, AionUi and Agent Deck slide in under a grey tile labelled Maxxwell.",
       "prompt": "Title card: the hero scene in assets/media/maxxwell-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     },
@@ -5959,7 +5959,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/marblism-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Alternatives, the title Marblism alternatives, the line 5 tools like Marblism for AI employees and a Checked 12 Nov 2026 line. Five small tiles named Sintra, Munder Difflin, Lindy, Grok Bot and Claude Cowork slide in under a grey tile labelled Marblism.",
+      "alt": "Title card on white. A pill reading Alternatives, the title Marblism alternatives, the line 5 tools like Marblism for AI employees and a Checked 12 Nov 2026 line. Five small tiles named Sintra, Minions, Lindy, Grok Bot and Claude Cowork slide in under a grey tile labelled Marblism.",
       "prompt": "Title card: the hero scene in assets/media/marblism-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     },
@@ -6003,7 +6003,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/rowboat-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Alternatives, the title Rowboat alternatives, the line 5 tools like Rowboat for an AI coworker and a Checked 13 Nov 2026 line. Five small tiles named AnythingLLM, Munder Difflin, Eigent, AionUi and Claude Cowork slide in under a grey tile labelled Rowboat.",
+      "alt": "Title card on white. A pill reading Alternatives, the title Rowboat alternatives, the line 5 tools like Rowboat for an AI coworker and a Checked 13 Nov 2026 line. Five small tiles named AnythingLLM, Minions, Eigent, AionUi and Claude Cowork slide in under a grey tile labelled Rowboat.",
       "prompt": "Title card: the hero scene in assets/media/rowboat-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     },
@@ -6014,7 +6014,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/pentagon-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Alternatives, the title Pentagon alternatives, the line 5 tools like Pentagon for AI teammates and a Checked 13 Nov 2026 line. Five small tiles named Rowboat, Munder Difflin, Agent Relay, Perplexity Teammates and Claude Cowork slide in under a grey tile labelled Pentagon.",
+      "alt": "Title card on white. A pill reading Alternatives, the title Pentagon alternatives, the line 5 tools like Pentagon for AI teammates and a Checked 13 Nov 2026 line. Five small tiles named Rowboat, Minions, Agent Relay, Perplexity Teammates and Claude Cowork slide in under a grey tile labelled Pentagon.",
       "prompt": "Title card: the hero scene in assets/media/pentagon-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     },
@@ -6047,7 +6047,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/agent-relay-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Alternatives, the title Agent Relay alternatives, the line 5 tools like Agent Relay for agents that talk to each other and a Checked 14 Nov 2026 line. Five small tiles named Rowboat, Munder Difflin, Agent Mail, Claude Code agent teams and Orca slide in under a grey tile labelled Agent Relay.",
+      "alt": "Title card on white. A pill reading Alternatives, the title Agent Relay alternatives, the line 5 tools like Agent Relay for agents that talk to each other and a Checked 14 Nov 2026 line. Five small tiles named Rowboat, Minions, Agent Mail, Claude Code agent teams and Orca slide in under a grey tile labelled Agent Relay.",
       "prompt": "Title card: the hero scene in assets/media/agent-relay-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     },
@@ -6058,7 +6058,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/nimbalyst-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Alternatives, the title Nimbalyst alternatives, the line 5 tools like Nimbalyst for parallel agents and a Checked 14 Nov 2026 line. Five small tiles named Orca, Munder Difflin, T3 Code, Paradev and Emdash Classic slide in under a grey tile labelled Nimbalyst.",
+      "alt": "Title card on white. A pill reading Alternatives, the title Nimbalyst alternatives, the line 5 tools like Nimbalyst for parallel agents and a Checked 14 Nov 2026 line. Five small tiles named Orca, Minions, T3 Code, Paradev and Emdash Classic slide in under a grey tile labelled Nimbalyst.",
       "prompt": "Title card: the hero scene in assets/media/nimbalyst-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     },
@@ -6091,7 +6091,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/openwork-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Alternatives, the title OpenWork alternatives, the line 5 desktop AI agent apps like OpenWork for office work and a Checked 14 Nov 2026 line. Five small tiles named Eigent, Munder Difflin, AionUi, Claude Cowork and goose slide in under a grey tile labelled OpenWork.",
+      "alt": "Title card on white. A pill reading Alternatives, the title OpenWork alternatives, the line 5 desktop AI agent apps like OpenWork for office work and a Checked 14 Nov 2026 line. Five small tiles named Eigent, Minions, AionUi, Claude Cowork and goose slide in under a grey tile labelled OpenWork.",
       "prompt": "Title card: the hero scene in assets/media/openwork-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     },
@@ -6102,7 +6102,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/eigent-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Alternatives, the title Eigent alternatives, the line 5 tools like Eigent for teams of AI agents and a Checked 14 Nov 2026 line. Five small tiles named AionUi, Munder Difflin, Rowboat, Claude Cowork and CrewAI slide in under a grey tile labelled Eigent.",
+      "alt": "Title card on white. A pill reading Alternatives, the title Eigent alternatives, the line 5 tools like Eigent for teams of AI agents and a Checked 14 Nov 2026 line. Five small tiles named AionUi, Minions, Rowboat, Claude Cowork and CrewAI slide in under a grey tile labelled Eigent.",
       "prompt": "Title card: the hero scene in assets/media/eigent-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     },
@@ -6113,7 +6113,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/sintra-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Alternatives, the title Sintra alternatives, the line 5 tools like Sintra for small business and a Checked 14 Nov 2026 line. Five small tiles named Marblism, Munder Difflin, Lindy, Claude Cowork and Relevance AI slide in under a grey tile labelled Sintra.",
+      "alt": "Title card on white. A pill reading Alternatives, the title Sintra alternatives, the line 5 tools like Sintra for small business and a Checked 14 Nov 2026 line. Five small tiles named Marblism, Minions, Lindy, Claude Cowork and Relevance AI slide in under a grey tile labelled Sintra.",
       "prompt": "Title card: the hero scene in assets/media/sintra-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     },
@@ -6202,7 +6202,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/lobehub-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Alternatives, the title LobeHub alternatives, the line 5 AI workspaces like LobeHub and a Checked 16 Nov 2026 line. Five tiles named LibreChat, Munder Difflin, Open WebUI, Cherry Studio and Jan slide in under a grey LobeHub tile.",
+      "alt": "Title card on white. A pill reading Alternatives, the title LobeHub alternatives, the line 5 AI workspaces like LobeHub and a Checked 16 Nov 2026 line. Five tiles named LibreChat, Minions, Open WebUI, Cherry Studio and Jan slide in under a grey LobeHub tile.",
       "prompt": "Title card: the hero scene in assets/media/lobehub-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     }
@@ -6213,7 +6213,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/browser-use-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Alternatives, the title Browser Use alternatives, the line 5 tools for AI agents that drive a browser and a Checked 16 Nov 2026 line. Tiles named Stagehand, Munder Difflin, Skyvern, Playwright MCP and +1 slide in under a grey Browser Use tile.",
+      "alt": "Title card on white. A pill reading Alternatives, the title Browser Use alternatives, the line 5 tools for AI agents that drive a browser and a Checked 16 Nov 2026 line. Tiles named Stagehand, Minions, Skyvern, Playwright MCP and +1 slide in under a grey Browser Use tile.",
       "prompt": "Title card: the hero scene in assets/media/browser-use-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     }
@@ -6230,11 +6230,11 @@
     }
   },
   "munder-difflin-0-5-10": {
-    "title": "Munder Difflin 0.5.10: Sleeping Agents and a Drag to the Cloud Office",
+    "title": "Minions 0.5.10: Sleeping Agents and a Drag to the Cloud Office",
     "category": "story",
     "hero": {
       "file": "assets/media/munder-difflin-0-5-10/hero.png",
-      "alt": "Title card on white. A pill reading Release, the title Munder Difflin 0.5.10, the line Sleeping agents and the Cloud Office and a 17 Nov 2026 line. Desk lamps, only the first lit, sit under a sky blue cloud, with a mint tile on a dotted line between them.",
+      "alt": "Title card on white. A pill reading Release, the title Minions 0.5.10, the line Sleeping agents and the Cloud Office and a 17 Nov 2026 line. Desk lamps, only the first lit, sit under a sky blue cloud, with a mint tile on a dotted line between them.",
       "prompt": "Title card: the hero scene in assets/media/munder-difflin-0-5-10/motion.js, shot at 1600 by 900.",
       "status": "ready"
     },
@@ -6268,7 +6268,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/amp-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Alternatives, the title Amp alternatives, the line 5 picks for the coding agent and a Checked 19 Nov 2026 line. Tiles named Claude Code, Munder Difflin, Codex CLI, OpenCode and Cursor slide in under a soft Amp tile.",
+      "alt": "Title card on white. A pill reading Alternatives, the title Amp alternatives, the line 5 picks for the coding agent and a Checked 19 Nov 2026 line. Tiles named Claude Code, Minions, Codex CLI, OpenCode and Cursor slide in under a soft Amp tile.",
       "prompt": "Title card: the hero scene in assets/media/amp-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     }
@@ -6279,7 +6279,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/openhands-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Alternatives, the title OpenHands alternatives, the line 5 picks after v1.42.0 and a Checked 19 Nov 2026 line. Tiles named OpenCode, Munder Difflin, goose, Cline and Claude Code slide in under a soft OpenHands tile.",
+      "alt": "Title card on white. A pill reading Alternatives, the title OpenHands alternatives, the line 5 picks after v1.42.0 and a Checked 19 Nov 2026 line. Tiles named OpenCode, Minions, goose, Cline and Claude Code slide in under a soft OpenHands tile.",
       "prompt": "Title card: the hero scene in assets/media/openhands-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     }
@@ -6543,7 +6543,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/orca-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Alternatives, the title Orca alternatives, the line 6 picks for parallel coding agents and a Checked 19 Nov 2026 line. Tiles named T3 Code, Munder Difflin, Emdash, Paradev, Herdr and Conductor slide in under a soft Orca tile.",
+      "alt": "Title card on white. A pill reading Alternatives, the title Orca alternatives, the line 6 picks for parallel coding agents and a Checked 19 Nov 2026 line. Tiles named T3 Code, Minions, Emdash, Paradev, Herdr and Conductor slide in under a soft Orca tile.",
       "prompt": "Title card: the hero scene in assets/media/orca-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     }
@@ -6554,7 +6554,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/github-copilot-cli-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Alternatives, the title GitHub Copilot CLI alternatives, the line 5 picks for the terminal agent and a Checked 19 Nov 2026 line. Tiles named Claude Code, Munder Difflin, Codex CLI, OpenCode and Qwen Code slide in under a soft Copilot CLI tile.",
+      "alt": "Title card on white. A pill reading Alternatives, the title GitHub Copilot CLI alternatives, the line 5 picks for the terminal agent and a Checked 19 Nov 2026 line. Tiles named Claude Code, Minions, Codex CLI, OpenCode and Qwen Code slide in under a soft Copilot CLI tile.",
       "prompt": "Title card: the hero scene in assets/media/github-copilot-cli-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     }
@@ -6576,7 +6576,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/aider-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Comparisons, the title Aider alternatives, the line 6 tools to switch to and a Checked 20 Nov 2026 line. Beside a lilac stopwatch, cards named OpenCode, Munder Difflin, Qwen Code, goose, Codex CLI and Claude Code slide in one by one.",
+      "alt": "Title card on white. A pill reading Comparisons, the title Aider alternatives, the line 6 tools to switch to and a Checked 20 Nov 2026 line. Beside a lilac stopwatch, cards named OpenCode, Minions, Qwen Code, goose, Codex CLI and Claude Code slide in one by one.",
       "prompt": "Title card: the hero scene in assets/media/aider-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     }
@@ -6587,7 +6587,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/goose-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Comparisons, the title goose alternatives, the line 5 open source AI agents and a Checked 20 Nov 2026 line. Cards named Hermes Agent, Munder Difflin, OpenCode, OpenHands and Codex CLI slide out of a sky blue birdhouse and settle in a fan.",
+      "alt": "Title card on white. A pill reading Comparisons, the title goose alternatives, the line 5 open source AI agents and a Checked 20 Nov 2026 line. Cards named Hermes Agent, Minions, OpenCode, OpenHands and Codex CLI slide out of a sky blue birdhouse and settle in a fan.",
       "prompt": "Title card: the hero scene in assets/media/goose-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     }
@@ -6620,7 +6620,7 @@
     "category": "comparisons",
     "hero": {
       "file": "assets/media/devin-alternatives/hero.png",
-      "alt": "Title card on white. A pill reading Comparisons, the title Devin alternatives, the line 6 agents that take a task and a Checked 21 Nov 2026 line. A sky blue crane game claw drops a yellow card into a tray, then cards named OpenHands, Munder Difflin, Codex, Copilot, Jules and OpenComputer stack beside it.",
+      "alt": "Title card on white. A pill reading Comparisons, the title Devin alternatives, the line 6 agents that take a task and a Checked 21 Nov 2026 line. A sky blue crane game claw drops a yellow card into a tray, then cards named OpenHands, Minions, Codex, Copilot, Jules and OpenComputer stack beside it.",
       "prompt": "Title card: the hero scene in assets/media/devin-alternatives/motion.js, shot at 1600 by 900.",
       "status": "ready"
     }
@@ -7430,18 +7430,18 @@
   },
   "munder-difflin-0-6-0": {
     "inline": {},
-    "title": "Munder Difflin 0.6.0: Your Office, Wherever You Are",
+    "title": "Minions 0.6.0: Your Office, Wherever You Are",
     "category": "story",
     "hero": {
       "file": "assets/media/munder-difflin-0-6-0/hero.png",
-      "alt": "Four pixel drawings from the 0.6.0 landing page: your house with your cloud memory and the MCP chip; your office answering a webhook while you rest on the sofa; your local office beside a Cloud Office labelled 2 vCPU, 4 GB, 100 GB; and Munder Difflin Messages, where Pam drafts the monthly report.",
+      "alt": "Four pixel drawings from the 0.6.0 landing page: your house with your cloud memory and the MCP chip; your office answering a webhook while you rest on the sofa; your local office beside a Cloud Office labelled 2 vCPU, 4 GB, 100 GB; and Minions Messages, where Pam drafts the monthly report.",
       "prompt": "Launch art by Pam for the 0.6.0 set, from hive/shared/design/blog-060-art/munder-difflin-0-6-0, 1600 by 900.",
       "status": "ready"
     }
   },
   "munder-difflin-orchestrator": {
     "inline": {},
-    "title": "Munder Difflin Orchestrator: Route Work to the Right Agent",
+    "title": "Minions Orchestrator: Route Work to the Right Agent",
     "category": "guides",
     "hero": {
       "file": "assets/media/munder-difflin-orchestrator/hero.png",
@@ -7452,7 +7452,7 @@
   },
   "munder-difflin-automations": {
     "inline": {},
-    "title": "Munder Difflin Automations: Run Your Agents on a Schedule",
+    "title": "Minions Automations: Run Your Agents on a Schedule",
     "category": "guides",
     "hero": {
       "file": "assets/media/munder-difflin-automations/hero.png",
@@ -7463,7 +7463,7 @@
   },
   "munder-difflin-webhooks": {
     "inline": {},
-    "title": "Munder Difflin Webhooks: Start Work in Your Office From Any App",
+    "title": "Minions Webhooks: Start Work in Your Office From Any App",
     "category": "guides",
     "hero": {
       "file": "assets/media/munder-difflin-webhooks/hero.png",
@@ -7474,7 +7474,7 @@
   },
   "munder-difflin-office-memory": {
     "inline": {},
-    "title": "Munder Difflin Office Memory: Shared Memory, Searched by Meaning",
+    "title": "Minions Office Memory: Shared Memory, Searched by Meaning",
     "category": "guides",
     "hero": {
       "file": "assets/media/munder-difflin-office-memory/hero.png",
@@ -7485,7 +7485,7 @@
   },
   "munder-difflin-stapler": {
     "inline": {},
-    "title": "Munder Difflin Stapler: Capture, Record or Dictate From Any App",
+    "title": "Minions Stapler: Capture, Record or Dictate From Any App",
     "category": "guides",
     "hero": {
       "file": "assets/media/munder-difflin-stapler/hero.png",
@@ -7496,7 +7496,7 @@
   },
   "munder-difflin-integrations": {
     "inline": {},
-    "title": "Munder Difflin Integrations: Agents Use Your Apps, Not Your Passwords",
+    "title": "Minions Integrations: Agents Use Your Apps, Not Your Passwords",
     "category": "guides",
     "hero": {
       "file": "assets/media/munder-difflin-integrations/hero.png",
@@ -7507,77 +7507,77 @@
   },
   "munder-difflin-cloud-office": {
     "inline": {},
-    "title": "Munder Difflin Cloud Office: Agents That Keep Working With the Lid Shut",
+    "title": "Minions Cloud Office: Agents That Keep Working With the Lid Shut",
     "category": "guides",
     "hero": {
       "file": "assets/media/munder-difflin-cloud-office/hero.png",
-      "alt": "Pixel drawing: your house, labelled Local Munder Difflin, with you at the desk, beside a tower on a cloud labelled Cloud Munder Difflin, with server racks and desks where an agent works, labelled 2 vCPU, 4 GB, 100 GB.",
+      "alt": "Pixel drawing: your house, labelled Local Minions, with you at the desk, beside a tower on a cloud labelled Cloud Minions, with server racks and desks where an agent works, labelled 2 vCPU, 4 GB, 100 GB.",
       "prompt": "Launch art by Pam for the 0.6.0 set, from hive/shared/design/blog-060-art/munder-difflin-cloud-office, 1600 by 900.",
       "status": "ready"
     }
   },
   "munder-difflin-teams": {
     "inline": {},
-    "title": "Munder Difflin Teams: Pro on Every Seat, Agents Across Offices",
+    "title": "Minions Teams: Pro on Every Seat, Agents Across Offices",
     "category": "guides",
     "hero": {
       "file": "assets/media/munder-difflin-teams/hero.png",
-      "alt": "Pixel drawing of a beach: you under an umbrella, Sam in the sea and Alex building a sandcastle, while three laptops below show Your Munder Difflin, Sam's Munder Difflin and Alex's Munder Difflin, each office with its agents at work.",
+      "alt": "Pixel drawing of a beach: you under an umbrella, Sam in the sea and Alex building a sandcastle, while three laptops below show Your Minions, Sam's Minions and Alex's Minions, each office with its agents at work.",
       "prompt": "Launch art by Pam for the 0.6.0 set, from hive/shared/design/blog-060-art/munder-difflin-teams, 1600 by 900.",
       "status": "ready"
     }
   },
   "connect-munder-difflin-to-ai-with-mcp": {
     "inline": {},
-    "title": "Connect Your AI to Your Munder Difflin Office With MCP",
+    "title": "Connect Your AI to Your Minions Office With MCP",
     "category": "guides",
     "hero": {
       "file": "assets/media/connect-munder-difflin-to-ai-with-mcp/hero.png",
-      "alt": "Pixel drawing. Four app cards, Claude, ChatGPT, Grok and Gemini, joined by dotted lines into one MCP chip under the address mcp.harnessmd.com/mcp, which leads to your Munder Difflin office, four agents busy at their desks.",
+      "alt": "Pixel drawing. Four app cards, Claude, ChatGPT, Grok and Gemini, joined by dotted lines into one MCP chip under the address mcp.harnessmd.com/mcp, which leads to your Minions office, four agents busy at their desks.",
       "prompt": "Launch art by Pam for the 0.6.0 set, from hive/shared/design/blog-060-art/connect-munder-difflin-to-ai-with-mcp, 1600 by 900.",
       "status": "ready"
     }
   },
   "connect-munder-difflin-to-claude": {
     "inline": {},
-    "title": "How to Connect Munder Difflin to Claude With MCP",
+    "title": "How to Connect Minions to Claude With MCP",
     "category": "guides",
     "hero": {
       "file": "assets/media/connect-munder-difflin-to-claude/hero.png",
-      "alt": "Pixel drawing. A Claude chat window asks What did my office finish this week? and shows a yellow Searched your office step above the answer. A dotted line runs through an MCP chip under the address mcp.harnessmd.com/mcp, which leads to your Munder Difflin office, four agents busy at their desks.",
+      "alt": "Pixel drawing. A Claude chat window asks What did my office finish this week? and shows a yellow Searched your office step above the answer. A dotted line runs through an MCP chip under the address mcp.harnessmd.com/mcp, which leads to your Minions office, four agents busy at their desks.",
       "prompt": "Launch art by Pam for the 0.6.0 set, from hive/shared/design/blog-060-art/connect-munder-difflin-to-claude, 1600 by 900.",
       "status": "ready"
     }
   },
   "connect-munder-difflin-to-chatgpt": {
     "inline": {},
-    "title": "How to Connect Munder Difflin to ChatGPT With MCP",
+    "title": "How to Connect Minions to ChatGPT With MCP",
     "category": "guides",
     "hero": {
       "file": "assets/media/connect-munder-difflin-to-chatgpt/hero.png",
-      "alt": "Pixel drawing. A ChatGPT chat window asks What did my office finish this week? and shows a yellow Searched your office step above the answer. A dotted line runs through an MCP chip under the address mcp.harnessmd.com/mcp, which leads to your Munder Difflin office, four agents busy at their desks.",
+      "alt": "Pixel drawing. A ChatGPT chat window asks What did my office finish this week? and shows a yellow Searched your office step above the answer. A dotted line runs through an MCP chip under the address mcp.harnessmd.com/mcp, which leads to your Minions office, four agents busy at their desks.",
       "prompt": "Launch art by Pam for the 0.6.0 set, from hive/shared/design/blog-060-art/connect-munder-difflin-to-chatgpt, 1600 by 900.",
       "status": "ready"
     }
   },
   "connect-munder-difflin-to-grok": {
     "inline": {},
-    "title": "How to Connect Munder Difflin to Grok With MCP",
+    "title": "How to Connect Minions to Grok With MCP",
     "category": "guides",
     "hero": {
       "file": "assets/media/connect-munder-difflin-to-grok/hero.png",
-      "alt": "Pixel drawing. A Grok chat window asks What did my office finish this week? and shows a yellow Searched your office step above the answer. A dotted line runs through an MCP chip under the address mcp.harnessmd.com/mcp, which leads to your Munder Difflin office, four agents busy at their desks.",
+      "alt": "Pixel drawing. A Grok chat window asks What did my office finish this week? and shows a yellow Searched your office step above the answer. A dotted line runs through an MCP chip under the address mcp.harnessmd.com/mcp, which leads to your Minions office, four agents busy at their desks.",
       "prompt": "Launch art by Pam for the 0.6.0 set, from hive/shared/design/blog-060-art/connect-munder-difflin-to-grok, 1600 by 900.",
       "status": "ready"
     }
   },
   "connect-munder-difflin-to-gemini": {
     "inline": {},
-    "title": "How to Connect Munder Difflin to Gemini With MCP",
+    "title": "How to Connect Minions to Gemini With MCP",
     "category": "guides",
     "hero": {
       "file": "assets/media/connect-munder-difflin-to-gemini/hero.png",
-      "alt": "Pixel drawing. A Gemini chat window asks What did my office finish this week? and shows a yellow Searched your office step above the answer. A dotted line runs through an MCP chip under the address mcp.harnessmd.com/mcp, which leads to your Munder Difflin office, four agents busy at their desks.",
+      "alt": "Pixel drawing. A Gemini chat window asks What did my office finish this week? and shows a yellow Searched your office step above the answer. A dotted line runs through an MCP chip under the address mcp.harnessmd.com/mcp, which leads to your Minions office, four agents busy at their desks.",
       "prompt": "Launch art by Pam for the 0.6.0 set, from hive/shared/design/blog-060-art/connect-munder-difflin-to-gemini, 1600 by 900.",
       "status": "ready"
     }

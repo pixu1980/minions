@@ -18,8 +18,8 @@
 
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Deploy a PR Reviewer That Never Sleeps — In About One Prompt — Munder Difflin Blog</title>
-<meta name="description" content="A how-to for standing up a fully automated PR-reviewing agent in Munder Difflin — one that reads your real source (not just the PR description), de-dupes noise, and only escalates what matters. With a real triage run that turned 22 duplicate firings into a clean v0.2.5 patch queue." />
+<title>Deploy a PR Reviewer That Never Sleeps — In About One Prompt — Minions Blog</title>
+<meta name="description" content="A how-to for standing up a fully automated PR-reviewing agent in Minions — one that reads your real source (not just the PR description), de-dupes noise, and only escalates what matters. With a real triage run that turned 22 duplicate firings into a clean v0.2.5 patch queue." />
 <link rel="canonical" href="https://munderdiffl.in/blog/deploy-automated-pr-reviewer-agent/" />
 
 <link rel="icon" type="image/png" href="https://munderdiffl.in/logo.png" />
@@ -27,10 +27,10 @@
 <meta name="theme-color" content="#F5F2E8" />
 
 <!-- Open Graph -->
-<meta property="og:site_name" content="Munder Difflin Blog" />
+<meta property="og:site_name" content="Minions Blog" />
 <meta property="og:type" content="article" />
-<meta property="og:title" content="Deploy a PR Reviewer That Never Sleeps — In About One Prompt — Munder Difflin Blog" />
-<meta property="og:description" content="A how-to for standing up a fully automated PR-reviewing agent in Munder Difflin — one that reads your real source (not just the PR description), de-dupes noise, and only escalates what matters. With a real triage run that turned 22 duplicate firings into a clean v0.2.5 patch queue." />
+<meta property="og:title" content="Deploy a PR Reviewer That Never Sleeps — In About One Prompt — Minions Blog" />
+<meta property="og:description" content="A how-to for standing up a fully automated PR-reviewing agent in Minions — one that reads your real source (not just the PR description), de-dupes noise, and only escalates what matters. With a real triage run that turned 22 duplicate firings into a clean v0.2.5 patch queue." />
 <meta property="og:url" content="https://munderdiffl.in/blog/deploy-automated-pr-reviewer-agent/" />
 <meta property="og:image" content="https://munderdiffl.in/blog/assets/media/deploy-automated-pr-reviewer-agent/hero.png" />
 <meta property="og:image:width" content="1600" />
@@ -48,12 +48,12 @@
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Deploy a PR Reviewer That Never Sleeps — In About One Prompt — Munder Difflin Blog" />
-<meta name="twitter:description" content="A how-to for standing up a fully automated PR-reviewing agent in Munder Difflin — one that reads your real source (not just the PR description), de-dupes noise, and only escalates what matters. With a real triage run that turned 22 duplicate firings into a clean v0.2.5 patch queue." />
+<meta name="twitter:title" content="Deploy a PR Reviewer That Never Sleeps — In About One Prompt — Minions Blog" />
+<meta name="twitter:description" content="A how-to for standing up a fully automated PR-reviewing agent in Minions — one that reads your real source (not just the PR description), de-dupes noise, and only escalates what matters. With a real triage run that turned 22 duplicate firings into a clean v0.2.5 patch queue." />
 <meta name="twitter:image" content="https://munderdiffl.in/blog/assets/media/deploy-automated-pr-reviewer-agent/hero.png" />
 <meta name="twitter:image:alt" content="Illustration: Deploy a PR Reviewer That Never Sleeps — In About One Prompt" />
 
-<link rel="alternate" type="application/atom+xml" title="Munder Difflin Blog" href="https://munderdiffl.in/blog/feed.xml" />
+<link rel="alternate" type="application/atom+xml" title="Minions Blog" href="https://munderdiffl.in/blog/feed.xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=JetBrains+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet" />
@@ -65,14 +65,14 @@
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "Deploy a PR Reviewer That Never Sleeps — In About One Prompt",
-  "description": "A how-to for standing up a fully automated PR-reviewing agent in Munder Difflin — one that reads your real source (not just the PR description), de-dupes noise, and only escalates what matters. With a real triage run that turned 22 duplicate firings into a clean v0.2.5 patch queue.",
+  "description": "A how-to for standing up a fully automated PR-reviewing agent in Minions — one that reads your real source (not just the PR description), de-dupes noise, and only escalates what matters. With a real triage run that turned 22 duplicate firings into a clean v0.2.5 patch queue.",
   "image": ["https://munderdiffl.in/blog/assets/media/deploy-automated-pr-reviewer-agent/hero.png"],
   "datePublished": "2026-06-10T00:00:00.000Z",
   "dateModified": "2026-08-20T00:00:00.000Z",
   "author": { "@type": "Person", "name": "Chaitanya Giri" },
   "publisher": {
     "@type": "Organization",
-    "name": "Munder Difflin",
+    "name": "Minions",
     "logo": { "@type": "ImageObject", "url": "https://munderdiffl.in/logo.png" }
   },
   "mainEntityOfPage": { "@type": "WebPage", "@id": "https://munderdiffl.in/blog/deploy-automated-pr-reviewer-agent/" },
@@ -99,10 +99,10 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "How do you deploy an automated PR reviewer in Munder Difflin?", "acceptedAnswer": { "@type": "Answer", "text": "You brief Michael, the orchestrator, in plain English: give him a review objective, point him at the repo and its open PRs/issues, and ask him to post reviews back and escalate anything serious. He spins up a dedicated PR Reviewer agent, runs the first pass, and registers a recurring mission in the Triggers tab so new PRs get reviewed on a cadence. No YAML, no webhook, no per-seat SaaS subscription." } },
+    { "@type": "Question", "name": "How do you deploy an automated PR reviewer in Minions?", "acceptedAnswer": { "@type": "Answer", "text": "You brief Michael, the orchestrator, in plain English: give him a review objective, point him at the repo and its open PRs/issues, and ask him to post reviews back and escalate anything serious. He spins up a dedicated PR Reviewer agent, runs the first pass, and registers a recurring mission in the Triggers tab so new PRs get reviewed on a cadence. No YAML, no webhook, no per-seat SaaS subscription." } },
     { "@type": "Question", "name": "Does the reviewer read the actual code or just the PR description?", "acceptedAnswer": { "@type": "Answer", "text": "The actual code. The PR Reviewer agent is a real CLI agent — any of the ten supported engines, Claude Code being the usual pick — with filesystem and git access to the checked-out repo, so it reviews diffs and issues against the released source, not just the summary text in the PR. That's what lets it verify a claimed bug is real before it escalates." } },
     { "@type": "Question", "name": "Will it spam every PR with low-value comments?", "acceptedAnswer": { "@type": "Answer", "text": "It doesn't have to. Because the reviewer reads shared hive memory and the full set of open issues at once, it can consolidate duplicate reports into one signal and only escalate findings that are verified and high-impact. In a recent run it collapsed 22 duplicate/breaker firings down to two real findings before pinging a human." } },
-    { "@type": "Question", "name": "Is this a cloud service?", "acceptedAnswer": { "@type": "Answer", "text": "No. Munder Difflin is a local-first desktop app. The reviewer runs on your machine using the CLI subscriptions you already pay for, and the scheduler that re-fires it lives in the app process — so it reviews while the app is open, and catches up on overdue ticks at next launch." } }
+    { "@type": "Question", "name": "Is this a cloud service?", "acceptedAnswer": { "@type": "Answer", "text": "No. Minions is a local-first desktop app. The reviewer runs on your machine using the CLI subscriptions you already pay for, and the scheduler that re-fires it lives in the app process — so it reviews while the app is open, and catches up on overdue ticks at next launch." } }
     
   ]
 }
@@ -148,7 +148,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav" id="top">
   <div class="nav-in">
-    <a class="brand" href="https://munderdiffl.in/" aria-label="Munder Difflin home"><img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt=""><span>Munder Difflin</span></a>
+    <a class="brand" href="https://munderdiffl.in/" aria-label="Minions home"><img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt=""><span>Minions</span></a>
     <a class="brand-tag" href="/blog/">Blog</a>
     <nav class="nav-links" aria-label="Blog">
       <a href="/blog/">Latest</a>
@@ -179,7 +179,7 @@
       </ol>
     </nav>
     <h1 id="post-title">Deploy a PR Reviewer That Never Sleeps — In About One Prompt</h1>
-    <p class="dek">A how-to for standing up a fully automated PR-reviewing agent in Munder Difflin — one that reads your real source (not just the PR description), de-dupes noise, and only escalates what matters. With a real triage run that turned 22 duplicate firings into a clean v0.2.5 patch queue.</p>
+    <p class="dek">A how-to for standing up a fully automated PR-reviewing agent in Minions — one that reads your real source (not just the PR description), de-dupes noise, and only escalates what matters. With a real triage run that turned 22 duplicate firings into a clean v0.2.5 patch queue.</p>
     <div class="byline">
       <span class="av" aria-hidden="true">CG</span>
       <span>By <strong>Chaitanya Giri</strong></span>
@@ -202,7 +202,7 @@
     <div class="band-in">
       <div class="answer">
         <p class="lbl">The short answer</p>
-        <div class="a long"><p>You can stand up a <strong>fully automated PR-reviewing agent</strong> in Munder Difflin in about one prompt: give it an objective, point it at your repo and open PRs, and let it review against the <em>real source</em>, post comments, and escalate only what matters. Ours recently triaged <strong>5 new bug reports against the v0.2.4 release, consolidated 22 duplicate breaker firings into clean signal</strong>, and surfaced a HIGH-severity Windows-terminal regression plus a 3-issue lifecycle bug cluster sharing one root cause — all verified against source, with fixes specified and a human pinged. That triage became the v0.2.5 patch queue. Here's how to deploy your own.</p></div>
+        <div class="a long"><p>You can stand up a <strong>fully automated PR-reviewing agent</strong> in Minions in about one prompt: give it an objective, point it at your repo and open PRs, and let it review against the <em>real source</em>, post comments, and escalate only what matters. Ours recently triaged <strong>5 new bug reports against the v0.2.4 release, consolidated 22 duplicate breaker firings into clean signal</strong>, and surfaced a HIGH-severity Windows-terminal regression plus a 3-issue lifecycle bug cluster sharing one root cause — all verified against source, with fixes specified and a human pinged. That triage became the v0.2.5 patch queue. Here's how to deploy your own.</p></div>
         <p class="checked"><span class="dot" aria-hidden="true"></span>Updated <time datetime="2026-08-20">20 Aug 2026</time></p>
       </div>
     </div>
@@ -254,7 +254,7 @@
         <section class="sec" aria-labelledby="what-pr-reviewer-agent-actually-means-here">
           <p class="sec-n" aria-hidden="true" data-nosnippet><i>01</i><span class="who"><span class="pf" style="--hc:#E7F1FA"><img class="px" src="/blog/assets/corkboard/cast/oscar.png" width="36" height="56" alt="" loading="lazy" decoding="async"></span>Oscar</span></p>
           <h2 id="what-pr-reviewer-agent-actually-means-here" tabindex="-1">What “PR Reviewer agent” actually means here <a class="anchor" href="#what-pr-reviewer-agent-actually-means-here" aria-hidden="true">#</a></h2>
-<p>In Munder Difflin, an agent isn’t a chat window — it’s a real CLI (any of the ten supported engines, from Claude Code to Codex to OpenCode) running on your machine with filesystem and git access, plugged into the hive’s shared inbox and memory. So a “PR Reviewer” is just a worker you’ve given one job: watch the repo, review what comes in, and report back. Since v0.4.4 you can also hand it an installed <strong>skill</strong> — a review checklist it re-reads on every pass, so your severity bar and house rules survive across sessions.</p>
+<p>In Minions, an agent isn’t a chat window — it’s a real CLI (any of the ten supported engines, from Claude Code to Codex to OpenCode) running on your machine with filesystem and git access, plugged into the hive’s shared inbox and memory. So a “PR Reviewer” is just a worker you’ve given one job: watch the repo, review what comes in, and report back. Since v0.4.4 you can also hand it an installed <strong>skill</strong> — a review checklist it re-reads on every pass, so your severity bar and house rules survive across sessions.</p>
 <p>That framing matters because of what it unlocks:</p>
 <ul>
 <li><strong>It reads the real source, not the summary.</strong> When a PR claims “fixes the Windows usage meter,” the agent can open the reconciler, trace the path-encoding logic, and confirm the fix — instead of trusting the PR title.</li>
@@ -267,7 +267,7 @@
         <section class="sec" aria-labelledby="deploying-it-the-one-prompt-version">
           <p class="sec-n" aria-hidden="true" data-nosnippet><i>02</i><span class="who"><span class="pf" style="--hc:#FCE8F3"><img class="px" src="/blog/assets/corkboard/cast/pam.png" width="36" height="56" alt="" loading="lazy" decoding="async"></span>Pam</span></p>
           <h2 id="deploying-it-the-one-prompt-version" tabindex="-1">Deploying it: the one-prompt version <a class="anchor" href="#deploying-it-the-one-prompt-version" aria-hidden="true">#</a></h2>
-<p>You don’t configure this. You brief it. Open Munder Difflin, select Michael, and describe the outcome the way you’d brief a coworker:</p>
+<p>You don’t configure this. You brief it. Open Minions, select Michael, and describe the outcome the way you’d brief a coworker:</p>
 <blockquote>
 <p><em>Stand up a PR Reviewer for our GitHub repo. Review the open PRs and any new bug-report issues against the released source — verify each claim in the actual code, post a review comment on each, consolidate duplicates into one finding, and ping me directly for anything HIGH severity. Then check for new ones every hour and do the same.</em></p>
 </blockquote>
@@ -286,7 +286,7 @@
 <li><strong>The de-dupe instruction.</strong> “Consolidate duplicate reports into one finding” turns a pile of redundant issues into signal. Without it, you get one review per issue; with it, you get one review per <em>bug</em>.</li>
 </ul>
 
-          <aside class="usecase" id="usecase" data-feature="team" data-variants="/blog/assets/corkboard/usecases.json" aria-label="Use case: Munder Difflin" data-nosnippet data-placement="inline" data-event="blog_ad_shown">
+          <aside class="usecase" id="usecase" data-feature="team" data-variants="/blog/assets/corkboard/usecases.json" aria-label="Use case: Minions" data-nosnippet data-placement="inline" data-event="blog_ad_shown">
   <span class="tape c t-ink"></span>
   <div class="uc-text">
     <p class="uc-k"><span class="chip c-guides">Use case</span><span id="ucKey">Team</span></p>
@@ -336,7 +336,7 @@
           <h2 id="deploy-yours" tabindex="-1">Deploy yours <a class="anchor" href="#deploy-yours" aria-hidden="true">#</a></h2>
 <p>If you maintain a repo with more inbound than time, this is roughly a five-minute setup and zero ongoing babysitting:</p>
 <ol>
-<li><a href="https://munderdiffl.in/#install">Download Munder Difflin</a> — free, open source, local-first, macOS/Windows/Linux (and yes, <a href="/blog/launching-munder-difflin-v0-4-4/">Windows is first-class as of v0.4.4</a>).</li>
+<li><a href="https://munderdiffl.in/#install">Download Minions</a> — free, open source, local-first, macOS/Windows/Linux (and yes, <a href="/blog/launching-munder-difflin-v0-4-4/">Windows is first-class as of v0.4.4</a>).</li>
 <li>Add a CLI agent on whichever engine subscription you already have — the app supports ten, and <strong>Settings → Prerequisites</strong> confirms which binaries it can see.</li>
 <li>Brief Michael with the prompt above, swapping in your repo and your escalation bar.</li>
 <li>Leave it running on a second monitor and let new PRs get reviewed on the hour.</li>
@@ -347,10 +347,10 @@
         <section class="sec faq" aria-labelledby="faq">
           <p class="sec-n" aria-hidden="true" data-nosnippet><i>06</i><span>FAQ</span><span class="mid">&middot;</span><span class="who"><span class="pf" style="--hc:#E7F1FA"><img class="px" src="/blog/assets/corkboard/cast/kevin.png" width="36" height="56" alt="" loading="lazy" decoding="async"></span>Kevin</span></p>
           <h2 id="faq">FAQ</h2>
-          <details open><summary>How do you deploy an automated PR reviewer in Munder Difflin?<span class="pm" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span></summary><p>You brief Michael, the orchestrator, in plain English: give him a review objective, point him at the repo and its open PRs/issues, and ask him to post reviews back and escalate anything serious. He spins up a dedicated PR Reviewer agent, runs the first pass, and registers a recurring mission in the Triggers tab so new PRs get reviewed on a cadence. No YAML, no webhook, no per-seat SaaS subscription.</p></details>
+          <details open><summary>How do you deploy an automated PR reviewer in Minions?<span class="pm" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span></summary><p>You brief Michael, the orchestrator, in plain English: give him a review objective, point him at the repo and its open PRs/issues, and ask him to post reviews back and escalate anything serious. He spins up a dedicated PR Reviewer agent, runs the first pass, and registers a recurring mission in the Triggers tab so new PRs get reviewed on a cadence. No YAML, no webhook, no per-seat SaaS subscription.</p></details>
           <details><summary>Does the reviewer read the actual code or just the PR description?<span class="pm" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span></summary><p>The actual code. The PR Reviewer agent is a real CLI agent — any of the ten supported engines, Claude Code being the usual pick — with filesystem and git access to the checked-out repo, so it reviews diffs and issues against the released source, not just the summary text in the PR. That&#39;s what lets it verify a claimed bug is real before it escalates.</p></details>
           <details><summary>Will it spam every PR with low-value comments?<span class="pm" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span></summary><p>It doesn&#39;t have to. Because the reviewer reads shared hive memory and the full set of open issues at once, it can consolidate duplicate reports into one signal and only escalate findings that are verified and high-impact. In a recent run it collapsed 22 duplicate/breaker firings down to two real findings before pinging a human.</p></details>
-          <details><summary>Is this a cloud service?<span class="pm" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span></summary><p>No. Munder Difflin is a local-first desktop app. The reviewer runs on your machine using the CLI subscriptions you already pay for, and the scheduler that re-fires it lives in the app process — so it reviews while the app is open, and catches up on overdue ticks at next launch.</p></details>
+          <details><summary>Is this a cloud service?<span class="pm" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span></summary><p>No. Minions is a local-first desktop app. The reviewer runs on your machine using the CLI subscriptions you already pay for, and the scheduler that re-fires it lives in the app process — so it reviews while the app is open, and catches up on overdue ticks at next launch.</p></details>
         </section>
 
         <p class="filed"><span>Filed under</span><a class="chip c-orchestration" href="/blog/topics/orchestration/">Orchestration</a><a class="chip c-plain" href="/blog/tags/automation/">Automation</a><a class="chip c-plain" href="/blog/tags/code-review/">Code Review</a><a class="chip c-plain" href="/blog/tags/open-source/">Open Source</a><a class="chip c-plain" href="/blog/tags/hive/">Hive</a></p>
@@ -395,13 +395,13 @@
   <div class="foot-cast" aria-hidden="true"><img class="px" src="/blog/assets/corkboard/cast/jim-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/pam-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/dwight-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/angela-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/kevin-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/oscar-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/stanley-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/phyllis-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/toby-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"></div>
   <div class="foot-in">
     <div>
-      <a class="brand" href="https://munderdiffl.in/"><img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt="" loading="lazy">Munder Difflin</a>
+      <a class="brand" href="https://munderdiffl.in/"><img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt="" loading="lazy">Minions</a>
       <p>Guides, comparisons and pricing for AI agents and coding tools such as Claude Code, Codex and Cursor, each checked and dated.</p>
     </div>
     <div><h2>Blog</h2><ul><li><a href="/blog/">Latest</a></li><li><a href="/blog/topics/">Topics</a></li><li><a href="/blog/about/">About</a></li><li><a href="https://munderdiffl.in/blog/feed.xml">RSS</a></li></ul></div>
-    <div><h2>Munder Difflin</h2><ul><li><a href="https://munderdiffl.in/">munderdiffl.in</a></li><li><a href="https://harnessmd.com/download" data-dl data-event="download_clicked" data-placement="footer">Download</a></li><li><a href="https://github.com/chaitanyagiri/munder-difflin">GitHub</a></li></ul></div>
+    <div><h2>Minions</h2><ul><li><a href="https://munderdiffl.in/">munderdiffl.in</a></li><li><a href="https://harnessmd.com/download" data-dl data-event="download_clicked" data-placement="footer">Download</a></li><li><a href="https://github.com/chaitanyagiri/munder-difflin">GitHub</a></li></ul></div>
   </div>
-  <p class="foot-meta">&copy; 2026 Munder Difflin</p>
+  <p class="foot-meta">&copy; 2026 Minions</p>
 </footer>
 
 <script>
@@ -434,18 +434,18 @@
 
 <script defer src="/blog/assets/corkboard/blog.js"></script>
 <!-- the pop up: end of body, outside the article; minimise only -->
-<aside class="mdad" id="mdad" aria-label="Munder Difflin" data-nosnippet data-state="hidden">
+<aside class="mdad" id="mdad" aria-label="Minions" data-nosnippet data-state="hidden">
   <div class="ad-card" id="adCard" data-event="blog_ad_shown" data-placement="popup" tabindex="-1">
     <span class="tape c t-pink"></span>
     <button class="ad-grab" type="button" aria-label="Minimise" data-event="blog_ad_minimised" data-placement="popup"><span></span></button>
     <div class="ad-scroll">
       <div class="ad-top">
-        <img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt=""><b>Munder Difflin</b>
+        <img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt=""><b>Minions</b>
         <button class="ad-x" type="button" id="adMin" aria-label="Minimise" data-event="blog_ad_minimised" data-placement="popup"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></button>
       </div>
       <div class="ad-body">
         <p class="ad-h">Coolest app to use agents</p>
-        <p class="ad-line">Munder Difflin is <a href="https://harnessmd.com/download" data-event="download_clicked" data-placement="popup">free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer</a>.</p>
+        <p class="ad-line">Minions is <a href="https://harnessmd.com/download" data-event="download_clicked" data-placement="popup">free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer</a>.</p>
         <div class="ad-pts" role="tablist" aria-label="What you get" aria-orientation="horizontal">
           <button class="pt" type="button" role="tab" id="adPt0" aria-selected="true" aria-controls="adPanel" data-i="0" data-id="remote" data-kind="px" data-end="21.98" data-sec="remote" data-event="blog_ad_feature" data-placement="popup"><span class="nm">Remote office</span><span class="plan" data-plan="Pro">Pro</span><i></i></button>
           <button class="pt" type="button" role="tab" id="adPt1" aria-selected="false" aria-controls="adPanel" tabindex="-1" data-i="1" data-id="phoneline" data-kind="px" data-end="12.48" data-sec="hooks" data-event="blog_ad_feature" data-placement="popup"><span class="nm">Webhooks</span><span class="plan" data-plan="Pro">Pro</span><i></i></button>
@@ -454,7 +454,7 @@
           <button class="pt" type="button" role="tab" id="adPt4" aria-selected="false" aria-controls="adPanel" tabindex="-1" data-i="4" data-id="sims" data-kind="video" data-end="19.17" data-sec="themes" data-event="blog_ad_feature" data-placement="popup"><span class="nm">Simulations</span><span class="plan" data-plan="Free">Free</span><i></i></button>
         </div>
         <div class="ad-panel" id="adPanel" role="tabpanel" aria-labelledby="adPt0">
-          <div class="ad-stage" id="adStage"><img class="pp on" data-src="/art/posters/remote.webp" width="2080" height="1300" alt="You leave your laptop working, ask Claude on your phone what you were working on, and hand the next task back to your office." decoding="async"><img class="pp" data-src="/art/posters/phoneline.webp" width="2080" height="1300" alt="Your office&#39;s phone line rings with Zapier, GitHub, your own code, Linear and Telegram, day and night, and an agent goes to work on your laptop while you watch TV." decoding="async"><img class="pp" data-src="/art/posters/cloud.webp" width="2080" height="1300" alt="Agents step out of your laptop and ride a glass lift up to Cloud Munder Difflin. Your battery dies and you close the lid, but the cloud office keeps working and replies on your phone." decoding="async"><img class="pp" data-src="/art/posters/teams.webp" width="2200" height="1000" alt="Three laptops on a desk, Your Munder Difflin, Sam’s and Alex’s, pass messages while you, Sam and Alex relax on a beach." decoding="async"><img class="pp" data-src="/media/sim-switch-poster.webp" width="1600" height="1000" alt="Recorded in the app: the Simulation menu switches the same team between Munder Difflin, the Off-white House, One Fragment, Star Hike, Hurry Porter and South of Market, then to the dark theme." decoding="async"><iframe class="pf" title="" tabindex="-1" aria-hidden="true"></iframe>
+          <div class="ad-stage" id="adStage"><img class="pp on" data-src="/art/posters/remote.webp" width="2080" height="1300" alt="You leave your laptop working, ask Claude on your phone what you were working on, and hand the next task back to your office." decoding="async"><img class="pp" data-src="/art/posters/phoneline.webp" width="2080" height="1300" alt="Your office&#39;s phone line rings with Zapier, GitHub, your own code, Linear and Telegram, day and night, and an agent goes to work on your laptop while you watch TV." decoding="async"><img class="pp" data-src="/art/posters/cloud.webp" width="2080" height="1300" alt="Agents step out of your laptop and ride a glass lift up to Cloud Minions. Your battery dies and you close the lid, but the cloud office keeps working and replies on your phone." decoding="async"><img class="pp" data-src="/art/posters/teams.webp" width="2200" height="1000" alt="Three laptops on a desk, Your Minions, Sam’s and Alex’s, pass messages while you, Sam and Alex relax on a beach." decoding="async"><img class="pp" data-src="/media/sim-switch-poster.webp" width="1600" height="1000" alt="Recorded in the app: the Simulation menu switches the same team between Minions, the Off-white House, One Fragment, Star Hike, Hurry Porter and South of Market, then to the dark theme." decoding="async"><iframe class="pf" title="" tabindex="-1" aria-hidden="true"></iframe>
             <video class="pv" muted playsinline preload="none" width="1600" height="1000" tabindex="-1" aria-hidden="true"></video>
           </div>
           <div class="ad-feats">
@@ -481,7 +481,7 @@
           <div class="ad-feat" hidden>
             <p class="ad-ft"><span class="plan" data-plan="Free">Free</span><b>Build custom simulations for your agents.</b></p>
             <p class="ad-fl">Pick a world for your team, or say what you want and an agent builds it.</p>
-            <ul class="ad-fp"><li><b>Pick a world</b>Munder Difflin, Star Hike, One Fragment, Hurry Porter, South of Market and more.</li><li><b>Create your own</b>Say what you want and an agent builds it on a copy. Nothing changes until you save.</li><li><b>Edit or import</b>Every simulation has an Edit button, and you can bring in one that someone else made.</li><li><b>No tokens to run</b>Simulations do not use tokens. Once designed, they play on their own.</li></ul>
+            <ul class="ad-fp"><li><b>Pick a world</b>Minions, Star Hike, One Fragment, Hurry Porter, South of Market and more.</li><li><b>Create your own</b>Say what you want and an agent builds it on a copy. Nothing changes until you save.</li><li><b>Edit or import</b>Every simulation has an Edit button, and you can bring in one that someone else made.</li><li><b>No tokens to run</b>Simulations do not use tokens. Once designed, they play on their own.</li></ul>
           </div>
           </div>
         </div>

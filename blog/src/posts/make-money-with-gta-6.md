@@ -21,13 +21,13 @@ faq:
     a: "No. In these workflows agents research, cut moments you marked with ffmpeg, draft captions and titles, and keep the tracking sheet. You play, record, approve every piece and post it under your own account."
   - q: "What gets GTA 6 videos taken down?"
     a: "tbreak and Metro reported on 4 Nov 2026 that Rockstar removes endings, edited cutscene and dialogue compilations, isolated cinematics and footage from before release. Cutscenes inside a longer playthrough and narrated Let's Play videos are allowed."
-  - q: "Do I need Munder Difflin to run these hustles?"
-    a: "No. You can run ffmpeg, a transcription tool and a spreadsheet by hand. Munder Difflin is free and open source and gives each job to its own agent, which helps once you run several hustles at once."
+  - q: "Do I need Minions to run these hustles?"
+    a: "No. You can run ffmpeg, a transcription tool and a spreadsheet by hand. Minions is free and open source and gives each job to its own agent, which helps once you run several hustles at once."
 ---
 
 You can make money from GTA 6 in six ways: clipping campaigns, content channels, a guide site, an editing service for streamers, streaming yourself, and a small community or tool. Each pays only after a campaign, a platform or a client says yes, and the payout can be zero. Checked 16 Nov 2026.
 
-In every one, you play, record, approve and publish, and an AI agent team does the repetitive prep. You can do all of it by hand, or use [Munder Difflin](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. New to it? Start with [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+In every one, you play, record, approve and publish, and an AI agent team does the repetitive prep. You can do all of it by hand, or use [Minions](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. New to it? Start with [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## When does GTA 6 launch?
 
@@ -70,9 +70,9 @@ One agent takes each job, a task board links them, and you approve everything th
 - **Titles writer**: drafts titles, descriptions and thumbnail briefs with no story words.
 - **Tracker**: keeps one sheet of posts, views, approvals and payouts you paste in.
 
-The cutting is ffmpeg's work, not a Munder Difflin feature. What Munder Difflin adds is the team. Its [README](https://github.com/HarnessMD/munder-difflin), read 16 Nov 2026, lists "Kanban tasks with dependencies, scheduled missions + heartbeat", so the Cutter waits for your marks and the Researcher can start each morning. It also lists "Human gates: spend, scope, and destructive ops escalate to you" and "Slack & webhooks: message a channel or POST a webhook", so drafts reach you in Slack. Each agent runs an engine such as Claude Code, Codex or Gemini CLI. The Cloud Office runs agents in the cloud, always on; [harnessmd.com](https://harnessmd.com), read 16 Nov 2026, says "Close your laptop and a Cloud Office keeps going". The task board and automations are in "the Pro workspace"; "The free plan lets you use Pro features up to a monthly allowance of work tokens".
+The cutting is ffmpeg's work, not a Minions feature. What Minions adds is the team. Its [README](https://github.com/HarnessMD/munder-difflin), read 16 Nov 2026, lists "Kanban tasks with dependencies, scheduled missions + heartbeat", so the Cutter waits for your marks and the Researcher can start each morning. It also lists "Human gates: spend, scope, and destructive ops escalate to you" and "Slack & webhooks: message a channel or POST a webhook", so drafts reach you in Slack. Each agent runs an engine such as Claude Code, Codex or Gemini CLI. The Cloud Office runs agents in the cloud, always on; [harnessmd.com](https://harnessmd.com), read 16 Nov 2026, says "Close your laptop and a Cloud Office keeps going". The task board and automations are in "the Pro workspace"; "The free plan lets you use Pro features up to a monthly allowance of work tokens".
 
-<figure class="mg" data-scene="toolbelt"><img src="/blog/assets/media/make-money-with-gta-6/toolbelt.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. A tool belt holds pouches labelled Research, Cutting, Captions, Titles and Tracking, and its buckle reads You approve. Each pouch lifts a small card in turn, and the buckle clicks shut when all of them are done. Tap a pouch to show its one job."><figcaption>One agent per job and one person at the buckle (Munder Difflin README, read 16 Nov 2026).</figcaption></figure>
+<figure class="mg" data-scene="toolbelt"><img src="/blog/assets/media/make-money-with-gta-6/toolbelt.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. A tool belt holds pouches labelled Research, Cutting, Captions, Titles and Tracking, and its buckle reads You approve. Each pouch lifts a small card in turn, and the buckle clicks shut when all of them are done. Tap a pouch to show its one job."><figcaption>One agent per job and one person at the buckle (Minions README, read 16 Nov 2026).</figcaption></figure>
 
 None of them plays the game, logs in to your accounts or posts for you. Nobody on the board gets a controller, which we think is fair. The same shape writes this blog: see [how our blog writer agent works](/blog/deploy-a-blog-writer-agent/), [every agent on our floor](/blog/ai-agent-use-cases-our-office/) and more in [Use Cases](/blog/topics/use-cases/). It can [check Black Friday deals](/blog/black-friday-deal-checker/).
 

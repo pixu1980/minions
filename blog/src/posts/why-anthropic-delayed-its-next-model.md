@@ -84,6 +84,6 @@ With a busy Hacker News thread. The essay's [item](https://news.ycombinator.com/
 
 ## What can you do with today's models?
 
-Put them to work now. [Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Its [README](https://github.com/HarnessMD/munder-difflin), read 2 Dec 2026, says: "Use the subscriptions you already pay for to run an office of AI agents on your own computer." It adds: "Each agent runs the real CLI you already use, signed in with your own plan." Engines include Claude Code, Codex and Gemini CLI. Setup: [the install guide](/blog/how-to-install-and-use-munder-difflin/).
+Put them to work now. [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Its [README](https://github.com/HarnessMD/munder-difflin), read 2 Dec 2026, says: "Use the subscriptions you already pay for to run an office of AI agents on your own computer." It adds: "Each agent runs the real CLI you already use, signed in with your own plan." Engines include Claude Code, Codex and Gemini CLI. Setup: [the install guide](/blog/how-to-install-and-use-munder-difflin/).
 
 <link rel="stylesheet" href="/blog/assets/media/why-anthropic-delayed-its-next-model/motion.css"><script defer src="/blog/assets/media/why-anthropic-delayed-its-next-model/motion.js"></script>

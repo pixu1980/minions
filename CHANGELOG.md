@@ -4,6 +4,30 @@ All notable changes to this project are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.6.1] — Minions
+
+The fork is rebranded to Minions and made runnable from a clean checkout.
+
+### Changed
+
+- **The name is Minions.** The app window, the About panel, the onboarding copy, the
+  settings, the Slack instructions and every one of the eleven locales now say Minions
+  instead of the old name. The packaged app is `Minions.app` with the app id
+  `com.minions.desktop`, and the shareable-hire deep link is `minions://` instead of
+  `munderdifflin://`. External links (the site, the GitHub repo, the payment page) keep
+  their addresses, so nothing that points at the project breaks.
+- **A pixel-art mascot.** The app icon, the in-app logo, the site favicons, the social
+  card and the splash mark are a 32x32 pixel-art worker — yellow body, goggles, blue
+  overalls — nearest-neighbour upscaled so the pixels stay square at every size.
+  `tools/make-brand-art.py` draws all of it with no third-party dependencies and
+  regenerates every size, the macOS iconset, the Windows `.ico` and the scalable SVG.
+
+### Added
+
+- **Runnable from a clean checkout.** `npm install` completes on Node 22, the native
+  rebuild of `node-pty` and `better-sqlite3` finishes, `npm run typecheck` passes, and
+  `npm run build` produces the app in `out/`.
+
 ## [Unreleased]
 
 ### 0.6.0: the engine catches up
@@ -366,7 +390,7 @@ fork never sends events anywhere.
 ## [0.4.1] — 2026-08-13
 
 **The app says what the site says.**
-munderdiffl.in describes Munder Difflin as a clone of you that works around the clock; the app
+munderdiffl.in describes Minions as a clone of you that works around the clock; the app
 still called it a "GOD agent." This release closes that gap. Wording only — no behaviour changes.
 
 ### Changed
@@ -391,7 +415,7 @@ memory, and running agents carry over as-is; there is nothing to migrate.
 ## [0.4.0] — 2026-08-12
 
 **The brand grew up — and the landing page with it.**
-Munder Difflin now looks like one product everywhere: a yellow "MD" mark, matching app icons on
+Minions now looks like one product everywhere: a yellow "MD" mark, matching app icons on
 every platform, and a rebuilt munderdiffl.in that shows the real app instead of describing it.
 
 ### Added
@@ -970,7 +994,7 @@ click. Plus **The Hiring Fair**, a community gallery of ready-made roles, and a 
 untrusted-input import pipeline.
 
 ### Added
-- **Shareable hires (#70, #71).** A portable `munder-difflin/hire@1` JSON manifest describing a role-configured agent — name, sprite, provider, model, command flags, goal, capability tags, token budget. Two import paths, one pipeline: a `munderdifflin://hire?src=<https-manifest-url>` deep link (fetched and validated in the main process, queued, then pulled by the renderer on mount) and an *import hire…* button in the Add-Agent modal that reads a local manifest file. Either way the manifest only **pre-fills** the Add-Agent modal behind an "imported" banner; spawning stays an explicit human click — import never auto-spawns. Protocol registration ships for all three platforms (macOS `open-url`, Windows/Linux single-instance lock + cold-start argv forwarding), and packaged builds register the scheme via `electron-builder.yml`.
+- **Shareable hires (#70, #71).** A portable `munder-difflin/hire@1` JSON manifest describing a role-configured agent — name, sprite, provider, model, command flags, goal, capability tags, token budget. Two import paths, one pipeline: a `minions://hire?src=<https-manifest-url>` deep link (fetched and validated in the main process, queued, then pulled by the renderer on mount) and an *import hire…* button in the Add-Agent modal that reads a local manifest file. Either way the manifest only **pre-fills** the Add-Agent modal behind an "imported" banner; spawning stays an explicit human click — import never auto-spawns. Protocol registration ships for all three platforms (macOS `open-url`, Windows/Linux single-instance lock + cold-start argv forwarding), and packaged builds register the scheme via `electron-builder.yml`.
 - **The Hiring Fair — community gallery** at [munderdiffl.in/hires](https://munderdiffl.in/hires/) (`docs/hires/`, static, no build step, served by the existing GitHub Pages setup). Seed roles drawn from the cast (Pam writes docs, Dwight enforces QA, Jim reviews PRs, Creed audits security, Angela audits the office's own token spend, Stanley does the migrations nobody wants), each with a Claude Code / Antigravity / Codex provider toggle (per-provider variants generated from one base manifest), function filters matching the landing page, and a client-side validator identical to the app's alongside a JSON schema (`docs/hires/spec/`). Model suggestions are data-driven (`docs/hires/models.json`), so new models are a one-line update.
 
 ### Security
@@ -1251,7 +1275,7 @@ Reported / requested by the community: @JLAD75 (Windows hive router / `hooks.soc
 ## [Brand & rename]
 
 ### Added
-- Brand identity: **Munder Difflin** — logo (`docs/logo.svg`), square mark
+- Brand identity: **Minions** — logo (`docs/logo.svg`), square mark
   (`docs/logo-mark.svg`), and hero banner (`docs/banner.svg`).
 - Landing page at `docs/index.html` (GitHub Pages–ready).
 - In-app branding: window title, boot screen, title-bar `MD` badge, and fullscreen
@@ -1260,7 +1284,7 @@ Reported / requested by the community: @JLAD75 (Windows hive router / `hooks.soc
   CI workflow.
 
 ### Changed
-- Renamed the project from *Claude Terminal Harness* to **Munder Difflin** across the
+- Renamed the project from *Claude Terminal Harness* to **Minions** across the
   README, docs (`SPEC.md`, `DESIGN.md`, `HIVE.md`), `package.json`, and the app UI.
 
 ## [0.1.0] — 2026

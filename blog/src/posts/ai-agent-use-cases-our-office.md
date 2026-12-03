@@ -1,7 +1,7 @@
 ---
 title: "AI Agent Use Cases From a Real Company: Every Agent on Our Floor and the Job It Does"
 seoTitle: "AI Agent Use Cases: The Jobs Our Own Agents Do Every Day"
-description: "We run our company on Munder Difflin. Every seat on our floor: what each AI agent does, how its work starts, what comes out, and how to copy it."
+description: "We run our company on Minions. Every seat on our floor: what each AI agent does, how its work starts, what comes out, and how to copy it."
 date: 2026-10-14
 category: guides
 categoryLabel: Guides
@@ -11,7 +11,7 @@ pinOrder: 3
 startHere: true
 startOrder: 3
 primaryKeyword: "ai agent use cases"
-secondaryKeywords: ["multi agent use cases", "ai agent team examples", "munder difflin use cases", "ai agents for a small company", "what can ai agents do", "ai agent roles", "ai agent workflows"]
+secondaryKeywords: ["multi agent use cases", "ai agent team examples", "minions use cases", "ai agents for a small company", "what can ai agents do", "ai agent roles", "ai agent workflows"]
 tags: ["Guides", "Multi-Agent", "Getting Started", "AI Agents"]
 faq:
   - q: "How many AI agents do you need to start?"
@@ -26,9 +26,9 @@ faq:
     a: "No. The agents, schedules and connections run on your own computer, so they stop when it sleeps. Two of our scheduled agents check for mains power first and skip the run on battery."
 ---
 
-We run our own company on [Munder Difflin](https://harnessmd.com/download), and these are the AI agent use cases on our floor: fourteen agents, each with one job, one way its work starts and one thing it hands back. Checked against our own records on 14 Oct 2026.
+We run our own company on [Minions](https://harnessmd.com/download), and these are the AI agent use cases on our floor: fourteen agents, each with one job, one way its work starts and one thing it hands back. Checked against our own records on 14 Oct 2026.
 
-Munder Difflin is free and open source: a desktop app that runs a team of coding agents such as Claude Code, Codex and Gemini CLI on your own computer. New here? The [install guide](/blog/how-to-install-and-use-munder-difflin/) gets you a working office, [your first hour](/blog/your-first-hour-with-munder-difflin/) covers the first jobs, and the [Guides hub](/blog/topics/guides/) has the rest.
+Minions is free and open source: a desktop app that runs a team of coding agents such as Claude Code, Codex and Gemini CLI on your own computer. New here? The [install guide](/blog/how-to-install-and-use-munder-difflin/) gets you a working office, [your first hour](/blog/your-first-hour-with-munder-difflin/) covers the first jobs, and the [Guides hub](/blog/topics/guides/) has the rest.
 
 ## What does the whole floor look like?
 

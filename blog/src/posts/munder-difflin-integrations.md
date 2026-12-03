@@ -1,14 +1,14 @@
 ---
-title: "Munder Difflin Integrations: Agents Use Your Apps, Not Your Passwords"
-seoTitle: "Munder Difflin Integrations: Apps Without Your Passwords"
-description: "Munder Difflin integrations let agents use Gmail, Google Calendar, Drive and any REST API, while the app keeps your keys and sign ins away from them."
+title: "Minions Integrations: Agents Use Your Apps, Not Your Passwords"
+seoTitle: "Minions Integrations: Apps Without Your Passwords"
+description: "Minions integrations let agents use Gmail, Google Calendar, Drive and any REST API, while the app keeps your keys and sign ins away from them."
 date: 2026-12-03
 checked: 2026-12-03
 category: guides
 categoryLabel: Guides
 type: Technical
-primaryKeyword: "munder difflin integrations"
-secondaryKeywords: ["munder difflin nango", "connect gmail to ai agents", "google calendar for ai agents", "api keys for ai agents", "munder difflin api connections"]
+primaryKeyword: "minions integrations"
+secondaryKeywords: ["minions nango", "connect gmail to ai agents", "google calendar for ai agents", "api keys for ai agents", "minions api connections"]
 tags: ["Guides", "Integrations", "Security", "Pro"]
 feature: subscriptions
 takeaways:
@@ -22,13 +22,13 @@ takeaways:
     text: "Integrations with 10K+ tools, APIs and MCPs is on the Pro list, and Max includes everything in Pro."
     source: "Pricing page"
 faq:
-  - q: "Do Munder Difflin agents see my passwords or API keys?"
+  - q: "Do Minions agents see my passwords or API keys?"
     a: "No. A key you paste is encrypted and kept by the app, and a sign in stays with Nango. A broker on your computer adds what each call needs, so agents hold a handle, never the key. Secrets you add under Keys and secrets are the exception: every agent can read those."
   - q: "Which apps can my agents sign in to?"
     a: "The app lists Gmail, Google Calendar, Google Drive, Notion, GitHub, Linear, Jira and Slack, plus every other service switched on in Nango. Any REST API works with a key, through Custom API integration or a preset such as Stripe, HubSpot or Sentry."
   - q: "Can my agents read my Gmail?"
     a: "Not through the app's Gmail connection: it only sends mail, and the app turns away any other Gmail call. To let agents read mail, the app points to the Gmail connector on Claude's web app for Claude Code, or the Gmail plugin in Codex."
-  - q: "Which plan do I need for Munder Difflin integrations?"
+  - q: "Which plan do I need for Minions integrations?"
     a: "Pro. The pricing page lists Integrations with 10K+ tools, APIs and MCPs under Pro, and on Free the sign in screen says \"Connections come with Pro.\" Max includes everything in Pro."
   - q: "Do integrations work while my computer sleeps?"
     a: "In a Cloud Office, yes. Turn on the Cloud Office row of a signed in account and \"Agents in your Cloud Office can use it, also while this computer sleeps.\" A key you paste on your computer stays there and cannot reach a Cloud Office yet."
@@ -36,9 +36,9 @@ faq:
 
 <div class="callout tldr"><span class="ic">TL;DR</span><p>Your agents work in Gmail, Google Calendar, Drive and any REST API while the app keeps the keys away from them. Connect each service once in Integrations, then switch it on for your agents. The pricing page lists it under Pro.</p></div>
 
-Munder Difflin integrations let your agents work in the apps you already use, such as Gmail, Google Calendar and Google Drive, without seeing your passwords or keys. The app keeps each key, Nango keeps each sign in, and the app adds what a call needs, so agents never hold either. The pricing page lists integrations under Pro.
+Minions integrations let your agents work in the apps you already use, such as Gmail, Google Calendar and Google Drive, without seeing your passwords or keys. The app keeps each key, Nango keeps each sign in, and the app adds what a call needs, so agents never hold either. The pricing page lists integrations under Pro.
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Integrations are in [Munder Difflin 0.6.0](/blog/munder-difflin-0-6-0/), and the app's What's new for 0.5.8 says: "Your agents can use 10K+ tools, APIs and MCPs, like Gmail, Google Calendar and Drive. They never see your passwords."
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Integrations are in [Minions 0.6.0](/blog/munder-difflin-0-6-0/), and the app's What's new for 0.5.8 says: "Your agents can use 10K+ tools, APIs and MCPs, like Gmail, Google Calendar and Drive. They never see your passwords."
 
 ## What do integrations bring to your office?
 
@@ -55,7 +55,7 @@ MCP servers, the last part of that line, sit under **Capabilities**, and the app
 
 ## How do you set up an integration?
 
-You set it up in **Integrations**, in the sidebar; in Classic it is a section of Settings. "Nothing saves on its own. Press Save to apply changes." New to the app? Start with [how to install Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+You set it up in **Integrations**, in the sidebar; in Classic it is a section of Settings. "Nothing saves on its own. Press Save to apply changes." New to the app? Start with [how to install Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ### How do you sign in to Gmail, Calendar or Drive?
 

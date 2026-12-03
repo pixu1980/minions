@@ -22,12 +22,12 @@ faq:
   - q: "What should a GTA 6 leave request say?"
     a: "The date, the type of leave, what is done, what waits, who covers anything urgent, and whether you are reachable. A reason is optional. Six lines is plenty."
   - q: "Can AI agents do my work while I play GTA 6?"
-    a: "They can prepare routine work such as reports, research and draft replies, and you approve what goes out. Munder Difflin runs that kind of team, and a Cloud Office keeps going with your laptop closed. Never use agents to look online when you are not."
+    a: "They can prepare routine work such as reports, research and draft replies, and you approve what goes out. Minions runs that kind of team, and a Cloud Office keeps going with your laptop closed. Never use agents to look online when you are not."
 ---
 
 The best GTA 6 day off work is a normal leave request with a cover plan, not an excuse, plus a setup where AI agents prepare the routine work and you approve it when you are back. Checked 19 Nov 2026.
 
-Grand Theft Auto VI launches on November 19 on PlayStation 5 and Xbox Series X|S, per [Rockstar's Newswire](https://www.rockstargames.com/newswire/article/k4ak9okk485712/grand-theft-auto-vi-pre-load-begins-on-november-10). That is today, a Thursday. You can do the prep by hand, or use [Munder Difflin](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Everything else about the launch is in [our GTA 6 hub](/blog/make-money-with-gta-6/).
+Grand Theft Auto VI launches on November 19 on PlayStation 5 and Xbox Series X|S, per [Rockstar's Newswire](https://www.rockstargames.com/newswire/article/k4ak9okk485712/grand-theft-auto-vi-pre-load-begins-on-november-10). That is today, a Thursday. You can do the prep by hand, or use [Minions](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Everything else about the launch is in [our GTA 6 hub](/blog/make-money-with-gta-6/).
 
 ## Is there a good GTA 6 work excuse?
 
@@ -83,7 +83,7 @@ Thanks,
 
 ## How do you keep work moving while you play?
 
-Brief agents before you log off, and approve what they prepare when you choose. In Munder Difflin:
+Brief agents before you log off, and approve what they prepare when you choose. In Minions:
 
 1. **Before you log off**, list the repeat work in your queue: the weekly report, research for Monday, replies to triage. Give each job to one agent. The [README](https://github.com/HarnessMD/munder-difflin), read 19 Nov 2026, lists "Kanban tasks with dependencies, scheduled missions + heartbeat", so a schedule can start the work without you. harnessmd.com lists "a task board" and "automations" in "the Pro workspace", and says "The free plan lets you use Pro features up to a monthly allowance of work tokens."
 2. **While you play**, the agents work. [harnessmd.com](https://harnessmd.com) says they "plan it, do it and report back", and "Close your laptop and a Cloud Office keeps going". Set it up so anything that goes out still goes through you.
@@ -97,6 +97,6 @@ One rule: never set an agent to answer your manager as you, keep a status dot gr
 
 <figure class="mg" data-scene="gameday"><img src="/blog/assets/media/gta-6-day-off-work/gameday.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. A phone lock screen shows a quiet banner reading Game day; agent notifications slide in silently and stack under it: Report drafted, Research ready, Replies drafted, each tagged Waiting for you; the last card reads Nothing sent without you. Tapping the stack fans the cards out to show each draft."><figcaption>Agents prepare, you approve. harnessmd.com, read 19 Nov 2026: a Cloud Office keeps going with your laptop closed.</figcaption></figure>
 
-Leading a team that is half in the game this week? Read [GTA 6 launch week productivity](/blog/gta-6-productivity/). More: [our agent city](/blog/gta-6-for-ai-agents/), [approvals without a queue](/blog/human-in-the-loop-approving-ai-agents/), [overnight agents](/blog/claude-code-automation-while-you-sleep/) and [your first hour with Munder Difflin](/blog/your-first-hour-with-munder-difflin/).
+Leading a team that is half in the game this week? Read [GTA 6 launch week productivity](/blog/gta-6-productivity/). More: [our agent city](/blog/gta-6-for-ai-agents/), [approvals without a queue](/blog/human-in-the-loop-approving-ai-agents/), [overnight agents](/blog/claude-code-automation-while-you-sleep/) and [your first hour with Minions](/blog/your-first-hour-with-munder-difflin/).
 
 <link rel="stylesheet" href="/blog/assets/media/gta-6-day-off-work/motion.css"><script defer src="/blog/assets/media/gta-6-day-off-work/motion.js"></script>

@@ -490,7 +490,7 @@
       const BANDS = [
         { a: 0, b: 1.5, c: YEL, name: "Claude Duet:", sub: "morning brief" },
         { a: 2, b: 10, c: BLUE, name: "Claude Code:", sub: "you at the keyboard" },
-        { a: 14, b: 22, c: MINT, name: "Munder Difflin:", sub: "scheduled agents" },
+        { a: 14, b: 22, c: MINT, name: "Minions:", sub: "scheduled agents" },
       ];
       /* grid, tracks, axis */
       const grid = el("g", {}, svg);

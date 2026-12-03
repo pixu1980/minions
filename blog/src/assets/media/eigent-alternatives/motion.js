@@ -147,7 +147,7 @@
       el("rect", { x: 257, y: 55, width: 300, height: 58, rx: 14, fill: YEL }, svg);
       el("rect", { x: 250, y: 48, width: 300, height: 58, rx: 14, fill: "#fff", stroke: INK, "stroke-width": 3 }, svg);
       txt(svg, 400, 88, "Pick your tool", { "text-anchor": "middle", "font-size": 32, "font-weight": 700 });
-      const TAGS = [["Closest app:", "AionUi"], ["Team of agents:", "Munder Difflin"], ["Group chat:", "Rowboat"], ["Pay for Claude:", "Claude Cowork"], ["Python:", "CrewAI"], ["Credits and models:", "Eigent"]];
+      const TAGS = [["Closest app:", "AionUi"], ["Team of agents:", "Minions"], ["Group chat:", "Rowboat"], ["Pay for Claude:", "Claude Cowork"], ["Python:", "CrewAI"], ["Credits and models:", "Eigent"]];
       const tags = TAGS.map(([a, b], i) => {
         const cx = 150 + (i % 3) * 250, hy = i < 3 ? 194 : 416, g = el("g", {}, svg);
         const halo = el("rect", { x: -117, y: -27, width: 234, height: 142, rx: 22, fill: MINT }, g);
@@ -185,7 +185,7 @@
       txt(svg, 64, 262, "5 tools like Eigent for teams of AI agents", { "font-size": 26, "font-weight": 500, fill: MUTE });
       el("rect", { x: 390, y: 318, width: 180, height: 50, rx: 12, fill: GREY, stroke: INK, "stroke-width": 2.5 }, svg);
       txt(svg, 480, 351, "Eigent", { "text-anchor": "middle", "font-family": MONO, "font-size": 24, "font-weight": 700 });
-      const ALT = [["AionUi", SKY], ["Munder Difflin", YEL], ["Rowboat", LIL], ["Claude Cowork", MINT], ["CrewAI", BLUE]];
+      const ALT = [["AionUi", SKY], ["Minions", YEL], ["Rowboat", LIL], ["Claude Cowork", MINT], ["CrewAI", BLUE]];
       const tiles = ALT.map(([name, col], i) => {
         const cx = 140 + i * 170;
         const line = el("path", { d: `M480 368 V400 H${cx} V432`, stroke: INK, "stroke-width": 2, fill: "none", "stroke-linejoin": "round", pathLength: 1, "stroke-dasharray": 1 }, svg);

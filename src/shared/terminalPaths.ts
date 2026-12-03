@@ -252,7 +252,7 @@ export function terminalLinkSpans(text: string): TerminalLinkSpan[] {
 
 /**
  * An absolute path with a space in it, as one line printed it (founder bug, 3 Nov 2026:
- * `/…/dist/mac-arm64/Munder Difflin.app` in backticks). The token matcher above stops at a
+ * `/…/dist/mac-arm64/Minions.app` in backticks). The token matcher above stops at a
  * space, so it only ever saw `Difflin.app` and the click found nothing.
  *
  * A space split path is a GUESS until the disk says otherwise: `candidates` are the ways the

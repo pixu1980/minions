@@ -27,7 +27,7 @@
 <meta name="theme-color" content="#F5F2E8" />
 
 <!-- Open Graph -->
-<meta property="og:site_name" content="Munder Difflin Blog" />
+<meta property="og:site_name" content="Minions Blog" />
 <meta property="og:type" content="article" />
 <meta property="og:title" content="GTA 6 Tracker: News, Servers and Sales in One Morning Brief" />
 <meta property="og:description" content="Build a GTA 6 tracker that AI agents run each morning: the public pages to watch, how to fetch politely, a sample brief and a Python diff." />
@@ -53,7 +53,7 @@
 <meta name="twitter:image" content="https://munderdiffl.in/blog/assets/media/gta-6-tracker/hero.png" />
 <meta name="twitter:image:alt" content="Title card on white: a yellow pill reading Guides at top left, a Checked 19 Nov 2026 line at top right in muted text, the title GTA 6 tracker in large ink type with a short yellow underline, the line News, servers and sales in one morning brief in muted text, and on the right a radar disc on white whose sweep lights four blips labelled Newswire, Status, Stores and Earnings, then a small card reading Brief at 07:00." />
 
-<link rel="alternate" type="application/atom+xml" title="Munder Difflin Blog" href="https://munderdiffl.in/blog/feed.xml" />
+<link rel="alternate" type="application/atom+xml" title="Minions Blog" href="https://munderdiffl.in/blog/feed.xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=JetBrains+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet" />
@@ -72,7 +72,7 @@
   "author": { "@type": "Person", "name": "Chaitanya Giri" },
   "publisher": {
     "@type": "Organization",
-    "name": "Munder Difflin",
+    "name": "Minions",
     "logo": { "@type": "ImageObject", "url": "https://munderdiffl.in/logo.png" }
   },
   "mainEntityOfPage": { "@type": "WebPage", "@id": "https://munderdiffl.in/blog/gta-6-tracker/" },
@@ -102,7 +102,7 @@
     { "@type": "Question", "name": "Is there an official GTA 6 server status page?", "acceptedAnswer": { "@type": "Answer", "text": "Rockstar's service status page lives at support.rockstargames.com/servicestatus. On launch morning it read \"All services operational\" as of 10:38 PM UTC on 18 Nov 2026, with rows for GTA Online, Red Dead Online, Online Services and Cfx, and no Grand Theft Auto VI row. PlayStation and Xbox run their own status pages." } },
     { "@type": "Question", "name": "How often should a GTA 6 tracker check each source?", "acceptedAnswer": { "@type": "Answer", "text": "Our view: once a morning per source is enough for a brief, and once a week for the Steam search. Send one request per source per run, a few seconds apart, with a user agent that names your tracker. If a game misbehaves in the evening, open the status pages yourself." } },
     { "@type": "Question", "name": "Is there GTA 6 online news to track?", "acceptedAnswer": { "@type": "Answer", "text": "Not yet. Rockstar calls Grand Theft Auto VI \"a single player experience\", and no online mode was announced on the pages read on 19 Nov 2026. A tracker watches Rockstar's Newswire so you hear about an announcement the morning after it lands." } },
-    { "@type": "Question", "name": "Do I need Munder Difflin to run a GTA 6 tracker?", "acceptedAnswer": { "@type": "Answer", "text": "No. A cron job, the script in this post and a Slack webhook do the job. Munder Difflin is free and open source and adds a scheduled mission, a small agent team and a Cloud Office that keeps running with your computer off." } }
+    { "@type": "Question", "name": "Do I need Minions to run a GTA 6 tracker?", "acceptedAnswer": { "@type": "Answer", "text": "No. A cron job, the script in this post and a Slack webhook do the job. Minions is free and open source and adds a scheduled mission, a small agent team and a Cloud Office that keeps running with your computer off." } }
     
   ]
 }
@@ -148,7 +148,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav" id="top">
   <div class="nav-in">
-    <a class="brand" href="https://munderdiffl.in/" aria-label="Munder Difflin home"><img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt=""><span>Munder Difflin</span></a>
+    <a class="brand" href="https://munderdiffl.in/" aria-label="Minions home"><img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt=""><span>Minions</span></a>
     <a class="brand-tag" href="/blog/">Blog</a>
     <nav class="nav-links" aria-label="Blog">
       <a href="/blog/">Latest</a>
@@ -206,7 +206,7 @@
           <li><a href="#how-do-you-fetch-politely">How do you fetch politely?</a></li>
           <li><a href="#what-does-the-code-look-like">What does the code look like?</a></li>
           <li><a href="#what-does-the-morning-brief-look-like">What does the morning brief look like?</a></li>
-          <li><a href="#how-does-a-scheduled-mission-run-it-in-munder-difflin">How does a scheduled mission run it in Munder Difflin?</a></li>
+          <li><a href="#how-does-a-scheduled-mission-run-it-in-munder-difflin">How does a scheduled mission run it in Minions?</a></li>
           <li><a href="#faq">FAQ</a></li>
         </ol>
         <div class="walk" aria-hidden="true">
@@ -225,7 +225,7 @@
             <li><a href="#how-do-you-fetch-politely">How do you fetch politely?</a></li>
             <li><a href="#what-does-the-code-look-like">What does the code look like?</a></li>
             <li><a href="#what-does-the-morning-brief-look-like">What does the morning brief look like?</a></li>
-            <li><a href="#how-does-a-scheduled-mission-run-it-in-munder-difflin">How does a scheduled mission run it in Munder Difflin?</a></li>
+            <li><a href="#how-does-a-scheduled-mission-run-it-in-munder-difflin">How does a scheduled mission run it in Minions?</a></li>
             <li><a href="#faq">FAQ</a></li>
           </ol>
         </details>
@@ -237,7 +237,7 @@
         </div>
 
         <p>A GTA 6 tracker is a small script plus two AI agents that check six public pages every morning, compare them with yesterday and send you one short brief on news, servers and sales. Checked 19 Nov 2026.</p>
-<p>Grand Theft Auto VI arrives today on PlayStation 5 and Xbox Series X|S, per <a href="https://www.rockstargames.com/newswire/article/517572321a549a/watch-the-grand-theft-auto-vi-launch-trailer">Rockstar’s Newswire</a>. You can build the tracker with cron and a Slack webhook, or use <a href="https://harnessmd.com/download">Munder Difflin</a>, free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Other launch angles: <a href="/blog/make-money-with-gta-6/">making money with GTA 6</a>.</p>
+<p>Grand Theft Auto VI arrives today on PlayStation 5 and Xbox Series X|S, per <a href="https://www.rockstargames.com/newswire/article/517572321a549a/watch-the-grand-theft-auto-vi-launch-trailer">Rockstar’s Newswire</a>. You can build the tracker with cron and a Slack webhook, or use <a href="https://harnessmd.com/download">Minions</a>, free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Other launch angles: <a href="/blog/make-money-with-gta-6/">making money with GTA 6</a>.</p>
 
         <section class="sec" aria-labelledby="which-sources-should-a-gta-6-tracker-watch">
           <p class="sec-n" aria-hidden="true" data-nosnippet><i>01</i><span class="who"><span class="pf" style="--hc:#E7F1FA"><img class="px" src="/blog/assets/corkboard/cast/oscar.png" width="36" height="56" alt="" loading="lazy" decoding="async"></span>Oscar</span></p>
@@ -303,7 +303,7 @@
 </ol>
 <figure class="mg" data-scene="echo"><img src="/blog/assets/media/gta-6-tracker/echo.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. A ping ring leaves the centre of a navy scope and an echo returns from three blips in turn: 200 new item, 304 same as yesterday, and no reply: unknown. A small yellow chip lands last: Last modified 2045. Tapping a blip shows its rule: fetch, skip or link it."><figcaption>Newswire's last modified date, read on 19 Nov 2026: 13 Nov 2045.</figcaption></figure>
 
-          <aside class="usecase" id="usecase" data-feature="schedules" data-variants="/blog/assets/corkboard/usecases.json" aria-label="Use case: Munder Difflin" data-nosnippet data-placement="inline" data-event="blog_ad_shown">
+          <aside class="usecase" id="usecase" data-feature="schedules" data-variants="/blog/assets/corkboard/usecases.json" aria-label="Use case: Minions" data-nosnippet data-placement="inline" data-event="blog_ad_shown">
   <span class="tape c t-ink"></span>
   <div class="uc-text">
     <p class="uc-k"><span class="chip c-guides">Use case</span><span id="ucKey">Schedules</span></p>
@@ -376,8 +376,8 @@ path<span class="token punctuation">.</span>write_text<span class="token punctua
         </section>
         <section class="sec" aria-labelledby="how-does-a-scheduled-mission-run-it-in-munder-difflin">
           <p class="sec-n" aria-hidden="true" data-nosnippet><i>05</i><span class="who"><span class="pf" style="--hc:#ECE7F8"><img class="px" src="/blog/assets/corkboard/cast/jim.png" width="36" height="56" alt="" loading="lazy" decoding="async"></span>Jim</span></p>
-          <h2 id="how-does-a-scheduled-mission-run-it-in-munder-difflin" tabindex="-1">How does a scheduled mission run it in Munder Difflin? <a class="anchor" href="#how-does-a-scheduled-mission-run-it-in-munder-difflin" aria-hidden="true">#</a></h2>
-<p>A scheduled mission starts the tracker every morning, and Slack or a webhook delivers the brief. Munder Difflin’s <a href="https://github.com/HarnessMD/munder-difflin">README</a>, read 19 Nov 2026, lists “Kanban tasks with dependencies, scheduled missions + heartbeat, live fleet monitoring, memory search, activity log, and a CI watcher”, and: “Slack &amp; webhooks: message a channel or POST a webhook; Michael can spawn an ephemeral worker, reply in-thread, and tear it down.”</p>
+          <h2 id="how-does-a-scheduled-mission-run-it-in-munder-difflin" tabindex="-1">How does a scheduled mission run it in Minions? <a class="anchor" href="#how-does-a-scheduled-mission-run-it-in-munder-difflin" aria-hidden="true">#</a></h2>
+<p>A scheduled mission starts the tracker every morning, and Slack or a webhook delivers the brief. Minions’s <a href="https://github.com/HarnessMD/munder-difflin">README</a>, read 19 Nov 2026, lists “Kanban tasks with dependencies, scheduled missions + heartbeat, live fleet monitoring, memory search, activity log, and a CI watcher”, and: “Slack &amp; webhooks: message a channel or POST a webhook; Michael can spawn an ephemeral worker, reply in-thread, and tear it down.”</p>
 <ol>
 <li><strong>Fetcher</strong>, a Claude Code or Codex agent, starts your script at 07:00. The script, not the agent, reads the Rockstar and Take-Two pages and writes their lines of the diff.</li>
 <li><strong>Writer</strong> waits on that task, adds the Xbox and Steam lines, and sends the brief to your channel or webhook.</li>
@@ -397,7 +397,7 @@ path<span class="token punctuation">.</span>write_text<span class="token punctua
           <details open><summary>Is there an official GTA 6 server status page?<span class="pm" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span></summary><p>Rockstar&#39;s service status page lives at support.rockstargames.com/servicestatus. On launch morning it read &quot;All services operational&quot; as of 10:38 PM UTC on 18 Nov 2026, with rows for GTA Online, Red Dead Online, Online Services and Cfx, and no Grand Theft Auto VI row. PlayStation and Xbox run their own status pages.</p></details>
           <details><summary>How often should a GTA 6 tracker check each source?<span class="pm" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span></summary><p>Our view: once a morning per source is enough for a brief, and once a week for the Steam search. Send one request per source per run, a few seconds apart, with a user agent that names your tracker. If a game misbehaves in the evening, open the status pages yourself.</p></details>
           <details><summary>Is there GTA 6 online news to track?<span class="pm" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span></summary><p>Not yet. Rockstar calls Grand Theft Auto VI &quot;a single player experience&quot;, and no online mode was announced on the pages read on 19 Nov 2026. A tracker watches Rockstar&#39;s Newswire so you hear about an announcement the morning after it lands.</p></details>
-          <details><summary>Do I need Munder Difflin to run a GTA 6 tracker?<span class="pm" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span></summary><p>No. A cron job, the script in this post and a Slack webhook do the job. Munder Difflin is free and open source and adds a scheduled mission, a small agent team and a Cloud Office that keeps running with your computer off.</p></details>
+          <details><summary>Do I need Minions to run a GTA 6 tracker?<span class="pm" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span></summary><p>No. A cron job, the script in this post and a Slack webhook do the job. Minions is free and open source and adds a scheduled mission, a small agent team and a Cloud Office that keeps running with your computer off.</p></details>
         </section>
 
         <p class="filed"><span>Filed under</span><a class="chip c-guides" href="/blog/topics/guides/">Guides</a><a class="chip c-plain" href="/blog/tags/automation/">Automation</a><a class="chip c-plain" href="/blog/tags/ai-agents/">AI Agents</a><a class="chip c-plain" href="/blog/tags/multi-agent/">Multi-Agent</a><a class="chip c-plain" href="/blog/tags/human-in-the-loop/">Human-in-the-Loop</a></p>
@@ -427,8 +427,8 @@ path<span class="token punctuation">.</span>write_text<span class="token punctua
   <div class="thumb" aria-hidden="true"><img src="/blog/assets/media/munder-difflin-automations/hero.png" width="1600" height="900" alt="" loading="lazy" decoding="async"></div>
   <div class="body">
     <p class="meta"><span class="chip c-guides">Guides</span><time datetime="2026-12-03">3 Dec 2026</time></p>
-    <h3><a href="/blog/munder-difflin-automations/">Munder Difflin Automations: Run Your Agents on a Schedule</a></h3>
-    <p>Munder Difflin automations send work to your agents on a schedule, on Pro. Set one up, pick who gets it, and see where each run lands.</p>
+    <h3><a href="/blog/munder-difflin-automations/">Minions Automations: Run Your Agents on a Schedule</a></h3>
+    <p>Minions automations send work to your agents on a schedule, on Pro. Set one up, pick who gets it, and see where each run lands.</p>
   </div>
 </div>
 
@@ -442,13 +442,13 @@ path<span class="token punctuation">.</span>write_text<span class="token punctua
   <div class="foot-cast" aria-hidden="true"><img class="px" src="/blog/assets/corkboard/cast/jim-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/pam-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/dwight-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/angela-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/kevin-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/oscar-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/stanley-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/phyllis-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/toby-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"></div>
   <div class="foot-in">
     <div>
-      <a class="brand" href="https://munderdiffl.in/"><img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt="" loading="lazy">Munder Difflin</a>
+      <a class="brand" href="https://munderdiffl.in/"><img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt="" loading="lazy">Minions</a>
       <p>Guides, comparisons and pricing for AI agents and coding tools such as Claude Code, Codex and Cursor, each checked and dated.</p>
     </div>
     <div><h2>Blog</h2><ul><li><a href="/blog/">Latest</a></li><li><a href="/blog/topics/">Topics</a></li><li><a href="/blog/about/">About</a></li><li><a href="https://munderdiffl.in/blog/feed.xml">RSS</a></li></ul></div>
-    <div><h2>Munder Difflin</h2><ul><li><a href="https://munderdiffl.in/">munderdiffl.in</a></li><li><a href="https://harnessmd.com/download" data-dl data-event="download_clicked" data-placement="footer">Download</a></li><li><a href="https://github.com/chaitanyagiri/munder-difflin">GitHub</a></li></ul></div>
+    <div><h2>Minions</h2><ul><li><a href="https://munderdiffl.in/">munderdiffl.in</a></li><li><a href="https://harnessmd.com/download" data-dl data-event="download_clicked" data-placement="footer">Download</a></li><li><a href="https://github.com/chaitanyagiri/munder-difflin">GitHub</a></li></ul></div>
   </div>
-  <p class="foot-meta">&copy; 2026 Munder Difflin</p>
+  <p class="foot-meta">&copy; 2026 Minions</p>
 </footer>
 
 <script>
@@ -481,18 +481,18 @@ path<span class="token punctuation">.</span>write_text<span class="token punctua
 
 <script defer src="/blog/assets/corkboard/blog.js"></script>
 <!-- the pop up: end of body, outside the article; minimise only -->
-<aside class="mdad" id="mdad" aria-label="Munder Difflin" data-nosnippet data-state="hidden">
+<aside class="mdad" id="mdad" aria-label="Minions" data-nosnippet data-state="hidden">
   <div class="ad-card" id="adCard" data-event="blog_ad_shown" data-placement="popup" tabindex="-1">
     <span class="tape c t-pink"></span>
     <button class="ad-grab" type="button" aria-label="Minimise" data-event="blog_ad_minimised" data-placement="popup"><span></span></button>
     <div class="ad-scroll">
       <div class="ad-top">
-        <img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt=""><b>Munder Difflin</b>
+        <img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt=""><b>Minions</b>
         <button class="ad-x" type="button" id="adMin" aria-label="Minimise" data-event="blog_ad_minimised" data-placement="popup"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></button>
       </div>
       <div class="ad-body">
         <p class="ad-h">Coolest app to use agents</p>
-        <p class="ad-line">Munder Difflin is <a href="https://harnessmd.com/download" data-event="download_clicked" data-placement="popup">free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer</a>.</p>
+        <p class="ad-line">Minions is <a href="https://harnessmd.com/download" data-event="download_clicked" data-placement="popup">free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer</a>.</p>
         <div class="ad-pts" role="tablist" aria-label="What you get" aria-orientation="horizontal">
           <button class="pt" type="button" role="tab" id="adPt0" aria-selected="true" aria-controls="adPanel" data-i="0" data-id="remote" data-kind="px" data-end="21.98" data-sec="remote" data-event="blog_ad_feature" data-placement="popup"><span class="nm">Remote office</span><span class="plan" data-plan="Pro">Pro</span><i></i></button>
           <button class="pt" type="button" role="tab" id="adPt1" aria-selected="false" aria-controls="adPanel" tabindex="-1" data-i="1" data-id="phoneline" data-kind="px" data-end="12.48" data-sec="hooks" data-event="blog_ad_feature" data-placement="popup"><span class="nm">Webhooks</span><span class="plan" data-plan="Pro">Pro</span><i></i></button>
@@ -501,7 +501,7 @@ path<span class="token punctuation">.</span>write_text<span class="token punctua
           <button class="pt" type="button" role="tab" id="adPt4" aria-selected="false" aria-controls="adPanel" tabindex="-1" data-i="4" data-id="sims" data-kind="video" data-end="19.17" data-sec="themes" data-event="blog_ad_feature" data-placement="popup"><span class="nm">Simulations</span><span class="plan" data-plan="Free">Free</span><i></i></button>
         </div>
         <div class="ad-panel" id="adPanel" role="tabpanel" aria-labelledby="adPt0">
-          <div class="ad-stage" id="adStage"><img class="pp on" data-src="/art/posters/remote.webp" width="2080" height="1300" alt="You leave your laptop working, ask Claude on your phone what you were working on, and hand the next task back to your office." decoding="async"><img class="pp" data-src="/art/posters/phoneline.webp" width="2080" height="1300" alt="Your office&#39;s phone line rings with Zapier, GitHub, your own code, Linear and Telegram, day and night, and an agent goes to work on your laptop while you watch TV." decoding="async"><img class="pp" data-src="/art/posters/cloud.webp" width="2080" height="1300" alt="Agents step out of your laptop and ride a glass lift up to Cloud Munder Difflin. Your battery dies and you close the lid, but the cloud office keeps working and replies on your phone." decoding="async"><img class="pp" data-src="/art/posters/teams.webp" width="2200" height="1000" alt="Three laptops on a desk, Your Munder Difflin, Sam’s and Alex’s, pass messages while you, Sam and Alex relax on a beach." decoding="async"><img class="pp" data-src="/media/sim-switch-poster.webp" width="1600" height="1000" alt="Recorded in the app: the Simulation menu switches the same team between Munder Difflin, the Off-white House, One Fragment, Star Hike, Hurry Porter and South of Market, then to the dark theme." decoding="async"><iframe class="pf" title="" tabindex="-1" aria-hidden="true"></iframe>
+          <div class="ad-stage" id="adStage"><img class="pp on" data-src="/art/posters/remote.webp" width="2080" height="1300" alt="You leave your laptop working, ask Claude on your phone what you were working on, and hand the next task back to your office." decoding="async"><img class="pp" data-src="/art/posters/phoneline.webp" width="2080" height="1300" alt="Your office&#39;s phone line rings with Zapier, GitHub, your own code, Linear and Telegram, day and night, and an agent goes to work on your laptop while you watch TV." decoding="async"><img class="pp" data-src="/art/posters/cloud.webp" width="2080" height="1300" alt="Agents step out of your laptop and ride a glass lift up to Cloud Minions. Your battery dies and you close the lid, but the cloud office keeps working and replies on your phone." decoding="async"><img class="pp" data-src="/art/posters/teams.webp" width="2200" height="1000" alt="Three laptops on a desk, Your Minions, Sam’s and Alex’s, pass messages while you, Sam and Alex relax on a beach." decoding="async"><img class="pp" data-src="/media/sim-switch-poster.webp" width="1600" height="1000" alt="Recorded in the app: the Simulation menu switches the same team between Minions, the Off-white House, One Fragment, Star Hike, Hurry Porter and South of Market, then to the dark theme." decoding="async"><iframe class="pf" title="" tabindex="-1" aria-hidden="true"></iframe>
             <video class="pv" muted playsinline preload="none" width="1600" height="1000" tabindex="-1" aria-hidden="true"></video>
           </div>
           <div class="ad-feats">
@@ -528,7 +528,7 @@ path<span class="token punctuation">.</span>write_text<span class="token punctua
           <div class="ad-feat" hidden>
             <p class="ad-ft"><span class="plan" data-plan="Free">Free</span><b>Build custom simulations for your agents.</b></p>
             <p class="ad-fl">Pick a world for your team, or say what you want and an agent builds it.</p>
-            <ul class="ad-fp"><li><b>Pick a world</b>Munder Difflin, Star Hike, One Fragment, Hurry Porter, South of Market and more.</li><li><b>Create your own</b>Say what you want and an agent builds it on a copy. Nothing changes until you save.</li><li><b>Edit or import</b>Every simulation has an Edit button, and you can bring in one that someone else made.</li><li><b>No tokens to run</b>Simulations do not use tokens. Once designed, they play on their own.</li></ul>
+            <ul class="ad-fp"><li><b>Pick a world</b>Minions, Star Hike, One Fragment, Hurry Porter, South of Market and more.</li><li><b>Create your own</b>Say what you want and an agent builds it on a copy. Nothing changes until you save.</li><li><b>Edit or import</b>Every simulation has an Edit button, and you can bring in one that someone else made.</li><li><b>No tokens to run</b>Simulations do not use tokens. Once designed, they play on their own.</li></ul>
           </div>
           </div>
         </div>

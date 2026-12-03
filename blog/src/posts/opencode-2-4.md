@@ -100,9 +100,9 @@ The browser needs the desktop app, which the README lists as "Desktop App (BETA)
 
 Still on 1.x? The [migration guide](https://opencode.ai/docs/migrate-v1/) says: "Remove a package-managed V1 installation before installing V2". On 24 Nov 2026 GitHub's [latest release](https://github.com/anomalyco/opencode/releases/latest) link still opened v1.19.6, so a script that follows it gets 1.x.
 
-## Munder Difflin and OpenCode
+## Minions and OpenCode
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Its [README](https://github.com/HarnessMD/munder-difflin), read on 24 Nov 2026, lists OpenCode under Engines and says: "Each agent picks its own, so one office can mix them." See [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/), or compare [OpenCode alternatives](/blog/opencode-alternatives/).
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Its [README](https://github.com/HarnessMD/munder-difflin), read on 24 Nov 2026, lists OpenCode under Engines and says: "Each agent picks its own, so one office can mix them." See [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/), or compare [OpenCode alternatives](/blog/opencode-alternatives/).
 
 ## What are the key OpenCode 2.4 facts at a glance?
 

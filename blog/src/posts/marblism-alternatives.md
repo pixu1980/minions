@@ -15,18 +15,18 @@ faq:
   - q: "How much does Marblism cost?"
     a: "Its pricing page, read 12 Nov 2026, says plans start at $24 a month on the yearly option, and the monthly toggle showed $44 a month. Every plan includes all seven AI employees and 50 hours of AI work a month, with top ups when you run out. There is a 7 day money back guarantee."
   - q: "Is Marblism open source?"
-    a: "None of the Marblism pages we read on 12 Nov 2026 mention source code or a licence. Of the five alternatives here, Munder Difflin is the open source one: its README carries an MIT licence badge."
+    a: "None of the Marblism pages we read on 12 Nov 2026 mention source code or a licence. Of the five alternatives here, Minions is the open source one: its README carries an MIT licence badge."
   - q: "What is the closest alternative to Marblism?"
     a: "Our view: Sintra, because it also sells named AI employees to business owners, 12 of them, on web and mobile. Its pricing page listed a sale price of $15.60 a month on the yearly plan on 12 Nov 2026. Lindy is the pick if you want one assistant that also answers the phone."
   - q: "Is there a free Marblism alternative?"
-    a: "Yes. Lindy starts you with $50 in free credits that last 7 days, per its pricing page read 12 Nov 2026, and Munder Difflin is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Sintra has a 14 day money back guarantee but no free trial."
+    a: "Yes. Lindy starts you with $50 in free credits that last 7 days, per its pricing page read 12 Nov 2026, and Minions is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Sintra has a 14 day money back guarantee but no free trial."
 ---
 
 Our view: Sintra is the closest Marblism alternative, because it also sells a team of named AI employees to small business owners on one plan. Marblism, a Y Combinator Winter 2024 company, gives you seven of them, from an inbox assistant to a phone receptionist. Checked 12 Nov 2026.
 
 If you are weighing Sintra itself, our [Sintra alternatives](/blog/sintra-alternatives/) page compares five tools like it, with prices checked 14 Nov 2026.
 
-We make [Munder Difflin](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The wider field is in our pinned [Herdr alternatives](/blog/herdr-alternatives/) guide and the [Comparisons hub](/blog/topics/comparisons/).
+We make [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The wider field is in our pinned [Herdr alternatives](/blog/herdr-alternatives/) guide and the [Comparisons hub](/blog/topics/comparisons/).
 
 ## What is Marblism?
 
@@ -55,7 +55,7 @@ Five tools, each updated in the 30 days before 12 Nov 2026.
 | Alternative | What it is | How it runs | Open source, per its pages | Price, 12 Nov 2026 |
 | --- | --- | --- | --- | --- |
 | Sintra | 12 named AI employees | Web and mobile | Not stated | $15.60 a month, yearly plan, sale price (12 Nov 2026). |
-| Munder Difflin | A team of AI agents for knowledge work, coding included | Desktop app: macOS, Windows, Linux | Yes, MIT | Free and open source. |
+| Minions | A team of AI agents for knowledge work, coding included | Desktop app: macOS, Windows, Linux | Yes, MIT | Free and open source. |
 | Lindy | One AI employee across your tools | Slack, email, text, calendar | Not stated | From $29.99 or $49.99 per user a month; its pages show both (12 Nov 2026). |
 | Grok Bot | AI teammates, each with its own computer | macOS, iOS, Slack, Teams | Not stated | Premium $30 a month (12 Nov 2026). |
 | Claude Cowork | Claude doing longer tasks for you | Anthropic's cloud | Not stated | Claude Pro $20 a month (12 Nov 2026). |
@@ -64,9 +64,9 @@ Five tools, each updated in the 30 days before 12 Nov 2026.
 
 Sintra sells 12 named AI employees, the nearest match to Marblism's model. Its [home page](https://sintra.ai), read 12 Nov 2026, lists helpers such as Soshie for social media, Seomi for SEO and Vizzy as a virtual assistant, "Available 24/7 on web and mobile". Its [pricing page](https://sintra.ai/pricing) showed sale prices of $15.60 a month yearly and $48.50 monthly on 12 Nov 2026. It says it "won't work" if you want "A power tool with AI coding ability". It suits solo owners who want a named cast.
 
-## 2. Munder Difflin: free, open source, your own computer
+## 2. Minions: free, open source, your own computer
 
-Munder Difflin is ours. Its [README](https://github.com/HarnessMD/munder-difflin), read 12 Nov 2026, says "Import a ready made role from the Agent Gallery if you would rather not start from scratch." and offers "Download 0.5.6 for macOS, Windows or Linux". Work arrives from Slack or a webhook, and agents gain tools through MCP servers, skills and plugins. Agents run on your computer, or in its Cloud Office, always on, with your computer off; a mobile app is coming soon. Our view: it suits research, writing, ops and code. Setup is in [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+Minions is ours. Its [README](https://github.com/HarnessMD/munder-difflin), read 12 Nov 2026, says "Import a ready made role from the Agent Gallery if you would rather not start from scratch." and offers "Download 0.5.6 for macOS, Windows or Linux". Work arrives from Slack or a webhook, and agents gain tools through MCP servers, skills and plugins. Agents run on your computer, or in its Cloud Office, always on, with your computer off; a mobile app is coming soon. Our view: it suits research, writing, ops and code. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Lindy: one assistant that also takes calls
 
@@ -85,7 +85,7 @@ Cowork hands Claude longer jobs. Anthropic's [help page](https://support.claude.
 Match the tool to how you already work. Our view:
 
 - Sintra for a named cast on one plan, like Marblism.
-- Munder Difflin for a free, open source team of agents for research, writing, ops and code.
+- Minions for a free, open source team of agents for research, writing, ops and code.
 - Lindy for one assistant across Slack, email and the phone.
 - Grok Bot if you already pay for xAI's Premium plan or higher.
 - Claude Cowork if you already pay for Claude.
@@ -93,6 +93,6 @@ Match the tool to how you already work. Our view:
 
 Mac apps that run agents on plans you already pay for are in [Turnstone alternatives](/blog/turnstone-alternatives/).
 
-<figure class="mg" data-scene="hopscotch"><img src="/blog/assets/media/marblism-alternatives/hopscotch.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a chalk hopscotch grid has squares that read Named helpers, Your computer, Slack and phone, xAI plan, Claude plan and Stay put. A blue stone hops from square to square, and as it lands each square shows a name: Sintra, Munder Difflin, Lindy, Grok Bot, Claude Cowork and Marblism. Tapping the grid throws the stone again."><figcaption>Five Marblism alternatives, from pages read 12 Nov 2026.</figcaption></figure>
+<figure class="mg" data-scene="hopscotch"><img src="/blog/assets/media/marblism-alternatives/hopscotch.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a chalk hopscotch grid has squares that read Named helpers, Your computer, Slack and phone, xAI plan, Claude plan and Stay put. A blue stone hops from square to square, and as it lands each square shows a name: Sintra, Minions, Lindy, Grok Bot, Claude Cowork and Marblism. Tapping the grid throws the stone again."><figcaption>Five Marblism alternatives, from pages read 12 Nov 2026.</figcaption></figure>
 
 <link rel="stylesheet" href="/blog/assets/media/marblism-alternatives/motion.css"><script defer src="/blog/assets/media/marblism-alternatives/motion.js"></script>

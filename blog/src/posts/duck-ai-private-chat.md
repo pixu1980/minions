@@ -21,7 +21,7 @@ faq:
 
 [Duck.ai](https://duck.ai/) is DuckDuckGo's [free](https://duckduckgo.com/duckduckgo-help-pages/duckai/usage-limits) AI chat, with [no account](https://duckduckgo.com/duckduckgo-help-pages/duckai/approach-to-ai). It [removes your IP address](https://duckduckgo.com/duckduckgo-help-pages/duckai/ai-chat-privacy) before your question goes to another company's model and [saves chats on your device](https://duckduckgo.com/duckduckgo-help-pages/duckai/recent-chats) by default. Free use has a daily limit, and what you type is still sent, so leave out personal details. Checked 26 Nov 2026.
 
-This guide is on the blog of [Munder Difflin](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
+This guide is on the blog of [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
 
 Checked on 26 Nov 2026 against DuckDuckGo's [help pages](https://duckduckgo.com/duckduckgo-help-pages/duckai) and the [Duck.ai Privacy Policy and Terms of Service](https://duckduckgo.com/duckai/privacy-terms). Names in quotes are the ones those pages use.
 

@@ -94,6 +94,6 @@ Open each store's page for your country and read three things: edition prices, t
 3. **The offer:** read PlayStation's "GRAND THEFT AUTO VI AND GTA+ OFFER" block, or the Xbox "Description".
 4. **Write down the date.** Prices move, and a launch week screenshot is a museum piece by spring.
 
-Game sorted, and the real question is Thursday's inbox? The [GTA 6 day off guide](/blog/gta-6-day-off-work/) shows how to set work up so it moves while you play, then approve it in minutes, with [Munder Difflin](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. New to it? Start with [your first hour](/blog/your-first-hour-with-munder-difflin/).
+Game sorted, and the real question is Thursday's inbox? The [GTA 6 day off guide](/blog/gta-6-day-off-work/) shows how to set work up so it moves while you play, then approve it in minutes, with [Minions](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. New to it? Start with [your first hour](/blog/your-first-hour-with-munder-difflin/).
 
 <link rel="stylesheet" href="/blog/assets/media/gta-6-editions-price/motion.css"><script defer src="/blog/assets/media/gta-6-editions-price/motion.js"></script>

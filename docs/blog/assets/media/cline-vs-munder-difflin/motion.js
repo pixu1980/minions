@@ -1,4 +1,4 @@
-/* Bright coded scenes for "Cline vs Munder Difflin". Vanilla JS, no library.
+/* Bright coded scenes for "Cline vs Minions". Vanilla JS, no library.
    <figure class="mg" data-scene="NAME"> holds a still image; this script swaps in a live SVG.
    Plays only in view, honours reduced motion, "?mgstill" freezes each scene on its still frame. */
 (() => {
@@ -86,7 +86,7 @@
   SC.office = {
     w: 1600, h: 1200, dur: 10, still: 8,
     build(svg, api) {
-      txt(svg, 80, 124, "What is Munder Difflin?", { "font-size": 52, "font-weight": 700 });
+      txt(svg, 80, 124, "What is Minions?", { "font-size": 52, "font-weight": 700 });
       txt(svg, 80, 184, "One orchestrator splits the job between coding agents", { "font-size": 32, "font-weight": 500, fill: MUTE });
       const O = [800, 400], A = [["Claude Code", 120], ["Codex", 620], ["Gemini CLI", 1120]];
       const paths = A.map(([, x]) => { const end = [x + 180, 830], mid = [x + 180, 560]; return { a: O, c: mid, b: end }; });
@@ -132,7 +132,7 @@
       const trunk = cable(svg, `M${S[0]} ${S[1]} L${F[0]} ${F[1]}`, SOFT); trunk.setAttribute("stroke-width", 22);
       const lb = cable(svg, qd(F, [330, 640], L), SOFT); lb.setAttribute("stroke-width", 22);
       const rb = cable(svg, qd(F, [1270, 640], R), SOFT); rb.setAttribute("stroke-width", 22);
-      const tl = desk(svg, 130, 210, 400, 130, "Cline", 48), tr = desk(svg, 1070, 210, 400, 130, "Munder Difflin", 44);
+      const tl = desk(svg, 130, 210, 400, 130, "Cline", 48), tr = desk(svg, 1070, 210, 400, 130, "Minions", 44);
       /* the signpost */
       el("path", { d: "M800 640 V340", stroke: INK, "stroke-width": SW + 4, "stroke-linecap": "round" }, svg);
       const board = (pts, label, tx, fill) => {
@@ -149,7 +149,7 @@
         ring(g, x - 9, 1061, 378, 104, 52);
         const r = el("rect", { x, y: 1070, width: 360, height: 86, rx: 43, fill: "#fff", stroke: INK, "stroke-width": SW }, g);
         txt(g, x + 180, 1124, label, { "text-anchor": "middle", "font-size": 30, "font-weight": 700 });
-        button(g, `${label}: go to ${i ? "Munder Difflin" : "Cline"}`, () => { sel = i; api.seek(3.6); });
+        button(g, `${label}: go to ${i ? "Minions" : "Cline"}`, () => { sel = i; api.seek(3.6); });
         return r;
       });
       return (t) => {
@@ -173,7 +173,7 @@
   SC.hero = {
     w: 1600, h: 900, dur: 6, still: 4,
     build(svg) {
-      txt(svg, 800, 120, "Cline vs Munder Difflin", { "text-anchor": "middle", "font-size": 64, "font-weight": 700 });
+      txt(svg, 800, 120, "Cline vs Minions", { "text-anchor": "middle", "font-size": 64, "font-weight": 700 });
       el("path", { d: "M800 200 V820", stroke: SOFT, "stroke-width": 8, "stroke-linecap": "round" }, svg);
       const left = el("g", {}, svg), right = el("g", {}, svg);
       /* left: one Cline block, four tiles */
@@ -192,7 +192,7 @@
       const RT = [["Claude Code", 870], ["Codex", 1080], ["Gemini CLI", 1290]];
       const rc = RT.map(([, x]) => cable(right, qd([1185, 420], [x + 90, 470], [x + 90, 600])));
       el("rect", { x: 1010, y: 320, width: 350, height: 120, rx: 30, fill: LIL, stroke: INK, "stroke-width": SW }, right);
-      txt(right, 1185, 396, "Munder Difflin", { "text-anchor": "middle", "font-size": 44, "font-weight": 700 });
+      txt(right, 1185, 396, "Minions", { "text-anchor": "middle", "font-size": 44, "font-weight": 700 });
       const rt = RT.map(([name, x]) => {
         const g = el("g", {}, right);
         el("rect", { x, y: 600, width: 180, height: 96, rx: 20, fill: "#fff", stroke: INK, "stroke-width": SW }, g);

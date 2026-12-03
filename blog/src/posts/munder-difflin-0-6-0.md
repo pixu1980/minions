@@ -1,14 +1,14 @@
 ---
-title: "Munder Difflin 0.6.0: Your Office, Wherever You Are"
-seoTitle: "Munder Difflin 0.6.0: Remote Office, Webhooks, Teams"
-description: "Munder Difflin 0.6.0 brings a remote office, webhooks with a permanent address, the Cloud Office on Max, Teams, and better Messages on every plan."
+title: "Minions 0.6.0: Your Office, Wherever You Are"
+seoTitle: "Minions 0.6.0: Remote Office, Webhooks, Teams"
+description: "Minions 0.6.0 brings a remote office, webhooks with a permanent address, the Cloud Office on Max, Teams, and better Messages on every plan."
 date: 2026-12-03
 checked: 2026-12-03
 category: story
 categoryLabel: Story
 type: Non-technical
-primaryKeyword: "munder difflin 0.6.0"
-secondaryKeywords: ["munder difflin remote office", "munder difflin webhooks", "munder difflin cloud office", "munder difflin teams", "munder difflin pro", "munder difflin release notes"]
+primaryKeyword: "minions 0.6.0"
+secondaryKeywords: ["minions remote office", "minions webhooks", "minions cloud office", "minions teams", "minions pro", "minions release notes"]
 tags: ["Story", "Release", "Pro"]
 featured: true
 featuredLead: true
@@ -27,9 +27,9 @@ takeaways:
     text: "Max adds a Cloud Office of your own, and on Teams every seat gets Pro."
     source: "Pricing page"
 faq:
-  - q: "What is new in Munder Difflin 0.6.0?"
+  - q: "What is new in Minions 0.6.0?"
     a: "Five things: the remote office, webhooks with a permanent address, the Cloud Office, Teams and Messages. The remote office and webhooks come with Pro, the Cloud Office with Max, and the Messages changes are on every plan."
-  - q: "Is Munder Difflin 0.6.0 free?"
+  - q: "Is Minions 0.6.0 free?"
     a: "The app is free and open source, and the Messages changes are on every plan. The remote office and permanent webhook addresses need Pro, and the Cloud Office needs Max or the Teams add on. The pricing page lists the plans."
   - q: "Which AI apps can reach my office?"
     a: "Claude, ChatGPT, Grok and Gemini, through one MCP address. The app notes that ChatGPT works fully on Business, Enterprise and Edu, and that the Gemini app needs a personal account in the US."
@@ -39,13 +39,13 @@ faq:
     a: "Download it from harnessmd.com/download and install it over your current copy; your agents, memory and settings stay where they are. On a Pro or Max plan of your own, Pro setup then walks you through four steps: This computer, Webhooks, Memory and AI tools."
 ---
 
-<div class="callout tldr"><span class="ic">TL;DR</span><p><strong>Munder Difflin 0.6.0</strong> takes your office everywhere: to your phone, to any app, into the cloud and across your team. Pro brings the <a href="/blog/connect-munder-difflin-to-ai-with-mcp/">remote office</a> and <a href="/blog/munder-difflin-webhooks/">webhooks</a> with a permanent address, Max brings the <a href="/blog/munder-difflin-cloud-office/">Cloud Office</a>, and <a href="/blog/munder-difflin-teams/">Teams</a> links your team's offices. Messages got better on every plan, for free.</p></div>
+<div class="callout tldr"><span class="ic">TL;DR</span><p><strong>Minions 0.6.0</strong> takes your office everywhere: to your phone, to any app, into the cloud and across your team. Pro brings the <a href="/blog/connect-munder-difflin-to-ai-with-mcp/">remote office</a> and <a href="/blog/munder-difflin-webhooks/">webhooks</a> with a permanent address, Max brings the <a href="/blog/munder-difflin-cloud-office/">Cloud Office</a>, and <a href="/blog/munder-difflin-teams/">Teams</a> links your team's offices. Messages got better on every plan, for free.</p></div>
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Version 0.6.0 takes your office everywhere: to your phone, to any app, into the cloud and across your team.
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Version 0.6.0 takes your office everywhere: to your phone, to any app, into the cloud and across your team.
 
 It is a workspace for individuals and teams who want to do more with the AI subscriptions they already pay for. Every feature below is checked against the 0.6.0 app's code.
 
-## What is new in Munder Difflin 0.6.0?
+## What is new in Minions 0.6.0?
 
 Five features, each with the plan it needs:
 
@@ -127,7 +127,7 @@ Download it, install it over your copy and sign in.
 
 1. Download 0.6.0 for macOS, Windows or Linux from [harnessmd.com/download](https://harnessmd.com/download).
 2. Quit the app and install the new version over the current one. Your agents, memory and settings stay where they are.
-3. Open it, pick the same project and sign in with your Munder Difflin account. The remote office and permanent webhook addresses need Pro and a sign in.
+3. Open it, pick the same project and sign in with your Minions account. The remote office and permanent webhook addresses need Pro and a sign in.
 4. On a Pro or Max plan of your own, **Pro setup** opens once by itself. Its four steps are **This computer** (confirm this computer for your Pro account), **Webhooks** (each webhook's permanent address), **Memory** (keep a cloud copy or not) and **AI tools** (connect your AI), then **Done**. Any step can wait: open it again from the You menu, **Pro setup**.
 
-New here? [Your first hour with Munder Difflin](/blog/your-first-hour-with-munder-difflin/) gets you to your first agent, and the last release was [0.5.10](/blog/munder-difflin-0-5-10/). The code is on [GitHub](https://github.com/HarnessMD/munder-difflin).
+New here? [Your first hour with Minions](/blog/your-first-hour-with-munder-difflin/) gets you to your first agent, and the last release was [0.5.10](/blog/munder-difflin-0-5-10/). The code is on [GitHub](https://github.com/HarnessMD/munder-difflin).

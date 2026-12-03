@@ -150,7 +150,7 @@
     dur: 9.5, still: 9.5,
     build(svg, api) {
       const C = [400, 380], RIM = 108;
-      const CARDS = [[["Open source", "agent"], "OpenCode", 100, 160], [["Team of", "agents"], "Munder Difflin", 250, 122], [["General", "purpose"], "goose", 400, 108], [["Your", "editor"], "Cline", 550, 122], [["Anthropic"], "Claude Code", 700, 160]];
+      const CARDS = [[["Open source", "agent"], "OpenCode", 100, 160], [["Team of", "agents"], "Minions", 250, 122], [["General", "purpose"], "goose", 400, 108], [["Your", "editor"], "Cline", 550, 122], [["Anthropic"], "Claude Code", 700, 160]];
       const ang = CARDS.map((c) => (Math.atan2(c[3] - C[1], c[2] - C[0]) * 180) / Math.PI + 90);
       let user = null, cur = { angle: 0, shown: -1 };
       const pickIt = (i) => { user = { at: api.now(), from: cur.angle, to: i < 0 ? 0 : ang[i], idx: i, prev: cur.shown }; api.poke(1.2); };
@@ -236,7 +236,7 @@
       const title = txt(svg, 64, 168, "OpenHands alternatives", { "font-size": 62, "font-weight": 700 });
       const line = txt(svg, 64, 220, "5 picks after v1.42.0", { "font-size": 28, "font-weight": 600 });
       const date = txt(svg, 64, 258, "Checked 19 Nov 2026", { "font-size": 22, "font-weight": 500, fill: MUTE });
-      const NAMES = ["OpenCode", "Munder Difflin", "goose", "Cline", "Claude Code"];
+      const NAMES = ["OpenCode", "Minions", "goose", "Cline", "Claude Code"];
       const ws = NAMES.map((n) => n.length * 12 + 40);
       let x0 = 480 - (ws.reduce((a, b) => a + b, 0) + 18 * 4) / 2;
       const tiles = NAMES.map((n, i) => { const x = x0; x0 += ws[i] + 18; return { n, x, w: ws[i], cx: x + ws[i] / 2 }; });

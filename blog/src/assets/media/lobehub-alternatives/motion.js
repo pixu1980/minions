@@ -142,7 +142,7 @@
   SC.bookends = {
     dur: 10, still: 10,
     build(svg, api) {
-      const BK = [["LibreChat", 300, LIL], ["Munder Difflin", 318, BLUE], ["Open WebUI", 292, LIL], ["Cherry Studio", 312, BLUE], ["Jan", 286, LIL]];
+      const BK = [["LibreChat", 300, LIL], ["Minions", 318, BLUE], ["Open WebUI", 292, LIL], ["Cherry Studio", 312, BLUE], ["Jan", 286, LIL]];
       const ORDER = [1, 2, 3, 4, 0], P = 2, W = 86, X0 = 161, BASE = 500;
       el("path", { d: "M342 66 L400 32 L458 66", stroke: INK, "stroke-width": 2.5, fill: "none", "stroke-linejoin": "round" }, svg);
       el("circle", { cx: 400, cy: 30, r: 5, fill: INK }, svg);
@@ -186,7 +186,7 @@
       txt(svg, 64, 258, "5 AI workspaces like LobeHub", { "font-size": 26, "font-weight": 500, fill: MUTE });
       el("rect", { x: 390, y: 304, width: 180, height: 50, rx: 12, fill: SOFT, stroke: INK, "stroke-width": 2.5 }, svg);
       txt(svg, 480, 336, "LobeHub", { "text-anchor": "middle", "font-family": MONO, "font-size": 22, "font-weight": 700 });
-      const NAMES = [["LibreChat", YEL], ["Munder Difflin", BLUE], ["Open WebUI", LIL], ["Cherry Studio", SKY], ["Jan", MINT]];
+      const NAMES = [["LibreChat", YEL], ["Minions", BLUE], ["Open WebUI", LIL], ["Cherry Studio", SKY], ["Jan", MINT]];
       const TW = 156, G = 12, X = 480 - (5 * TW + 4 * G) / 2, C = NAMES.map((_, i) => X + i * (TW + G) + TW / 2);
       const line = { stroke: INK, "stroke-width": 2, fill: "none", "stroke-linecap": "round" };
       const lines = el("g", { opacity: 0 }, svg);

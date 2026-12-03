@@ -14,16 +14,16 @@ faq:
   - q: "Is Orca free?"
     a: "Yes. Orca's FAQ, read 19 Nov 2026, says \"Orca is completely free and open source under the MIT license.\" You bring your own agent subscriptions, and its docs say \"Orca does not sell managed VPS hosting.\""
   - q: "What is the closest Orca alternative?"
-    a: "Our view: T3 Code, because it is also free, MIT licensed, and drives the agents on your machine from a desktop, the web or a phone. Munder Difflin comes second, for a team of agents across all kinds of knowledge work, coding included, with a Cloud Office that keeps working with your computer off."
+    a: "Our view: T3 Code, because it is also free, MIT licensed, and drives the agents on your machine from a desktop, the web or a phone. Minions comes second, for a team of agents across all kinds of knowledge work, coding included, with a Cloud Office that keeps working with your computer off."
   - q: "Orca vs Conductor: which should I pick?"
     a: "Our view: Orca if you need Windows or Linux, or would rather not wait to see what Conductor's move to Meta brings. Conductor's site, read 19 Nov 2026, says \"Conductor is joining Meta\", and its announcement says Conductor Cloud \"will shut down over the next few weeks\". Orca's migration guide says Conductor workspaces are ordinary git worktrees that Orca opens in place."
   - q: "Is there an open source Orca alternative?"
-    a: "Yes. On 19 Nov 2026, per their own pages, T3 Code was MIT licensed, Munder Difflin was free and open source, Paradev was MIT licensed, and Emdash Classic and Herdr were Apache 2.0."
+    a: "Yes. On 19 Nov 2026, per their own pages, T3 Code was MIT licensed, Minions was free and open source, Paradev was MIT licensed, and Emdash Classic and Herdr were Apache 2.0."
 ---
 
 Our view: T3 Code is the closest of the Orca alternatives, because it is also free, MIT licensed, and runs the agents you already pay for from a desktop or a phone. Checked 19 Nov 2026.
 
-We build [Munder Difflin](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Head to head: [Orca vs Munder Difflin](/blog/orca-vs-munder-difflin/).
+We build [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Head to head: [Orca vs Minions](/blog/orca-vs-munder-difflin/).
 
 ## What is Orca?
 
@@ -50,7 +50,7 @@ Six, each opened on 19 Nov 2026.
 | Tool | Where it runs | Licence and price, 19 Nov 2026 |
 | --- | --- | --- |
 | T3 Code | macOS, Windows, Linux, web, iOS, Android | MIT, free |
-| Munder Difflin | Your computer, or the Cloud Office | Free and open source |
+| Minions | Your computer, or the Cloud Office | Free and open source |
 | Emdash | Classic on macOS, Windows, Linux; 2.0 in early access | Classic is Apache 2.0, open source |
 | Paradev | macOS; Linux experimental | MIT; free tier and paid plans |
 | Herdr | macOS, Linux, Windows, iPhone, iPad, Android | Apache 2.0, free |
@@ -61,9 +61,9 @@ Six, each opened on 19 Nov 2026.
 
 T3 Code is the nearest fit: free, MIT licensed, with desktop, web and phone apps. Its [README](https://github.com/pingdotgg/t3code), read 19 Nov 2026, says "T3 Code runs the coding agents on your machine and gives them one fast interface." Each thread "can work in its own worktree", and asked "Wait, what are you selling me?", it answers "Nothing." [v0.1.10](https://github.com/pingdotgg/t3code/releases/tag/v0.1.10) came out on 17 Nov 2026. We think it suits people who want to "Let Claude hand a task to Codex."
 
-## 2. Munder Difflin: a team of agents for more than code
+## 2. Minions: a team of agents for more than code
 
-Munder Difflin is the pick when the work is wider than code. [harnessmd.com](https://harnessmd.com), read 19 Nov 2026, says agents "take on any knowledge work you can describe: research, writing, design, planning, support and operations, and code too." Its [README](https://github.com/HarnessMD/munder-difflin), read the same day, says it "Wraps Claude Code, Antigravity (Gemini), OpenAI Codex" and lists "Per-agent git worktrees. Optional isolation so parallel agents never collide on branches." The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. Setup: [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+Minions is the pick when the work is wider than code. [harnessmd.com](https://harnessmd.com), read 19 Nov 2026, says agents "take on any knowledge work you can describe: research, writing, design, planning, support and operations, and code too." Its [README](https://github.com/HarnessMD/munder-difflin), read the same day, says it "Wraps Claude Code, Antigravity (Gemini), OpenAI Codex" and lists "Per-agent git worktrees. Optional isolation so parallel agents never collide on branches." The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. Setup: [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Emdash: if your work starts in an issue tracker
 
@@ -90,13 +90,13 @@ Our view: Orca, unless you are happy on a Mac and with the Meta move. Orca's [mi
 Our view: pick by the one thing Orca lacks for you.
 
 - Closest match: T3 Code.
-- Team of agents for research, writing, ops and code: Munder Difflin.
+- Team of agents for research, writing, ops and code: Minions.
 - Issue trackers: Emdash.
 - Hosted cloud: Paradev.
 - Shape by asking: Herdr.
 - On a Mac: Conductor, if the Meta move does not worry you.
 - Parallel coding agents on any OS, free: stay on Orca.
 
-<figure class="mg" data-scene="carousel"><img src="/blog/assets/media/orca-alternatives/carousel.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a lilac carousel turns slowly with mint seats labelled Closest match, Team of agents, Issue trackers, Hosted cloud, Shape by asking and On a Mac. Tapping a seat stops the carousel with that seat in front, and a sky blue card below shows the matching pick: T3 Code, Munder Difflin, Emdash, Paradev, Herdr or Conductor. Tapping the card starts the carousel again."><figcaption>Six Orca alternatives and who each one suits, from pages read 19 Nov 2026.</figcaption></figure>
+<figure class="mg" data-scene="carousel"><img src="/blog/assets/media/orca-alternatives/carousel.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a lilac carousel turns slowly with mint seats labelled Closest match, Team of agents, Issue trackers, Hosted cloud, Shape by asking and On a Mac. Tapping a seat stops the carousel with that seat in front, and a sky blue card below shows the matching pick: T3 Code, Minions, Emdash, Paradev, Herdr or Conductor. Tapping the card starts the carousel again."><figcaption>Six Orca alternatives and who each one suits, from pages read 19 Nov 2026.</figcaption></figure>
 
 <link rel="stylesheet" href="/blog/assets/media/orca-alternatives/motion.css"><script defer src="/blog/assets/media/orca-alternatives/motion.js"></script>

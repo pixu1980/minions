@@ -1,15 +1,15 @@
 ---
-title: "Munder Difflin Stapler: Capture, Record or Dictate From Any App"
-seoTitle: "Munder Difflin Stapler: Screenshots, Meetings, Dictation"
-description: "The Munder Difflin Stapler floats above every app. Take a screenshot, record a meeting or dictate, and send it to an agent. How to set it up on Pro."
+title: "Minions Stapler: Capture, Record or Dictate From Any App"
+seoTitle: "Minions Stapler: Screenshots, Meetings, Dictation"
+description: "The Minions Stapler floats above every app. Take a screenshot, record a meeting or dictate, and send it to an agent. How to set it up on Pro."
 date: 2026-12-03
 updated: 2026-12-03
 checked: 2026-12-03
 category: guides
 categoryLabel: Guides
 type: Technical
-primaryKeyword: "munder difflin stapler"
-secondaryKeywords: ["munder difflin dictation", "record meetings for ai agents", "send screenshots to ai agents", "dictate into any app on mac", "hide from screen sharing"]
+primaryKeyword: "minions stapler"
+secondaryKeywords: ["minions dictation", "record meetings for ai agents", "send screenshots to ai agents", "dictate into any app on mac", "hide from screen sharing"]
 tags: ["Guides", "Stapler", "Dictation", "Pro"]
 feature: skills
 takeaways:
@@ -23,7 +23,7 @@ takeaways:
     text: "The pricing page lists the Stapler under Pro, and Max and every Teams seat include Pro."
     source: "Pricing page"
 faq:
-  - q: "What is the Munder Difflin Stapler?"
+  - q: "What is the Minions Stapler?"
     a: "A small helper that floats above every app on your computer. One click opens a ring with Screenshot, Record message, Record meeting and Make invisible, and what you capture goes to an agent in your office."
   - q: "Which plan includes the Stapler?"
     a: "Pro, which Max and every Teams seat include. On Free you can use it within the monthly allowance of work tokens. The pricing page lists the plans."
@@ -35,11 +35,11 @@ faq:
     a: "Not after you press Make invisible, which hides it from screen sharing and recordings. By default it also hides itself while a meeting or a message is being recorded."
 ---
 
-<div class="callout tldr"><span class="ic">TL;DR</span><p>The Munder Difflin Stapler floats above every app. One click takes a screenshot, records a message or a meeting, or hides it from screen sharing, and the result goes to an agent. It comes with Pro.</p></div>
+<div class="callout tldr"><span class="ic">TL;DR</span><p>The Minions Stapler floats above every app. One click takes a screenshot, records a message or a meeting, or hides it from screen sharing, and the result goes to an agent. It comes with Pro.</p></div>
 
-The Munder Difflin Stapler is a small helper that floats above every app on your computer. One click opens a ring of buttons: take a screenshot, record a message or a meeting, or hide it from screen sharing. What you capture goes to an agent in your office. The Stapler comes with Pro.
+The Minions Stapler is a small helper that floats above every app on your computer. One click opens a ring of buttons: take a screenshot, record a message or a meeting, or hide it from screen sharing. What you capture goes to an agent in your office. The Stapler comes with Pro.
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. This guide covers the Stapler in [Munder Difflin 0.6.0](/blog/munder-difflin-0-6-0/). Captures go to your [orchestrator](/blog/munder-difflin-orchestrator/) unless you pick another agent. The free plan lets you use Pro features up to a monthly allowance of work tokens. New here? Start with [how to install Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. This guide covers the Stapler in [Minions 0.6.0](/blog/munder-difflin-0-6-0/). Captures go to your [orchestrator](/blog/munder-difflin-orchestrator/) unless you pick another agent. The free plan lets you use Pro features up to a monthly allowance of work tokens. New here? Start with [how to install Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## What does the Stapler bring?
 

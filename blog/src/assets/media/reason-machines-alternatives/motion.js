@@ -225,7 +225,7 @@
       el("rect", { x: 590, y: 84, width: 300, height: 52, rx: 12, fill: SOFT, stroke: INK, "stroke-width": 2 }, svg);
       txt(svg, 740, 117, "Reason Machines", { "text-anchor": "middle", "font-family": MONO, "font-size": 19, "font-weight": 700, fill: MUTE });
       const spine = el("path", { d: "M614 136 V136", stroke: INK, "stroke-width": 2, fill: "none", "stroke-linecap": "round" }, svg);
-      const T = ["Devin", "Munder Difflin", "OpenAI Codex cloud", "Claude Code on the web", "Cursor Cloud Agents"], C = [SKY, YEL, LIL, MINT, BLUE];
+      const T = ["Devin", "Minions", "OpenAI Codex cloud", "Claude Code on the web", "Cursor Cloud Agents"], C = [SKY, YEL, LIL, MINT, BLUE];
       const tiles = T.map((n, i) => {
         const g = el("g", {}, svg), y = 156 + i * 58;
         el("path", { d: `M614 ${y + 22} H640`, stroke: INK, "stroke-width": 2, "stroke-linecap": "round" }, g);

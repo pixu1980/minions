@@ -22,7 +22,7 @@ faq:
 
 Our view: on Google's own numbers, Gemini 4 Argon beats Claude Opus 5.5 and GPT-6 Astra in most rows and, until 30 November, on price, but not in two of the four coding tests. For coding, Gemini 4 vs Claude Opus 5.5 is a split decision. Checked 13 Oct 2026.
 
-Every score below is Google's own figure. [Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of coding agents such as Claude Code, Codex and Gemini CLI on your own computer. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup, the [Comparisons hub](/blog/topics/comparisons/) has more match ups, and our [Gemini 4 Argon page](/blog/gemini-4-argon/) covers the launch.
+Every score below is Google's own figure. [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of coding agents such as Claude Code, Codex and Gemini CLI on your own computer. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup, the [Comparisons hub](/blog/topics/comparisons/) has more match ups, and our [Gemini 4 Argon page](/blog/gemini-4-argon/) covers the launch.
 
 ## Which model wins the most rows in Google's table?
 

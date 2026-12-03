@@ -21,7 +21,7 @@ faq:
 
 [Jan](https://www.jan.ai/) is a free, open source app that runs an AI chat on your own computer. With a local model, the default, Jan's [quickstart](https://docs.jan.ai/desktop/quickstart) says it runs "private, offline". Install it, let it download its default model once while online, then pick more models by the "Fits" label in the Hub. Checked 28 Nov 2026.
 
-This guide is on the blog of [Munder Difflin](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
+This guide is on the blog of [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
 
 Checked on 28 Nov 2026 against Jan's [website](https://www.jan.ai/), [documentation](https://docs.jan.ai/desktop) and [repository](https://github.com/janhq/jan). Names in quotes are theirs. Labels come from the documentation, so check them against your own app.
 

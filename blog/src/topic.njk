@@ -7,8 +7,8 @@ pagination:
 permalink: "/topics/{{ cat.slug }}/index.html"
 eleventyComputed:
   title: "{{ 'AI tools' if cat.slug == 'ai-tools' else cat.name }}"
-  description: "{{ 'Step by step guides to everyday AI tools for people who are not developers, each checked against official help pages, newest first.' if cat.slug == 'ai-tools' else '' }}{% if cat.slug != 'ai-tools' %}Munder Difflin blog posts on {{ cat.name }} — running a hive of coding agents with Michael the orchestrator, shared memory, skills, and the office floor.{% endif %}"
-  seoTitle: "{{ 'AI tools guides | Munder Difflin Blog' if cat.slug == 'ai-tools' else (cat.name ~ ' — Munder Difflin Blog') }}"
+  description: "{{ 'Step by step guides to everyday AI tools for people who are not developers, each checked against official help pages, newest first.' if cat.slug == 'ai-tools' else '' }}{% if cat.slug != 'ai-tools' %}Minions blog posts on {{ cat.name }} — running a hive of coding agents with Michael the orchestrator, shared memory, skills, and the office floor.{% endif %}"
+  seoTitle: "{{ 'AI tools guides | Minions Blog' if cat.slug == 'ai-tools' else (cat.name ~ ' — Minions Blog') }}"
   canonicalUrl: "{{ site.origin }}/blog/topics/{{ cat.slug }}/"
 ---
 {% block content %}

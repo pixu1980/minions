@@ -22,7 +22,7 @@ faq:
 
 Our view: the Gemini 4 coding stories Google published are Google's own account, and still the most useful part of the launch, because they describe dull work that agents suit. Google says Gemini 4 Argon cut a bug backlog, untangled Chrome code and tuned a framework overnight. Checked 13 Oct 2026.
 
-Every number below is Google describing its own model on its own code. [Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of coding agents such as Claude Code, Codex and Gemini CLI on your own computer. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup, the [Concepts hub](/blog/topics/concepts/) explains the terms, and our [Gemini 4 Argon page](/blog/gemini-4-argon/) covers the launch.
+Every number below is Google describing its own model on its own code. [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of coding agents such as Claude Code, Codex and Gemini CLI on your own computer. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup, the [Concepts hub](/blog/topics/concepts/) explains the terms, and our [Gemini 4 Argon page](/blog/gemini-4-argon/) covers the launch.
 
 ## How widely does Google use Gemini 4 Argon?
 

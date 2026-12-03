@@ -21,7 +21,7 @@ faq:
 
 [Seeing AI](https://www.seeingai.com/), which Microsoft calls "a free app", reads a printed document aloud on iPhone, iPad and Android. Open the "Read" tab, hold the phone over the letter, follow the [audio cues](https://apps.apple.com/us/app/seeing-ai/id999062298) until it captures the page, then ask it questions about what the page says. Checked 30 Nov 2026.
 
-This guide is on the blog of [Munder Difflin](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
+This guide is on the blog of [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
 
 Checked on 30 Nov 2026 against Microsoft's [Seeing AI site](https://www.seeingai.com/), its [App Store](https://apps.apple.com/us/app/seeing-ai/id999062298) and [Google Play](https://play.google.com/store/apps/details?id=com.microsoft.seeingai&hl=en) pages and the [Microsoft Accessibility Blog](https://blogs.microsoft.com/accessibility/seeing-ai-app-launches-on-android-including-new-and-updated-features-and-new-languages/). Names in quotes are Microsoft's. Labels come from those pages, so check them against your own app.
 

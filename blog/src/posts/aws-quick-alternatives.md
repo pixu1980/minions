@@ -1,7 +1,7 @@
 ---
 title: "AWS Quick Alternatives: 5 AI Workspaces for Work (2026)"
 seoTitle: "AWS Quick Alternatives: 5 AI Workspaces (Nov 2026)"
-description: "The best AWS Quick alternatives are Microsoft 365 Copilot, Munder Difflin, Gemini in Google Workspace, ChatGPT Business and Notion AI. Checked 30 Nov 2026."
+description: "The best AWS Quick alternatives are Microsoft 365 Copilot, Minions, Gemini in Google Workspace, ChatGPT Business and Notion AI. Checked 30 Nov 2026."
 date: 2026-11-30
 category: comparisons
 categoryLabel: Comparisons
@@ -19,12 +19,12 @@ faq:
   - q: "What is the best AWS Quick alternative for Microsoft 365 users?"
     a: "Microsoft 365 Copilot. Microsoft's docs say its add on license gives \"access to the full experience of Copilot in Word, Excel, PowerPoint, and OneNote\", grounded in your emails, files, meetings and calendars through Microsoft Graph."
   - q: "Is there a free AWS Quick alternative?"
-    a: "Munder Difflin is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Its README, read 30 Nov 2026, says you \"use the subscriptions you already pay for\" to run it. AWS Quick itself also has a Free plan."
+    a: "Minions is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Its README, read 30 Nov 2026, says you \"use the subscriptions you already pay for\" to run it. AWS Quick itself also has a Free plan."
 ---
 
-The best AWS Quick alternatives are Microsoft 365 Copilot if your team works in Word and Outlook, [Munder Difflin](https://harnessmd.com/download) for a team of agents on your own computer, Gemini in Google Workspace for Gmail and Docs teams, ChatGPT Business for OpenAI's assistant, and Notion AI if your docs live in Notion. Checked 30 Nov 2026.
+The best AWS Quick alternatives are Microsoft 365 Copilot if your team works in Word and Outlook, [Minions](https://harnessmd.com/download) for a team of agents on your own computer, Gemini in Google Workspace for Gmail and Docs teams, ChatGPT Business for OpenAI's assistant, and Notion AI if your docs live in Notion. Checked 30 Nov 2026.
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Every fact below comes from pages opened on 30 Nov 2026.
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Every fact below comes from pages opened on 30 Nov 2026.
 
 ## What did AWS launch for Quick on 30 Nov 2026?
 
@@ -46,15 +46,15 @@ So the new apps are not out yet: their previews start in December and January 20
 
 ## What are the best AWS Quick alternatives?
 
-Microsoft 365 Copilot, Munder Difflin, Gemini in Google Workspace, ChatGPT Business and Notion AI: five other places to work with AI agents, each checked on its own page.
+Microsoft 365 Copilot, Minions, Gemini in Google Workspace, ChatGPT Business and Notion AI: five other places to work with AI agents, each checked on its own page.
 
 ### 1. Microsoft 365 Copilot
 
 Microsoft's [docs](https://learn.microsoft.com/en-us/copilot/plan/copilot-overview) say the Microsoft 365 Copilot add on license gives "access to the full experience of Copilot in Word, Excel, PowerPoint, and OneNote". The Premium license grounds answers in your emails, files, meetings and calendars through Microsoft Graph, and Copilot also works in Teams and Outlook. For plans and prices, see [Microsoft's page](https://www.microsoft.com/en-us/microsoft-365/copilot/business).
 
-### 2. Munder Difflin
+### 2. Minions
 
-[Munder Difflin](https://harnessmd.com/download) runs a team of AI agents on your own computer. Its [README](https://github.com/HarnessMD/munder-difflin), read 30 Nov 2026, says you "hand them work in plain words: research, writing, analysis, planning, support, operations, and code too." Agents run on engines such as Claude Code, Codex and Gemini CLI, take MCP servers, skills and plugins, and connect through Slack and webhooks. The Cloud Office keeps agents working in the cloud, always on, with your computer off.
+[Minions](https://harnessmd.com/download) runs a team of AI agents on your own computer. Its [README](https://github.com/HarnessMD/munder-difflin), read 30 Nov 2026, says you "hand them work in plain words: research, writing, analysis, planning, support, operations, and code too." Agents run on engines such as Claude Code, Codex and Gemini CLI, take MCP servers, skills and plugins, and connect through Slack and webhooks. The Cloud Office keeps agents working in the cloud, always on, with your computer off.
 
 ### 3. Gemini in Google Workspace
 
@@ -68,14 +68,14 @@ OpenAI's [pricing page](https://chatgpt.com/pricing/) names the plan ChatGPT Bus
 
 Notion's [pricing page](https://www.notion.com/pricing) includes Notion AI on the Business plan: Notion Agent "Does work for you" using "context from Notion, your connected apps, and the web", plus Custom Agents and AI Meeting Notes. Free and Plus get a "Trial of Notion AI". Price: Business is $20 per seat a month, billed yearly (30 Nov 2026).
 
-<figure class="mg" data-scene="postcardrack"><img src="/blog/assets/media/aws-quick-alternatives/postcardrack.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. A soft white spinning postcard rack turns and five cards land in its slots in order: a blue card reading Microsoft 365 Copilot, a yellow card reading Munder Difflin, a sky card reading Gemini, a mint card reading ChatGPT and a lilac card reading Notion. Tap a card to lift it forward."><figcaption>Five AWS Quick alternatives, from each vendor's own page, checked 30 Nov 2026: Microsoft 365 Copilot, Munder Difflin, Gemini, ChatGPT and Notion.</figcaption></figure>
+<figure class="mg" data-scene="postcardrack"><img src="/blog/assets/media/aws-quick-alternatives/postcardrack.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. A soft white spinning postcard rack turns and five cards land in its slots in order: a blue card reading Microsoft 365 Copilot, a yellow card reading Minions, a sky card reading Gemini, a mint card reading ChatGPT and a lilac card reading Notion. Tap a card to lift it forward."><figcaption>Five AWS Quick alternatives, from each vendor's own page, checked 30 Nov 2026: Microsoft 365 Copilot, Minions, Gemini, ChatGPT and Notion.</figcaption></figure>
 
 Prices from each vendor's own page, checked 30 Nov 2026:
 
 | Tool | What it is | Where it works | Price, checked 30 Nov 2026 |
 | --- | --- | --- | --- |
 | Microsoft 365 Copilot | Microsoft's AI add on license | Word, Excel, PowerPoint, OneNote, Teams and Outlook | See [Microsoft's page](https://www.microsoft.com/en-us/microsoft-365/copilot/business) |
-| Munder Difflin | A desktop app that runs a team of AI agents for all kinds of knowledge work, coding included | On your own computer | Free and open source. |
+| Minions | A desktop app that runs a team of AI agents for all kinds of knowledge work, coding included | On your own computer | Free and open source. |
 | Gemini in Google Workspace | Google's AI in Workspace apps | Gmail, Docs, Meet and more | Business Standard: $16.80 per user a month, or $14 with a one year commitment (30 Nov 2026) |
 | ChatGPT Business | OpenAI's plan for teams | ChatGPT and Codex on desktop and mobile apps | $20 per user a month billed annually, or $25 billed monthly |
 | Notion AI | Notion Agent, Custom Agents and AI Meeting Notes | Notion | Business: $20 per seat a month, billed yearly |
@@ -86,9 +86,9 @@ Start from the apps your team already uses, then the AI models you want, then wh
 
 **Your apps.** If your work lives in Word, Excel and Outlook, Microsoft 365 Copilot sits inside them; if it lives in Gmail and Docs, Gemini in Google Workspace does. AWS Quick's Plus plan also adds "browsers and Microsoft 365 extensions".
 
-**Your models.** Notion's Business plan gives each seat 500 Select credits a month, "Used for work where you pick the model". In Munder Difflin each agent picks its own engine, and its README says "one office can mix them".
+**Your models.** Notion's Business plan gives each seat 500 Select credits a month, "Used for work where you pick the model". In Minions each agent picks its own engine, and its README says "one office can mix them".
 
-**Your budget.** AWS Quick Plus, ChatGPT Business and Notion Business all list $20 per user or seat a month billed yearly on 30 Nov 2026, and Google's Business Standard is $14 with a one year commitment. Munder Difflin is free and open source, and its README says you "Use the subscriptions you already pay for".
+**Your budget.** AWS Quick Plus, ChatGPT Business and Notion Business all list $20 per user or seat a month billed yearly on 30 Nov 2026, and Google's Business Standard is $14 with a one year commitment. Minions is free and open source, and its README says you "Use the subscriptions you already pay for".
 
 <figure class="mg" data-scene="ticketpunch"><img src="/blog/assets/media/aws-quick-alternatives/ticketpunch.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. A yellow ticket slides under a blue hole punch, which presses three holes beside three rows: your apps, your models and your budget. Each hole fills with mint as it lands. Tap the punch to reset the ticket and punch it again."><figcaption>Your apps, your models and your budget: three questions for choosing an AWS Quick alternative, checked 30 Nov 2026.</figcaption></figure>
 
@@ -96,6 +96,6 @@ Start from the apps your team already uses, then the AI models you want, then wh
 
 Our [Claude Cowork alternatives](/blog/claude-cowork-alternatives/) covers more agents that hand back finished office work. Our view: Quick Docs, Sheets and Slides are worth a look once their previews open; the five above are available today.
 
-For the rest of this week's AWS news, see [AWS re:Invent 2026](/blog/aws-reinvent-2026-agent-team/). To set up Munder Difflin, follow the [install guide](/blog/how-to-install-and-use-munder-difflin/), or browse [all posts](/blog/).
+For the rest of this week's AWS news, see [AWS re:Invent 2026](/blog/aws-reinvent-2026-agent-team/). To set up Minions, follow the [install guide](/blog/how-to-install-and-use-munder-difflin/), or browse [all posts](/blog/).
 
 <link rel="stylesheet" href="/blog/assets/media/aws-quick-alternatives/motion.css"><script defer src="/blog/assets/media/aws-quick-alternatives/motion.js"></script>

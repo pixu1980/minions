@@ -19,12 +19,12 @@ faq:
   - q: "Is Roomote open source?"
     a: "Not in the Apache 2.0 sense. Roomote's LICENSE file, read 4 Nov 2026, is the Fair Core License, FCL-1.0-ALv2, and its homepage calls it source available. Self hosting is free for up to 10 users, per that page on the same day."
   - q: "What is the best free Roo Code alternative?"
-    a: "Our view: ZooCode if you want the same extension. Munder Difflin is free and open source too, if you want a team of agents on your computer. Cline or Kilo Code if you want an older, larger project. ZooCode's and Cline's pricing pages, read 4 Nov 2026, list a free option, and you pay your model provider."
+    a: "Our view: ZooCode if you want the same extension. Minions is free and open source too, if you want a team of agents on your computer. Cline or Kilo Code if you want an older, larger project. ZooCode's and Cline's pricing pages, read 4 Nov 2026, list a free option, and you pay your model provider."
 ---
 
 Our view: ZooCode is the first Roo Code alternative to try, because it continues the same extension with the same modes and imports your Roo Code settings. Roo Code itself was shut down on 15 May 2026 and its repository is archived. Checked 4 Nov 2026.
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More pages like this are in our [Comparisons hub](/blog/topics/comparisons/).
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More pages like this are in our [Comparisons hub](/blog/topics/comparisons/).
 
 ## What was Roo Code?
 
@@ -47,13 +47,13 @@ Six, sorted by why you would leave. Every page below was read on 4 Nov 2026.
 | Alternative | What it is | Where it runs | Price or licence, 4 Nov 2026 |
 | --- | --- | --- | --- |
 | ZooCode | Community fork of Roo Code | VS Code, JetBrains beta | Apache 2.0. Free with your keys; Team $25 a seat a month (4 Nov). |
-| Munder Difflin | A team of AI agents for knowledge work, coding included | Your computer | Free and open source. |
+| Minions | A team of AI agents for knowledge work, coding included | Your computer | Free and open source. |
 | Cline | The project Roo Code came from | VS Code, JetBrains, CLI, desktop | Apache 2.0. Free for individuals; you pay for inference. |
 | Kilo Code | Open source agent that began as a Roo fork | VS Code, JetBrains, CLI | MIT. Provider rates with zero markup. |
 | Roomote | The Roo team's cloud coding agent | Your own infrastructure, or hosted | FCL 1.0. Self hosted free up to 10 users. |
 | Claude Code | Anthropic's coding agent | Terminal, IDE, desktop, browser | All rights reserved. Pro from $17 a month (4 Nov). |
 
-<figure class="mg" data-scene="hooks"><img src="/blog/assets/media/roo-code-alternatives/hooks.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a row of six coat hooks on a wooden rail. A coat drops onto each hook in turn, each with a paper tag: ZooCode, Munder Difflin, Cline, Kilo Code, Roomote, Claude Code. One empty hook at the end has a faded tag that reads Roo Code, Archived. Tapping a coat flips its tag to show where it runs."><figcaption>Six alternatives and where each runs, from each vendor's pages, read 4 Nov 2026.</figcaption></figure>
+<figure class="mg" data-scene="hooks"><img src="/blog/assets/media/roo-code-alternatives/hooks.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a row of six coat hooks on a wooden rail. A coat drops onto each hook in turn, each with a paper tag: ZooCode, Minions, Cline, Kilo Code, Roomote, Claude Code. One empty hook at the end has a faded tag that reads Roo Code, Archived. Tapping a coat flips its tag to show where it runs."><figcaption>Six alternatives and where each runs, from each vendor's pages, read 4 Nov 2026.</figcaption></figure>
 
 ## 1. ZooCode: if you want Roo Code to keep going
 
@@ -61,9 +61,9 @@ ZooCode is the closest swap: the same extension, new maintainers. Its [README](h
 
 The [migration guide](https://docs.zoocode.dev/roo-to-zoo-migration) is two steps: export your Roo Code settings, then import the file. It warns: "The exported file can include sensitive settings, including API keys." The [pricing page](https://www.zoocode.dev/pricing) lists Free at $0 with your own keys, and Team at $25 per seat a month, on 4 Nov 2026.
 
-## 2. Munder Difflin: if you want a team, not one agent in one editor
+## 2. Minions: if you want a team, not one agent in one editor
 
-[Munder Difflin](https://harnessmd.com/download) is what we make, a team of AI agents on your own computer. It runs on engines such as Claude Code, Codex and Gemini CLI, and connects tools through MCP servers, skills and plugins. Agents run on your computer, or in its Cloud Office, always on, with your computer off. A mobile app is coming soon. Setup is in [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+[Minions](https://harnessmd.com/download) is what we make, a team of AI agents on your own computer. It runs on engines such as Claude Code, Codex and Gemini CLI, and connects tools through MCP servers, skills and plugins. Agents run on your computer, or in its Cloud Office, always on, with your computer off. A mobile app is coming soon. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Cline: if you want the project Roo Code came from
 
@@ -93,6 +93,6 @@ Claude Code is Anthropic's own agent, and its [overview](https://code.claude.com
 
 ## Which one should you pick?
 
-Our view: ZooCode if you want your modes and settings back today. Munder Difflin if you want several agents on research, writing, ops and coding at once. Cline or Kilo Code for a larger project with a CLI and JetBrains. Roomote if your team wants cloud agents and accepts its licence. Claude Code if you already pay Anthropic.
+Our view: ZooCode if you want your modes and settings back today. Minions if you want several agents on research, writing, ops and coding at once. Cline or Kilo Code for a larger project with a CLI and JetBrains. Roomote if your team wants cloud agents and accepts its licence. Claude Code if you already pay Anthropic.
 
 <link rel="stylesheet" href="/blog/assets/media/roo-code-alternatives/motion.css"><script defer src="/blog/assets/media/roo-code-alternatives/motion.js"></script>

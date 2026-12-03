@@ -1,7 +1,7 @@
 ---
-title: "How to Install Munder Difflin 0.6.0: A Beginner's Guide From Zero to a Working Office"
-seoTitle: "How to Install Munder Difflin 0.6.0: Beginner's Guide"
-description: "Install Munder Difflin 0.6.0 on macOS, Windows or Linux: which AI engine to pick, the sign in, first open, Messages, the Cloud Office and a fix for each failure"
+title: "How to Install Minions 0.6.0: A Beginner's Guide From Zero to a Working Office"
+seoTitle: "How to Install Minions 0.6.0: Beginner's Guide"
+description: "Install Minions 0.6.0 on macOS, Windows or Linux: which AI engine to pick, the sign in, first open, Messages, the Cloud Office and a fix for each failure"
 date: 2026-06-05
 updated: 2026-12-03
 checked: 2026-12-03
@@ -10,8 +10,8 @@ categoryLabel: Guides
 type: Non-technical
 pinned: true
 pinOrder: 1
-primaryKeyword: "how to install munder difflin"
-secondaryKeywords: ["munder difflin download", "munder difflin setup", "install munder difflin windows", "install munder difflin mac", "what is an ai engine", "munder difflin free plan engines", "munder difflin beginner guide", "munder difflin not installed fix", "munder difflin cloud office"]
+primaryKeyword: "how to install minions"
+secondaryKeywords: ["minions download", "minions setup", "install minions windows", "install minions mac", "what is an ai engine", "minions free plan engines", "minions beginner guide", "minions not installed fix", "minions cloud office"]
 tags: ["Guides", "Getting Started", "Tutorial", "Non-Technical"]
 feature: subscriptions
 author:
@@ -28,11 +28,11 @@ takeaways:
     text: "Its agents keep working while your computer sleeps, and Teams can add one to some or all seats."
     source: "Pricing page"
 faq:
-  - q: "Do I need to know how to code to install Munder Difflin?"
+  - q: "Do I need to know how to code to install Minions?"
     a: "No. You type two or three commands, to install an AI engine and sign in to it, and you can copy and paste them. If you skip that, the app offers to install a missing engine when an agent starts. You still sign in to the engine yourself."
   - q: "Do I need an account?"
     a: "Yes. Setup asks you to sign in through your browser, on the free plan as well. The browser does not open by itself: press Open browser to sign in and sign in there. The screen usually moves on by itself; if it does not, paste the code the browser shows into the app."
-  - q: "Which operating systems does Munder Difflin 0.6.0 run on?"
+  - q: "Which operating systems does Minions 0.6.0 run on?"
     a: "macOS on Apple silicon or Intel, 64 bit Windows and 64 bit Linux. The 0.6.0 installers are a universal .dmg for Macs, a setup .exe for Windows and an .AppImage for Linux, from the download page."
   - q: "Which AI engines work on the free plan?"
     a: "Claude Code, Codex, Antigravity, Grok, Qwen and Crush. Gemini CLI, OpenCode, Pi, Copilot, Kimi Code, Cursor and a custom command do not start on Free, because the app cannot count their tokens yet. Pro, Max or a Teams seat unlocks every engine."
@@ -46,7 +46,7 @@ startOrder: 1
 
 <div class="callout tldr"><span class="ic">TL;DR</span><p>Download the app, install one AI engine and sign in to it. Open the app, sign in, name your workspace, pick a simulation and name your orchestrator. On <strong>Home</strong>, give it a first job in the message box.</p></div>
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. This guide installs Munder Difflin 0.6.0 for someone who has never used an AI agent, and has a fix for every way setup can fail.
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. This guide installs Minions 0.6.0 for someone who has never used an AI agent, and has a fix for every way setup can fail.
 
 What is new in this release is in [the 0.6.0 launch post](/blog/munder-difflin-0-6-0/).
 
@@ -60,19 +60,19 @@ Five steps. Each one links to its details below.
 4. [Open the app](#what-happens-the-first-time-you-open-it): sign in, name your workspace, pick a simulation and name your orchestrator.
 5. [Give your orchestrator a first job](#what-do-you-do-in-your-first-ten-minutes) on **Home**, and watch.
 
-## What is Munder Difflin?
+## What is Minions?
 
-In plain words, it is a small office of AI workers on your computer, for research, writing, analysis, code and the rest of your knowledge work. One of them is your [orchestrator](/blog/munder-difflin-orchestrator/), the one you talk to. You give it a job, it splits the job into tasks, hands them to other agents and comes back to you only when something needs your decision. In the Munder Difflin simulation it starts as Michael, and setup lets you rename it.
+In plain words, it is a small office of AI workers on your computer, for research, writing, analysis, code and the rest of your knowledge work. One of them is your [orchestrator](/blog/munder-difflin-orchestrator/), the one you talk to. You give it a job, it splits the job into tasks, hands them to other agents and comes back to you only when something needs your decision. In the Minions simulation it starts as Michael, and setup lets you rename it.
 
 It is not a chatbot. You brief your orchestrator, do something else, and come back to finished work.
 
-<figure class="mg" data-scene="office"><img src="/blog/assets/media/how-to-install-and-use-munder-difflin/office.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. An office seen from the front on white. One wide desk with a screen stands at the front, marked your orchestrator. Behind it, on a step marked other agents, are four smaller desks, each with its own screen. A slip marked your job lands on the front screen, is torn into three smaller slips, and each flies to a different desk at the back, where a progress bar starts to fill. Two of those desks finish with a tick. The third stops part way and sends back a slip marked needs your decision, which lands on the front screen. The fourth desk gets no slip, and its screen runs a bouncing screensaver. A filing cabinet and a water cooler stand at the sides."><figcaption>What Munder Difflin does: you brief one orchestrator, it hands the pieces to other agents, and only the decisions come back to you. Tap the front desk to send another job.</figcaption></figure>
+<figure class="mg" data-scene="office"><img src="/blog/assets/media/how-to-install-and-use-munder-difflin/office.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. An office seen from the front on white. One wide desk with a screen stands at the front, marked your orchestrator. Behind it, on a step marked other agents, are four smaller desks, each with its own screen. A slip marked your job lands on the front screen, is torn into three smaller slips, and each flies to a different desk at the back, where a progress bar starts to fill. Two of those desks finish with a tick. The third stops part way and sends back a slip marked needs your decision, which lands on the front screen. The fourth desk gets no slip, and its screen runs a bouncing screensaver. A filing cabinet and a water cooler stand at the sides."><figcaption>What Minions does: you brief one orchestrator, it hands the pieces to other agents, and only the decisions come back to you. Tap the front desk to send another job.</figcaption></figure>
 
 ## What is an AI engine, and what can it touch on your computer?
 
 An AI engine is the program each agent runs on, such as Claude Code, Codex or Antigravity, and it can touch anything your account can. A chatbot answers with text. An engine reads your files, writes new ones, runs commands and checks its own work, in a loop, until the job is done. The job does not have to be code: a report or a sorted folder works the same way.
 
-Each engine is a command line tool from an AI company, signed in with your own plan, and each agent runs it in a terminal of its own. The engine does the thinking. Munder Difflin is the office around them: tasks, memory, schedules, messages, and when to come and ask you.
+Each engine is a command line tool from an AI company, signed in with your own plan, and each agent runs it in a terminal of its own. The engine does the thinking. Minions is the office around them: tasks, memory, schedules, messages, and when to come and ask you.
 
 An engine runs with your own permissions: anything you can do from your account, it can do, from changing files to deleting them. That is why it is useful, and why you should be deliberate. Three things keep it sane:
 
@@ -80,7 +80,7 @@ An engine runs with your own permissions: anything you can do from your account,
 2. **You choose how much freedom they have.** **Settings**, then **Autonomy & Budgets**, sets whether agents act on their own (**autonomous**) or pause for approval (**ask-first**). A new install starts on autonomous, so check it before your first real job.
 3. **You can watch.** Every agent has a live **Terminal** tab you can open and watch.
 
-{% img "autonomy-060", "Settings, then Autonomy & Budgets in Munder Difflin 0.6.0, with sample data: how much agents do alone, who may add agents, and the circuit breaker." %}
+{% img "autonomy-060", "Settings, then Autonomy & Budgets in Minions 0.6.0, with sample data: how much agents do alone, who may add agents, and the circuit breaker." %}
 
 <figure class="mg" data-scene="rooms"><img src="/blog/assets/media/how-to-install-and-use-munder-difflin/rooms.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. The floor plan of a house on white. Four pale rooms are each labelled as a folder: Documents, Photos, Projects and Downloads. Beside them is a hatched plot with a plus sign, labelled new empty folder. Its walls are drawn in and it becomes a fifth room, the only one drawn in colour. A small desk with a terminal on it drops into that room, a tag reading agent works here appears under it, and three new files appear beside it. The other rooms stay pale, and loose pages keep piling up in Downloads. Tapping a pale room colours it and moves a second desk in."><figcaption>For your first job, make a new empty folder and use that. The agent is not locked in there: it can reach anything your account can. Tap a room to give it another folder.</figcaption></figure>
 
@@ -94,13 +94,13 @@ Less than you would think. The app itself needs nothing else installed.
 
 Good to have, and you can add them after setup: git, and two small tools called `uv` and MemPalace that let agents search their memory by meaning. **Settings**, then **Prerequisites**, checks for these and for every engine: press **Check now**, and each row reads **Found** or **Not found**.
 
-{% img "prerequisites-060", "Settings, then Prerequisites in Munder Difflin 0.6.0, with sample data: each engine shows Found or Not found, and a missing one shows the command that installs it." %}
+{% img "prerequisites-060", "Settings, then Prerequisites in Minions 0.6.0, with sample data: each engine shows Found or Not found, and a missing one shows the command that installs it." %}
 
-## How do you download and install Munder Difflin?
+## How do you download and install Minions?
 
 Get the file for your system from the [download page](https://harnessmd.com/download), which lists every installer straight from the release server. For 0.6.0, these are the files:
 
-* **macOS, Apple silicon and Intel:** `Munder-Difflin-0.6.0-mac-universal.dmg`. It is one universal file. Open it and drag Munder Difflin into Applications. If it will not open, see [the fixes](#what-do-you-do-when-an-install-fails).
+* **macOS, Apple silicon and Intel:** `Munder-Difflin-0.6.0-mac-universal.dmg`. It is one universal file. Open it and drag Minions into Applications. If it will not open, see [the fixes](#what-do-you-do-when-an-install-fails).
 * **Windows x64:** `Munder-Difflin-0.6.0-win-x64-setup.exe`. Run it and follow its steps.
 * **Linux x86_64:** `Munder-Difflin-0.6.0-linux-x86_64.AppImage`. Mark it as executable (`chmod +x` on the file), then run it.
 
@@ -110,7 +110,7 @@ Every plan uses the same app. Already on an older version? Install 0.6.0 over it
 
 ## Which AI engine should you pick?
 
-Pick the engine you already pay for. Munder Difflin does not include an AI: it drives one you install. [harnessmd.com](https://harnessmd.com/) names twelve engines, plus a custom command of your own, and you need exactly one to start.
+Pick the engine you already pay for. Minions does not include an AI: it drives one you install. [harnessmd.com](https://harnessmd.com/) names twelve engines, plus a custom command of your own, and you need exactly one to start.
 
 * **You pay for Claude:** use **Claude Code**. It is the app's default engine.
 * **You pay for ChatGPT:** use **Codex**.
@@ -206,9 +206,9 @@ First the app says what it counts, then setup asks for the rest: on Free, six st
 
 Before anything else, **What we count** says the app counts your agents' tokens and anonymous app events: "Never your projects, your messages or your agents' work." Press **Continue**.
 
-1. **How are you using Munder Difflin?** Pick **On my own**, or **With my team** if your admin sent you an invite code, and press **Continue**. Then comes **Sign in to continue**: press **Open browser to sign in**. The browser never opens by itself. Sign in there, and the screen moves on by itself. If it does not, copy the code the browser shows, paste it into **Code from the browser** and press **Use this code**, and setup goes on to the next step.
+1. **How are you using Minions?** Pick **On my own**, or **With my team** if your admin sent you an invite code, and press **Continue**. Then comes **Sign in to continue**: press **Open browser to sign in**. The browser never opens by itself. Sign in there, and the screen moves on by itself. If it does not, copy the code the browser shows, paste it into **Code from the browser** and press **Use this code**, and setup goes on to the next step.
 2. **Name your workspace.** The default name is `HarnessAgents`. Everything your agents do lives in this one folder: their work, memory, tasks and history. **Browse** picks where it goes. The name cannot hold a space, and the app offers a fixed one. This screen also asks: **Are you technical or non-technical?** It changes the words, never what you can do.
-3. **Pick a simulation.** The world your agents live in: Munder Difflin first, six more, and **Minimal** for no office at all. Change it any time in Settings.
+3. **Pick a simulation.** The world your agents live in: Minions first, six more, and **Minimal** for no office at all. Change it any time in Settings.
 4. **Meet your orchestrator.** Under **What do you want to call it?**, give it a name, then pick its engine: **Installed**, **Installs on first start** or **Not installed**. It starts on that engine's recommended model.
 5. **Allow what your agents need.** On a Mac, four rows: **Documents folder**, **Notifications** and **Microphone**, each with **Allow**, and **The rest of this Mac (optional)**, with **Open System Settings**. Each one is optional. On Windows and Linux there is one row, **Notifications**.
 6. **Your office is ready.** It lists what you set up. Press **Open the workspace**, and you are in.
@@ -284,11 +284,11 @@ You drag the agent onto the Cloud Office in the sidebar, or right click it and c
 
 Nothing moves until you confirm. You can close the sheet while it works: the agent's row shows the same steps.
 
-<figure class="mg" data-scene="move"><img src="/blog/assets/media/how-to-install-and-use-munder-difflin/move.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. A soft white sidebar shows two sections headed MAIN OFFICE and CLOUD OFFICE, with agent rows marked by lilac and sky dots. Under an ink pointer, the row reading Writer lifts out of the Main Office and its place fades. As it reaches the Cloud Office, the whole section turns soft yellow with a yellow outline and the line Drop to run Writer in Cloud Office. On the drop a white sheet slides in titled Run Writer in the Cloud Office, with a yellow tick reading Stop Writer in your Main Office, a group Comes with Writer listing Memory, skills and settings, a group Does not come listing The open conversation, Keys and Mail and tasks, and two buttons, Cancel and a yellow Move. Tapping the scene plays the way back: the Main Office lights up with Drop to bring Writer back to the Main Office, and the sheet title reads Run Writer in the Main Office."><figcaption>The drop opens the Run in sheet, and nothing moves until you press Move. Munder Difflin 0.6.0. Tap the scene to play the way back.</figcaption></figure>
+<figure class="mg" data-scene="move"><img src="/blog/assets/media/how-to-install-and-use-munder-difflin/move.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. A soft white sidebar shows two sections headed MAIN OFFICE and CLOUD OFFICE, with agent rows marked by lilac and sky dots. Under an ink pointer, the row reading Writer lifts out of the Main Office and its place fades. As it reaches the Cloud Office, the whole section turns soft yellow with a yellow outline and the line Drop to run Writer in Cloud Office. On the drop a white sheet slides in titled Run Writer in the Cloud Office, with a yellow tick reading Stop Writer in your Main Office, a group Comes with Writer listing Memory, skills and settings, a group Does not come listing The open conversation, Keys and Mail and tasks, and two buttons, Cancel and a yellow Move. Tapping the scene plays the way back: the Main Office lights up with Drop to bring Writer back to the Main Office, and the sheet title reads Run Writer in the Main Office."><figcaption>The drop opens the Run in sheet, and nothing moves until you press Move. Minions 0.6.0. Tap the scene to play the way back.</figcaption></figure>
 
 The way back is the same drag in reverse: drag Writer's Cloud Office row onto the **Main Office**, which reads **Drop to bring Writer back to the Main Office**. The sheet opens as **Run Writer in the Main Office**, and "Writer knows here what it learned there."
 
-{% img "shot-move-060", "The real screens in Munder Difflin 0.6.0, from a sample office: the Cloud Office lit up under a dragged row, and the Run in sheet the drop opens. The sample agent there is Pam; the folder and the repository are made up." %}
+{% img "shot-move-060", "The real screens in Minions 0.6.0, from a sample office: the Cloud Office lit up under a dragged row, and the Run in sheet the drop opens. The sample agent there is Pam; the folder and the repository are made up." %}
 
 ## What is the IDE button for?
 
@@ -331,7 +331,7 @@ Read the message first. The app says what is wrong in a sentence, and most scree
 | **Sign in needed** | Finish the engine's sign in in that agent's **Terminal** tab, then press **Setup complete, start agent**. |
 | "On the free plan this engine cannot start yet, because the app cannot count its tokens." | Pick Claude Code, Codex, Antigravity, Grok, Qwen or Crush, or move to Pro, Max or Teams. |
 | "Signing in needs the internet. Your work is safe on this machine. Reconnect and try again." | Reconnect, then try again. Nothing is lost. |
-| "Munder Difflin could not verify the secure connection to our server." | Check the computer's date and time. If they are right, ask whoever runs your network to allow the address in the message, then press **Try again**. |
+| "Minions could not verify the secure connection to our server." | Check the computer's date and time. If they are right, ask whoever runs your network to allow the address in the message, then press **Try again**. |
 | "A folder name cannot hold a space." | Press the button that reads **Use** and the suggested name. |
 | A note that a port (a numbered door programs listen on) was in use and the session listens on another one | Nothing, unless something on this computer calls that port, such as a webhook. Then point it at the new number. |
 | macOS will not open the app | Try to open it once, then **System Settings**, then **Privacy & Security**, then **Open Anyway**, and enter your password. |
@@ -341,7 +341,7 @@ If the message does not settle it, work up this list and stop at the first step 
 
 1. **Check again.** Press **Check again** or **Try again** on the screen.
 2. **Restart the agent.** Close that agent and start it again.
-3. **Reopen the app.** Quit Munder Difflin completely and open it again.
+3. **Reopen the app.** Quit Minions completely and open it again.
 4. **Restart the computer.** The last resort, if step 3 did not help.
 
 <figure class="mg" data-scene="fixes"><img src="/blog/assets/media/how-to-install-and-use-munder-difflin/fixes.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. Four stepping stones cross a small stream on white, between two green banks, each stone a little bigger than the last. They are labelled Check again, restart the agent, reopen the app and restart the computer. Every stone carries the same round restart arrow, drawn around a button, a terminal, an app window and a computer. Above the near bank a crooked card reading Install shows a progress bar snapped in two and a yellow warning mark. A pebble hops from the bank onto the first stone, the arrow spins, the broken half of the bar lifts and drops again, and the stone gets a lilac cross. The second stone goes the same way. On the third stone the bar mends and fills, the card straightens, a tick appears and the pebble stays there. The fourth stone is never needed. Past the far bank a speech bubble reads Still stuck? Ask your orchestrator. Tapping a stone makes that stone the one that works."><figcaption>When an install fails, work up four steps and stop at the first that fixes it: Check again, restart the agent, reopen the app, restart the computer. Tap a stone to hop that far.</figcaption></figure>

@@ -1,5 +1,5 @@
 <!-- RELEASE RUNNER: releases are source only from 0.6.0. Pushing a v* tag creates the GitHub Release from this file with no files attached; GitHub adds the source archive. Nothing is built, signed or notarized. This comment is not rendered in the published notes. -->
-# Munder Difflin v0.6.0
+# Minions v0.6.0
 
 **A local hive of Claude Code, Antigravity, Codex, Gemini, Cursor, Grok & Copilot agents that run themselves.**
 Messaging, routing, and remembering, coordinated by your clone, Michael, who you talk to. Local-first and open source.
@@ -42,7 +42,7 @@ anything.
 
 <!-- drop -->
 <div class="drop">
-  <p class="eyebrow">Munder Difflin 0.6.0</p>
+  <p class="eyebrow">Minions 0.6.0</p>
   <h1>The engine catches up.</h1>
   <p class="lede">Agents that sleep and wake, keys that reach a running agent, MCP servers per
   agent and a token cap per agent. Releases are source only from now on.</p>
@@ -170,7 +170,7 @@ the app.
 
 ## Still new in 0.4.3 — *Michael is the logo*
 
-**The mark is a face now.** Munder Difflin has always been an office you watch people work in,
+**The mark is a face now.** Minions has always been an office you watch people work in,
 and the icon was a pair of script initials on a gradient. It's Michael — your clone — drawn in
 the app's own pixel art, on the brand yellow, looking straight back at you.
 
@@ -196,7 +196,7 @@ the app's own pixel art, on the brand yellow, looking straight back at you.
 
 ## Still new in 0.4.2 — *Anonymous usage stats, done in the open*
 
-Munder Difflin now sends a **small set of anonymous usage events** (app opened, agent spawned,
+Minions now sends a **small set of anonymous usage events** (app opened, agent spawned,
 feature used) so we can tell whether features are actually used. It is built the way an
 open-source project should build it:
 
@@ -214,7 +214,7 @@ open-source project should build it:
 
 ## Still new in 0.4.1 — *The app says what the site says*
 
-**Michael is your clone.** The website has been describing Munder Difflin as a clone of you that
+**Michael is your clone.** The website has been describing Minions as a clone of you that
 works around the clock — the app still called it a "GOD agent." Now they match.
 
 - **Your clone, not the GOD agent.** Michael is described as your clone throughout onboarding,
@@ -332,7 +332,7 @@ tag and run the same steps again.
 - macOS 12+, Windows 10/11, or a modern Linux desktop
 - Node 20 or 22, and a C/C++ toolchain (Xcode Command Line Tools on macOS, Build Tools on Windows)
 - [Claude Code](https://claude.com/claude-code) installed and on your `PATH` (and/or the Antigravity `agy` or OpenAI `codex` CLI for those providers)
-- A Claude Code subscription (Munder Difflin drives your existing `claude` CLI; it doesn't replace it)
+- A Claude Code subscription (Minions drives your existing `claude` CLI; it doesn't replace it)
 - For **Realtime Michael** (voice): your own **OpenAI key with Realtime API access**. Without it the **Talk** button stays disabled
 
 ---

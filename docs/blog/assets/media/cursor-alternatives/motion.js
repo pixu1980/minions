@@ -217,7 +217,7 @@
       txt(svg, 44, 62, "Pick by the reason you are leaving", { "font-size": 32, "font-weight": 700 });
       const ROWS = [
         ["SAME KIND OF EDITOR", "DEVIN DESKTOP"],
-        ["AGENTS AS A TEAM", "MUNDER DIFFLIN"],
+        ["AGENTS AS A TEAM", "MINIONS"],
         ["OPEN SOURCE EDITOR", "ZED"],
         ["STAY IN VS CODE", "CLINE OR CODEX IDE EXTENSION"],
         ["ANY MODEL", "OPENCODE"],

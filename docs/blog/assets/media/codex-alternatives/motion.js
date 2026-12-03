@@ -35,7 +35,7 @@
     button(g, label, fn);
     return g;
   };
-  const PICKS = ["Claude Code", "Munder Difflin", "Copilot CLI", "OpenCode", "Goose", "Cline", "Cursor"];
+  const PICKS = ["Claude Code", "Minions", "Copilot CLI", "OpenCode", "Goose", "Cline", "Cursor"];
 
   const SC = {};
 

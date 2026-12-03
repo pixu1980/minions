@@ -1,14 +1,14 @@
 ---
-title: "Munder Difflin Automations: Run Your Agents on a Schedule"
-seoTitle: "Munder Difflin Automations: Agents on a Schedule"
-description: "Munder Difflin automations send work to your agents on a schedule, on Pro. Set one up, pick who gets it, and see where each run lands."
+title: "Minions Automations: Run Your Agents on a Schedule"
+seoTitle: "Minions Automations: Agents on a Schedule"
+description: "Minions automations send work to your agents on a schedule, on Pro. Set one up, pick who gets it, and see where each run lands."
 date: 2026-12-03
 checked: 2026-12-03
 category: guides
 categoryLabel: Guides
 type: Technical
-primaryKeyword: "munder difflin automations"
-secondaryKeywords: ["munder difflin schedules", "schedule ai agents weekly", "recurring agent tasks", "ai agent morning brief", "munder difflin pro automations"]
+primaryKeyword: "minions automations"
+secondaryKeywords: ["minions schedules", "schedule ai agents weekly", "recurring agent tasks", "ai agent morning brief", "minions pro automations"]
 tags: ["Guides", "Automations", "Schedules", "Pro"]
 feature: schedules
 takeaways:
@@ -22,7 +22,7 @@ takeaways:
     text: "A schedule on your computer runs while the app is open. One saved in a Cloud Office runs with your computer off."
     source: "In the app"
 faq:
-  - q: "Do Munder Difflin automations run when my computer is off?"
+  - q: "Do Minions automations run when my computer is off?"
     a: "Not the ones saved on your computer: they run while the app is open. When it is back, an interval schedule that came due runs once, and a weekly time missed by up to 6 hours runs once. Schedules saved in a Cloud Office run with your computer off."
   - q: "Which plan includes automations?"
     a: "Pro, and so Max and every Teams seat, which include Pro. On Free you can use them while the month's allowance of work tokens lasts."
@@ -34,11 +34,11 @@ faq:
     a: "Yes. Your orchestrator and your agents can add schedules. Theirs show in Automations marked \"made by\" that agent, and never run more often than every 15 minutes."
 ---
 
-<div class="callout tldr"><span class="ic">TL;DR</span><p>Munder Difflin automations send a message to an agent on a clock: every 15 minutes to every 24 hours, or on the days and time you pick. They come with Pro, and a schedule saved in a Cloud Office keeps running with your computer off.</p></div>
+<div class="callout tldr"><span class="ic">TL;DR</span><p>Minions automations send a message to an agent on a clock: every 15 minutes to every 24 hours, or on the days and time you pick. They come with Pro, and a schedule saved in a Cloud Office keeps running with your computer off.</p></div>
 
-Munder Difflin automations send work to your agents on a clock. You write the ask once, pick who gets it and when, and the app sends it on every run: every 15 minutes up to every 24 hours, or on the days and time you choose. Automations come with Pro.
+Minions automations send work to your agents on a clock. You write the ask once, pick who gets it and when, and the app sends it on every run: every 15 minutes up to every 24 hours, or on the days and time you choose. Automations come with Pro.
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The free plan lets you use Pro features up to a monthly allowance of work tokens. The steps below match [Munder Difflin 0.6.0](/blog/munder-difflin-0-6-0/). Calls from other apps have their own guide: [webhooks](/blog/munder-difflin-webhooks/). New to the app? Start with [how to install Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The free plan lets you use Pro features up to a monthly allowance of work tokens. The steps below match [Minions 0.6.0](/blog/munder-difflin-0-6-0/). Calls from other apps have their own guide: [webhooks](/blog/munder-difflin-webhooks/). New to the app? Start with [how to install Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## What do automations bring?
 

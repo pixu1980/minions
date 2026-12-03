@@ -35,7 +35,7 @@
   /* ---- 1. a garden rack of seed packets ---- */
   const PICKS = [
     ["Kilo Code", "the closest swap", YEL, LIL],
-    ["Munder Difflin", "splitting one job across several agents", BLUE, YEL],
+    ["Minions", "splitting one job across several agents", BLUE, YEL],
     ["OpenCode", "a terminal agent with an open licence", MINT, BLUE],
     ["Codex", "people who already pay for ChatGPT", LIL, YEL],
     ["Claude Code", "people on an Anthropic plan", SKY, LIL],
@@ -116,7 +116,7 @@
   const WHERE = [
     ["Cline", ["VS Code", "JetBrains", "CLI", "Desktop app", "SDK"]],
     ["Kilo Code", ["VS Code", "JetBrains", "CLI", "Web"]],
-    ["Munder Difflin", ["Your own computer"]],
+    ["Minions", ["Your own computer"]],
     ["OpenCode", ["Terminal", "Desktop app (beta)"]],
     ["Codex", ["Terminal", "IDE extension", "Desktop app", "Web"]],
     ["Claude Code", ["Terminal", "IDE", "Desktop app", "Web"]],

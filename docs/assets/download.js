@@ -123,13 +123,13 @@
   function steps(b, os) {
     if (os === 'mac') return [
       'Open the .dmg from your Downloads folder.',
-      'Drag Munder Difflin into Applications, then open it from there.',
+      'Drag Minions into Applications, then open it from there.',
       'If macOS will not open it, go to System Settings, then Privacy &amp; Security, and press Open Anyway.'
     ];
     if (os === 'win') return [
       'Open the setup .exe from your Downloads folder.',
       'It installs for your user only. Keep the folder it offers or pick another.',
-      'When it finishes, open Munder Difflin from the Start menu.'
+      'When it finishes, open Minions from the Start menu.'
     ];
     return [
       'Make it executable. In a terminal, in the folder you saved it to:<code class="b">chmod +x ' + esc(b.file) + '</code>',
@@ -146,7 +146,7 @@
     box.innerHTML =
       '<button type="button" class="mddl-x" aria-label="Close"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg></button>' +
       '<p class="mddl-t" id="mddlT" role="status">Your download has started</p>' +
-      '<p class="mddl-f">' + ICON[os] + '<span>Munder Difflin ' + esc(b.version) + ' for ' + esc(SYS.filter(function (s) { return s.os === os; })[0].name) + (b.size ? ', ' + mb(b.size) : '') + '</span></p>' +
+      '<p class="mddl-f">' + ICON[os] + '<span>Minions ' + esc(b.version) + ' for ' + esc(SYS.filter(function (s) { return s.os === os; })[0].name) + (b.size ? ', ' + mb(b.size) : '') + '</span></p>' +
       '<ol class="mddl-s">' + steps(b, os).map(function (s) { return '<li>' + s + '</li>'; }).join('') + '</ol>' +
       '<p class="mddl-l"><a href="' + GUIDE + '" target="_blank" rel="noopener">Full install guide</a><a href="' + esc(b.url) + '" data-os="' + os + '">Did not start? Download again</a></p>';
     box.querySelector('.mddl-x').addEventListener('click', closeNote);

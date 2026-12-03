@@ -24,7 +24,7 @@ faq:
 
 Claude Code Router (CCR) is an MIT licensed local gateway that points Claude Code, and other coding agents, at the providers and models you choose, such as OpenRouter or DeepSeek. Anthropic's [gateway docs](https://code.claude.com/docs/en/llm-gateway) say Anthropic doesn't support routing Claude Code to non-Claude models through any gateway. Checked 14 Oct 2026.
 
-Want several agents side by side rather than one agent on many models? [Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of coding agents such as Claude Code, Codex and Gemini CLI on your own computer. More explainers sit in our [Concepts hub](/blog/topics/concepts/).
+Want several agents side by side rather than one agent on many models? [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of coding agents such as Claude Code, Codex and Gemini CLI on your own computer. More explainers sit in our [Concepts hub](/blog/topics/concepts/).
 
 ## What is Claude Code Router?
 
@@ -91,8 +91,8 @@ Another gateway, Anthropic's own gateway, a local model, or a different agent. [
 
 If you want a gateway for Claude models with budgets and audit logs, Anthropic's docs point to Claude apps gateway, its self-hosted gateway with SSO sign-in. For local models, our Ollama guide covers `ollama launch claude`. For an agent built around many models from the start, see [Claude Code alternatives](/blog/claude-code-alternatives/).
 
-## Can you use it with Munder Difflin?
+## Can you use it with Minions?
 
-Munder Difflin runs Claude Code as you have it set up on your machine. Setup is in [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+Minions runs Claude Code as you have it set up on your machine. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 <link rel="stylesheet" href="/blog/assets/media/claude-code-router/motion.css"><script defer src="/blog/assets/media/claude-code-router/motion.js"></script>

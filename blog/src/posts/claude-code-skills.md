@@ -24,7 +24,7 @@ faq:
 
 A Claude Code skill is a folder holding a `SKILL.md` file of instructions, which Claude loads when your request matches its description or when you type `/skill-name`. Anthropic's [skills docs](https://code.claude.com/docs/en/skills) put personal skills in `~/.claude/skills/` and project skills in `.claude/skills/`. Checked 14 Oct 2026.
 
-Everything below applies to a plain Claude Code session. If you run several agents side by side, [Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of coding agents such as Claude Code, Codex and Gemini CLI on your own computer. More walkthroughs sit in our [Guides hub](/blog/topics/guides/).
+Everything below applies to a plain Claude Code session. If you run several agents side by side, [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of coding agents such as Claude Code, Codex and Gemini CLI on your own computer. More walkthroughs sit in our [Guides hub](/blog/topics/guides/).
 
 ## What is a Claude Code skill?
 
@@ -106,8 +106,8 @@ Treat a skill like a script you are about to run, because it can run commands. A
 
 NVIDIA's [SkillSpector](https://github.com/NVIDIA/SkillSpector) README said on 14 Oct 2026 that 26.1% of skills in a 31,132 skill research subset contained vulnerabilities, and its `skillspector scan` command checks a skill before you install it.
 
-## Do skills work inside Munder Difflin?
+## Do skills work inside Minions?
 
-Yes. Munder Difflin runs Claude Code in your project folder, so the skills Claude Code reads there apply. To set it up, follow [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+Yes. Minions runs Claude Code in your project folder, so the skills Claude Code reads there apply. To set it up, follow [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 <link rel="stylesheet" href="/blog/assets/media/claude-code-skills/motion.css"><script defer src="/blog/assets/media/claude-code-skills/motion.js"></script>

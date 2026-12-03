@@ -117,6 +117,6 @@ analysis paralysis.
 
 ---
 
-If your scores point at memory + messaging + orchestration, Munder Difflin is built squarely for that
-profile — and it's free to test the thesis. [Download Munder Difflin](/#install); it's open source and
+If your scores point at memory + messaging + orchestration, Minions is built squarely for that
+profile — and it's free to test the thesis. [Download Minions](/#install); it's open source and
 local-first.

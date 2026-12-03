@@ -78,7 +78,7 @@
   (function stars() {
     var box = $('#ghStars'); if (!box) return;
     function short(n) { return n < 1000 ? String(n) : n < 100000 ? (Math.floor(n / 100) / 10).toFixed(1).replace(/\.0$/, '') + 'k' : Math.floor(n / 1000) + 'k'; }
-    function show(n) { if (typeof n !== 'number' || !(n >= 0)) return; box.querySelector('b').textContent = short(n); box.hidden = false; box.parentNode.setAttribute('aria-label', 'Munder Difflin on GitHub, ' + n.toLocaleString('en') + ' stars');
+    function show(n) { if (typeof n !== 'number' || !(n >= 0)) return; box.querySelector('b').textContent = short(n); box.hidden = false; box.parentNode.setAttribute('aria-label', 'Minions on GitHub, ' + n.toLocaleString('en') + ' stars');
       document.querySelectorAll('[data-stars]').forEach(function (b) { b.textContent = short(n); });
       document.querySelectorAll('[data-stars-label]').forEach(function (l) { l.textContent = 'stars on GitHub'; }); }
     var KEY = 'md-gh-stars', c = null;
@@ -106,7 +106,7 @@
   $$('[data-dl-label]').forEach(function (s) { s.textContent = s.closest('.nav') ? (OS === 'phone' ? 'Get it' : 'Download') : DL[OS]; });
   var sheet = $('#sendSheet');
   function openSend() {
-    var data = { title: 'Munder Difflin', text: 'Download Munder Difflin on my computer', url: 'https://harnessmd.com/download' };
+    var data = { title: 'Minions', text: 'Download Minions on my computer', url: 'https://harnessmd.com/download' };
     if (navigator.share) { navigator.share(data).catch(function (e) { if (!e || e.name !== 'AbortError') sheet.classList.add('on'); }); }
     else sheet.classList.add('on');
   }

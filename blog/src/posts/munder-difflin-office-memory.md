@@ -1,14 +1,14 @@
 ---
-title: "Munder Difflin Office Memory: Shared Memory, Searched by Meaning"
-seoTitle: "Munder Difflin Office Memory: Search It From Any AI"
-description: "Munder Difflin Office Memory lets your agents share notes searched by meaning, with a private cloud copy your AI can search while your computer is off."
+title: "Minions Office Memory: Shared Memory, Searched by Meaning"
+seoTitle: "Minions Office Memory: Search It From Any AI"
+description: "Minions Office Memory lets your agents share notes searched by meaning, with a private cloud copy your AI can search while your computer is off."
 date: 2026-12-03
 checked: 2026-12-03
 category: guides
 categoryLabel: Guides
 type: Technical
-primaryKeyword: "munder difflin office memory"
-secondaryKeywords: ["munder difflin memory", "munder difflin cloud copy", "shared memory for ai agents", "search agent memory from claude", "mempalace semantic memory"]
+primaryKeyword: "minions office memory"
+secondaryKeywords: ["minions memory", "minions cloud copy", "shared memory for ai agents", "search agent memory from claude", "mempalace semantic memory"]
 tags: ["Guides", "Memory", "Pro"]
 feature: team
 takeaways:
@@ -22,7 +22,7 @@ takeaways:
     text: "Claude, ChatGPT, Grok or Gemini can search the cloud copy while your computer is off."
     source: "In the app"
 faq:
-  - q: "What is Munder Difflin Office Memory?"
+  - q: "What is Minions Office Memory?"
     a: "It is the memory your agents share, plus a private cloud copy of its text. Agents search it by meaning on your computer, and your AI app can search the cloud copy while your computer is off."
   - q: "What goes into the cloud copy?"
     a: "Text only: agent rules and notes, hand offs, tickets and the plan, work made in the last 7 days, and Knowledge Graph text. Keys, passwords, email addresses, phone numbers and card numbers are removed first. Original files and old notes stay on your computer."
@@ -34,11 +34,11 @@ faq:
     a: "Only to sync. The app on your computer makes the copy, once a day unless you change it. Searching the cloud copy from your AI app works with your computer off."
 ---
 
-<div class="callout tldr"><span class="ic">TL;DR</span><p>Munder Difflin Office Memory is the memory your agents share, and they search it by meaning. On Pro, a private cloud copy of its text lets Claude, ChatGPT, Grok or Gemini search it while your computer is off.</p></div>
+<div class="callout tldr"><span class="ic">TL;DR</span><p>Minions Office Memory is the memory your agents share, and they search it by meaning. On Pro, a private cloud copy of its text lets Claude, ChatGPT, Grok or Gemini search it while your computer is off.</p></div>
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Its Office Memory is what your agents remember, searched by meaning, plus a private cloud copy on Pro that your AI app can search while your computer is off.
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Its Office Memory is what your agents remember, searched by meaning, plus a private cloud copy on Pro that your AI app can search while your computer is off.
 
-The cloud copy is new in [Munder Difflin 0.6.0](/blog/munder-difflin-0-6-0/). New to the app? Start with [how to install Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+The cloud copy is new in [Minions 0.6.0](/blog/munder-difflin-0-6-0/). New to the app? Start with [how to install Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## What does Office Memory bring?
 

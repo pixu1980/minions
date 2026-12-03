@@ -24,7 +24,7 @@ faq:
 
 GPT-6.2 Astra is "Our most capable model for your hardest projects, from start to finish", in OpenAI's [words](https://developers.openai.com/api/docs/models/gpt-6.2-astra), and GPT-6.2 Sol is its cheaper everyday model. Both reached the API on 17 Nov 2026. Astra costs $8 per million input tokens and $40 output as of 18 Nov 2026, Sol $2 and $10. Checked 18 Nov 2026.
 
-Codex is one of the engines in [Munder Difflin](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Our [install guide](/blog/how-to-install-and-use-munder-difflin/) walks through setup, and the [GPT-6.1 Terra page](/blog/gpt-6-1-terra/) covers the fast, efficient model in the same lineup.
+Codex is one of the engines in [Minions](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Our [install guide](/blog/how-to-install-and-use-munder-difflin/) walks through setup, and the [GPT-6.1 Terra page](/blog/gpt-6-1-terra/) covers the fast, efficient model in the same lineup.
 
 ## GPT-6.2 Astra and Sol at a glance, checked 18 Nov 2026
 

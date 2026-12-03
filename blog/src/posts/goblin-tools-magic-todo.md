@@ -21,7 +21,7 @@ faq:
 
 Magic ToDo, a [free](https://goblin.tools/About) tool on the [Goblin Tools](https://goblin.tools/) website, turns one dreaded chore into small steps: type the chore, set the spiciness, press the magic wand, then edit what comes back. Press the wand again on any step that still feels too big. Treat the list as a first draft. Checked 25 Nov 2026.
 
-This guide is on the blog of [Munder Difflin](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
+This guide is on the blog of [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
 
 Checked on 25 Nov 2026 against the Goblin Tools website, version v3.14.1. Names in quotes are the site's own.
 

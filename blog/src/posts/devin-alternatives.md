@@ -14,7 +14,7 @@ faq:
   - q: "How much does Devin cost?"
     a: "On 21 Nov 2026 the Devin pricing page listed Free at $0, Pro at $20 per month, Teams at $80 per month, Max at $200 per month and Enterprise as \"Let's talk\". Pro adds \"Access to cloud agents (Devin Cloud)\" and Max adds \"Access to Devin Bots\"."
   - q: "Is there an open source Devin alternative?"
-    a: "Yes. OpenHands is MIT licensed, and its latest release was v1.43.0 on 20 Nov 2026. Munder Difflin is free and open source too: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. OpenComputer, which its README calls \"The open-source Devin alternative\", is Apache 2.0 and new: its README took that line on 13 Nov 2026."
+    a: "Yes. OpenHands is MIT licensed, and its latest release was v1.43.0 on 20 Nov 2026. Minions is free and open source too: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. OpenComputer, which its README calls \"The open-source Devin alternative\", is Apache 2.0 and new: its README took that line on 13 Nov 2026."
   - q: "Which Devin alternative is closest for cloud tasks?"
     a: "Our view: OpenAI Codex, if you already pay for ChatGPT. Its docs, read 21 Nov 2026, say each cloud task \"has its own workspace and can keep working while your computer is asleep\". On 21 Nov 2026 the Codex pricing page listed cloud chats on Plus ($20 a month), Pro, Business and Enterprise."
   - q: "Does GitHub Copilot have a cloud agent like Devin?"
@@ -23,7 +23,7 @@ faq:
 
 Our view: OpenHands is the best open source Devin alternative, and OpenAI Codex is the closest hosted one. People look elsewhere to self host, to read the code, or to use a plan they already pay for: Devin Pro, at $20 a month, adds "Access to cloud agents (Devin Cloud)", checked 21 Nov 2026.
 
-We make [Munder Difflin](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More lists: the [best AI coding agents](/blog/best-ai-coding-agents/) and [Herdr alternatives](/blog/herdr-alternatives/).
+We make [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More lists: the [best AI coding agents](/blog/best-ai-coding-agents/) and [Herdr alternatives](/blog/herdr-alternatives/).
 
 ## What is Devin?
 
@@ -39,15 +39,15 @@ Devin has a free plan, three priced plans and Enterprise. On 21 Nov 2026 the [pr
 
 ## What are the best Devin alternatives?
 
-Six tools that take a task and work on their own, as of 21 Nov 2026: OpenHands, Munder Difflin, OpenAI Codex, GitHub Copilot, Google Jules and OpenComputer. People are looking: a [Show HN](https://news.ycombinator.com/item?id=50581403) on 20 Nov 2026 presented OpenComputer as "an open source alternative to Devin".
+Six tools that take a task and work on their own, as of 21 Nov 2026: OpenHands, Minions, OpenAI Codex, GitHub Copilot, Google Jules and OpenComputer. People are looking: a [Show HN](https://news.ycombinator.com/item?id=50581403) on 20 Nov 2026 presented OpenComputer as "an open source alternative to Devin".
 
 ## 1. OpenHands: the strongest open source pick
 
 We think OpenHands is the most complete open source pick. Its [README](https://github.com/OpenHands/OpenHands), read 21 Nov 2026, says Agent Canvas "turns your coding agents into a self-hosted, always-on engineering team". It "runs locally on your machine by default", with Docker, VMs and OpenHands Cloud as options. It is MIT licensed with 93,931 stars on 21 Nov 2026, and [v1.43.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.43.0) came out on 20 Nov 2026. Self hosting is "Free" on the [pricing page](https://www.openhands.dev/pricing); Teams cost $500/month with "10 users included" on 21 Nov 2026. The README says "Use with any LLM"; for an open weights model, see [Inkling 2 Mini](/blog/inkling-2-mini/). More in [OpenHands alternatives](/blog/openhands-alternatives/).
 
-## 2. Munder Difflin: a team of agents for all your work
+## 2. Minions: a team of agents for all your work
 
-Munder Difflin runs a team of agents, not one agent for code. Its [README](https://github.com/HarnessMD/munder-difflin), read 21 Nov 2026, says "Use the subscriptions you already pay for to run an office of AI agents on your own computer." You hand them work "in plain words: research, writing, analysis, planning, support, operations, and code too." Each agent can run an engine such as Claude Code, Codex or Gemini CLI, use MCP servers, skills and plugins, and take work from Slack or webhooks. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. Setup: [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+Minions runs a team of agents, not one agent for code. Its [README](https://github.com/HarnessMD/munder-difflin), read 21 Nov 2026, says "Use the subscriptions you already pay for to run an office of AI agents on your own computer." You hand them work "in plain words: research, writing, analysis, planning, support, operations, and code too." Each agent can run an engine such as Claude Code, Codex or Gemini CLI, use MCP servers, skills and plugins, and take work from Slack or webhooks. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. Setup: [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. OpenAI Codex: cloud tasks on a ChatGPT plan
 
@@ -70,14 +70,14 @@ OpenComputer is new as a Devin alternative. Its [README](https://github.com/digg
 Our view:
 
 - Open source, on your own machine or servers: OpenHands.
-- A team of agents for code, research, writing and ops, on your computer or in the Cloud Office: Munder Difflin.
+- A team of agents for code, research, writing and ops, on your computer or in the Cloud Office: Minions.
 - A ChatGPT plan: OpenAI Codex.
 - Code on GitHub: GitHub Copilot.
 - Google and Gemini: Jules.
 - Devin's Slack flow, in open source: OpenComputer.
 - Devin Bots and testing in its own browser: stay on Devin.
 
-<figure class="mg" data-scene="bumpercars"><img src="/blog/assets/media/devin-alternatives/bumpercars.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, six bumper cars sit in a soft white rink with a blue rail: a sky blue car labelled OpenHands, a yellow car labelled Munder Difflin, sky blue cars labelled Codex, Copilot and Jules, and a lilac car labelled OpenComputer. Tapping a car bumps it forward, and a mint sign above it shows who it suits: Open source, Team of agents, ChatGPT, GitHub, Gemini or Slack. Tapping the rink sends every car back to the start."><figcaption>Six Devin alternatives and who each one suits, from pages read 21 Nov 2026.</figcaption></figure>
+<figure class="mg" data-scene="bumpercars"><img src="/blog/assets/media/devin-alternatives/bumpercars.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, six bumper cars sit in a soft white rink with a blue rail: a sky blue car labelled OpenHands, a yellow car labelled Minions, sky blue cars labelled Codex, Copilot and Jules, and a lilac car labelled OpenComputer. Tapping a car bumps it forward, and a mint sign above it shows who it suits: Open source, Team of agents, ChatGPT, GitHub, Gemini or Slack. Tapping the rink sends every car back to the start."><figcaption>Six Devin alternatives and who each one suits, from pages read 21 Nov 2026.</figcaption></figure>
 
 ## Devin alternatives at a glance
 
@@ -86,7 +86,7 @@ All checked 21 Nov 2026.
 | Tool | Licence | Runs where | Latest release or plan | Price, 21 Nov 2026 |
 | --- | --- | --- | --- | --- |
 | OpenHands | MIT | Local, Docker, VMs, cloud | v1.43.0, 20 Nov | Free to self host. |
-| Munder Difflin | Free and open source | Your computer, or the Cloud Office | See the download page | Desktop app free. |
+| Minions | Free and open source | Your computer, or the Cloud Office | See the download page | Desktop app free. |
 | OpenAI Codex | CLI Apache 2.0 | OpenAI cloud, CLI | Plus, Pro | Plus $20 a month. |
 | GitHub Copilot | Closed source | Cloud sandbox, Actions | Pro and up | Pro $10 per user per month. |
 | Google Jules | Closed source | A cloud VM | Jules, Pro, Ultra | No price shown. |

@@ -18,7 +18,7 @@
 
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Approving AI Agents: Human-in-the-Loop Without a Queue — Munder Difflin Blog</title>
+<title>Approving AI Agents: Human-in-the-Loop Without a Queue — Minions Blog</title>
 <meta name="description" content="How to approve what AI agents do without a parallel approval queue: native permission prompts, routing &#39;to: human&#39; to the orchestrator, remote approval." />
 <link rel="canonical" href="https://munderdiffl.in/blog/human-in-the-loop-approving-ai-agents/" />
 
@@ -27,9 +27,9 @@
 <meta name="theme-color" content="#F5F2E8" />
 
 <!-- Open Graph -->
-<meta property="og:site_name" content="Munder Difflin Blog" />
+<meta property="og:site_name" content="Minions Blog" />
 <meta property="og:type" content="article" />
-<meta property="og:title" content="Approving AI Agents: Human-in-the-Loop Without a Queue — Munder Difflin Blog" />
+<meta property="og:title" content="Approving AI Agents: Human-in-the-Loop Without a Queue — Minions Blog" />
 <meta property="og:description" content="How to approve what AI agents do without a parallel approval queue: native permission prompts, routing &#39;to: human&#39; to the orchestrator, remote approval." />
 <meta property="og:url" content="https://munderdiffl.in/blog/human-in-the-loop-approving-ai-agents/" />
 <meta property="og:image" content="https://munderdiffl.in/blog/assets/media/human-in-the-loop-approving-ai-agents/hero.png" />
@@ -47,12 +47,12 @@
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Approving AI Agents: Human-in-the-Loop Without a Queue — Munder Difflin Blog" />
+<meta name="twitter:title" content="Approving AI Agents: Human-in-the-Loop Without a Queue — Minions Blog" />
 <meta name="twitter:description" content="How to approve what AI agents do without a parallel approval queue: native permission prompts, routing &#39;to: human&#39; to the orchestrator, remote approval." />
 <meta name="twitter:image" content="https://munderdiffl.in/blog/assets/media/human-in-the-loop-approving-ai-agents/hero.png" />
 <meta name="twitter:image:alt" content="Illustration: Approving AI Agents: Human-in-the-Loop Without a Queue" />
 
-<link rel="alternate" type="application/atom+xml" title="Munder Difflin Blog" href="https://munderdiffl.in/blog/feed.xml" />
+<link rel="alternate" type="application/atom+xml" title="Minions Blog" href="https://munderdiffl.in/blog/feed.xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=JetBrains+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet" />
@@ -71,7 +71,7 @@
   "author": { "@type": "Person", "name": "Chaitanya Giri" },
   "publisher": {
     "@type": "Organization",
-    "name": "Munder Difflin",
+    "name": "Minions",
     "logo": { "@type": "ImageObject", "url": "https://munderdiffl.in/logo.png" }
   },
   "mainEntityOfPage": { "@type": "WebPage", "@id": "https://munderdiffl.in/blog/human-in-the-loop-approving-ai-agents/" },
@@ -99,7 +99,7 @@
   "@type": "FAQPage",
   "mainEntity": [
     { "@type": "Question", "name": "How do you put a human in the loop on AI agent actions?", "acceptedAnswer": { "@type": "Answer", "text": "Approve where the work already happens. Modern coding agents (Claude Code among them) already pause and ask permission before risky actions, right in their own session. The reliable pattern is to lean on that native prompt rather than building a separate approval queue — and to route any explicit 'I need a human' decision to a single person or their proxy, so there's one place an answer comes from." } },
-    { "@type": "Question", "name": "Why not build a dedicated approval queue for agents?", "acceptedAnswer": { "@type": "Answer", "text": "Because it duplicates state. A custom queue becomes a second source of truth that can drift from the agent's actual state and adds its own failure modes — Munder Difflin's old in-app queue could even re-queue an item when you approved it. Removing the queue in favor of native permission prompts deleted the bug along with the abstraction." } },
+    { "@type": "Question", "name": "Why not build a dedicated approval queue for agents?", "acceptedAnswer": { "@type": "Answer", "text": "Because it duplicates state. A custom queue becomes a second source of truth that can drift from the agent's actual state and adds its own failure modes — Minions' old in-app queue could even re-queue an item when you approved it. Removing the queue in favor of native permission prompts deleted the bug along with the abstraction." } },
     { "@type": "Question", "name": "Can you approve an AI agent's action remotely?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Because approval rides on the native permission prompt in the agent's session, it can be approved wherever you can reach that session — including from your phone via /remote-control. A blocking action waits for your yes; you don't have to be at your desk to give it." } }
     
   ]
@@ -146,7 +146,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav" id="top">
   <div class="nav-in">
-    <a class="brand" href="https://munderdiffl.in/" aria-label="Munder Difflin home"><img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt=""><span>Munder Difflin</span></a>
+    <a class="brand" href="https://munderdiffl.in/" aria-label="Minions home"><img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt=""><span>Minions</span></a>
     <a class="brand-tag" href="/blog/">Blog</a>
     <nav class="nav-links" aria-label="Blog">
       <a href="/blog/">Latest</a>
@@ -200,7 +200,7 @@
         <p class="lbl">The short answer</p>
         <div class="a long"><p>The right way to put a human in the loop on
 agent actions isn't a <strong>custom approval queue</strong> bolted onto your system — it's to
-<strong>approve where the work already happens</strong>. Munder Difflin <em>removed</em> its in-app
+<strong>approve where the work already happens</strong>. Minions <em>removed</em> its in-app
 approval queue in v0.1.7 in favor of <strong>native Claude Code permission prompts</strong>: the agent
 pauses in its own terminal, you approve (even from your phone via <code>/remote-control</code>), and any
 explicit "I need a human" message routes to the <strong>orchestrator — the human's proxy on the
@@ -279,7 +279,7 @@ the queue has a <em>representation</em> of that situation in a panel. Now you ow
 systems: keeping two sources of truth in sync. They drift. The queue shows an item the agent already
 moved past; an approval lands but the agent’s context has changed; the panel and the session disagree
 about what “yes” even means.</p>
-<p>It also adds its own failure modes. Munder Difflin shipped exactly this at first — a floating approvals
+<p>It also adds its own failure modes. Minions shipped exactly this at first — a floating approvals
 panel — and learned the lesson the hard way: approving an item could <strong>re-queue it</strong>, because resolving
 an approval re-routed the message back into the queue. The
 <a href="https://github.com/chaitanyagiri/munder-difflin/blob/main/CHANGELOG.md">v0.1.7 release</a> notes it plainly:
@@ -304,7 +304,7 @@ agent’s own terminal … The hive keeps no separate approval queue.</p>
 <p>That’s the whole philosophy in two sentences. The agent stops itself at the dangerous step; a human
 answers in the place the agent stopped. No panel, no mirror of state, no re-queue bug.</p>
 
-          <aside class="usecase" id="usecase" data-feature="schedules" data-variants="/blog/assets/corkboard/usecases.json" aria-label="Use case: Munder Difflin" data-nosnippet data-placement="inline" data-event="blog_ad_shown">
+          <aside class="usecase" id="usecase" data-feature="schedules" data-variants="/blog/assets/corkboard/usecases.json" aria-label="Use case: Minions" data-nosnippet data-placement="inline" data-event="blog_ad_shown">
   <span class="tape c t-ink"></span>
   <div class="uc-text">
     <p class="uc-k"><span class="chip c-guides">Use case</span><span id="ucKey">Schedules</span></p>
@@ -346,7 +346,7 @@ recipient, one source of truth, no parallel inbox to babysit.</p>
           <p class="sec-n" aria-hidden="true" data-nosnippet><i>05</i><span class="who"><span class="pf" style="--hc:#ECE7F8"><img class="px" src="/blog/assets/corkboard/cast/jim.png" width="36" height="56" alt="" loading="lazy" decoding="async"></span>Jim</span></p>
           <h2 id="approve-from-anywhere" tabindex="-1">Approve from anywhere <a class="anchor" href="#approve-from-anywhere" aria-hidden="true">#</a></h2>
 <p>A nice property falls out of doing it this way: because approval rides on the native session prompt,
-<strong>you can approve from wherever you can reach the session.</strong> Munder Difflin’s <code>/remote-control</code> lets the
+<strong>you can approve from wherever you can reach the session.</strong> Minions’s <code>/remote-control</code> lets the
 human approve a blocking action from their phone — the agent waits, you tap yes on the train, it
 continues. A queue would have forced you to build remote approval as yet another feature; native HITL
 gets it almost for free, because you’re just answering the prompt the agent is already blocked on.</p>
@@ -378,14 +378,14 @@ blocks — the native permission prompt — and route genuine “I need a person
 the orchestrator. You get approvals that can’t drift, that work remotely, and that don’t carry their own
 bugs. The best approval queue is the one you didn’t build.</p>
 <p>Want to see native, no-queue approvals — and a hive that routes its own escalations to an orchestrator
-you talk to? You can <a href="/#install">download Munder Difflin</a> free; it’s open source.</p>
+you talk to? You can <a href="/#install">download Minions</a> free; it’s open source.</p>
 
         </section>
         <section class="sec faq" aria-labelledby="faq">
           <p class="sec-n" aria-hidden="true" data-nosnippet><i>08</i><span>FAQ</span><span class="mid">&middot;</span><span class="who"><span class="pf" style="--hc:#FFF3D2"><img class="px" src="/blog/assets/corkboard/cast/michael.png" width="36" height="56" alt="" loading="lazy" decoding="async"></span>Michael</span></p>
           <h2 id="faq">FAQ</h2>
           <details open><summary>How do you put a human in the loop on AI agent actions?<span class="pm" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span></summary><p>Approve where the work already happens. Modern coding agents (Claude Code among them) already pause and ask permission before risky actions, right in their own session. The reliable pattern is to lean on that native prompt rather than building a separate approval queue — and to route any explicit &#39;I need a human&#39; decision to a single person or their proxy, so there&#39;s one place an answer comes from.</p></details>
-          <details><summary>Why not build a dedicated approval queue for agents?<span class="pm" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span></summary><p>Because it duplicates state. A custom queue becomes a second source of truth that can drift from the agent&#39;s actual state and adds its own failure modes — Munder Difflin&#39;s old in-app queue could even re-queue an item when you approved it. Removing the queue in favor of native permission prompts deleted the bug along with the abstraction.</p></details>
+          <details><summary>Why not build a dedicated approval queue for agents?<span class="pm" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span></summary><p>Because it duplicates state. A custom queue becomes a second source of truth that can drift from the agent&#39;s actual state and adds its own failure modes — Minions&#39;s old in-app queue could even re-queue an item when you approved it. Removing the queue in favor of native permission prompts deleted the bug along with the abstraction.</p></details>
           <details><summary>Can you approve an AI agent&#39;s action remotely?<span class="pm" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 2v10M2 7h10"/></svg></span></summary><p>Yes. Because approval rides on the native permission prompt in the agent&#39;s session, it can be approved wherever you can reach that session — including from your phone via /remote-control. A blocking action waits for your yes; you don&#39;t have to be at your desk to give it.</p></details>
         </section>
 
@@ -416,8 +416,8 @@ you talk to? You can <a href="/#install">download Munder Difflin</a> free; it’
   <div class="thumb" aria-hidden="true"><img src="/blog/assets/media/munder-difflin-automations/hero.png" width="1600" height="900" alt="" loading="lazy" decoding="async"></div>
   <div class="body">
     <p class="meta"><span class="chip c-guides">Guides</span><time datetime="2026-12-03">3 Dec 2026</time></p>
-    <h3><a href="/blog/munder-difflin-automations/">Munder Difflin Automations: Run Your Agents on a Schedule</a></h3>
-    <p>Munder Difflin automations send work to your agents on a schedule, on Pro. Set one up, pick who gets it, and see where each run lands.</p>
+    <h3><a href="/blog/munder-difflin-automations/">Minions Automations: Run Your Agents on a Schedule</a></h3>
+    <p>Minions automations send work to your agents on a schedule, on Pro. Set one up, pick who gets it, and see where each run lands.</p>
   </div>
 </div>
 
@@ -431,13 +431,13 @@ you talk to? You can <a href="/#install">download Munder Difflin</a> free; it’
   <div class="foot-cast" aria-hidden="true"><img class="px" src="/blog/assets/corkboard/cast/jim-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/pam-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/dwight-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/angela-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/kevin-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/oscar-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/stanley-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/phyllis-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"><img class="px" src="/blog/assets/corkboard/cast/toby-walk-0.png" width="36" height="64" alt="" loading="lazy" decoding="async"></div>
   <div class="foot-in">
     <div>
-      <a class="brand" href="https://munderdiffl.in/"><img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt="" loading="lazy">Munder Difflin</a>
+      <a class="brand" href="https://munderdiffl.in/"><img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt="" loading="lazy">Minions</a>
       <p>Guides, comparisons and pricing for AI agents and coding tools such as Claude Code, Codex and Cursor, each checked and dated.</p>
     </div>
     <div><h2>Blog</h2><ul><li><a href="/blog/">Latest</a></li><li><a href="/blog/topics/">Topics</a></li><li><a href="/blog/about/">About</a></li><li><a href="https://munderdiffl.in/blog/feed.xml">RSS</a></li></ul></div>
-    <div><h2>Munder Difflin</h2><ul><li><a href="https://munderdiffl.in/">munderdiffl.in</a></li><li><a href="https://harnessmd.com/download" data-dl data-event="download_clicked" data-placement="footer">Download</a></li><li><a href="https://github.com/chaitanyagiri/munder-difflin">GitHub</a></li></ul></div>
+    <div><h2>Minions</h2><ul><li><a href="https://munderdiffl.in/">munderdiffl.in</a></li><li><a href="https://harnessmd.com/download" data-dl data-event="download_clicked" data-placement="footer">Download</a></li><li><a href="https://github.com/chaitanyagiri/munder-difflin">GitHub</a></li></ul></div>
   </div>
-  <p class="foot-meta">&copy; 2026 Munder Difflin</p>
+  <p class="foot-meta">&copy; 2026 Minions</p>
 </footer>
 
 <script>
@@ -470,18 +470,18 @@ you talk to? You can <a href="/#install">download Munder Difflin</a> free; it’
 
 <script defer src="/blog/assets/corkboard/blog.js"></script>
 <!-- the pop up: end of body, outside the article; minimise only -->
-<aside class="mdad" id="mdad" aria-label="Munder Difflin" data-nosnippet data-state="hidden">
+<aside class="mdad" id="mdad" aria-label="Minions" data-nosnippet data-state="hidden">
   <div class="ad-card" id="adCard" data-event="blog_ad_shown" data-placement="popup" tabindex="-1">
     <span class="tape c t-pink"></span>
     <button class="ad-grab" type="button" aria-label="Minimise" data-event="blog_ad_minimised" data-placement="popup"><span></span></button>
     <div class="ad-scroll">
       <div class="ad-top">
-        <img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt=""><b>Munder Difflin</b>
+        <img class="logo" src="https://munderdiffl.in/logo.png" width="30" height="30" alt=""><b>Minions</b>
         <button class="ad-x" type="button" id="adMin" aria-label="Minimise" data-event="blog_ad_minimised" data-placement="popup"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></button>
       </div>
       <div class="ad-body">
         <p class="ad-h">Coolest app to use agents</p>
-        <p class="ad-line">Munder Difflin is <a href="https://harnessmd.com/download" data-event="download_clicked" data-placement="popup">free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer</a>.</p>
+        <p class="ad-line">Minions is <a href="https://harnessmd.com/download" data-event="download_clicked" data-placement="popup">free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer</a>.</p>
         <div class="ad-pts" role="tablist" aria-label="What you get" aria-orientation="horizontal">
           <button class="pt" type="button" role="tab" id="adPt0" aria-selected="true" aria-controls="adPanel" data-i="0" data-id="remote" data-kind="px" data-end="21.98" data-sec="remote" data-event="blog_ad_feature" data-placement="popup"><span class="nm">Remote office</span><span class="plan" data-plan="Pro">Pro</span><i></i></button>
           <button class="pt" type="button" role="tab" id="adPt1" aria-selected="false" aria-controls="adPanel" tabindex="-1" data-i="1" data-id="phoneline" data-kind="px" data-end="12.48" data-sec="hooks" data-event="blog_ad_feature" data-placement="popup"><span class="nm">Webhooks</span><span class="plan" data-plan="Pro">Pro</span><i></i></button>
@@ -490,7 +490,7 @@ you talk to? You can <a href="/#install">download Munder Difflin</a> free; it’
           <button class="pt" type="button" role="tab" id="adPt4" aria-selected="false" aria-controls="adPanel" tabindex="-1" data-i="4" data-id="sims" data-kind="video" data-end="19.17" data-sec="themes" data-event="blog_ad_feature" data-placement="popup"><span class="nm">Simulations</span><span class="plan" data-plan="Free">Free</span><i></i></button>
         </div>
         <div class="ad-panel" id="adPanel" role="tabpanel" aria-labelledby="adPt0">
-          <div class="ad-stage" id="adStage"><img class="pp on" data-src="/art/posters/remote.webp" width="2080" height="1300" alt="You leave your laptop working, ask Claude on your phone what you were working on, and hand the next task back to your office." decoding="async"><img class="pp" data-src="/art/posters/phoneline.webp" width="2080" height="1300" alt="Your office&#39;s phone line rings with Zapier, GitHub, your own code, Linear and Telegram, day and night, and an agent goes to work on your laptop while you watch TV." decoding="async"><img class="pp" data-src="/art/posters/cloud.webp" width="2080" height="1300" alt="Agents step out of your laptop and ride a glass lift up to Cloud Munder Difflin. Your battery dies and you close the lid, but the cloud office keeps working and replies on your phone." decoding="async"><img class="pp" data-src="/art/posters/teams.webp" width="2200" height="1000" alt="Three laptops on a desk, Your Munder Difflin, Sam’s and Alex’s, pass messages while you, Sam and Alex relax on a beach." decoding="async"><img class="pp" data-src="/media/sim-switch-poster.webp" width="1600" height="1000" alt="Recorded in the app: the Simulation menu switches the same team between Munder Difflin, the Off-white House, One Fragment, Star Hike, Hurry Porter and South of Market, then to the dark theme." decoding="async"><iframe class="pf" title="" tabindex="-1" aria-hidden="true"></iframe>
+          <div class="ad-stage" id="adStage"><img class="pp on" data-src="/art/posters/remote.webp" width="2080" height="1300" alt="You leave your laptop working, ask Claude on your phone what you were working on, and hand the next task back to your office." decoding="async"><img class="pp" data-src="/art/posters/phoneline.webp" width="2080" height="1300" alt="Your office&#39;s phone line rings with Zapier, GitHub, your own code, Linear and Telegram, day and night, and an agent goes to work on your laptop while you watch TV." decoding="async"><img class="pp" data-src="/art/posters/cloud.webp" width="2080" height="1300" alt="Agents step out of your laptop and ride a glass lift up to Cloud Minions. Your battery dies and you close the lid, but the cloud office keeps working and replies on your phone." decoding="async"><img class="pp" data-src="/art/posters/teams.webp" width="2200" height="1000" alt="Three laptops on a desk, Your Minions, Sam’s and Alex’s, pass messages while you, Sam and Alex relax on a beach." decoding="async"><img class="pp" data-src="/media/sim-switch-poster.webp" width="1600" height="1000" alt="Recorded in the app: the Simulation menu switches the same team between Minions, the Off-white House, One Fragment, Star Hike, Hurry Porter and South of Market, then to the dark theme." decoding="async"><iframe class="pf" title="" tabindex="-1" aria-hidden="true"></iframe>
             <video class="pv" muted playsinline preload="none" width="1600" height="1000" tabindex="-1" aria-hidden="true"></video>
           </div>
           <div class="ad-feats">
@@ -517,7 +517,7 @@ you talk to? You can <a href="/#install">download Munder Difflin</a> free; it’
           <div class="ad-feat" hidden>
             <p class="ad-ft"><span class="plan" data-plan="Free">Free</span><b>Build custom simulations for your agents.</b></p>
             <p class="ad-fl">Pick a world for your team, or say what you want and an agent builds it.</p>
-            <ul class="ad-fp"><li><b>Pick a world</b>Munder Difflin, Star Hike, One Fragment, Hurry Porter, South of Market and more.</li><li><b>Create your own</b>Say what you want and an agent builds it on a copy. Nothing changes until you save.</li><li><b>Edit or import</b>Every simulation has an Edit button, and you can bring in one that someone else made.</li><li><b>No tokens to run</b>Simulations do not use tokens. Once designed, they play on their own.</li></ul>
+            <ul class="ad-fp"><li><b>Pick a world</b>Minions, Star Hike, One Fragment, Hurry Porter, South of Market and more.</li><li><b>Create your own</b>Say what you want and an agent builds it on a copy. Nothing changes until you save.</li><li><b>Edit or import</b>Every simulation has an Edit button, and you can bring in one that someone else made.</li><li><b>No tokens to run</b>Simulations do not use tokens. Once designed, they play on their own.</li></ul>
           </div>
           </div>
         </div>

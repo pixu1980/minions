@@ -180,7 +180,7 @@
       const pc = el("g", {}, svg);
       el("rect", { x: 623, y: 70, width: 200, height: 56, rx: 14, fill: SOFT, stroke: INK, "stroke-width": 2.5 }, pc);
       txt(pc, 723, 105, "Paperclip", { "text-anchor": "middle", "font-family": MONO, "font-size": 22, "font-weight": 700, fill: MUTE });
-      const tiles = [["AionUi", SKY], ["Munder Difflin", YEL], ["LobeHub", MINT], ["Orchestrator.inc", LIL], ["Omnigent", BLUE], ["Herdr", SKY]].map(([s, col], i) => {
+      const tiles = [["AionUi", SKY], ["Minions", YEL], ["LobeHub", MINT], ["Orchestrator.inc", LIL], ["Omnigent", BLUE], ["Herdr", SKY]].map(([s, col], i) => {
         const g = el("g", {}, svg), cx = i % 2 ? 826 : 620, y = 168 + Math.floor(i / 2) * 84;
         el("rect", { x: cx - 95, y, width: 190, height: 60, rx: 14, fill: col, stroke: INK, "stroke-width": 2.5 }, g);
         txt(g, cx, y + 37, s, { "text-anchor": "middle", "font-family": MONO, "font-size": 17, "font-weight": 700 });

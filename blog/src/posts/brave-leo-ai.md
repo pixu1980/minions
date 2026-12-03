@@ -21,7 +21,7 @@ faq:
 
 [Brave Leo](https://brave.com/leo/) is the AI helper in the Brave browser: open it beside a web page and ask about that page. Brave's Leo page says "Brave Leo is free to use" and "No account or signup is required to access the free Brave Leo experience." Brave's [privacy policy](https://brave.com/privacy/browser/) says the page is shared with Leo's server. Checked 2 Dec 2026.
 
-This guide is on the blog of [Munder Difflin](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
+This guide is on the blog of [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
 
 Checked on 2 Dec 2026 against Brave's [Leo page](https://brave.com/leo/), its [browser privacy policy](https://brave.com/privacy/browser/) and the text in Brave's source code ([Leo](https://raw.githubusercontent.com/brave/brave-core/master/components/resources/ai_chat_ui_strings.grdp) and [Settings](https://raw.githubusercontent.com/brave/brave-core/master/app/brave_settings_strings.grdp)). Names in quotes are theirs. Some labels come from Brave's development text, so check them against your own browser.
 

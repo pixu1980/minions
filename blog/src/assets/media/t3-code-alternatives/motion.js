@@ -174,7 +174,7 @@
       txt(svg, 64, 424, "Checked 3 Nov 2026", { "font-size": 20, "font-weight": 500, fill: MUTE });
       el("rect", { x: 600, y: 52, width: 296, height: 56, rx: 14, fill: SOFT, stroke: INK, "stroke-width": 2.5, "stroke-dasharray": "6 6" }, svg);
       txt(svg, 748, 88, "T3 Code", { "text-anchor": "middle", "font-family": MONO, "font-size": 22, "font-weight": 700, fill: MUTE });
-      const NAMES = ["Claude Code desktop", "Munder Difflin", "Codex app", "Orca", "Conductor", "OpenCode desktop"];
+      const NAMES = ["Claude Code desktop", "Minions", "Codex app", "Orca", "Conductor", "OpenCode desktop"];
       const COLS = [YEL, BLUE, LIL, SKY, MINT, YEL];
       const tiles = NAMES.map((s, i) => {
         const g = el("g", {}, svg);

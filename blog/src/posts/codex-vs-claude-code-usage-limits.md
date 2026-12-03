@@ -25,7 +25,7 @@ faq:
 
 On paper you can count only the Codex limits: OpenAI publishes estimated messages per five hours for ChatGPT Plus, while Anthropic publishes multipliers for Claude Code and no counts. Checked 10 Oct 2026.
 
-This page is one of our [Comparisons](/blog/topics/comparisons/). If you use both tools, [Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It runs both as engines. Setup is in [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+This page is one of our [Comparisons](/blog/topics/comparisons/). If you use both tools, [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It runs both as engines. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## Codex vs Claude Code usage limits at a glance (checked 10 Oct 2026)
 

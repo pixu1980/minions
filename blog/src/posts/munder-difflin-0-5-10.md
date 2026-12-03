@@ -1,18 +1,18 @@
 ---
-title: "Munder Difflin 0.5.10: Sleeping Agents and a Drag to the Cloud Office"
+title: "Minions 0.5.10: Sleeping Agents and a Drag to the Cloud Office"
 description: "In 0.5.10 only the orchestrator starts with the app and other agents wake when a message arrives. You can also drag an agent to your Cloud Office and back."
 date: 2026-11-17
 category: story
 categoryLabel: Story
 type: Non-technical
-primaryKeyword: "munder difflin 0.5.10"
-secondaryKeywords: ["munder difflin release notes", "munder difflin sleeping agents", "munder difflin cloud office", "ai agents sleep when idle", "move an agent to the cloud", "munder difflin download"]
+primaryKeyword: "minions 0.5.10"
+secondaryKeywords: ["minions release notes", "minions sleeping agents", "minions cloud office", "ai agents sleep when idle", "move an agent to the cloud", "minions download"]
 tags: ["Story", "Release", "Cloud Office"]
 author:
   name: Chaitanya Giri
   initials: CG
 faq:
-  - q: "What is new in Munder Difflin 0.5.10?"
+  - q: "What is new in Minions 0.5.10?"
     a: "Sleeping agents: only the orchestrator starts with the app, and every other agent wakes when a message arrives and sleeps after 60 minutes of inactivity, a time you can change in Settings, General. You can also drag an agent onto your Cloud Office and back. The rest is fixes for engines, the agent browser, webhooks, Windows and the app around them."
   - q: "How do I wake a sleeping agent?"
     a: "Send it a message, or wake it yourself: the Wake button on its screen, Wake in its right click menu, or a click on its Sleeping label."
@@ -20,19 +20,19 @@ faq:
     a: "Yes. The default is 60 minutes of inactivity, and you can change it in Settings, General."
   - q: "How do I move an agent to the Cloud Office?"
     a: "Drag it onto your Cloud Office from its row or from the dots handle under its avatar. Drag its Cloud copy back to your Main Office the same way. The move sheet says what it is checking while it checks, and says why when Move stays grey."
-  - q: "Is Munder Difflin free?"
+  - q: "Is Minions free?"
     a: "The desktop app is free and open source. Download it from harnessmd.com/download."
 ---
 
-<div class="callout tldr"><span class="ic">TL;DR</span><p><strong>Munder Difflin 0.5.10</strong> lets agents
+<div class="callout tldr"><span class="ic">TL;DR</span><p><strong>Minions 0.5.10</strong> lets agents
 sleep. Only the <strong>orchestrator</strong> starts with the app. Every other agent wakes when a message
 arrives and sleeps again after <strong>60 minutes</strong> of inactivity, a time you can change. You can also
 <strong>drag an agent onto your Cloud Office</strong> to run it there, and drag it back. The rest is fixes,
 listed at the end.</p></div>
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The agents message, route and remember on their own, led by an orchestrator you talk to, on your computer or in a Cloud Office.
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The agents message, route and remember on their own, led by an orchestrator you talk to, on your computer or in a Cloud Office.
 
-Munder Difflin 0.5.10 changes how the office starts. Agents from earlier versions stay asleep when the app
+Minions 0.5.10 changes how the office starts. Agents from earlier versions stay asleep when the app
 starts, instead of all starting at once. Each one wakes when a message arrives for it or you wake it. Everything below comes from the 0.5.10 release notes, read 17 Nov 2026.
 
 ## When do agents sleep and wake?
@@ -112,11 +112,11 @@ The rest of 0.5.10 is fixes, grouped here by where you would notice them: the en
 ## Get 0.5.10
 
 Download it from [harnessmd.com/download](https://harnessmd.com/download). If this is your first look,
-[your first hour with Munder Difflin](/blog/your-first-hour-with-munder-difflin/) is the fastest way in,
+[your first hour with Minions](/blog/your-first-hour-with-munder-difflin/) is the fastest way in,
 [why we built it](/blog/why-we-built-munder-difflin/) explains the idea behind the office, and the
 [0.5.3 post](/blog/munder-difflin-0-5-3/) covers an earlier release.
 
-A star on [Munder Difflin](https://github.com/HarnessMD/munder-difflin) and on the
+A star on [Minions](https://github.com/HarnessMD/munder-difflin) and on the
 [capabilities list](https://github.com/HarnessMD/awesome-agent-capabilities) helps us reach more people.
 
 <link rel="stylesheet" href="/blog/assets/media/munder-difflin-0-5-10/motion.css"><script defer src="/blog/assets/media/munder-difflin-0-5-10/motion.js"></script>

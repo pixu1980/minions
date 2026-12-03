@@ -19,12 +19,12 @@ faq:
   - q: "Which models does OpenWork support?"
     a: "Its home page, read 14 Nov 2026, says \"Any model OpenCode supports\" from OpenAI, Anthropic, Google and local models, across 50+ providers, on your own API keys. The cloud plans also offer a managed provider."
   - q: "What is the closest OpenWork alternative?"
-    a: "Our view: Eigent, a free, Apache 2.0 Cowork desktop app where a team of agents works on your tasks, locally if you like, with the model you choose. Munder Difflin is the pick for a team of AI agents for all kinds of knowledge work, on your computer or in the Cloud Office."
+    a: "Our view: Eigent, a free, Apache 2.0 Cowork desktop app where a team of agents works on your tasks, locally if you like, with the model you choose. Minions is the pick for a team of AI agents for all kinds of knowledge work, on your computer or in the Cloud Office."
 ---
 
 Our view: Eigent is the closest OpenWork alternative, because it is also a free, open source Cowork style desktop app where agents work on your own files with the model you choose. OpenWork itself stays a strong pick for teams that want to share skills and MCP servers. Checked 14 Nov 2026.
 
-We make [Munder Difflin](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More lists sit in the [Comparisons hub](/blog/topics/comparisons/) and our pillar, [OmniAgent alternatives](/blog/omniagent-alternatives/).
+We make [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More lists sit in the [Comparisons hub](/blog/topics/comparisons/) and our pillar, [OmniAgent alternatives](/blog/omniagent-alternatives/).
 
 ## What is OpenWork?
 
@@ -53,7 +53,7 @@ Five tools, as of 14 Nov 2026, each updated in the last 30 days. Three call them
 | Tool | What it is | How it runs | Open source, licence | Price, 14 Nov 2026 |
 | --- | --- | --- | --- | --- |
 | Eigent | Cowork desktop with a team of agents | Desktop app; local or cloud | Yes, Apache 2.0 | Free on your own keys; Plus $19.99 a month. |
-| Munder Difflin | A team of AI agents for knowledge work | Desktop app; Cloud Office | Yes, MIT | Desktop app free and open source. |
+| Minions | A team of AI agents for knowledge work | Desktop app; Cloud Office | Yes, MIT | Desktop app free and open source. |
 | AionUi | Cowork app over many agent CLIs | Desktop app for macOS, Windows, Linux | Yes, Apache 2.0 | Free; you pay your model provider. |
 | Claude Cowork | Anthropic's agent for office work | Anthropic's servers, through Claude apps | No; part of Claude | Pro $20 billed monthly (14 Nov 2026). |
 | goose | A general purpose agent | Desktop app, CLI and API | Yes, Apache 2.0 | Free; you bring a provider. |
@@ -62,9 +62,9 @@ Five tools, as of 14 Nov 2026, each updated in the last 30 days. Three call them
 
 Eigent is a free, open source Cowork desktop app with a team of agents. Its [README](https://github.com/eigent-ai/eigent), read 14 Nov 2026, calls it "The Open Source Cowork Desktop" with a "Multi-Agent Workforce", and marks local deployment "Recommended", with "no cloud account required". It is Apache 2.0, and [v1.0.7](https://github.com/eigent-ai/eigent/releases/tag/v1.0.7) came out on 30 Oct 2026. Its [pricing page](https://www.eigent.ai/pricing), read 14 Nov 2026, lists "BYOK and local models to use Eigent for free", and Plus at $19.99 a month. We think it suits people who want several agents on each task.
 
-## 2. Munder Difflin: a team of agents for all kinds of work
+## 2. Minions: a team of agents for all kinds of work
 
-Munder Difflin runs a team of AI agents on your computer, or in the Cloud Office. Its [README](https://github.com/HarnessMD/munder-difflin), read 14 Nov 2026, says "Agents that message, route, and remember, coordinated by your clone (Michael)". Agents take work from Slack or webhooks and use MCP servers, skills and plugins. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. A mobile app is coming soon. We think it suits research, writing, ops and code in one team. Setup: [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+Minions runs a team of AI agents on your computer, or in the Cloud Office. Its [README](https://github.com/HarnessMD/munder-difflin), read 14 Nov 2026, says "Agents that message, route, and remember, coordinated by your clone (Michael)". Agents take work from Slack or webhooks and use MCP servers, skills and plugins. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. A mobile app is coming soon. We think it suits research, writing, ops and code in one team. Setup: [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. AionUi: one app over many agent CLIs
 
@@ -85,12 +85,12 @@ goose is a free, open source agent with a desktop app, CLI and API. Its [README]
 Pick by how many agents you want and where they run. Our view:
 
 - Eigent for OpenWork's model with a team of agents, run locally.
-- Munder Difflin for a team of AI agents for all kinds of knowledge work, on your computer or in the Cloud Office.
+- Minions for a team of AI agents for all kinds of knowledge work, on your computer or in the Cloud Office.
 - AionUi for one app over the agent CLIs you run.
 - Claude Cowork if you pay for Claude and want Anthropic to run it.
 - goose for one agent with the model you choose.
 - OpenWork itself for shared skills and MCP servers, free for up to 5 users.
 
-<figure class="mg" data-scene="penholder"><img src="/blog/assets/media/openwork-alternatives/penholder.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a blue pen holder under a sign that reads Pick your tool holds six pencils with tags that read Files and any model: Eigent, Team of agents: Munder Difflin, Many CLIs: AionUi, One vendor: Claude Cowork, One local agent: goose, Shared skills: OpenWork. The pencils rise one at a time and settle back. Tapping a pencil lifts it and shows its tag larger."><figcaption>Five OpenWork alternatives and OpenWork itself, from pages read 14 Nov 2026.</figcaption></figure>
+<figure class="mg" data-scene="penholder"><img src="/blog/assets/media/openwork-alternatives/penholder.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a blue pen holder under a sign that reads Pick your tool holds six pencils with tags that read Files and any model: Eigent, Team of agents: Minions, Many CLIs: AionUi, One vendor: Claude Cowork, One local agent: goose, Shared skills: OpenWork. The pencils rise one at a time and settle back. Tapping a pencil lifts it and shows its tag larger."><figcaption>Five OpenWork alternatives and OpenWork itself, from pages read 14 Nov 2026.</figcaption></figure>
 
 <link rel="stylesheet" href="/blog/assets/media/openwork-alternatives/motion.css"><script defer src="/blog/assets/media/openwork-alternatives/motion.js"></script>

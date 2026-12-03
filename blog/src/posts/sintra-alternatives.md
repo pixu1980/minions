@@ -15,16 +15,16 @@ faq:
   - q: "How much does Sintra cost?"
     a: "On 14 Nov 2026 its pricing page showed one plan at $15.60 a month for 12 months, $23.60 a month for 3 months, or $48.50 for one month, each paid up front with 250 credits a month. The page shows these as sale prices against $52, $59 and $97. There is a 14 day money back guarantee but no free trial."
   - q: "Can you bring your own AI model to Sintra?"
-    a: "None of the Sintra pages we read on 14 Nov 2026 offer the 12 helpers a model choice or a way to add your own API key. Its pricing page argues its trained helpers beat \"a standard chat model like ChatGPT, Claude, or Gemini\". Lindy's Team plan lists \"Choose your model for each task\", and harnessmd.com, read 14 Nov 2026, says of Munder Difflin: \"Use subscriptions you already pay for to run agents in your personal simulation.\""
+    a: "None of the Sintra pages we read on 14 Nov 2026 offer the 12 helpers a model choice or a way to add your own API key. Its pricing page argues its trained helpers beat \"a standard chat model like ChatGPT, Claude, or Gemini\". Lindy's Team plan lists \"Choose your model for each task\", and harnessmd.com, read 14 Nov 2026, says of Minions: \"Use subscriptions you already pay for to run agents in your personal simulation.\""
   - q: "What is the closest alternative to Sintra?"
-    a: "Our view: Marblism, because it also sells a cast of named AI employees to small businesses on one plan, seven of them, from Eva for the inbox to Rachel on the phone. Its pricing page showed $24 a month billed yearly and $44 monthly on 14 Nov 2026. Munder Difflin is the pick if you want a free, open source team of agents instead."
+    a: "Our view: Marblism, because it also sells a cast of named AI employees to small businesses on one plan, seven of them, from Eva for the inbox to Rachel on the phone. Its pricing page showed $24 a month billed yearly and $44 monthly on 14 Nov 2026. Minions is the pick if you want a free, open source team of agents instead."
   - q: "Is there a free Sintra alternative?"
-    a: "Yes. Lindy starts you with $50 in free credits that last 7 days, per its pricing page read 14 Nov 2026. Munder Difflin is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Sintra itself offers a 14 day refund window, not a free trial."
+    a: "Yes. Lindy starts you with $50 in free credits that last 7 days, per its pricing page read 14 Nov 2026. Minions is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Sintra itself offers a 14 day refund window, not a free trial."
 ---
 
 Our view: Marblism is the closest Sintra alternative, because it also sells a cast of named AI employees to small business owners on one plan. Sintra gives you 12 helpers on the web and in mobile apps, paid up front for one, three or 12 months. Checked 14 Nov 2026.
 
-We make [Munder Difflin](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Our own agents are in [AI agent use cases from our office](/blog/ai-agent-use-cases-our-office/); more lists are in the [Comparisons hub](/blog/topics/comparisons/).
+We make [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Our own agents are in [AI agent use cases from our office](/blog/ai-agent-use-cases-our-office/); more lists are in the [Comparisons hub](/blog/topics/comparisons/).
 
 ## What is Sintra?
 
@@ -61,7 +61,7 @@ Five tools, as of 14 Nov 2026. Each posted an update in the 30 days before.
 | Tool | What it is | How it runs | Open source | Price, 14 Nov 2026 |
 | --- | --- | --- | --- | --- |
 | Marblism | 7 named AI employees | Web and mobile apps | Not stated | $24 a month yearly; $44 monthly (14 Nov 2026). |
-| Munder Difflin | A team of AI agents for knowledge work, coding included | Desktop app; Cloud Office | Yes, MIT | Desktop app free and open source. |
+| Minions | A team of AI agents for knowledge work, coding included | Desktop app; Cloud Office | Yes, MIT | Desktop app free and open source. |
 | Lindy | One AI employee across your tools | Slack, email, text, phone | Not stated | Team from $29.99 or $49.99 per user a month (14 Nov 2026). |
 | Claude Cowork | Claude doing longer tasks | Desktop, web, mobile | Not stated | Claude Pro $20 billed monthly (14 Nov 2026). |
 | Relevance AI | Agent teams for large companies | Web platform | Not stated | Enterprise only, no listed price. |
@@ -70,9 +70,9 @@ Five tools, as of 14 Nov 2026. Each posted an update in the 30 days before.
 
 Marblism sells seven named AI employees on one plan. Its [pricing page](https://www.marblism.com/pricing), read 14 Nov 2026, says "Plans start at $24/month on the yearly option", and every plan includes all 7 employees and 50 hours of work. On 4 Nov 2026 it [launched Rooms](https://www.marblism.com/news), where several employees and your teammates "work on the same project together." Its own index ranks Marblism first and Sintra third, as self reviews do. We think it suits owners who want a phone receptionist; see [Marblism alternatives](/blog/marblism-alternatives/).
 
-## 2. Munder Difflin: a team of agents on your computer or in the cloud
+## 2. Minions: a team of agents on your computer or in the cloud
 
-Munder Difflin runs a team of AI agents for research, writing, ops and code. [harnessmd.com](https://harnessmd.com), read 14 Nov 2026, says "Use subscriptions you already pay for to run agents in your personal simulation." Its [README](https://github.com/HarnessMD/munder-difflin) that day says "each agent gets long-term memory, a mailbox, and a desk on a 2D office floor". Work comes in from Slack or a webhook, and agents gain tools through MCP servers, skills and plugins. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off; a mobile app is coming soon. Setup is in [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+Minions runs a team of AI agents for research, writing, ops and code. [harnessmd.com](https://harnessmd.com), read 14 Nov 2026, says "Use subscriptions you already pay for to run agents in your personal simulation." Its [README](https://github.com/HarnessMD/munder-difflin) that day says "each agent gets long-term memory, a mailbox, and a desk on a 2D office floor". Work comes in from Slack or a webhook, and agents gain tools through MCP servers, skills and plugins. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off; a mobile app is coming soon. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Lindy: one assistant with a model per task
 
@@ -91,12 +91,12 @@ Relevance AI builds agent teams for larger companies, the case Sintra rules out.
 Match the tool to how your business works. Our view:
 
 - Marblism for a named cast with a phone receptionist.
-- Munder Difflin for a team of AI agents for research, writing, ops and code, on your computer or in the Cloud Office.
+- Minions for a team of AI agents for research, writing, ops and code, on your computer or in the Cloud Office.
 - Lindy for one assistant across Slack, email and calls, with a model per task.
 - Claude Cowork if you already pay for Claude.
 - Relevance AI for an enterprise rollout with model controls.
 - Stay on Sintra for 12 helpers on one prepaid plan.
 
-<figure class="mg" data-scene="sandwichboard"><img src="/blog/assets/media/sintra-alternatives/sandwichboard.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a lilac sandwich board titled Pick your helper shows one line at a time in ink: Named cast: Marblism, Team of agents: Munder Difflin, Slack and calls: Lindy, Claude plan: Claude Cowork, Enterprise: Relevance AI, Stay on: Sintra. A small blue arrow slides down beside each line as it appears. Tapping the board flips it to the first line again."><figcaption>Five Sintra alternatives, from pages read 14 Nov 2026.</figcaption></figure>
+<figure class="mg" data-scene="sandwichboard"><img src="/blog/assets/media/sintra-alternatives/sandwichboard.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a lilac sandwich board titled Pick your helper shows one line at a time in ink: Named cast: Marblism, Team of agents: Minions, Slack and calls: Lindy, Claude plan: Claude Cowork, Enterprise: Relevance AI, Stay on: Sintra. A small blue arrow slides down beside each line as it appears. Tapping the board flips it to the first line again."><figcaption>Five Sintra alternatives, from pages read 14 Nov 2026.</figcaption></figure>
 
 <link rel="stylesheet" href="/blog/assets/media/sintra-alternatives/motion.css"><script defer src="/blog/assets/media/sintra-alternatives/motion.js"></script>

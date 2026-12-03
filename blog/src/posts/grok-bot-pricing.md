@@ -24,7 +24,7 @@ faq:
   - q: "Does Grok Bot use up my Cursor or SuperGrok usage?"
     a: "On Premium, Super and Ultra, yes: on 16 Nov 2026 x.ai's FAQ says \"Grok Bot draws from the same weekly usage pool as Cursor and the Grok apps\". On 26 Aug 2026 SpaceXSI had said it \"comes with its own usage, separate from your Grok and Cursor plans\"."
   - q: "Is there a free alternative to Grok Bot?"
-    a: "For work agents, Munder Difflin is free and open source. It runs a team of agents on your own computer with engines you already pay for, or with a free local model. OpenClaw and Hermes Agent are free, open source personal assistants."
+    a: "For work agents, Minions is free and open source. It runs a team of agents on your own computer with engines you already pay for, or with a free local model. OpenClaw and Hermes Agent are free, open source personal assistants."
 thumb: "/blog/assets/media/grok-bot-pricing/hero.png"
 ---
 
@@ -34,7 +34,7 @@ Grok Bot costs $30, $100 or $200 a month on the Premium, Super and Ultra plans t
 
 Grok Bot is SpaceXSI's team of always on AI agents, called Bots. They sign into your apps, do the work on a cloud computer and keep going with your laptop shut. Bloomberg reported [418,000 weekly users](https://www.bloomberg.com/news/articles/2026-09-22/spacexai-s-grok-bot-agent-tops-400-000-users-after-first-month) a month after launch. This page listed SuperGrok and Cursor plans in September; the Grok Bot page now names neither.
 
-If what you want is agents for your work, there is also a free route. [Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It uses the AI engines you already have. More on it at the end.
+If what you want is agents for your work, there is also a free route. [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It uses the AI engines you already have. More on it at the end.
 
 <figure class="mg" data-scene="till"><img src="/blog/assets/media/grok-bot-pricing/till.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a yellow till prints a receipt headed Grok Bot plans, 16 Nov 2026. Three lines print one at a time: Premium $30 / month, Super $100 / month, Ultra $200 / month, then a last line: Teams and Enterprise: included. A mint tick appears beside each line. Tapping the till prints the receipt again."><figcaption>Grok Bot plan prices on x.ai's Grok Bot page, 16 Nov 2026.</figcaption></figure>
 
@@ -86,11 +86,11 @@ Start with [Premium at $30 a month](https://x.ai/bot) (16 Nov 2026) unless you n
 
 If your Bots would do research, writing, ops or code, compare running the agents yourself.
 
-Munder Difflin's agents run on engines such as Claude Code, Codex and Gemini CLI, take work in from Slack and webhooks, and use MCP servers, skills and plugins.
+Minions' agents run on engines such as Claude Code, Codex and Gemini CLI, take work in from Slack and webhooks, and use MCP servers, skills and plugins.
 
 If you already pay for a Claude or ChatGPT plan, the agents run on that. To spend nothing on tokens, [run it on open models](/blog/run-munder-difflin-on-open-models/).
 
-The honest trade: Munder Difflin will not do errands like booking travel. Its agents run on your computer, or in its Cloud Office with your computer off. For overnight work, a [Mac mini that stays awake](/blog/run-munder-difflin-on-a-mac-mini/) does the job for a one time cost.
+The honest trade: Minions will not do errands like booking travel. Its agents run on your computer, or in its Cloud Office with your computer off. For overnight work, a [Mac mini that stays awake](/blog/run-munder-difflin-on-a-mac-mini/) does the job for a one time cost.
 
 Want to see how Grok Bot stacks up against Meta's new agent? Read [Meta Muse vs Grok Bot](/blog/meta-muse-vs-grok-bot/).
 

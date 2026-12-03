@@ -147,7 +147,7 @@
   SC.sandwichboard = {
     dur: 7.8, still: 7.8,
     build(svg, api) {
-      const LINES = [["Named cast:", "Marblism"], ["Team of agents:", "Munder Difflin"], ["Slack and calls:", "Lindy"], ["Claude plan:", "Claude Cowork"], ["Enterprise:", "Relevance AI"], ["Stay on:", "Sintra"]];
+      const LINES = [["Named cast:", "Marblism"], ["Team of agents:", "Minions"], ["Slack and calls:", "Lindy"], ["Claude plan:", "Claude Cowork"], ["Enterprise:", "Relevance AI"], ["Stay on:", "Sintra"]];
       const T0 = 0.3, GAP = 1.1, PALE = "#E8E0FF", Y = (i) => 186 + i * 54;
       const btn = el("g", {}, svg);
       el("rect", { x: 40, y: 8, width: 720, height: 588, rx: 28, fill: "none", stroke: INK, "stroke-width": 2, "stroke-dasharray": "3 7", class: "mg-ring" }, btn);
@@ -202,7 +202,7 @@
       txt(svg, 64, 262, "5 tools like Sintra for small business", { "font-size": 26, "font-weight": 500, fill: MUTE });
       el("rect", { x: 390, y: 318, width: 180, height: 50, rx: 12, fill: GREY, stroke: INK, "stroke-width": 2.5 }, svg);
       txt(svg, 480, 351, "Sintra", { "text-anchor": "middle", "font-family": MONO, "font-size": 24, "font-weight": 700 });
-      const ALT = [["Marblism", SKY], ["Munder Difflin", YEL], ["Lindy", LIL], ["Claude Cowork", MINT], ["Relevance AI", BLUE]];
+      const ALT = [["Marblism", SKY], ["Minions", YEL], ["Lindy", LIL], ["Claude Cowork", MINT], ["Relevance AI", BLUE]];
       const tiles = ALT.map(([name, col], i) => {
         const cx = 140 + i * 170;
         const line = el("path", { d: `M480 368 V400 H${cx} V432`, stroke: INK, "stroke-width": 2, fill: "none", "stroke-linejoin": "round", pathLength: 1, "stroke-dasharray": 1 }, svg);

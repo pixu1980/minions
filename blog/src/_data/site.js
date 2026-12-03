@@ -2,14 +2,14 @@
 // Kevin's SEO_METADATA.md flows in here (site-level) and into each post's
 // frontmatter (per-page). Keep absolute origin in one place.
 export default {
-  name: "Munder Difflin",
-  blogName: "Munder Difflin Blog",
+  name: "Minions",
+  blogName: "Minions Blog",
   // Origin with no trailing slash; pathPrefix (/blog/) is applied by Eleventy.
   origin: "https://munderdiffl.in",
   baseUrl: "https://munderdiffl.in/blog/",
   // Blog-index description (Kevin's SEO_METADATA.md §3.9).
   description:
-    "Guides, comparisons and pricing for AI agents and coding tools such as Claude Code, Codex and Cursor, each checked and dated. From the makers of Munder Difflin.",
+    "Guides, comparisons and pricing for AI agents and coding tools such as Claude Code, Codex and Cursor, each checked and dated. From the makers of Minions.",
   tagline: "Notes from the office floor.",
   lang: "en",
   locale: "en_US",

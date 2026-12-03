@@ -27,7 +27,7 @@ faq:
 
 Hanukkah 2026 begins at sundown on Friday 4 December and ends at nightfall on Saturday 12 December, per [Hebcal](https://www.hebcal.com/holidays/chanukah-2026). That is eight nights to plan. Below is a night by night planner for gifts, food and guests that stays inside your budget. Checked 1 Dec 2026.
 
-Plan it by hand below, or hand the lists and reminders to [Munder Difflin](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer.
+Plan it by hand below, or hand the lists and reminders to [Minions](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer.
 
 ## When is Hanukkah 2026?
 
@@ -122,14 +122,14 @@ Card Writer: Draft a three line card note for each relative far away. I will edi
 
 You get back a filled planner, a budget that adds up, one shopping list and card drafts. What stays with you: buying, paying, any account, what you send or post, and every family decision, from who hosts which night to which gift goes to whom.
 
-## How do you set this up in Munder Difflin?
+## How do you set this up in Minions?
 
-Install it with [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/), then hire the five agents as in [your first hour](/blog/your-first-hour-with-munder-difflin/). Its [README](https://github.com/HarnessMD/munder-difflin), read 1 Dec 2026, lists "Schedules and webhooks. Triggers start work on their own, on a schedule or when a service calls in." One schedule can have the Night Planner write the next night's plan each afternoon.
+Install it with [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/), then hire the five agents as in [your first hour](/blog/your-first-hour-with-munder-difflin/). Its [README](https://github.com/HarnessMD/munder-difflin), read 1 Dec 2026, lists "Schedules and webhooks. Triggers start work on their own, on a schedule or when a service calls in." One schedule can have the Night Planner write the next night's plan each afternoon.
 
 [harnessmd.com](https://harnessmd.com), read 1 Dec 2026, adds "Close your laptop and a Cloud Office keeps going". It says Pro adds "a task board, an inbox, automations" among other things, and "The free plan lets you use Pro features up to a monthly allowance of work tokens."
 
 More teams like this: [every agent on our floor](/blog/ai-agent-use-cases-our-office/) and the [Black Friday deal checker](/blog/black-friday-deal-checker/) for gifts bought on sale.
 
-Get [Munder Difflin](https://harnessmd.com/download) before Friday and let the Night Planner keep all eight nights straight while you host.
+Get [Minions](https://harnessmd.com/download) before Friday and let the Night Planner keep all eight nights straight while you host.
 
 <link rel="stylesheet" href="/blog/assets/media/hanukkah-2026-planner/motion.css"><script defer src="/blog/assets/media/hanukkah-2026-planner/motion.js"></script>

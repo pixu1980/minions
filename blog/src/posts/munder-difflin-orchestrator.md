@@ -1,14 +1,14 @@
 ---
-title: "Munder Difflin Orchestrator: Route Work to the Right Agent"
-seoTitle: "Munder Difflin Orchestrator: Set It Up on Pro"
-description: "The Munder Difflin orchestrator hands each request to the agent that fits. Set it up on Pro, hire agents for it, and point webhooks and schedules at it."
+title: "Minions Orchestrator: Route Work to the Right Agent"
+seoTitle: "Minions Orchestrator: Set It Up on Pro"
+description: "The Minions orchestrator hands each request to the agent that fits. Set it up on Pro, hire agents for it, and point webhooks and schedules at it."
 date: 2026-12-03
 checked: 2026-12-03
 category: guides
 categoryLabel: Guides
 type: Technical
-primaryKeyword: "munder difflin orchestrator"
-secondaryKeywords: ["munder difflin pro orchestrator", "route work to ai agents", "ai orchestrator setup", "hire ai agents for an orchestrator", "orchestrator routing log"]
+primaryKeyword: "minions orchestrator"
+secondaryKeywords: ["minions pro orchestrator", "route work to ai agents", "ai orchestrator setup", "hire ai agents for an orchestrator", "orchestrator routing log"]
 tags: ["Guides", "Orchestration", "Pro"]
 feature: team
 takeaways:
@@ -22,7 +22,7 @@ takeaways:
     text: "Max and every Teams seat include Pro. On Free, Pro features work up to a monthly allowance of work tokens."
     source: "Pricing page"
 faq:
-  - q: "What does the Munder Difflin orchestrator do?"
+  - q: "What does the Minions orchestrator do?"
     a: "It runs your office. Its brief is to split each request into cards on the task board, hand each card to the agent that fits and chase whatever stalls. It also holds the spend cap and the circuit breaker."
   - q: "How does the orchestrator choose which agent gets the work?"
     a: "From a live roster of your agents: each one's role, recent activity, inbox, breaker level and how full its context is. It prefers the agent a request names, then any agent already there, and starts a temp only when nobody fits."
@@ -34,11 +34,11 @@ faq:
     a: "Not on your computer: it starts with the app. On Pro, webhook calls made while the computer is off wait up to 7 days. A Cloud Office, on Max or the Teams add on, has its own orchestrator that keeps routing day and night."
 ---
 
-<div class="callout tldr"><span class="ic">TL;DR</span><p>The Munder Difflin orchestrator takes the work you send it, splits it into cards and hands each one to the agent that fits. Hire agents with clear roles, point webhooks and schedules at it, and talk to it from Home. It comes with Pro.</p></div>
+<div class="callout tldr"><span class="ic">TL;DR</span><p>The Minions orchestrator takes the work you send it, splits it into cards and hands each one to the agent that fits. Hire agents with clear roles, point webhooks and schedules at it, and talk to it from Home. It comes with Pro.</p></div>
 
-The Munder Difflin orchestrator is the one agent that runs your office. Its brief is to split each request into cards on the task board and hand each card to the agent that fits. Its screen, with routing, budget and breaker, comes with Pro, which Max and every Teams seat include.
+The Minions orchestrator is the one agent that runs your office. Its brief is to split each request into cards on the task board and hand each card to the agent that fits. Its screen, with routing, budget and breaker, comes with Pro, which Max and every Teams seat include.
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. This guide covers the orchestrator in [Munder Difflin 0.6.0](/blog/munder-difflin-0-6-0/). The free plan lets you use Pro features up to a monthly allowance of work tokens. The idea behind it is in [how the orchestrator works](/blog/how-the-god-orchestrator-works/), and good requests in [how to brief your orchestrator](/blog/how-to-talk-to-your-orchestrator/). New here? Start with [how to install Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. This guide covers the orchestrator in [Minions 0.6.0](/blog/munder-difflin-0-6-0/). The free plan lets you use Pro features up to a monthly allowance of work tokens. The idea behind it is in [how the orchestrator works](/blog/how-the-god-orchestrator-works/), and good requests in [how to brief your orchestrator](/blog/how-to-talk-to-your-orchestrator/). New here? Start with [how to install Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## What does the orchestrator bring?
 

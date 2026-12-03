@@ -17,14 +17,14 @@ faq:
   - q: "Who can still use Gemini CLI?"
     a: "Organisations on Gemini Code Assist Standard or Enterprise, Code Assist for GitHub on Google Cloud, and people with paid API or Vertex keys. Google's quota page, read 4 Nov 2026, lists 1,500 model requests per user per day on Standard and 2,000 on Enterprise."
   - q: "Is there an open source Gemini CLI alternative?"
-    a: "Yes. Qwen Code is Apache 2.0 and started from Gemini CLI's code. Munder Difflin is free and open source too. OpenCode is MIT, and Codex CLI is Apache 2.0. Claude Code is not open source. Checked 4 Nov 2026."
+    a: "Yes. Qwen Code is Apache 2.0 and started from Gemini CLI's code. Minions is free and open source too. OpenCode is MIT, and Codex CLI is Apache 2.0. Claude Code is not open source. Checked 4 Nov 2026."
   - q: "Can I keep using Gemini models without Gemini CLI?"
     a: "Yes. Antigravity CLI runs Gemini models, Qwen Code's README says it supports Gemini APIs alongside OpenAI, Anthropic and Qwen, and OpenCode's providers page lists Google Vertex AI. Checked 4 Nov 2026."
 ---
 
 Our view: Antigravity CLI is the first Gemini CLI alternative to try, because Google moved free users and Google AI Pro and Ultra subscribers to it on 18 Jun 2026. If you would rather leave Google, Claude Code, Codex CLI, OpenCode and Qwen Code are the main options. Checked 4 Nov 2026.
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More pages like this sit in our [Comparisons hub](/blog/topics/comparisons/).
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More pages like this sit in our [Comparisons hub](/blog/topics/comparisons/).
 
 ## What is Gemini CLI, and what does it cost now?
 
@@ -49,13 +49,13 @@ Six, sorted by why you would leave. Every page below was read on 4 Nov 2026.
 | Alternative | What it is | Where it runs | Price or licence, 4 Nov 2026 |
 | --- | --- | --- | --- |
 | Antigravity CLI | Google's terminal for Antigravity agents | Terminal | Individual plan $0 a month, or Pro and Ultra. |
-| Munder Difflin | A team of AI agents for knowledge work, coding included | Your computer | Free and open source. |
+| Minions | A team of AI agents for knowledge work, coding included | Your computer | Free and open source. |
 | Claude Code | Anthropic's coding agent | Terminal, IDE, desktop, web | All rights reserved. Pro from $17 a month (4 Nov). |
 | Codex CLI | OpenAI's coding agent | Your computer | Apache 2.0. Plus $20 a month (4 Nov) or API pricing. |
 | OpenCode | Open source coding agent | Terminal, beta desktop app | MIT. Provider costs. |
 | Qwen Code | Open source agent that began as a Gemini CLI fork | Terminal, editor, desktop, browser, chat | Apache 2.0. Provider costs. |
 
-<figure class="mg" data-scene="magnets"><img src="/blog/assets/media/gemini-cli-alternatives/magnets.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, six fridge magnets slide onto a fridge door in a column: Antigravity CLI, Munder Difflin, Claude Code, Codex CLI, OpenCode, Qwen Code. Each one flips in turn to show a second line: Plan $0; Free and open source; Pro from $17; Plus $20; MIT; Apache 2.0. Tapping a magnet flips it."><figcaption>Price or licence for each pick, from each vendor's own page, read 4 Nov 2026.</figcaption></figure>
+<figure class="mg" data-scene="magnets"><img src="/blog/assets/media/gemini-cli-alternatives/magnets.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, six fridge magnets slide onto a fridge door in a column: Antigravity CLI, Minions, Claude Code, Codex CLI, OpenCode, Qwen Code. Each one flips in turn to show a second line: Plan $0; Free and open source; Pro from $17; Plus $20; MIT; Apache 2.0. Tapping a magnet flips it."><figcaption>Price or licence for each pick, from each vendor's own page, read 4 Nov 2026.</figcaption></figure>
 
 ## 1. Antigravity CLI: if you want to stay with Google
 
@@ -63,9 +63,9 @@ Our view: this is the default move, since Google built it as the successor. [Ant
 
 The [models page](https://antigravity.google/docs/models/) lists Gemini 4 Argon, Gemini 3.8 Flash and Claude models, though Argon is not on the free plan and three older models "Will be removed on November 18, 2026." The [migration guide](https://antigravity.google/docs/cli/gcli-migration) says `agy plugin import gemini` converts extensions, and workspace skills move from `.gemini/skills/` to `.agents/skills/`. More in [Claude Code vs Antigravity](/blog/claude-code-vs-antigravity/).
 
-## 2. Munder Difflin: if one agent at a time is the bottleneck
+## 2. Minions: if one agent at a time is the bottleneck
 
-[Munder Difflin](https://harnessmd.com/download) is ours, for several agents on research, writing, ops and code side by side. Engines such as Claude Code, Codex and Gemini CLI do the work, so Gemini CLI can stay as one engine. Slack and webhooks bring jobs in; MCP servers, skills and plugins add tools. Agents run on your computer, or in its Cloud Office, always on, with your computer off. A mobile app is coming soon. See [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+[Minions](https://harnessmd.com/download) is ours, for several agents on research, writing, ops and code side by side. Engines such as Claude Code, Codex and Gemini CLI do the work, so Gemini CLI can stay as one engine. Slack and webhooks bring jobs in; MCP servers, skills and plugins add tools. Agents run on your computer, or in its Cloud Office, always on, with your computer off. A mobile app is coming soon. See [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Claude Code: if you want Anthropic's models
 

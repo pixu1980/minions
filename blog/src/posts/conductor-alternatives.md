@@ -19,14 +19,14 @@ faq:
   - q: "What is the closest open source alternative to Conductor?"
     a: "Our view: Emdash. Its README, read 6 Nov 2026, describes a desktop app where each task runs in its own Git worktree, with diff review and pull requests in one place. It is Apache 2.0 and runs on macOS, Windows and Linux. Orca is the pick if you used Conductor Cloud."
   - q: "What is the best free Conductor alternative?"
-    a: "Our view: Orca if you want cloud runs and a mobile app. Munder Difflin is free and open source too, if you want a team of agents for all kinds of work on your computer. Emdash and T3 Code call themselves free and open source, and Worktrunk is MIT or Apache 2.0, per their pages read 6 Nov 2026."
+    a: "Our view: Orca if you want cloud runs and a mobile app. Minions is free and open source too, if you want a team of agents for all kinds of work on your computer. Emdash and T3 Code call themselves free and open source, and Worktrunk is MIT or Apache 2.0, per their pages read 6 Nov 2026."
 ---
 
 Our view: Emdash is the closest Conductor alternative for local work, and Orca is the one if you relied on Conductor Cloud. Conductor is joining Meta, has stopped new sign ups, and starts deleting Cloud data on 20 Nov 2026, so export first. Checked 6 Nov 2026.
 
 Paradev, formerly Superset, also calls itself a Conductor alternative, and our [Paradev alternatives](/blog/paradev-alternatives/) page compares six tools like it. Maxxwell, which adds an orchestrator agent, gets the same treatment in [Maxxwell alternatives](/blog/maxxwell-alternatives/).
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More pages like this sit in our [Comparisons hub](/blog/topics/comparisons/).
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More pages like this sit in our [Comparisons hub](/blog/topics/comparisons/).
 
 ## What is happening to Conductor?
 
@@ -52,23 +52,23 @@ Six, sorted by why you would leave, all read on 6 Nov 2026.
 | Alternative | What it is | Where it runs | Price or licence, 6 Nov 2026 |
 | --- | --- | --- | --- |
 | Orca | Desktop app for a fleet of coding agents in worktrees | macOS, Windows, Linux, mobile, SSH hosts, cloud VMs | MIT. Free and open source (6 Nov). |
-| Munder Difflin | A team of AI agents for knowledge work, coding included | Your computer | Free and open source. |
+| Minions | A team of AI agents for knowledge work, coding included | Your computer | Free and open source. |
 | Emdash | Desktop app, one Git worktree per task | macOS, Windows, Linux, remote over SSH | Apache 2.0. Free (6 Nov). |
 | T3 Code | Control surface for the agents on your machine | Desktop, web, mobile | MIT. Free (6 Nov). |
 | Worktrunk | CLI for git worktrees, built for parallel agents | Your terminal | MIT or Apache 2.0 (6 Nov). |
 | Claude Code `--worktree` | A flag in Anthropic's own agent | Your terminal | All rights reserved. Pro from $17 a month (6 Nov). |
 
-<figure class="mg" data-scene="pencils"><img src="/blog/assets/media/conductor-alternatives/pencils.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, six pencils drop one by one into a round pencil cup. Each has a paper flag: Orca, Munder Difflin, Emdash, T3 Code, Worktrunk, Claude Code. Tapping a pencil lifts it out and its flag turns to show where it runs, then it drops back."><figcaption>Six alternatives to Conductor and where each runs, from each project's own pages, read 6 Nov 2026.</figcaption></figure>
+<figure class="mg" data-scene="pencils"><img src="/blog/assets/media/conductor-alternatives/pencils.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, six pencils drop one by one into a round pencil cup. Each has a paper flag: Orca, Minions, Emdash, T3 Code, Worktrunk, Claude Code. Tapping a pencil lifts it out and its flag turns to show where it runs, then it drops back."><figcaption>Six alternatives to Conductor and where each runs, from each project's own pages, read 6 Nov 2026.</figcaption></figure>
 
 ## 1. Orca: if you used Conductor Cloud
 
 Orca is the pick if your agents ran in Conductor Cloud. Its [README](https://github.com/stablyai/orca), read 6 Nov 2026, says: "Run Claude Code, Codex, and any other coding agent in parallel, each in its own worktree." You can "give a worktree its own cloud VM", and "Your agents keep running when your laptop sleeps."
 
-The [Orca site](https://www.onorca.dev) FAQ says "Orca is completely free and open source under the MIT license." The GitHub API shows v1.4.250 released on 5 Nov 2026. See [Orca vs Munder Difflin](/blog/orca-vs-munder-difflin/).
+The [Orca site](https://www.onorca.dev) FAQ says "Orca is completely free and open source under the MIT license." The GitHub API shows v1.4.250 released on 5 Nov 2026. See [Orca vs Minions](/blog/orca-vs-munder-difflin/).
 
-## 2. Munder Difflin: if you want a team, not a row of worktrees
+## 2. Minions: if you want a team, not a row of worktrees
 
-[Munder Difflin](https://harnessmd.com/download) is what we make. It runs on engines such as Claude Code, Codex and Gemini CLI, and connects tools through MCP servers, skills and plugins, plus Slack and webhooks. Agents run on your computer, or in its Cloud Office, always on, with your computer off. Its [README](https://github.com/HarnessMD/munder-difflin), read 6 Nov 2026, lists "Per-agent git worktrees. Optional isolation so parallel agents never collide on branches." A mobile app is coming soon. Setup is in [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+[Minions](https://harnessmd.com/download) is what we make. It runs on engines such as Claude Code, Codex and Gemini CLI, and connects tools through MCP servers, skills and plugins, plus Slack and webhooks. Agents run on your computer, or in its Cloud Office, always on, with your computer off. Its [README](https://github.com/HarnessMD/munder-difflin), read 6 Nov 2026, lists "Per-agent git worktrees. Optional isolation so parallel agents never collide on branches." A mobile app is coming soon. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Emdash: if you want Conductor's shape, open source
 
@@ -102,6 +102,6 @@ For tools like Nimbalyst, see [Nimbalyst alternatives](/blog/nimbalyst-alternati
 
 ## Which one should you pick?
 
-Our view: Orca if your work lived in Conductor Cloud. Munder Difflin if you want a team of agents on research, writing, ops and code at once. Emdash for the closest local swap on any OS. T3 Code if you steer from a phone and accept early software. Worktrunk or Claude Code's own flag if you just want the worktrees.
+Our view: Orca if your work lived in Conductor Cloud. Minions if you want a team of agents on research, writing, ops and code at once. Emdash for the closest local swap on any OS. T3 Code if you steer from a phone and accept early software. Worktrunk or Claude Code's own flag if you just want the worktrees.
 
 <link rel="stylesheet" href="/blog/assets/media/conductor-alternatives/motion.css"><script defer src="/blog/assets/media/conductor-alternatives/motion.js"></script>

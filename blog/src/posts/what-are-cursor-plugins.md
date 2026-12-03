@@ -24,7 +24,7 @@ faq:
 
 Cursor plugins are bundles that "package rules, skills, agents, commands, MCP servers, and hooks" for Cursor, per [Cursor's plugins docs](https://cursor.com/docs/plugins). The official [cursor/plugins](https://github.com/cursor/plugins) repo lists 150 plugins in its README table. Checked 28 Nov 2026. On 30 Nov 2026, per [grok.com](https://grok.com/news/cursor-is-now-grok-build), Cursor became the [Grok Build desktop app](/blog/cursor-is-now-grok-build/).
 
-If you run AI agents, [Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
+If you run AI agents, [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
 
 ## What is a Cursor plugin, and what can it bundle?
 
@@ -105,9 +105,9 @@ Cursor's [marketplace security page](https://cursor.com/help/security-and-privac
 
 Our guide on [how to check an agent skill before you install it](/blog/check-agent-skill-before-install/) covers the skill files inside a plugin.
 
-## Where does Munder Difflin fit?
+## Where does Minions fit?
 
-Cursor plugins extend Cursor. Munder Difflin is a separate desktop app whose agents can use MCP servers, skills and plugins, on engines such as Claude Code, Codex and Gemini CLI. For other tools in Cursor's space, see our [Cursor alternatives](/blog/cursor-alternatives/).
+Cursor plugins extend Cursor. Minions is a separate desktop app whose agents can use MCP servers, skills and plugins, on engines such as Claude Code, Codex and Gemini CLI. For other tools in Cursor's space, see our [Cursor alternatives](/blog/cursor-alternatives/).
 
 ## Cursor plugins at a glance
 

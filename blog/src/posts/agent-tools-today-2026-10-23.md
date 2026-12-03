@@ -14,7 +14,7 @@ tags: ["Daily Brief", "Claude Code", "MCP", "Open Source"]
 
 Agent tools today, 23 Oct 2026, in one line: Anthropic opened a waitlist for Claude Duet, a proactive agent app, OpenAI shipped an official CLI for its API, and Nvidia's OpenShell sandbox reached the Hacker News front page. Every number was checked on 23 Oct. The last edition is [22 Oct](/blog/agent-tools-today-2026-10-22/).
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It is not ranked in the lists below.
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It is not ranked in the lists below.
 
 <figure class="mg" data-scene="today"><img src="/blog/assets/media/agent-tools-today-2026-10-23/today.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a small square labelled Agent sits inside a box labelled Sandbox. The square sends three requests outward: one to a file, one to a package site and one to a new host. A gate labelled Policy lets the first two through with a green tick and adds a key only to the approved one. The third request stops at the gate with a label that reads Waiting for review. Tap Approve to let it through."><figcaption>How OpenShell checks each agent request against a policy, drawn from its README on 23 Oct 2026.</figcaption></figure>
 

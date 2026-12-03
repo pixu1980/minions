@@ -1,15 +1,15 @@
 ---
-title: "Munder Difflin Cloud Office: Agents That Keep Working With the Lid Shut"
-seoTitle: "Munder Difflin Cloud Office: Set It Up on Max"
-description: "The Munder Difflin Cloud Office runs your agents on our servers, on Max. How to start it, move agents there, add schedules and webhooks, and watch it."
+title: "Minions Cloud Office: Agents That Keep Working With the Lid Shut"
+seoTitle: "Minions Cloud Office: Set It Up on Max"
+description: "The Minions Cloud Office runs your agents on our servers, on Max. How to start it, move agents there, add schedules and webhooks, and watch it."
 date: 2026-12-03
 updated: 2026-12-03
 checked: 2026-12-03
 category: guides
 categoryLabel: Guides
 type: Technical
-primaryKeyword: "munder difflin cloud office"
-secondaryKeywords: ["munder difflin max", "ai agents that work while your laptop is closed", "move an agent to the cloud office", "always on ai agents", "cloud office for teams"]
+primaryKeyword: "minions cloud office"
+secondaryKeywords: ["minions max", "ai agents that work while your laptop is closed", "move an agent to the cloud office", "always on ai agents", "cloud office for teams"]
 tags: ["Max", "Cloud Office", "Teams", "Guides"]
 feature: schedules
 author:
@@ -26,7 +26,7 @@ takeaways:
     text: "Each agent there runs in a sandbox it cannot leave."
     source: "In the app"
 faq:
-  - q: "What is the Munder Difflin Cloud Office?"
+  - q: "What is the Minions Cloud Office?"
     a: "A second office on our servers, with its own orchestrator and a machine of 2 vCPU, 4 GB memory and 100 GB disk. Its agents, schedules and webhooks keep working while your computer sleeps or the lid is shut."
   - q: "Which plan includes the Cloud Office?"
     a: "Max, which has Pro included. On Teams it is an add on for some or all seats. The pricing page also lists a bigger machine, priced by the part: see munderdiffl.in/pricing.html."
@@ -38,11 +38,11 @@ faq:
     a: "Yes. Claude Code and Codex run in their own sandbox, which the office requires. Antigravity, Grok and OpenCode have none of their own, so the office runs them inside bubblewrap, with the machine read only and other agents' folders out of sight."
 ---
 
-<div class="callout tldr"><span class="ic">TL;DR</span><p>The <strong>Cloud Office</strong> is a second Munder Difflin office on our servers, with its own orchestrator, 2 vCPU, 4 GB memory and 100 GB disk. It comes with <strong>Max</strong>, and Teams can add one to any seat. Its agents, schedules and webhooks keep running while your laptop is shut.</p></div>
+<div class="callout tldr"><span class="ic">TL;DR</span><p>The <strong>Cloud Office</strong> is a second Minions office on our servers, with its own orchestrator, 2 vCPU, 4 GB memory and 100 GB disk. It comes with <strong>Max</strong>, and Teams can add one to any seat. Its agents, schedules and webhooks keep running while your laptop is shut.</p></div>
 
-The Munder Difflin Cloud Office is a second office that runs on our servers instead of your laptop. Its agents, schedules and webhooks keep working while your computer sleeps, the battery dies or the lid is shut. It comes with the Max plan, and Teams can add one to some or all seats.
+The Minions Cloud Office is a second office that runs on our servers instead of your laptop. Its agents, schedules and webhooks keep working while your computer sleeps, the battery dies or the lid is shut. It comes with the Max plan, and Teams can add one to some or all seats.
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The free plan lets you use Pro features up to a monthly allowance of work tokens. The Cloud Office is one of the paid features in [Munder Difflin 0.6.0](/blog/munder-difflin-0-6-0/). New to the app? Start with [how to install Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The free plan lets you use Pro features up to a monthly allowance of work tokens. The Cloud Office is one of the paid features in [Minions 0.6.0](/blog/munder-difflin-0-6-0/). New to the app? Start with [how to install Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## What does the Cloud Office bring?
 
@@ -77,7 +77,7 @@ You watch it from the app on your computer. Under the **Cloud Office** heading i
 
 On **Home**, the **To** picker lists the Cloud Office's orchestrator and agents: "Goes to your Cloud Office. Nothing changes in this office."
 
-It is open in one place at a time; on another computer, press **Use it here**. From Claude, ChatGPT or your phone, see [connect Munder Difflin to AI with MCP](/blog/connect-munder-difflin-to-ai-with-mcp/). For hand offs from AI tools, the app says: "On Max an AI tool can send them to your Cloud Office instead."
+It is open in one place at a time; on another computer, press **Use it here**. From Claude, ChatGPT or your phone, see [connect Minions to AI with MCP](/blog/connect-munder-difflin-to-ai-with-mcp/). For hand offs from AI tools, the app says: "On Max an AI tool can send them to your Cloud Office instead."
 
 ## What runs there, and what still needs my computer?
 
@@ -101,7 +101,7 @@ They can run the work that must happen while the laptop is shut.
 
 ## Which plan includes it, and what are the limits?
 
-The Cloud Office comes with Max, which has Pro included; on Teams it is an add on for some or all seats, covered in [Munder Difflin Teams](/blog/munder-difflin-teams/).
+The Cloud Office comes with Max, which has Pro included; on Teams it is an add on for some or all seats, covered in [Minions Teams](/blog/munder-difflin-teams/).
 
 The limit is the machine. When its CPU, memory or disk is nearly full, a new agent waits for room: stop or remove an agent, or delete files there. The pricing page lists a bigger machine, priced by the part; [see pricing](https://munderdiffl.in/pricing.html).
 

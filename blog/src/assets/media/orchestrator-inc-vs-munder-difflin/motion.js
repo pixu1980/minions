@@ -1,4 +1,4 @@
-/* Bright coded scenes for "Orchestrator.inc vs Munder Difflin". Vanilla JS, no library.
+/* Bright coded scenes for "Orchestrator.inc vs Minions". Vanilla JS, no library.
    <figure class="mg" data-scene="NAME"> holds a still image; this script swaps in a live SVG.
    Plays only in view, honours reduced motion, "?mgstill" freezes each scene on its still frame. */
 (() => {
@@ -194,12 +194,12 @@
       el("rect", { x: 64, y: 52, width: 128, height: 42, rx: 21, fill: LIL, stroke: INK, "stroke-width": 2.5 }, svg);
       txt(svg, 128, 80, "Versus", { "text-anchor": "middle", "font-size": 20, "font-weight": 700 });
       txt(svg, 64, 170, "Orchestrator.inc vs", { "font-size": 64, "font-weight": 700 });
-      txt(svg, 64, 246, "Munder Difflin", { "font-size": 64, "font-weight": 700 });
+      txt(svg, 64, 246, "Minions", { "font-size": 64, "font-weight": 700 });
       el("path", { d: "M66 272 H500", stroke: YEL, "stroke-width": 14, "stroke-linecap": "round" }, svg);
       txt(svg, 64, 326, "An honest comparison", { "font-size": 26, "font-weight": 500, fill: MUTE });
       txt(svg, 64, 362, "Checked 6 Nov 2026", { "font-size": 20, "font-weight": 500, fill: MUTE });
       const tile = (x, s, c) => { const g = el("g", {}, svg); el("rect", { x, y: 400, width: 400, height: 96, rx: 20, fill: c, stroke: INK, "stroke-width": 2.5 }, g); txt(g, x + 200, 458, s, { "text-anchor": "middle", "font-family": MONO, "font-size": 28, "font-weight": 700 }); return g; };
-      const a = tile(64, "Orchestrator.inc", SKY), b = tile(496, "Munder Difflin", LIL);
+      const a = tile(64, "Orchestrator.inc", SKY), b = tile(496, "Minions", LIL);
       return (t) => {
         tf(a, -560 * (1 - oc(seg(t, 0.2, 1.1))), 0);
         tf(b, 560 * (1 - oc(seg(t, 0.45, 1.35))), 0);

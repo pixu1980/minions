@@ -164,7 +164,7 @@
     dur: 11, still: 11,
     build(svg, api) {
       const CW = 182, CH = 150, S = [26, 520];
-      const cells = [[52, 225, "Named helpers", "Sintra"], [234, 150, "Your computer", "Munder Difflin"], [234, 300, "Slack and phone", "Lindy"], [416, 225, "xAI plan", "Grok Bot"], [598, 150, "Claude plan", "Claude Cowork"], [598, 300, "Stay put", "Marblism"]];
+      const cells = [[52, 225, "Named helpers", "Sintra"], [234, 150, "Your computer", "Minions"], [234, 300, "Slack and phone", "Lindy"], [416, 225, "xAI plan", "Grok Bot"], [598, 150, "Claude plan", "Claude Cowork"], [598, 300, "Stay put", "Marblism"]];
       const grid = el("g", {}, svg);
       ring(grid, 38, 136, 756, 328, 22);
       const wob = (i) => (((i * 53) % 9) - 4) * 0.7;
@@ -218,7 +218,7 @@
       el("rect", { x: 604, y: 64, width: 280, height: 58, rx: 14, fill: GREY, stroke: INK, "stroke-width": 2.5 }, svg);
       txt(svg, 744, 102, "Marblism", { "text-anchor": "middle", "font-family": MONO, "font-size": 25, "font-weight": 700 });
       const spine = el("path", { fill: "none", stroke: INK, "stroke-width": 2.5, "stroke-dasharray": "2 9", "stroke-linecap": "round" }, svg);
-      const tiles = ["Sintra", "Munder Difflin", "Lindy", "Grok Bot", "Claude Cowork"].map((n, i) => {
+      const tiles = ["Sintra", "Minions", "Lindy", "Grok Bot", "Claude Cowork"].map((n, i) => {
         const g = el("g", {}, svg), y = 148 + i * 62;
         el("path", { d: `M630 ${y + 25} H656`, stroke: INK, "stroke-width": 2.5, "stroke-linecap": "round" }, g);
         el("rect", { x: 656, y, width: 228, height: 50, rx: 12, fill: [BLUE, LIL, SKY, MINT, YEL][i], stroke: INK, "stroke-width": 2.5 }, g);

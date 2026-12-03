@@ -14,7 +14,7 @@ faq:
   - q: "How much does CrewAI cost?"
     a: "The framework is free under the MIT licence. On 24 Nov 2026 the CrewAI pricing page listed Basic as \"Free\", with \"50 workflow executions/month\", and Enterprise as \"Custom\"."
   - q: "What is the best open source CrewAI alternative?"
-    a: "Our view: LangGraph. It is MIT licensed, and langgraph 1.2.24 came out on 20 Nov 2026. If you want a team of agents without writing framework code, Munder Difflin is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. For TypeScript, Mastra: content outside directories named ee/ is under the Apache License 2.0, and ee/ is under the Mastra Enterprise Edition License."
+    a: "Our view: LangGraph. It is MIT licensed, and langgraph 1.2.24 came out on 20 Nov 2026. If you want a team of agents without writing framework code, Minions is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. For TypeScript, Mastra: content outside directories named ee/ is under the Apache License 2.0, and ee/ is under the Mastra Enterprise Edition License."
   - q: "CrewAI vs LangGraph: which should you use?"
     a: "Our view: CrewAI if you think in roles and crews, LangGraph if you want low level control over state. LangGraph's README, read 24 Nov 2026, calls it \"a low-level orchestration framework for building, managing, and deploying long-running, stateful agents\"."
   - q: "What happened to Microsoft AutoGen?"
@@ -23,7 +23,7 @@ faq:
 
 Our view: LangGraph is the best CrewAI alternative for Python, and Mastra is the best for TypeScript. People look elsewhere for another language, lower level control, or a team of agents without writing code. CrewAI is a Python framework, and its cloud runs from a free Basic plan to a Custom Enterprise plan, checked 24 Nov 2026.
 
-We make [Munder Difflin](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More: [open source AI agents](/blog/open-source-ai-agents/), [Herdr alternatives](/blog/herdr-alternatives/) and [CrewAI and AutoGen vs a local agent harness](/blog/crewai-autogen-vs-a-local-agent-harness/).
+We make [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More: [open source AI agents](/blog/open-source-ai-agents/), [Herdr alternatives](/blog/herdr-alternatives/) and [CrewAI and AutoGen vs a local agent harness](/blog/crewai-autogen-vs-a-local-agent-harness/).
 
 ## What is CrewAI?
 
@@ -37,7 +37,7 @@ The framework is free under MIT; the paid side is a build and runtime platform. 
 
 ## What are the best CrewAI alternatives?
 
-Six picks for building or running a team of agents, as of 24 Nov 2026: LangGraph, Munder Difflin, OpenAI Agents SDK, Google ADK, Mastra and Agno. Stars and releases are from GitHub that day.
+Six picks for building or running a team of agents, as of 24 Nov 2026: LangGraph, Minions, OpenAI Agents SDK, Google ADK, Mastra and Agno. Stars and releases are from GitHub that day.
 
 ## 1. LangGraph: low level control over state
 
@@ -45,9 +45,9 @@ We think LangGraph suits teams that want to draw the graph themselves. Its [READ
 
 <figure class="mg" data-scene="stackingcups"><img src="/blog/assets/media/crewai-alternatives/stackingcups.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a blue cup that reads LangGraph sits at the bottom, and a smaller mint cup that reads Deep Agents drops onto it and settles. A soft white base under them reads 1.2.24. Tapping the cups lifts the mint cup off and drops it back on."><figcaption>Deep Agents is a higher level package built on LangGraph, whose latest release is 1.2.24, per its README and GitHub, 24 Nov 2026.</figcaption></figure>
 
-## 2. Munder Difflin: a team of agents without framework code
+## 2. Minions: a team of agents without framework code
 
-Munder Difflin is an app, not a framework: you do not write your agents in Python. Its [README](https://github.com/HarnessMD/munder-difflin), read 24 Nov 2026, says "Use the subscriptions you already pay for to run an office of AI agents on your own computer." and "You hire agents, give each one a role, a face and a model, and hand them work in plain words: research, writing, analysis, planning, support, operations, and code too." It says "Each agent runs the real CLI you already use, signed in with your own plan", and its engines include Claude Code, Codex and Gemini CLI. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. Setup: [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+Minions is an app, not a framework: you do not write your agents in Python. Its [README](https://github.com/HarnessMD/munder-difflin), read 24 Nov 2026, says "Use the subscriptions you already pay for to run an office of AI agents on your own computer." and "You hire agents, give each one a role, a face and a model, and hand them work in plain words: research, writing, analysis, planning, support, operations, and code too." It says "Each agent runs the real CLI you already use, signed in with your own plan", and its engines include Claude Code, Codex and Gemini CLI. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. Setup: [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. OpenAI Agents SDK: handoffs between agents
 
@@ -74,7 +74,7 @@ Microsoft archived it, so it is not a pick here. The [AutoGen README](https://gi
 Our view:
 
 - Control over state in Python: LangGraph.
-- A team of agents for any work, without framework code: Munder Difflin.
+- A team of agents for any work, without framework code: Minions.
 - Handoffs and many model providers: OpenAI Agents SDK.
 - Gemini and Google Cloud: Google ADK.
 - TypeScript: Mastra.
@@ -83,7 +83,7 @@ Our view:
 
 More on running several agents: [Claude Code multi agent tools](/blog/best-claude-code-multi-agent-tools/).
 
-<figure class="mg" data-scene="wagon"><img src="/blog/assets/media/crewai-alternatives/wagon.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a blue wagon carries six blocks: a sky blue block labelled LangGraph, a yellow block labelled Munder Difflin, and sky blue blocks labelled OpenAI Agents SDK, Google ADK, Mastra and Agno. The wagon rolls in and stops. Tapping a block lifts it, and a mint sign above it shows who it suits: Control over state, Team of agents, Handoffs, Gemini, TypeScript or Your cloud. Tapping the wagon puts every block back."><figcaption>Six CrewAI alternatives and who each one suits, from pages read 24 Nov 2026.</figcaption></figure>
+<figure class="mg" data-scene="wagon"><img src="/blog/assets/media/crewai-alternatives/wagon.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a blue wagon carries six blocks: a sky blue block labelled LangGraph, a yellow block labelled Minions, and sky blue blocks labelled OpenAI Agents SDK, Google ADK, Mastra and Agno. The wagon rolls in and stops. Tapping a block lifts it, and a mint sign above it shows who it suits: Control over state, Team of agents, Handoffs, Gemini, TypeScript or Your cloud. Tapping the wagon puts every block back."><figcaption>Six CrewAI alternatives and who each one suits, from pages read 24 Nov 2026.</figcaption></figure>
 
 ## CrewAI alternatives at a glance
 
@@ -92,7 +92,7 @@ All checked 24 Nov 2026.
 | Tool | Licence | Language or form | Latest release | Price, 24 Nov 2026 |
 | --- | --- | --- | --- | --- |
 | LangGraph | MIT | Python, JS version | 1.2.24, 20 Nov 2026 | Free; LangSmith Plus $39 per seat per month, then pay as you go. |
-| Munder Difflin | Free and open source | Desktop app | See the download page | Free. |
+| Minions | Free and open source | Desktop app | See the download page | Free. |
 | OpenAI Agents SDK | MIT | Python | v0.26.0, 24 Nov 2026 | No price in its README. |
 | Google ADK | Apache 2.0 | Python | v2.15.0, 19 Nov 2026 | No price in its README. |
 | Mastra | Apache 2.0 outside ee/ | TypeScript | core 1.84.0, 18 Nov 2026 | Starter $25 a month. |

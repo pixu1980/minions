@@ -23,7 +23,7 @@
   };
 
   /* the six alternatives, in the post's order, with one colour each */
-  const NAMES = ["Orca", "Munder Difflin", "Orchestrator.inc", "T3 Code", "Worktrunk", "Claude Code"];
+  const NAMES = ["Orca", "Minions", "Orchestrator.inc", "T3 Code", "Worktrunk", "Claude Code"];
   const COLS = [YEL, BLUE, LIL, SKY, MINT, WHITE];
 
   const SC = {};

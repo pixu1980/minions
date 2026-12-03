@@ -14,7 +14,7 @@ tags: ["Daily Brief", "Claude Code", "Skills", "Open Source"]
 
 Agent tools today, 30 Oct 2026, in one line: Mistral released the weights of Mistral Large 4, Claude Code 2.1.314 can refuse every write outside your working folders, and Herdr shipped a desktop app for terminals and coding agents. It covers 29 to 30 Oct, checked 30 Oct. An earlier edition is [26 Oct](/blog/agent-tools-today-2026-10-26/).
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It is not ranked in the lists below.
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It is not ranked in the lists below.
 
 <figure class="mg" data-scene="sorter"><img src="/blog/assets/media/agent-tools-today-2026-10-30/sorter.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, three envelopes drop one at a time into the slots of a mail sorting rack. The first reads Mistral Large 4 with a tag Weights out, the second Claude Code 2.1.314 with a tag Write guard, and the third Herdr with a tag Desktop app. Tapping an envelope slides it out of its slot or back in."><figcaption>The day's three lead items, from Mistral's release post, Claude Code's release notes and Herdr's README, read 30 Oct 2026.</figcaption></figure>
 

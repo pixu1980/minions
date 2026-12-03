@@ -107,7 +107,7 @@
     dur: 9, still: 7.6,
     build(svg, api) {
       const CX = 400, W = 380, FY0 = 84, FY1 = 470, LIPS = [150, 224, 298, 372, 446], rr = (W / 2) * Math.SQRT2;
-      const CARDS = [[BLUE, "Microsoft 365 Copilot"], [YEL, "Munder Difflin"], [SKY, "Gemini"], [MINT, "ChatGPT"], [LIL, "Notion"]];
+      const CARDS = [[BLUE, "Microsoft 365 Copilot"], [YEL, "Minions"], [SKY, "Gemini"], [MINT, "ChatGPT"], [LIL, "Notion"]];
       el("ellipse", { cx: CX + 8, cy: 532, rx: 112, ry: 16, fill: LIL }, svg);
       el("ellipse", { cx: CX, cy: 524, rx: 112, ry: 16, fill: SOFT, stroke: INK, "stroke-width": 3 }, svg);
       el("rect", { x: CX - 8, y: FY1 - 4, width: 16, height: 52, rx: 4, fill: SOFT, stroke: INK, "stroke-width": 2.5 }, svg);

@@ -169,7 +169,7 @@
       const tn = txt(top, 480, 346, "Turnstone", { "text-anchor": "middle", "font-family": MONO, "font-size": 19, "font-weight": 700, fill: MUTE });
       const tw = tn.getComputedTextLength() + 44;
       top.insertBefore(el("rect", { x: 480 - tw / 2, y: 316, width: tw, height: 44, rx: 12, fill: SOFT, stroke: INK, "stroke-width": 2.5 }), tn);
-      const NAMES = ["Claude Cowork", "Munder Difflin", "Grok Bot", "Perplexity Teammates", "OpenClaw"], COL = [YEL, SKY, LIL, MINT, YEL];
+      const NAMES = ["Claude Cowork", "Minions", "Grok Bot", "Perplexity Teammates", "OpenClaw"], COL = [YEL, SKY, LIL, MINT, YEL];
       const tiles = NAMES.map((s, i) => {
         const g = el("g", {}, svg), n = txt(g, 0, 448, s, { "text-anchor": "middle", "font-family": MONO, "font-size": 16, "font-weight": 700 });
         const w = n.getComputedTextLength() + 26, r = el("rect", { y: 420, width: w, height: 42, rx: 11, fill: COL[i], stroke: INK, "stroke-width": 2.5 });

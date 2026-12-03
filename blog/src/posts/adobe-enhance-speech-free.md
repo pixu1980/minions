@@ -21,7 +21,7 @@ faq:
 
 [Enhance Speech](https://podcast.adobe.com/enhance) in Adobe Podcast cleans up a noisy voice recording in your browser, free, with a free Adobe account. Press "Choose files", wait for "Your audio is ready", then press "Download". The [free plan](https://podcast.adobe.com/pricing) takes one audio file at a time, up to 30 minutes and 500 MB, and 1 hour a day. Checked 29 Nov 2026.
 
-This guide is on the blog of [Munder Difflin](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
+This guide is on the blog of [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You do not need it for this guide; its [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
 
 Checked on 29 Nov 2026 against Adobe Podcast's [Enhance Speech page](https://podcast.adobe.com/enhance) and the [text of its web app](https://podcast.adobe.com/wp_flex_index.3bb91be33baa39c52ff3.js). Names in quotes are Adobe's. The labels were read from the page's text, not from a screen, so check them against what you see. Adobe's help centre page did not open that day.
 

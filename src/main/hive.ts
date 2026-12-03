@@ -1180,7 +1180,7 @@ export class HiveManager {
    *
    *  On Windows the paths are first reduced to their 8.3 SHORT form, because
    *  unquoted is only safe while nothing contains a space, and the DEFAULT
-   *  harness home does: `Documents\Munder Difflin`. Codex/agy/grok therefore
+   *  harness home does: `Documents\Minions`. Codex/agy/grok therefore
    *  shipped a hook line that the shell split at the space, so every hook of every
    *  non-Claude agent died with `'C:\Users\...\Documents\Munder' is not
    *  recognized` (exit 1) and took live status, cost and the Stop-driven inbox
@@ -1202,7 +1202,7 @@ export class HiveManager {
    *  intact: Node escapes it as `\"` (MSVCRT convention) and cmd, which has no
    *  backslash escape, reads the line as garbage. Measured on the default hive
    *  home, the as-written call returned
-   *    C:\"C:\Users\fardi\Documents\Munder Difflin\hive\bin\hive-node.cmd\"
+   *    C:\"C:\Users\fardi\Documents\Minions\hive\bin\hive-node.cmd\"
    *  which has a space, fails the guard below, and falls back to the long path —
    *  so the lookup could NEVER succeed in the only case it is called for (a path
    *  with a space). Expanding `%HIVE_SHORT_SRC%` inside cmd sidesteps Node's
@@ -2301,7 +2301,7 @@ export class HiveManager {
     // neither Windows shape the other providers use works here: the unquoted
     // short path loses every backslash to bash, and the quoted hive-node.cmd
     // form makes bash hop through cmd.exe, whose /c "A" "B" quote stripping
-    // splits at the space in "Munder Difflin". A bash hosted hook gets a bash
+    // splits at the space in "Minions". A bash hosted hook gets a bash
     // shaped command (nodeRunSh): the POSIX launcher, forward slashes, double
     // quotes. Since 0.5.5 (#175) most events go over HTTP, but SessionStart and
     // statusLine still run this command.
@@ -2683,7 +2683,7 @@ export class HiveManager {
     // Item 13: state the build, so anything that differs between a packaged app
     // and a local dev run (umask being the one that bit us) is visible.
     const runtimeLine = rt
-      ? `RUNNING BUILD: Munder Difflin v${rt.version}, ${rt.packaged ? 'packaged app' : 'local dev build'}${rt.appPath ? `, from ${rt.appPath}` : ''}. Say this version when asked which one is running; do not assume behaviour from an older one. A local dev build inherits the launching shell's environment (umask included) and a packaged app does not, so file modes and env can differ. log.jsonl records an app-start event on every launch; that is how you spot a restart or a build switch. What this version changed for you: ${inDir('.claude', 'skills', 'whats-new', 'SKILL.md')}; read it when asked what is new or when something seems unfamiliar.`
+      ? `RUNNING BUILD: Minions v${rt.version}, ${rt.packaged ? 'packaged app' : 'local dev build'}${rt.appPath ? `, from ${rt.appPath}` : ''}. Say this version when asked which one is running; do not assume behaviour from an older one. A local dev build inherits the launching shell's environment (umask included) and a packaged app does not, so file modes and env can differ. log.jsonl records an app-start event on every launch; that is how you spot a restart or a build switch. What this version changed for you: ${inDir('.claude', 'skills', 'whats-new', 'SKILL.md')}; read it when asked what is new or when something seems unfamiliar.`
       : '';
 
     // The orchestrator's brief: numbered, one rule per line.
@@ -4676,7 +4676,7 @@ export class HiveManager {
 // ─── Generated hive docs (written into the hive, readable by every agent) ────
 
 const GENERATED_DOC_NOTICE =
-  '<!-- Generated and managed by Munder Difflin. Local edits are replaced when the app starts. -->';
+  '<!-- Generated and managed by Minions. Local edits are replaced when the app starts. -->';
 
 /** The Claude Code command reference written to <hive>/COMMANDS.md, rendered from
  *  the SAME source as the UI "commands" tab so they never drift. Leads with the

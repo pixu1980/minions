@@ -184,7 +184,7 @@
       const root = el("g", {}, svg);
       const BOX = [
         ["Poke", ["Text"], "No price in list", SKY, YEL],
-        ["Munder Difflin", ["Desktop", "and Slack"], "Free, open source", YEL, BLUE],
+        ["Minions", ["Desktop", "and Slack"], "Free, open source", YEL, BLUE],
         ["Folk", ["iMessage"], "Free, Pro $8.33 a month", LIL, YEL],
         ["Martin", ["SMS and", "phone"], "From $21 a month", MINT, LIL],
         ["Comma", ["Signal and", "Telegram"], "Free to start, open source", BLUE, YEL],

@@ -21,12 +21,12 @@ faq:
   - q: "Can Antigravity agents keep working with my computer off?"
     a: "On Google AI Pro and Ultra, as remote agents roll out. Google's remote agents page, read 19 Nov 2026, says they run in a Google managed environment, need no local machine to stay on, and are for Google AI Pro and Ultra subscribers, not the free plan."
   - q: "What is the best open source Antigravity alternative?"
-    a: "Our view: Cline, if you want a coding agent that takes your own API keys. Munder Difflin is free and open source too, if you want a team of agents on your computer. Zed and the Codex CLI are open source as well. Checked 4 Nov 2026."
+    a: "Our view: Cline, if you want a coding agent that takes your own API keys. Minions is free and open source too, if you want a team of agents on your computer. Zed and the Codex CLI are open source as well. Checked 4 Nov 2026."
 ---
 
 Our view: Claude Code is the first Google Antigravity alternative to try, because it gets Anthropic's newest models such as Fable 5.2, which Antigravity's models page doesn't list. If price or your own API keys are why you're leaving, the open source picks below fit better. Checked 19 Nov 2026.
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. For the head to head, read [Claude Code vs Antigravity](/blog/claude-code-vs-antigravity/). More pages like this are in our [Comparisons hub](/blog/topics/comparisons/).
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. For the head to head, read [Claude Code vs Antigravity](/blog/claude-code-vs-antigravity/). More pages like this are in our [Comparisons hub](/blog/topics/comparisons/).
 
 ## What is Google Antigravity?
 
@@ -49,13 +49,13 @@ Six, sorted by why you would leave. Pages were read on 4 Nov 2026 unless dated o
 | Alternative | What it is | Where it runs | Price or licence |
 | --- | --- | --- | --- |
 | Claude Code | Anthropic's coding agent | Terminal, IDE, desktop, web | Not in Claude Free. Pro from $17 a month, 19 Nov 2026. |
-| Munder Difflin | A team of AI agents for knowledge work, coding included | Your computer | Free and open source. |
+| Minions | A team of AI agents for knowledge work, coding included | Your computer | Free and open source. |
 | Codex | OpenAI's coding agent | CLI, IDE, desktop app, web | Apache 2.0 CLI. Plus $20 a month, 19 Nov 2026, or API pricing. |
 | Cursor | Coding agent and editor | Desktop, CLI, cloud agents | Free plan. Premium $30 a month, 19 Nov 2026. |
 | Cline | Open source coding agent | VS Code, JetBrains, terminal, desktop | Apache 2.0. Free; you pay for inference. |
 | Zed | Open source code editor with AI | Your computer | Mostly GPL 3.0 or later. Personal $0, Pro $10 a month, 19 Nov 2026. |
 
-<figure class="mg" data-scene="vending"><img src="/blog/assets/media/antigravity-alternatives/vending.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a vending machine holds six snacks in a row, each labelled: Claude Code, Munder Difflin, Codex, Cursor, Cline, Zed. A coil turns, one snack drops, and a card slides out of the tray that reads where it runs, such as Your computer. Tapping a button drops that snack and shows its card."><figcaption>Six Antigravity alternatives, from each vendor's own pages, read 4 Nov 2026.</figcaption></figure>
+<figure class="mg" data-scene="vending"><img src="/blog/assets/media/antigravity-alternatives/vending.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a vending machine holds six snacks in a row, each labelled: Claude Code, Minions, Codex, Cursor, Cline, Zed. A coil turns, one snack drops, and a card slides out of the tray that reads where it runs, such as Your computer. Tapping a button drops that snack and shows its card."><figcaption>Six Antigravity alternatives, from each vendor's own pages, read 4 Nov 2026.</figcaption></figure>
 
 ## 1. Claude Code: if you want Anthropic's newest models
 
@@ -63,9 +63,9 @@ Our view: Claude Code is the pick if Claude was why you used Antigravity. Its [m
 
 [Claude's pricing page](https://claude.com/pricing), read 4 Nov 2026, leaves Claude Code out of Free and includes it in Pro at $17 a month billed annually or $20 monthly, then Max at $100 and Ultra at $200. More in [what Claude Code costs](/blog/how-much-does-claude-code-cost/).
 
-## 2. Munder Difflin: if the work is more than code
+## 2. Minions: if the work is more than code
 
-[Munder Difflin](https://harnessmd.com/download) is what we make. Pick it if research, writing and ops sit next to the coding on your list. Agents run on your computer, or in its Cloud Office, always on, with your computer off. A mobile app is coming soon. Setup is in [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+[Minions](https://harnessmd.com/download) is what we make. Pick it if research, writing and ops sit next to the coding on your list. Agents run on your computer, or in its Cloud Office, always on, with your computer off. A mobile app is coming soon. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Codex: if you already pay for ChatGPT
 

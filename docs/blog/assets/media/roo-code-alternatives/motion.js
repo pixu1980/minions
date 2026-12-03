@@ -200,7 +200,7 @@
       txt(svg, 64, 284, "Checked 4 Nov 2026", { "font-size": 18, "font-weight": 500, fill: MUTE });
       el("rect", { x: 400, y: 318, width: 160, height: 44, rx: 12, fill: SOFT, stroke: MUTE, "stroke-width": 2, "stroke-dasharray": "5 5" }, svg);
       txt(svg, 480, 346, "Roo Code", { "text-anchor": "middle", "font-family": MONO, "font-size": 18, "font-weight": 700, fill: MUTE });
-      const NAMES = ["ZooCode", "Munder Difflin", "Cline", "Kilo Code", "Roomote", "Claude Code"], COL = [YEL, BLUE, LIL, SKY, MINT, YEL];
+      const NAMES = ["ZooCode", "Minions", "Cline", "Kilo Code", "Roomote", "Claude Code"], COL = [YEL, BLUE, LIL, SKY, MINT, YEL];
       const tiles = NAMES.map((s, i) => {
         const x = 40 + i * 148, cx = x + 70;
         const ln = el("path", { d: `M480 362 C480 400 ${cx} 392 ${cx} 432`, stroke: MUTE, "stroke-width": 2, fill: "none", "stroke-dasharray": "3 6", "stroke-linecap": "round" }, svg);

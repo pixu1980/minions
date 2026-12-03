@@ -163,7 +163,7 @@
     dur: 10.8, still: 9.6,
     build(svg, api) {
       const P = 1.5, X0 = 52, Y0 = 68, S = 232, IN = 10, R = 8;
-      const LAB = [["Lead agent:", "Orca"], ["Team of agents:", "Munder Difflin"], ["Phone:", "T3 Code"], ["Mac and Linear:", "Paradev"], ["Any OS:", "Emdash Classic"], ["Editors:", "Nimbalyst"]];
+      const LAB = [["Lead agent:", "Orca"], ["Team of agents:", "Minions"], ["Phone:", "T3 Code"], ["Mac and Linear:", "Paradev"], ["Any OS:", "Emdash Classic"], ["Editors:", "Nimbalyst"]];
       const COL = [YEL, BLUE, LIL, MINT, SKY, YEL];
       el("rect", { x: X0 - 14, y: Y0 - 14, width: 3 * S + 28, height: 2 * S + 28, rx: 20, fill: SOFT, stroke: INK, "stroke-width": 3 }, svg);
       el("rect", { x: X0 - 7, y: Y0 - 7, width: 3 * S + 14, height: 2 * S + 14, rx: 14, fill: "none", stroke: INK, "stroke-width": 1.5, "stroke-dasharray": "6 6" }, svg);
@@ -215,7 +215,7 @@
       fit(txt(svg, 64, 170, "Nimbalyst alternatives", { "font-size": 68, "font-weight": 700 }), 832);
       el("path", { d: "M66 196 H286", stroke: YEL, "stroke-width": 12, "stroke-linecap": "round" }, svg);
       fit(txt(svg, 64, 246, "5 tools like Nimbalyst for parallel agents", { "font-size": 25, "font-weight": 500, fill: MUTE }), 832);
-      const NAMES = ["Orca", "Munder Difflin", "T3 Code", "Paradev", "Emdash Classic"], COLS = [YEL, BLUE, LIL, SKY, MINT];
+      const NAMES = ["Orca", "Minions", "T3 Code", "Paradev", "Emdash Classic"], COLS = [YEL, BLUE, LIL, SKY, MINT];
       const lines = el("g", {}, svg);
       el("rect", { x: 380, y: 290, width: 200, height: 50, rx: 12, fill: SOFT, stroke: INK, "stroke-width": 2.5 }, svg);
       txt(svg, 480, 322, "Nimbalyst", { "text-anchor": "middle", "font-family": MONO, "font-size": 20, "font-weight": 700 });

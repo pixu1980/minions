@@ -21,12 +21,12 @@ faq:
   - q: "Does Codex CLI have computer use?"
     a: "Not that OpenAI documents. OpenAI's docs put Computer Use in the ChatGPT desktop app, with ChatGPT Work and Codex, on macOS and Windows in supported regions, checked 27 Oct 2026. Claude Code has it inside the CLI, but only on macOS, as a research preview on Pro and Max plans."
   - q: "Can I run Codex and Claude Code together?"
-    a: "Yes. Munder Difflin is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You choose the engine per agent, so Codex and Claude Code agents can work side by side."
+    a: "Yes. Minions is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. You choose the engine per agent, so Codex and Claude Code agents can work side by side."
 ---
 
 The Codex CLI and Claude Code both need a $20 a month plan, billed monthly, in October 2026, so your plan should decide: pick Codex for a free desktop tier, limits published per model and background computer use on a Mac; pick Claude Code for Opus 5.5 by default and computer use inside the terminal.
 
-You can also skip the choice. [Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer, with Codex and Claude Code among its engines. Everything below was checked on 27 Oct 2026 against each vendor's own pricing pages and docs.
+You can also skip the choice. [Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer, with Codex and Claude Code among its engines. Everything below was checked on 27 Oct 2026 against each vendor's own pricing pages and docs.
 
 ## Codex vs Claude Code at a glance (checked 27 Oct 2026)
 
@@ -95,4 +95,4 @@ If you are still choosing between whole categories of tools, the [multi agent to
 
 ## Can you run Codex and Claude Code together?
 
-Yes, and for a lot of teams that is the honest answer. In Munder Difflin you pick the engine per agent, Claude Code or Codex among others, and each one runs as a real terminal process on the same floor. A Codex agent can take the UI bug while a Claude Code agent takes the refactor, and other agents can handle research, writing or ops. When one plan hits its weekly limit, the other keeps working.
+Yes, and for a lot of teams that is the honest answer. In Minions you pick the engine per agent, Claude Code or Codex among others, and each one runs as a real terminal process on the same floor. A Codex agent can take the UI bug while a Claude Code agent takes the refactor, and other agents can handle research, writing or ops. When one plan hits its weekly limit, the other keeps working.

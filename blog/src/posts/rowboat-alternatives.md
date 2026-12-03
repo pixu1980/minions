@@ -17,14 +17,14 @@ faq:
   - q: "Does Rowboat work with Claude Code?"
     a: "Yes. Its README, read 13 Nov 2026, says you can connect agents you already run, like Claude Code, to a Space. The desktop app's code mode also drives Claude Code or Codex."
   - q: "What is the closest Rowboat alternative?"
-    a: "Our view: AnythingLLM, because it is also a free, open source desktop app that runs on your computer and keeps memories about you and your workspace. Its README, read 13 Nov 2026, carries an MIT licence. Munder Difflin is the pick if you want a team of agents rather than one assistant."
+    a: "Our view: AnythingLLM, because it is also a free, open source desktop app that runs on your computer and keeps memories about you and your workspace. Its README, read 13 Nov 2026, carries an MIT licence. Minions is the pick if you want a team of agents rather than one assistant."
   - q: "Where does Rowboat keep my data?"
     a: "On your computer, for the desktop app. Its README, read 13 Nov 2026, says \"All personal data is stored locally as plain Markdown\". Spaces live on a Harbor server, either hosted by Rowboat or run by you."
 ---
 
 Our view: AnythingLLM is the closest alternative to Rowboat's desktop app, because it is also a free, open source desktop app that runs on your computer and remembers your work. Rowboat, from Y Combinator's Summer 2024 batch, pairs a desktop coworker that builds a local knowledge graph with Spaces, a group chat for agent teams. Checked 13 Nov 2026.
 
-We make [Munder Difflin](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. See also our pinned [Herdr alternatives](/blog/herdr-alternatives/) guide, the [Comparisons hub](/blog/topics/comparisons/) and [open source AI agents](/blog/open-source-ai-agents/).
+We make [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. See also our pinned [Herdr alternatives](/blog/herdr-alternatives/) guide, the [Comparisons hub](/blog/topics/comparisons/) and [open source AI agents](/blog/open-source-ai-agents/).
 
 ## What is Rowboat?
 
@@ -59,7 +59,7 @@ Five tools, each with a release or commit in the 30 days before 13 Nov 2026. Kho
 | Alternative | What it is | How it runs | Open source, licence | Price, 13 Nov 2026 |
 | --- | --- | --- | --- | --- |
 | AnythingLLM | Private AI assistant with memories | Desktop: Mac, Windows, Linux | Yes, MIT | Desktop free; Cloud from $50 a month (13 Nov 2026). |
-| Munder Difflin | A team of AI agents for knowledge work, coding included | Desktop: macOS, Windows, Linux | Yes, MIT | Free and open source. |
+| Minions | A team of AI agents for knowledge work, coding included | Desktop: macOS, Windows, Linux | Yes, MIT | Free and open source. |
 | Eigent | Cowork desktop with an agent workforce | Desktop: Mac, Windows, Linux | Yes, Apache 2.0 | Free with your keys; Plus $19.99 a month (13 Nov 2026). |
 | AionUi | Cowork app over many agent CLIs | Desktop: macOS, Windows, Linux; WebUI | Yes, Apache 2.0 | Free and open source. |
 | Claude Cowork | Claude finishing longer tasks | Desktop, web, mobile; Anthropic's cloud | Not stated | Paid plans; Pro $20 billed monthly (13 Nov 2026). |
@@ -68,9 +68,9 @@ Five tools, each with a release or commit in the 30 days before 13 Nov 2026. Kho
 
 AnythingLLM is a free, open source AI app that learns from your files on your computer. Its [home page](https://anythingllm.com), read 13 Nov 2026, says "A private AI assistant that runs entirely on your computer." The [README](https://github.com/Mintplex-Labs/anything-llm) lists "Automatic & User Managed Memories", and [v1.19.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.19.0) came out on 26 Oct 2026. [Cloud](https://anythingllm.com/cloud) plans started at $50 a month on 13 Nov 2026. We think it suits people who want local memory without a group chat.
 
-## 2. Munder Difflin: a team of agents on your own computer
+## 2. Minions: a team of agents on your own computer
 
-We build this one. Its [README](https://github.com/HarnessMD/munder-difflin), read 13 Nov 2026, says "each agent gets long-term memory, a mailbox, and a desk on a 2D office floor". Work arrives from Slack or a webhook, and agents gain tools through MCP servers, skills and plugins. Agents run on your computer, or in our Cloud Office, always on, with your computer off; a mobile app is coming soon. We think it suits several agents sharing research, writing, ops and code. Setup is in [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+We build this one. Its [README](https://github.com/HarnessMD/munder-difflin), read 13 Nov 2026, says "each agent gets long-term memory, a mailbox, and a desk on a 2D office floor". Work arrives from Slack or a webhook, and agents gain tools through MCP servers, skills and plugins. Agents run on your computer, or in our Cloud Office, always on, with your computer off; a mobile app is coming soon. We think it suits several agents sharing research, writing, ops and code. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Eigent: an agent workforce on your desktop
 
@@ -89,12 +89,12 @@ Cowork hands Claude complex tasks to finish on your behalf. Anthropic's [help pa
 Pick by what it should remember and who works in it. Our view:
 
 - AnythingLLM for one private assistant that learns your documents.
-- Munder Difflin for several agents with their own memory, doing research, writing, ops and code.
+- Minions for several agents with their own memory, doing research, writing, ops and code.
 - Eigent for agents splitting one large task.
 - AionUi if you already run several agent CLIs.
 - Claude Cowork if you already pay for Claude.
 - Rowboat for a knowledge graph of your email and a shared agent chat. It is the only pick with oars.
 
-<figure class="mg" data-scene="compass"><img src="/blog/assets/media/rowboat-alternatives/compass.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a brass compass has points that read Local memory, Agent team, Big task, Many CLIs, Claude plan and Stay put. The needle swings to each point in turn, and a label under the compass shows AnythingLLM, Munder Difflin, Eigent, AionUi, Claude Cowork and Rowboat. Tapping the compass spins the needle again."><figcaption>Five Rowboat alternatives, from pages read 13 Nov 2026.</figcaption></figure>
+<figure class="mg" data-scene="compass"><img src="/blog/assets/media/rowboat-alternatives/compass.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a brass compass has points that read Local memory, Agent team, Big task, Many CLIs, Claude plan and Stay put. The needle swings to each point in turn, and a label under the compass shows AnythingLLM, Minions, Eigent, AionUi, Claude Cowork and Rowboat. Tapping the compass spins the needle again."><figcaption>Five Rowboat alternatives, from pages read 13 Nov 2026.</figcaption></figure>
 
 <link rel="stylesheet" href="/blog/assets/media/rowboat-alternatives/motion.css"><script defer src="/blog/assets/media/rowboat-alternatives/motion.js"></script>

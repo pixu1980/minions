@@ -172,7 +172,7 @@
       const top = el("g", {}, svg);
       el("rect", { x: 64, y: 312, width: 240, height: 44, rx: 12, fill: SOFT, stroke: MUTE, "stroke-width": 2 }, top);
       txt(top, 184, 340, "agent-desktop", { "text-anchor": "middle", "font-family": MONO, "font-size": 18, "font-weight": 700, fill: MUTE });
-      const PICKS = ["Claude Code computer use", "Munder Difflin", "Codex computer use", "Playwright MCP", "Browser Use", "Cua"], FILLS = [YEL, SKY, LIL, MINT, YEL, SKY];
+      const PICKS = ["Claude Code computer use", "Minions", "Codex computer use", "Playwright MCP", "Browser Use", "Cua"], FILLS = [YEL, SKY, LIL, MINT, YEL, SKY];
       const tiles = PICKS.map((s, i) => {
         const x = 64 + (i % 3) * 284, y = 378 + Math.floor(i / 3) * 58, g = el("g", {}, svg);
         el("rect", { x, y, width: 264, height: 44, rx: 12, fill: FILLS[i], stroke: INK, "stroke-width": 2.5 }, g);

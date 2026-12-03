@@ -129,7 +129,7 @@
     build(svg, api) {
       const CUPS = [
         ["Plain git", ["Your terminal"], ["Free and", "open source"], YEL],
-        ["Munder Difflin", ["Your computer"], ["Free and", "open source"], BLUE],
+        ["Minions", ["Your computer"], ["Free and", "open source"], BLUE],
         ["Claude Squad", ["Terminal"], ["AGPL 3.0"], LIL],
         ["Orca", ["Desktop and", "Android"], ["MIT"], SKY],
         ["Emdash", ["Desktop"], ["Apache 2.0"], MINT],
@@ -193,7 +193,7 @@
       const top = el("g", {}, svg);
       el("rect", { x: 64, y: 312, width: 240, height: 44, rx: 12, fill: SOFT, stroke: MUTE, "stroke-width": 2 }, top);
       txt(top, 184, 340, "Worktrunk", { "text-anchor": "middle", "font-family": MONO, "font-size": 18, "font-weight": 700, fill: MUTE });
-      const PICKS = ["Plain git", "Munder Difflin", "Claude Squad", "Orca", "Emdash", "Conductor"], FILLS = [YEL, BLUE, LIL, SKY, MINT, YEL];
+      const PICKS = ["Plain git", "Minions", "Claude Squad", "Orca", "Emdash", "Conductor"], FILLS = [YEL, BLUE, LIL, SKY, MINT, YEL];
       const tiles = PICKS.map((s, i) => {
         const x = 64 + (i % 3) * 284, y = 378 + Math.floor(i / 3) * 58, g = el("g", {}, svg);
         el("rect", { x, y, width: 264, height: 44, rx: 12, fill: FILLS[i], stroke: INK, "stroke-width": 2.5 }, g);

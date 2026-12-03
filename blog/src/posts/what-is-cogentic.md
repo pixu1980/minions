@@ -18,13 +18,13 @@ faq:
     a: "Google Research's folder, checked 25 Nov 2026, lists ten: one dated 30 Oct 2026, one dated 18 Nov, two dated 23 Nov and six dated 25 Nov, among them \"Unconditional Integer Factorization in Time L_N[1/3, O(1)]\"."
   - q: "Which AI model does Cogentic use?"
     a: "Its arXiv abstract says \"either Gemini 3.1 Pro or an early version of Gemini 4 Argon as the base model\". The factoring paper's README says that paper was obtained \"using Gemini 4 as the base model\"."
-  - q: "Is Munder Difflin the same as Cogentic?"
-    a: "They are different things. Cogentic is Google's research harness for math proofs. Munder Difflin is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It does not prove theorems."
+  - q: "Is Minions the same as Cogentic?"
+    a: "They are different things. Cogentic is Google's research harness for math proofs. Minions is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. It does not prove theorems."
 ---
 
 Cogentic is a [research harness](https://arxiv.org/abs/2609.40324) from Google Research and Google DeepMind in which several AI agents try proofs, others check them, and checked steps are kept for later rounds. Does its new factoring paper break RSA? It does not claim to: its bound is subexponential, not polynomial, and it never mentions RSA. Checked 25 Nov 2026.
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. The [install guide](/blog/how-to-install-and-use-munder-difflin/) covers setup.
 
 ## What is Cogentic?
 
@@ -95,8 +95,8 @@ We think it fits ordinary work:
 
 Our view: the part to copy is a reviewer who did not do the work; Cogentic's version is "adversarial verification".
 
-Cogentic is Google's research harness; Munder Difflin is not Cogentic and does not prove theorems. Its [README](https://github.com/HarnessMD/munder-difflin), checked 25 Nov 2026, says "Michael, the orchestrator, takes your request and hands each piece to the right agent", and agents talk through "the hive, a local git repository of plain files." The [Munder Difflin site](https://harnessmd.com), checked 25 Nov 2026, says: "The free plan lets you use Pro features up to a monthly allowance of work tokens." See [what a multi agent harness is](/blog/what-is-a-multi-agent-harness/).
+Cogentic is Google's research harness; Minions is not Cogentic and does not prove theorems. Its [README](https://github.com/HarnessMD/munder-difflin), checked 25 Nov 2026, says "Michael, the orchestrator, takes your request and hands each piece to the right agent", and agents talk through "the hive, a local git repository of plain files." The [Minions site](https://harnessmd.com), checked 25 Nov 2026, says: "The free plan lets you use Pro features up to a monthly allowance of work tokens." See [what a multi agent harness is](/blog/what-is-a-multi-agent-harness/).
 
-To run a team like this on your own work, [download Munder Difflin](https://harnessmd.com/download).
+To run a team like this on your own work, [download Minions](https://harnessmd.com/download).
 
 <link rel="stylesheet" href="/blog/assets/media/what-is-cogentic/motion.css"><script defer src="/blog/assets/media/what-is-cogentic/motion.js"></script>

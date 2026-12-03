@@ -141,7 +141,7 @@
   SC.bento = {
     dur: 9.5, still: 9.5,
     build(svg, api) {
-      const PICKS = [["Cursor", "Free $0, Premium $30"], ["Munder Difflin", "Free and open source"], ["Zed", "GPL 3.0, Pro $10"], ["GitHub Copilot", "Free $0, Pro $10"], ["Cline", "Apache 2.0"], ["Claude Code", "Pro from $17"]];
+      const PICKS = [["Cursor", "Free $0, Premium $30"], ["Minions", "Free and open source"], ["Zed", "GPL 3.0, Pro $10"], ["GitHub Copilot", "Free $0, Pro $10"], ["Cline", "Apache 2.0"], ["Claude Code", "Pro from $17"]];
       const FILL = [SKY, MINT, LIL, MINT, LIL, SKY], Y = 130;
       el("rect", { x: 90, y: Y, width: 620, height: 380, rx: 28, fill: BLUE, stroke: INK, "stroke-width": 4 }, svg);
       const cells = PICKS.map((p, i) => {
@@ -193,7 +193,7 @@
       fit(txt(svg, 64, 258, "Checked 6 Nov 2026", { "font-size": 20, "font-weight": 500, fill: "#6B5878" }), 400);
       el("rect", { x: 380, y: 298, width: 200, height: 52, rx: 14, fill: SOFT, stroke: INK, "stroke-width": 2.5 }, svg);
       fit(txt(svg, 480, 331, "Windsurf", { "text-anchor": "middle", "font-family": MONO, "font-size": 22, "font-weight": 700, fill: MUTE }), 176);
-      const NAMES = ["Cursor", "Munder Difflin", "Zed", "GitHub Copilot", "Cline", "Claude Code"], FILL = [SKY, MINT, LIL, MINT, LIL, SKY];
+      const NAMES = ["Cursor", "Minions", "Zed", "GitHub Copilot", "Cline", "Claude Code"], FILL = [SKY, MINT, LIL, MINT, LIL, SKY];
       const lines = el("path", { d: "M480 350 V384 M100 384 H860", stroke: INK, "stroke-width": 2.5, fill: "none", "stroke-linecap": "round" }, svg);
       const tiles = NAMES.map((s, i) => {
         const x = 28 + i * 152, g = el("g", {}, svg);

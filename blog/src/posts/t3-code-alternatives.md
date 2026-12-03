@@ -17,14 +17,14 @@ faq:
   - q: "Does T3 Code support local models?"
     a: "No. T3 Code's FAQ, read 3 Nov 2026, answers that question with \"No.\" OpenCode's providers page, read the same day, says it supports running local models, and OpenCode has a desktop app in beta."
   - q: "What is the best open source alternative to T3 Code?"
-    a: "Our view: Orca, which is MIT licensed and works with any CLI agent, per its README read 3 Nov 2026. Munder Difflin is free and open source too, if you want a team of agents for all kinds of knowledge work, coding included. OpenCode is MIT licensed as well, but it is one agent rather than an app for several."
+    a: "Our view: Orca, which is MIT licensed and works with any CLI agent, per its README read 3 Nov 2026. Minions is free and open source too, if you want a team of agents for all kinds of knowledge work, coding included. OpenCode is MIT licensed as well, but it is one agent rather than an app for several."
   - q: "Why does T3 Code drain my Claude 5 hour limit?"
     a: "T3 Code's FAQ, read 3 Nov 2026, says it drives Claude through Anthropic's Agent SDK and that \"all Agent SDK usage will drain your 5h limits faster than using Claude Code directly.\" It adds that weekly limits are not affected and that the bug has been reported to Anthropic. Those are T3 Code's words."
 ---
 
 Our view: Claude Code's desktop app is the T3 Code alternative to try first if Claude is the agent you use most, because T3 Code's own FAQ says its route drains Claude's 5 hour limit faster. If you use several agents, Orca is the open source swap. Checked 3 Nov 2026.
 
-[Munder Difflin](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More pages like this are in our [Comparisons hub](/blog/topics/comparisons/).
+[Minions](https://harnessmd.com/download) is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. More pages like this are in our [Comparisons hub](/blog/topics/comparisons/).
 
 ## What is T3 Code?
 
@@ -55,13 +55,13 @@ Six, sorted by why you would leave. Every page below was checked on 3 Nov 2026.
 | Alternative | What it is | Where it runs | Price or licence, 3 Nov 2026 |
 | --- | --- | --- | --- |
 | Claude Code desktop | The Code tab in Anthropic's Claude app | macOS, Windows, Linux beta | Paid Claude plan. Pro from $17 a month. |
-| Munder Difflin | A team of AI agents for knowledge work, coding included | Your computer | Free and open source. |
+| Minions | A team of AI agents for knowledge work, coding included | Your computer | Free and open source. |
 | Codex in the ChatGPT app | OpenAI's coding agent in its desktop app | macOS, Windows, Linux | Free and Go "subject to rollout". Plus $20 a month. |
 | Orca | Open source app for many CLI agents | macOS, Windows, Linux, plus a phone app | MIT. Free. |
 | Conductor | App for parallel agents, with cloud workspaces | Mac, cloud, iOS | Free. Pro $50 a month. |
 | OpenCode desktop | Open source coding agent, desktop beta | macOS, Windows, Linux | MIT. Provider costs. |
 
-<figure class="mg" data-scene="dominoes"><img src="/blog/assets/media/t3-code-alternatives/dominoes.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, six dominoes stand in a row, each labelled: Claude Code desktop, Munder Difflin, Codex app, Orca, Conductor, OpenCode desktop. They tip over one by one, and each shows a note as it lands: Claude first; Agents for all kinds of work; Codex first; Any CLI agent; Cloud work goes on with the app closed; Local models. Tapping a domino stands it up again."><figcaption>Six T3 Code alternatives and the reason to pick each, from each vendor's page, read 3 Nov 2026.</figcaption></figure>
+<figure class="mg" data-scene="dominoes"><img src="/blog/assets/media/t3-code-alternatives/dominoes.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, six dominoes stand in a row, each labelled: Claude Code desktop, Minions, Codex app, Orca, Conductor, OpenCode desktop. They tip over one by one, and each shows a note as it lands: Claude first; Agents for all kinds of work; Codex first; Any CLI agent; Cloud work goes on with the app closed; Local models. Tapping a domino stands it up again."><figcaption>Six T3 Code alternatives and the reason to pick each, from each vendor's page, read 3 Nov 2026.</figcaption></figure>
 
 ## 1. Claude Code desktop: if Claude is your main agent
 
@@ -69,9 +69,9 @@ Our view: go to the source if most of your threads run Claude. In the Claude Des
 
 The same docs ask for "an active paid subscription: Pro, Max, Ultra, Team, or Enterprise". [Anthropic's pricing page](https://claude.com/pricing), read 3 Nov 2026, puts Pro at $17 a month billed annually or $20 monthly. More in [what Claude Code costs](/blog/how-much-does-claude-code-cost/).
 
-## 2. Munder Difflin: if you want a team for more than code
+## 2. Minions: if you want a team for more than code
 
-[Munder Difflin](https://harnessmd.com/download) is what we make, and it fits if you want several agents on research, writing, ops and coding, not only threads in one repo. It runs on engines such as Claude Code, Codex and Gemini CLI. Work comes in from Slack and webhooks, and tools connect through MCP servers, skills and plugins. As with T3 Code, agents can run on your computer. They can also run in Munder Difflin's Cloud Office, always on, with your computer off. A mobile app is coming soon. Setup is in [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+[Minions](https://harnessmd.com/download) is what we make, and it fits if you want several agents on research, writing, ops and coding, not only threads in one repo. It runs on engines such as Claude Code, Codex and Gemini CLI. Work comes in from Slack and webhooks, and tools connect through MCP servers, skills and plugins. As with T3 Code, agents can run on your computer. They can also run in Minions' Cloud Office, always on, with your computer off. A mobile app is coming soon. Setup is in [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Codex in the ChatGPT app: if Codex is your main agent
 

@@ -95,7 +95,7 @@ Weeks on a US PlayStation account, days elsewhere. Sony's US refund page says "3
 
 ## What can you do while the store decides?
 
-While the store thinks it over, set the rest of your week moving. Our founder wrote up [a GTA 6 style city he built for his AI agents](/blog/gta-6-for-ai-agents/), made with [Munder Difflin](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Or see [what our own agents do all day](/blog/ai-agent-use-cases-our-office/).
+While the store thinks it over, set the rest of your week moving. Our founder wrote up [a GTA 6 style city he built for his AI agents](/blog/gta-6-for-ai-agents/), made with [Minions](https://harnessmd.com/download), free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. Or see [what our own agents do all day](/blog/ai-agent-use-cases-our-office/).
 
 Keeping the game? Compare [editions and prices](/blog/gta-6-editions-price/), check the [download size](/blog/gta-6-download-size/), or see [how GTA 6 sales are going](/blog/gta-6-sales/).
 

@@ -138,7 +138,7 @@
       const sw = wd(st) + 64; sr.setAttribute("x", 400 - sw / 2); sr.setAttribute("width", sw);
       const P = [
         [342, 316, 350, LIL, "Many CLIs:", "AionUi"],
-        [366, 348, 240, SKY, "Team of agents:", "Munder Difflin"],
+        [366, 348, 240, SKY, "Team of agents:", "Minions"],
         [390, 378, 130, YEL, "Files and any model:", "Eigent"],
         [410, 422, 130, MINT, "One vendor:", "Claude Cowork"],
         [434, 452, 240, LIL, "One local agent:", "goose"],
@@ -200,7 +200,7 @@
       el("path", { d: "M60 202 H250", stroke: YEL, "stroke-width": 12, "stroke-linecap": "round" }, svg);
       txt(svg, 56, 252, "5 desktop AI agent apps like OpenWork for office work", { "font-size": 24, "font-weight": 500, fill: MUTE });
       const trunk = el("path", { d: "M480 348 V385", stroke: INK, "stroke-width": 1.5 }, svg);
-      const KIDS = [["Eigent", YEL], ["Munder Difflin", BLUE], ["AionUi", LIL], ["Claude Cowork", SKY], ["goose", MINT]];
+      const KIDS = [["Eigent", YEL], ["Minions", BLUE], ["AionUi", LIL], ["Claude Cowork", SKY], ["goose", MINT]];
       const kids = KIDS.map(([n, c]) => {
         const br = el("path", { stroke: INK, "stroke-width": 1.5, fill: "none" }, svg);
         const g = el("g", {}, svg);

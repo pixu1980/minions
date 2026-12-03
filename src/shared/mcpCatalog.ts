@@ -1,6 +1,6 @@
 /**
  * The app's own list of local MCP servers (Workstream 3). A dependency-free,
- * importable-by-both (main + renderer) registry of the MCP servers Munder Difflin
+ * importable-by-both (main + renderer) registry of the MCP servers Minions
  * can wire into each agent's per-session `settings.json`. Keep it free of
  * electron/UI/node imports.
  *

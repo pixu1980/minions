@@ -17,14 +17,14 @@ faq:
   - q: "Why do people look for an Amp alternative?"
     a: "Our view: pace of change. Amp's About page says \"If you're looking for a product that will stay the same and check every procurement box, this isn't it.\" On 12 Nov 2026 it replaced the Dial with a model selector, and its post says \"Dial settings don't carry over.\""
   - q: "What is the closest Amp alternative?"
-    a: "Our view: Claude Code, Anthropic's agentic coding tool for the terminal, IDE, desktop app and web. Munder Difflin comes second, for a team of agents across all kinds of knowledge work, coding included, with a Cloud Office that keeps working with your computer off. Codex CLI, OpenCode and Cursor follow."
+    a: "Our view: Claude Code, Anthropic's agentic coding tool for the terminal, IDE, desktop app and web. Minions comes second, for a team of agents across all kinds of knowledge work, coding included, with a Cloud Office that keeps working with your computer off. Codex CLI, OpenCode and Cursor follow."
   - q: "Is there an open source Amp alternative?"
-    a: "Yes. OpenCode calls itself \"The open source AI coding agent\" and is MIT licensed. Munder Difflin is free and open source. Codex CLI is Apache 2.0 licensed, per its README read 19 Nov 2026."
+    a: "Yes. OpenCode calls itself \"The open source AI coding agent\" and is MIT licensed. Minions is free and open source. Codex CLI is Apache 2.0 licensed, per its README read 19 Nov 2026."
 ---
 
 Our view: Claude Code is the closest Amp alternative, because it is also one agent that works in your terminal and your editor. Checked 19 Nov 2026.
 
-We build [Munder Difflin](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. For wider lists, see the [Comparisons hub](/blog/topics/comparisons/) or our pillar on [OmniAgent alternatives](/blog/omniagent-alternatives/).
+We build [Minions](https://harnessmd.com/download), which is free and open source: a desktop app that runs a team of AI agents for all kinds of knowledge work, coding included, on your own computer. For wider lists, see the [Comparisons hub](/blog/topics/comparisons/) or our pillar on [OmniAgent alternatives](/blog/omniagent-alternatives/).
 
 ## What is Amp?
 
@@ -54,7 +54,7 @@ Five, checked 19 Nov 2026. Each one from another maker shipped a release or chan
 | --- | --- | --- | --- |
 | Amp | "coding agent and development environment" | Hobby free; Megawatt $20 a month. | News post, 17 Nov 2026 |
 | Claude Code | "agentic coding tool" | Claude subscription or Console account. | v2.1.328, 19 Nov 2026 |
-| Munder Difflin | A team of AI agents for knowledge work, coding included | Desktop app free and open source. | Cloud Office live |
+| Minions | A team of AI agents for knowledge work, coding included | Desktop app free and open source. | Cloud Office live |
 | Codex CLI | "a coding agent from OpenAI" | ChatGPT plan or API key. | rust-v0.170.0, 18 Nov 2026 |
 | OpenCode | "The open source AI coding agent." | Free, MIT licence. | v2.3.2, 18 Nov 2026 |
 | Cursor | "your coding agent for building ambitious software" | Free $0 to Ultra $200 a month. | Changelog, 6 Nov 2026 |
@@ -63,9 +63,9 @@ Five, checked 19 Nov 2026. Each one from another maker shipped a release or chan
 
 Claude Code is the nearest fit: one agent that works in your terminal and your editor. Anthropic's [README](https://github.com/anthropics/claude-code), read 19 Nov 2026, calls it "an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster" and says "Use it in your terminal, IDE, or tag `@claude` on Github." Its [docs](https://code.claude.com/docs/en/overview) say "Most surfaces require a Claude subscription or Anthropic Console account." [v2.1.328](https://github.com/anthropics/claude-code/releases/tag/v2.1.328) came out on 19 Nov 2026. We think it suits people who already pay for Claude and want Amp's terminal flow. More in [Claude Code alternatives](/blog/claude-code-alternatives/).
 
-## 2. Munder Difflin: a team of agents for more than code
+## 2. Minions: a team of agents for more than code
 
-Munder Difflin is the pick when you want a team of agents rather than one coding agent. Its [README](https://github.com/HarnessMD/munder-difflin), read 19 Nov 2026, says it "Wraps Claude Code, Antigravity (Gemini), OpenAI Codex" and names Gemini CLI, OpenCode and Cursor in the same list. So engines like those become one part of larger work. Agents take work from Slack or a webhook and use MCP servers, skills and plugins. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. We think it suits mixed work: research, writing and code. Setup: [how to install and use Munder Difflin](/blog/how-to-install-and-use-munder-difflin/).
+Minions is the pick when you want a team of agents rather than one coding agent. Its [README](https://github.com/HarnessMD/munder-difflin), read 19 Nov 2026, says it "Wraps Claude Code, Antigravity (Gemini), OpenAI Codex" and names Gemini CLI, OpenCode and Cursor in the same list. So engines like those become one part of larger work. Agents take work from Slack or a webhook and use MCP servers, skills and plugins. The Cloud Office runs your agents in the cloud, always on, so work goes on with your computer off. We think it suits mixed work: research, writing and code. Setup: [how to install and use Minions](/blog/how-to-install-and-use-munder-difflin/).
 
 ## 3. Codex CLI: OpenAI's agent on your computer
 
@@ -84,12 +84,12 @@ Cursor suits people who want agents inside a full editor. Its [home page](https:
 Pick by where the agent should live and who pays for the model. Our view:
 
 - Terminal and IDE, on a Claude plan: Claude Code.
-- Team of agents for all kinds of work, on your computer or in the Cloud Office: Munder Difflin.
+- Team of agents for all kinds of work, on your computer or in the Cloud Office: Minions.
 - ChatGPT plan: Codex CLI.
 - Open source: OpenCode.
 - Editor: Cursor.
 - Orbs, phone apps and fast change suit you: stay on Amp.
 
-<figure class="mg" data-scene="ferriswheel"><img src="/blog/assets/media/amp-alternatives/ferriswheel.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a lilac ferris wheel turns slowly with five mint cars labelled Terminal and IDE, Team of agents, ChatGPT plan, Open source and Editor. Tapping a car stops the wheel with that car at the top, and a sky blue card below shows the matching pick: Claude Code, Munder Difflin, Codex CLI, OpenCode or Cursor. Tapping the card starts the wheel again."><figcaption>Five Amp alternatives and who each one suits, from pages read 19 Nov 2026.</figcaption></figure>
+<figure class="mg" data-scene="ferriswheel"><img src="/blog/assets/media/amp-alternatives/ferriswheel.png" width="1600" height="1200" loading="lazy" decoding="async" alt="Animation. On a white background, a lilac ferris wheel turns slowly with five mint cars labelled Terminal and IDE, Team of agents, ChatGPT plan, Open source and Editor. Tapping a car stops the wheel with that car at the top, and a sky blue card below shows the matching pick: Claude Code, Minions, Codex CLI, OpenCode or Cursor. Tapping the card starts the wheel again."><figcaption>Five Amp alternatives and who each one suits, from pages read 19 Nov 2026.</figcaption></figure>
 
 <link rel="stylesheet" href="/blog/assets/media/amp-alternatives/motion.css"><script defer src="/blog/assets/media/amp-alternatives/motion.js"></script>
