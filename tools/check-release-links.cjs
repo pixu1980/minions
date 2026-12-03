@@ -30,7 +30,12 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const root = path.join(__dirname, '..');
-const version = JSON.parse(fs.readFileSync(path.join(root, 'package.json'), 'utf8')).version;
+const pkg = JSON.parse(fs.readFileSync(path.join(root, 'package.json'), 'utf8'));
+const version = pkg.version;
+const repo = String(pkg.repository?.url || '')
+  .replace(/^git\+/, '')
+  .replace(/^https:\/\/github\.com\//, '')
+  .replace(/\.git$/, '');
 const releaseMd = fs.readFileSync(path.join(root, 'RELEASE.md'), 'utf8');
 
 const problems = [];
@@ -43,16 +48,24 @@ function compareVersions(a, b) {
 }
 
 // — 1. every pinned artifact name must carry the current version —
-const assetRe = /Munder-Difflin-(\d+\.\d+\.\d+)-([^\s`)]+)/g;
+//   Both prefixes are accepted: the rename to Minions must not silently blind
+//   this gate, and a release note that still names the old files is exactly the
+//   kind of drift the check exists to catch.
+const assetRe = /(Minions|Munder-Difflin)-(\d+\.\d+\.\d+)-([^\s`)]+)/g;
 const assets = new Set();
 for (const m of releaseMd.matchAll(assetRe)) {
-  if (m[1] !== version) {
-    problems.push(`RELEASE.md advertises Munder-Difflin-${m[1]}-${m[2]} but package.json says ${version}`);
+  if (m[2] !== version) {
+    problems.push(`RELEASE.md advertises ${m[0]} but package.json says ${version}`);
   }
-  assets.add(`Munder-Difflin-${m[1]}-${m[2]}`);
+  assets.add(`${m[1]}-${m[2]}-${m[3]}`);
 }
-// From 0.6.0 releases are source only, so RELEASE.md may name no installer at
-// all. Any installer name it still carries must match package.json.
+
+// — 1b. a release note must not send people back to the vendor —
+for (const host of ['harnessmd.com', 'munderdiffl.in']) {
+  if (releaseMd.includes(host)) {
+    problems.push(`RELEASE.md still points at ${host}; releases live in this repository`);
+  }
+}
 
 // — 2. source tarball tags too; a stale tag silently ships last release's source —
 for (const m of releaseMd.matchAll(/archive\/refs\/tags\/v(\d+\.\d+\.\d+)/g)) {
@@ -77,8 +90,8 @@ if (fs.existsSync(indexHtml)) {
   }
   const base = /var BASE = '([^']+)'/.exec(html);
   if (m && base) {
-    for (const f of html.matchAll(/'Munder-Difflin-' \+ REL \+ '([^']+)'/g)) {
-      siteAssets.push(`${base[1]}Munder-Difflin-${m[1]}${f[1]}`);
+    for (const f of html.matchAll(/'(Minions|Munder-Difflin)-' \+ REL \+ '([^']+)'/g)) {
+      siteAssets.push(`${base[1]}${f[1]}-${m[1]}${f[2]}`);
     }
   }
 }
@@ -108,8 +121,18 @@ async function head(url, label) {
   else console.log(`  ok  ${label}`);
 }
 
+// — 5. the README badge is the first version a visitor reads —
+const readme = path.join(root, 'README.md');
+if (fs.existsSync(readme)) {
+  const m = /badge\/version-(\d+\.\d+\.\d+)-/.exec(fs.readFileSync(readme, 'utf8'));
+  if (!m) problems.push('README.md no longer carries a version badge — did the badge move?');
+  else if (m[1] !== version) {
+    problems.push(`README.md badge says ${m[1]}, package.json says ${version}`);
+  }
+}
+
 async function checkLive() {
-  const base = 'https://github.com/HarnessMD/munder-difflin/releases/latest/download/';
+  const base = `https://github.com/${repo}/releases/latest/download/`;
   for (const name of assets) await head(base + name, name);
   for (const url of siteAssets) await head(url, url);
 }

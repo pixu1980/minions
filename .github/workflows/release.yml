@@ -1,8 +1,14 @@
 name: Release
 
-# Releases are source only. A pushed v* tag becomes a GitHub Release whose body
-# is RELEASE.md, and GitHub attaches its own source archives. Nothing is built,
-# signed or uploaded here, so the job needs no secrets.
+# A pushed v* tag publishes RELEASE.md as the GitHub Release body, then builds the
+# installers on macOS, Windows and Linux and attaches them with a SHA-256
+# manifest. This repository is the only distribution channel: nothing here reads
+# or writes a vendor host.
+#
+# The macOS build is signed ad-hoc and NOT notarized (no Developer ID in CI).
+# RELEASE.md tells the reader how to open it. When an Apple certificate exists,
+# add the APPLE_* secrets and build/notarize.cjs signs and staples it with no
+# workflow change.
 on:
   push:
     tags:
@@ -10,6 +16,10 @@ on:
 
 permissions:
   contents: write
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   release:
@@ -27,3 +37,66 @@ jobs:
           # endpoint the in-app notice polls, so an rc never tells installed
           # copies it exists. A clean vX.Y.Z tag becomes the latest release.
           prerelease: ${{ contains(github.ref_name, '-') }}
+
+  build:
+    name: Build ${{ matrix.label }}
+    needs: release
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - label: macos
+            os: macos-15-intel
+            script: dist:mac
+            artifacts: |
+              Minions-VERSION-mac-universal.dmg
+              Minions-VERSION-mac-universal.zip
+          - label: windows
+            os: windows-latest
+            script: dist:win
+            artifacts: |
+              Minions-VERSION-win-x64-setup.exe
+              Minions-VERSION-win-x64-portable.exe
+          - label: linux
+            os: ubuntu-latest
+            script: dist:linux
+            artifacts: |
+              Minions-VERSION-linux-x86_64.AppImage
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      # The native modules (node-pty, better-sqlite3) are rebuilt for Electron by
+      # the postinstall hook on the runner's own architecture, which is what makes
+      # a per-OS job necessary instead of one cross build.
+      - name: Build installers
+        run: npm run ${{ matrix.script }}
+
+      # One artifact list, written to a file, so the step is independent of how a
+      # shell splits words and of which bash version the runner ships.
+      - name: Write checksums
+        shell: bash
+        run: |
+          V=$(node -p "require('./package.json').version")
+          printf '%s\n' "${{ matrix.artifacts }}" \
+            | sed "s/VERSION/$V/g" \
+            | sed '/^[[:space:]]*$/d' > dist/.release-files.txt
+          xargs node tools/write-checksums.cjs "${{ matrix.label }}" < dist/.release-files.txt
+
+      - name: Attach to the release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd dist
+          { cat .release-files.txt; echo "SHA256SUMS-${{ matrix.label }}.txt"; } > .upload-files.txt
+          xargs gh release upload "$GITHUB_REF_NAME" --clobber < .upload-files.txt

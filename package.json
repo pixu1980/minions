@@ -1,14 +1,14 @@
 {
   "name": "minions",
-  "version": "0.6.1",
+  "version": "0.6.2",
   "private": true,
   "description": "Clones for you and your team, working 24/7 — a free, local-first multi-agent harness that turns the CLI coding agent you already run into a clone of you, coordinating an office of agents on your machine.",
   "main": "out/main/index.js",
   "author": "Chaitanya Giri",
-  "homepage": "https://munderdiffl.in/",
+  "homepage": "https://github.com/pixu1980/minions",
   "repository": {
     "type": "git",
-    "url": "https://github.com/chaitanyagiri/munder-difflin.git"
+    "url": "git+https://github.com/pixu1980/minions.git"
   },
   "scripts": {
     "dev": "electron-vite dev",
@@ -88,5 +88,9 @@
   },
   "engines": {
     "node": ">=20 <25"
+  },
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/pixu1980/minions/issues"
   }
 }
