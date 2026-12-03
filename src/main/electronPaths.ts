@@ -12,6 +12,12 @@ import { app, safeStorage } from 'electron';
 import { join } from 'node:path';
 import { setOfficePaths } from '../core/paths';
 import { setSecretCipher } from '../core/secrets';
+import { adoptLegacyUserData } from './legacyHome';
+
+// Before anything reads the path: carry a hive from before the rename into the
+// folder Electron now points at. No-op on every start after the first.
+const adoptedFrom = adoptLegacyUserData(app.getPath('userData'), process.argv);
+if (adoptedFrom) console.log(`[userData] adopted ${adoptedFrom} after the rename`);
 
 setOfficePaths({
   userData: () => app.getPath('userData'),

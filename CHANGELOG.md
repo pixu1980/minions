@@ -29,6 +29,9 @@ releases.
 
 ### Fixed
 
+- **An upgrade keeps its data.** Electron derives the userData folder from the product name, so the
+  rename moved it and an installed copy looked like a fresh install. `src/main/legacyHome.ts` adopts
+  the old folder once, before anything reads the path, and leaves a first run alone.
 - **The release gate survives the rename.** `check-release-links` accepts the `Minions-` prefix,
   checks the README version badge, and fails when a release note points at a vendor host.
 - **A CI macOS build is ad-hoc signed.** A runner has no certificate, and electron-builder skips its
