@@ -11,7 +11,7 @@ Works with Claude, ChatGPT, Grok, Gemini and more. Free and open source.
 
 <p>
   <a href="./LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-F4D35E.svg?style=flat-square&labelColor=6E1423"></a>
-  <a href="./CHANGELOG.md"><img alt="Version: 0.6.0" src="https://img.shields.io/badge/version-0.6.0-F4D35E.svg?style=flat-square&labelColor=6E1423"></a>
+  <a href="./CHANGELOG.md"><img alt="Version: 0.6.2" src="https://img.shields.io/badge/version-0.6.2-F4D35E.svg?style=flat-square&labelColor=6E1423"></a>
   <img alt="Platform: macOS | Windows | Linux" src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-F4F1EA.svg?style=flat-square&labelColor=6E1423">
   <a href="./CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-F4D35E.svg?style=flat-square&labelColor=6E1423"></a>
   <a href="https://discord.gg/SEDzP5ZPk5"><img alt="Discord" src="https://img.shields.io/badge/Discord-join%20the%20office-F4D35E.svg?style=flat-square&labelColor=6E1423"></a>
@@ -108,6 +108,14 @@ The full design is in [`HIVE.md`](./HIVE.md), [`SPEC.md`](./SPEC.md) and
 - **MCP servers and skills.** Add tools to an agent from the catalog or by hand.
 - **Files, editor and git.** Browse and edit each agent's folder, and see its history.
 
+## Download
+
+Installers are built and attached to every release by
+[the release workflow](https://github.com/pixu1980/minions/releases). A macOS build is signed
+ad-hoc and **not notarized**, so the first open needs right click → **Open** (or
+`xattr -dr com.apple.quarantine /Applications/Minions.app`). Windows and Linux builds are unsigned
+too, and both are attached with a SHA-256 checksum.
+
 ## Build from source
 
 You need:
@@ -118,8 +126,8 @@ You need:
 - At least one engine CLI from the list above, signed in
 
 ```bash
-git clone https://github.com/HarnessMD/munder-difflin.git
-cd munder-difflin
+git clone https://github.com/pixu1980/minions.git
+cd minions
 nvm use
 npm install        # rebuilds node-pty for Electron
 npm run dev        # starts the app
@@ -145,12 +153,12 @@ from the tokens in [`DESIGN.md`](./DESIGN.md).
 > See [Evidence is mandatory](./CONTRIBUTING.md#evidence-is-mandatory).
 
 Small, self contained work is in
-[`good first issue`](https://github.com/HarnessMD/munder-difflin/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
-Questions, bugs or your own office: [Discord](https://discord.gg/SEDzP5ZPk5). Everyone whose code is
-in Minions is listed in [`CONTRIBUTORS.md`](./CONTRIBUTORS.md).
+[`good first issue`](https://github.com/pixu1980/minions/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
+Questions and bugs go to [`Issues`](https://github.com/pixu1980/minions/issues). Everyone whose code
+is in Minions is listed in [`CONTRIBUTORS.md`](./CONTRIBUTORS.md).
 
 <a href="./CONTRIBUTORS.md">
-  <img src="https://contrib.rocks/image?repo=HarnessMD/munder-difflin" alt="Minions contributors">
+  <img src="https://contrib.rocks/image?repo=pixu1980/minions" alt="Minions contributors">
 </a>
 
 ## Telemetry
@@ -158,10 +166,6 @@ in Minions is listed in [`CONTRIBUTORS.md`](./CONTRIBUTORS.md).
 A build sends anonymous usage counts (app opened, agent added, feature used) only when it was built
 with an analytics key. A build from this repository has no key and sends nothing. Never prompts,
 files or agent output. Details in [`TELEMETRY.md`](./TELEMETRY.md).
-
-## Minions Pro
-
-A paid edition with more, which is not open source, is at [munderdiffl.in](https://munderdiffl.in).
 
 ## License
 

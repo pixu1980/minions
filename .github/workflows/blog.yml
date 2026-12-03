@@ -1,8 +1,8 @@
 name: Build blog
 
 # Checks that the built blog in docs/blog matches its source in blog/. The site
-# itself is served by the existing GitHub Pages "deploy from branch" setup
-# (docs/ + CNAME), so whatever docs/blog holds on main is what is live.
+# is static output under docs/; whatever docs/blog holds on main is what a host
+# serves, so stale generated files are a real regression and fail this job.
 #
 # This workflow used to rebuild after a merge and push the output to main. main
 # requires status checks, and a push from Actions cannot satisfy them, so that

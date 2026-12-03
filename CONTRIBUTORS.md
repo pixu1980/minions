@@ -8,8 +8,8 @@ from merged pull requests, so you appear without having to ask.
 
 **58 people** have contributed so far.
 
-<a href="https://github.com/HarnessMD/munder-difflin/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=HarnessMD/munder-difflin" alt="Contributor avatars">
+<a href="https://github.com/pixu1980/minions/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=pixu1980/minions" alt="Contributor avatars">
 </a>
 
 The avatars above come from GitHub's own contributors graph, and that graph is not this list.

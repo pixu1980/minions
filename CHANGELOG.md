@@ -4,6 +4,34 @@ All notable changes to this project are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.6.2] — Minions on its own
+
+The fork stops depending on the project it started from, and ships installers from its own
+releases.
+
+### Changed
+
+- **The update feed is this repository.** The update check reads this repository's releases, and a
+  notice opens its release page. No upstream release is offered to an installed copy.
+- **The model catalog and the Settings hero load from this repository.** Both are fetched from
+  `docs/` on `main`, so shipping a model stays a data edit with no third party in the path.
+- **One identity file.** Name, repository, release URLs and the HTTP user agent live in
+  `src/shared/identity.ts`; moving the project to another repository is a single edit there.
+- **In-app help links open this repository** instead of a vendor blog.
+- **Package metadata is this project's.** `license: MIT`, this repository as `homepage` /
+  `repository` / `bugs`. The README drops the paid edition and the vendor community, and gains a
+  download section.
+
+### Added
+
+- **Installers on every release.** The release workflow builds macOS, Windows and Linux on a `v*`
+  tag and attaches the artifacts with a per-platform SHA-256 checksum file.
+
+### Fixed
+
+- **The release gate survives the rename.** `check-release-links` accepts the `Minions-` prefix,
+  checks the README version badge, and fails when a release note points at a vendor host.
+
 ## [0.6.1] — Minions
 
 The fork is rebranded to Minions and made runnable from a clean checkout.
