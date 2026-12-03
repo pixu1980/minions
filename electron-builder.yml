@@ -106,7 +106,7 @@ mac:
       arch: [universal]
     - target: zip
       arch: [universal]
-  artifactName: Munder-Difflin-${version}-mac-${arch}.${ext}
+  artifactName: Minions-${version}-mac-${arch}.${ext}
 
 dmg:
   title: Minions ${version}
@@ -124,11 +124,11 @@ nsis:
   oneClick: false
   perMachine: false
   allowToChangeInstallationDirectory: true
-  artifactName: Munder-Difflin-${version}-win-x64-setup.exe
+  artifactName: Minions-${version}-win-x64-setup.exe
   shortcutName: Minions
 
 portable:
-  artifactName: Munder-Difflin-${version}-win-x64-portable.exe
+  artifactName: Minions-${version}-win-x64-portable.exe
 
 # ---- Linux ----
 linux:
@@ -137,4 +137,4 @@ linux:
   target:
     - target: AppImage
       arch: [x64]
-  artifactName: Munder-Difflin-${version}-linux-x86_64.AppImage
+  artifactName: Minions-${version}-linux-x86_64.AppImage
